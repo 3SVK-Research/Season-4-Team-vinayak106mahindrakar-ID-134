@@ -4,14 +4,18 @@
 
 [Research paper](paper.md) · [Adaption evidence](assets/models.md) · [Results](assets/report.json) · [Decisions](assets/decisions.csv)
 
-## Try the demo in 30 seconds
+## Review the demo without downloading the models
 
-Run `cd src && python3 studio.py` from the repository root and open Decision Lab at `http://127.0.0.1:8134/`. The guided example works without any model downloads.
+**[Get the 349 KB Decision Lab ZIP](assets/CartEdit-Demo.zip)** from this repository. Select **Download raw file** on GitHub and extract the whole archive. The demo runs locally with Python 3.10+ and no additional packages or API key. The optional neural audits require the full model setup.
 
-1. Choose **Missing temperature**. CartEdit asks which latte the customer wants.
-2. Select **Latte (Iced)**. The original request stays on screen.
-3. Enter **2** in **Total quantity** and press Enter. The result should read **2 × Latte (Iced)**. Nothing is added to a cart.
-4. Choose **Two matching products** to see why two nearly identical menu labels require clarification.
+| Try this in the single-item panel | What the included demo does |
+| --- | --- |
+| Choose **Missing temperature** for “Can I get two lattes?” | Asks whether the customer means hot, iced or another item |
+| Select **Latte (Iced)**, enter **2** and press Enter | Shows **2 × Latte (Iced)** and preserves the original request |
+| Choose **Accent difference** | Resolves “two jalapeno burgers” to **2 × Jalapeño Burger** |
+| Choose **Two matching products** | Holds when two menu labels normalize to the same name |
+
+Open a terminal in the extracted `CartEdit-Demo` folder, or in `src` if you cloned the repository. Run `python3 studio.py` on macOS or Linux, or `py -3 -X utf8 studio.py` on Windows. Open the printed address in a browser on that same computer. Press Ctrl+C to stop. Nothing is sent to a restaurant. To verify the archive against the repository, run `python3 package_demo.py` from `src`.
 
 ## Can a model tell when the menu changed?
 

@@ -16,7 +16,7 @@ A customer asks for two more litres of apple nectar. With 500 mL bottles the ass
 
 The [HackCulture CartEdit release](https://github.com/Vinayak150/CartEdit/releases/tag/v4.0.0) and [source snapshot](https://github.com/Vinayak150/CartEdit/tree/f6602ba06cd1749e269b910ebb256507bd8ff0c5) introduced the multilingual edit language, replay interpreter, synthetic count data, trained adapters and offline examples. The previous 4B model solved 581/600 on its development-exposed main benchmark but just 12/48 required clarifications on a later probe. Those numbers describe the earlier task.
 
-**New for Season 4** are counterfactual pack metadata, an 8,000-example synthetic training resource, a separate 960-row evaluation, a new Adaption-trained Pack 2B checkpoint, new inference runs on both frozen adapters, independent measurement arithmetic, a model-plus-validator policy, and a paired study of coverage, incorrect previews and abstention. The text and catalogue templates were authored for this study. No customer orders were used.
+**New for Season 4** are counterfactual pack metadata, an 8,000-example synthetic training resource, a separate 960-row evaluation, a new Adaption-trained Pack 2B checkpoint, new inference runs on both frozen adapters, independent measurement arithmetic, a model-plus-validator policy, and a paired study of coverage, incorrect previews and abstention. The initial pack study used authored text and catalogue templates. The later restaurant and retail evaluations use separately identified public benchmarks and transaction records.
 
 ## Methods
 
