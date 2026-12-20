@@ -17,6 +17,9 @@ assets=root/'assets'
 for name in ['benchmark','sample','transfer','field','programs','extension']:
     checks(src,assets/(name+'.sha256'))
 checks(src,assets/'bridge-evidence.sha256')
+checks(src,assets/'order-evidence.sha256')
+for name in ['portions','portions2']:
+    checks(assets/name,assets/name/'SHA256SUMS')
 checks(assets/'bridge',assets/'bridge/SHA256SUMS')
 checks(assets/'pack2',assets/'pack2/SHA256SUMS')
 meta=json.loads((assets/'autoscientist-pack2.json').read_text())
@@ -45,7 +48,8 @@ with tempfile.TemporaryDirectory() as folder:
                   'target_test.py','stress_proof.py','test_worlds.py','vote_study.py','witness_test.py',
                   'planner_study.py','unseen.py','verify_extension.py',
                   'train_bridge.py','unpack_bridge.py','test_bridge.py','verify_bridge.py','bridge_external.py',
-                  'train_portions.py','test_service.py','portions_score.py','alignment_score.py','service_score.py']:
+                  'train_portions.py','test_service.py','portions_score.py','alignment_score.py','service_score.py',
+                  'unpack_portions.py','portion_models.py','final_models.py','compare_portions.py']:
         r=subprocess.run([sys.executable,'-B',*entry.split()],cwd=dest/'src',capture_output=True,text=True)
         if r.returncode:raise RuntimeError(entry+'\n'+r.stdout[-500:]+'\n'+r.stderr[-900:])
         print('OK',entry, len(r.stdout.splitlines()) if entry=='verify.py' else '')

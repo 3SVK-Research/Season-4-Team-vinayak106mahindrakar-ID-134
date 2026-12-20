@@ -1,0 +1,18 @@
+{
+  "portions": {
+    "n": 619,
+    "eligible": 8,
+    "exact_positive": 6,
+    "wrong_add": 15,
+    "held_required": 596,
+    "invalid": 0
+  },
+  "portions2": {
+    "n": 619,
+    "eligible": 8,
+    "exact_positive": 8,
+    "wrong_add": 4,
+    "held_required": 607,
+    "invalid": 0
+  }
+}

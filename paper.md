@@ -24,6 +24,8 @@ The [HackCulture CartEdit release](https://github.com/Vinayak150/CartEdit/releas
 
 The original study used Adaption Visualize to identify a two-turn shortcut and AutoScientist for instruction tuning with LoRA. Here we reuse the [4B and 2B V3 model artifacts and run settings](assets/models.md). The Qwen3.5-4B run used 4,800 examples and the Qwen3.5-2B V3 run used 8,000. Their respective platform preference win rates of 78.06% and 97.76% compare each model to its own base. We evaluate both on identical expanded prompts with a pack-size field using greedy MLX decoding, thinking disabled, batch size eight and a 64-token cap. Neither original adapter trained on this new pack schema. This tests transfer and cannot isolate the effect of model size.
 
+For the final single-item study we trained Qwen3.5-2B and 4B independently on the same 8,000 synthetic prompt and completion pairs using Adaption AutoScientist. Both used rank 16 LoRA, alpha 32, two epochs and a learning rate of 0.00005. The target joins action, item ID and count. We compare a fixed encoding against all six catalogue permutations on the earlier blocks, with one fixed encoding on the final replication. [Export records and local reconstruction](assets/models.md) are included.
+
 ### Experimental design
 
 [The generator](src/challenge134.py) crosses English, Hindi, Marathi and Romanized code-mixing with two quantity dimensions and ten request types. Each of 80 scenarios has two worlds with identical customer text and starting counts. Only the target item's metadata changes. All six item-ID permutations are kept together. The 960 prompts have no exact overlap with the new training resource or the two previous curricula. Distinct words can still share syntax. The six permutations are correlated, as are translations.
@@ -182,6 +184,8 @@ We trained a joint 4B adapter on 10,000 synthetic pairs. A deterministic count p
 ## Which number belongs to the product?
 
 The earlier nine misses motivated a three-stage study of single-item intake. We first assigned counts to serving units and recipients separately. Next we matched the whole catalogue entry before parsing both sides of its span. This changed correct previews from four to ten of fifteen on a disjoint replication with no losses. A final bounded extension covered additional request forms. On the last 108 dialogue turns, both versions served four of eight eligible turns, with no wrong previews. The 511 additional menu controls supplied only negative cases. Dialogue labels are assistant-assigned without independent adjudication. [Methods, data provenance, exact denominators and references](assets/order-study.md) accompany the preserved prediction logs.
+
+The 2B model produced eight correct valid actions and four incorrect additions on the final block. The 4B model produced six and fifteen respectively. Two wrong additions were identical across models. In a separate earlier block, one wrong action survived every permutation for both models. This counterexample extends the original agreement result from pack conversion to order intake. The interface therefore treats model votes as diagnostics. [Paired decisions](assets/order-comparison.csv) preserve the row evidence without source transcripts.
 
 ## Reproduction and references
 

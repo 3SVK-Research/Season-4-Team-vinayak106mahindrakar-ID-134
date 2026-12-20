@@ -51,3 +51,34 @@ python run_bridge.py checkpoints/bridge-merged "Leave just 3 bottles of lime wat
 ```
 
 For optional paid replication, use adaption==0.21.0 with credentials outside the checkout. Run `python replicate.py bridge verify --state ~/cartedit-replica` then use upload, train after ingestion, status, download. Leave ADAPTION_VOUCHER unset for the same request. No SDK is required for scoring. The interpreter only previews. Unknown inputs, ASR errors, complex products and unmodeled context can cause mistakes. Decision Lab retains the 2B demonstration and adds a separate Bridge panel.
+
+## Portions · matched Adaption training
+
+The [training generator](../src/train_portions.py) makes 8,000 synthetic examples from a separate vocabulary without ingesting any external test file. The target is either ADD with the item ID and an integer quantity or ASK. The 4B and 2B runs request the same rank 16 LoRA, alpha 32, two epochs, learning rate 0.00005, cosine schedule and one AutoScientist iteration. The SDK is adaption 0.21.0. Both runs use the same raw prompt/completion dataset. Since model families and optimization can differ in practice, consult the exported settings. There is no randomized seed replication. Model output is diagnostic. The demo never uses it to override a hold.
+
+* [4B run](autoscientist-portions.json) · [4B adapter](portions/) · [Qwen3.5-4B base](https://huggingface.co/Qwen/Qwen3.5-4B/tree/851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a)
+* [2B run](autoscientist-portions2.json) · [2B adapter](portions2/) · [Qwen3.5-2B base](https://huggingface.co/Qwen/Qwen3.5-2B/tree/15852e8c16360a2fea060d615a32b45270f8a8fc)
+
+The adapter files are split into sequential segments. The configuration substitutes pinned public Qwen revisions for the exporter references as described above. The original provider base cannot be independently compared. Get both pinned bases in the respective checkpoints/base directories from the earlier instructions. Choose new directories for the adapters and merges. From src run
+
+```sh
+python unpack_portions.py portions checkpoints/p4
+python unpack_portions.py portions2 checkpoints/p2
+python merge_hosted.py checkpoints/base4 checkpoints/p4 checkpoints/p4-merged
+python merge_hosted.py checkpoints/base2 checkpoints/p2 checkpoints/p2-merged
+python studio.py --portions checkpoints/p2-merged --bridge checkpoints/bridge-merged
+```
+
+The demo supports both optional flags independently. Omit them for deterministic offline use. For fresh predictions use a disposable checkout and move the saved paired and last predictions aside first. Supply the external source folder from the [study](order-study.md).
+
+```sh
+python portion_models.py "$folder" checkpoints/bridge-merged bridge
+python portion_models.py "$folder" checkpoints/p4-merged portions
+python portion_models.py "$folder" checkpoints/p2-merged portions2
+python final_models.py "$folder" checkpoints/p4-merged portions
+python final_models.py "$folder" checkpoints/p2-merged portions2
+python portion_models.py
+python final_models.py
+```
+
+To repeat training, use the optional charged workflow in replicate.py with task portions or portions2 and an external state directory. Leave ADAPTION_VOUCHER unset. To reuse the identical service dataset, upload once and copy the resulting dataset ID into the same file under the second task's state directory. Do not launch both jobs concurrently on one dataset. No key or hosted training is needed for archived evaluation.

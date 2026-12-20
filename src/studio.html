@@ -178,7 +178,7 @@ async function showPortion(diagnose=false){
   el('portionResult').textContent=r.command?'Preview · '+r.command[2]+' × '+r.item:'Hold · '+r.reason
   const a=r.readings[0]
   el('portionTrace').textContent=r.command?['Count “'+a.quantity+'”','Item “'+a.item+'”',a.unit?'Unit “'+a.unit+'”':'',a.party?'Recipient “'+a.party+'” does not multiply the order':''].filter(Boolean).join('  /  '):'Specify one menu item and its total count. No changes made.'
-  el('portionVote').textContent=diagnose?(r.available?r.agreement+'/6 local 4B readings agree with the decision. The model cannot authorize changes.':'Local weights are optional. Start with --portions to compare model readings.'):''
+  el('portionVote').textContent=diagnose?(r.available?r.agreement+'/6 local model readings agree with the decision. The model cannot authorize changes.':'Local weights are optional. Start with --portions to compare model readings.'):''
  }catch(e){if(id===portionVersion){el('portionResult').textContent=e.message;el('portionVote').textContent=''}}
 }
 for(const [key,example] of Object.entries({partyCase:"I'd like to order two pizzas for three people, please.",sideCase:'I want a side of French fries.',unsafeCase:'I want a side of hot dogs.',eachCase:'I want two pizzas for three people each.'})){

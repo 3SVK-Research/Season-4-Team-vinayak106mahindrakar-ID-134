@@ -10,6 +10,8 @@ Try the **New order** panel in Decision Lab. Change the party size, compare serv
 
 **All nine known unnecessary holds recovered** on the earlier 321 requests. The system retained all 308 required holds. On the final disjoint block it served **4/8** eligible requests and held all 611 unsupported ones. The other four valid requests still need clarification. [Read the study and see every test stage](assets/order-study.md).
 
+**Both models can agree and still be wrong.** We trained 2B and 4B on the same 8,000 pairs. In one spoken case, all twelve model readings agreed on the same incorrect addition. On the final block, raw 2B got 8/8 but suggested four wrong additions. Run `python studio.py --portions checkpoints/p2-merged` from src for advisory votes. [Compare model decisions](assets/order-comparison.csv) · [Rebuild the adapters](assets/models.md)
+
 ## Bridge 4B · earlier experiment
 
 Try “Leave just 3 bottles of lime water” in the Bridge panel. It shows the six catalogue permutations behind a preview. Run `python studio.py` from src for saved examples or `python studio.py --bridge checkpoints/bridge-merged` for live local inference with the [merged adapter](assets/models.md).

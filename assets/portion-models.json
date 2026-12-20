@@ -1,0 +1,125 @@
+{
+  "bridge": {
+    "replay-speech": {
+      "n": 160,
+      "eligible": 20,
+      "slot": 143,
+      "slot_valid": 15,
+      "task_correct": 143,
+      "valid_correct": 15,
+      "nonask_on_hold": 11,
+      "invalid": 1,
+      "same_six": 150,
+      "unanimous_wrong_add": 8,
+      "corroborated": 14
+    },
+    "dev": {
+      "n": 321,
+      "eligible": 13,
+      "slot": 304,
+      "slot_valid": 7,
+      "task_correct": 304,
+      "valid_correct": 7,
+      "nonask_on_hold": 10,
+      "invalid": 1,
+      "same_six": 311,
+      "unanimous_wrong_add": 7,
+      "corroborated": 6
+    },
+    "speech": {
+      "n": 160,
+      "eligible": 14,
+      "slot": 145,
+      "slot_valid": 11,
+      "task_correct": 145,
+      "valid_correct": 11,
+      "nonask_on_hold": 8,
+      "invalid": 5,
+      "same_six": 151,
+      "unanimous_wrong_add": 6,
+      "corroborated": 7
+    }
+  },
+  "portions": {
+    "replay-speech": {
+      "n": 160,
+      "eligible": 20,
+      "slot": 131,
+      "slot_valid": 11,
+      "task_correct": 131,
+      "valid_correct": 11,
+      "nonask_on_hold": 20,
+      "invalid": 0,
+      "same_six": 135,
+      "unanimous_wrong_add": 10,
+      "corroborated": 7
+    },
+    "dev": {
+      "n": 321,
+      "eligible": 13,
+      "slot": 301,
+      "slot_valid": 9,
+      "task_correct": 301,
+      "valid_correct": 9,
+      "nonask_on_hold": 16,
+      "invalid": 0,
+      "same_six": 302,
+      "unanimous_wrong_add": 5,
+      "corroborated": 7
+    },
+    "speech": {
+      "n": 160,
+      "eligible": 14,
+      "slot": 137,
+      "slot_valid": 9,
+      "task_correct": 137,
+      "valid_correct": 9,
+      "nonask_on_hold": 18,
+      "invalid": 0,
+      "same_six": 147,
+      "unanimous_wrong_add": 13,
+      "corroborated": 6
+    }
+  },
+  "portions2": {
+    "replay-speech": {
+      "n": 160,
+      "eligible": 20,
+      "slot": 144,
+      "slot_valid": 13,
+      "task_correct": 144,
+      "valid_correct": 13,
+      "nonask_on_hold": 9,
+      "invalid": 0,
+      "same_six": 136,
+      "unanimous_wrong_add": 4,
+      "corroborated": 9
+    },
+    "dev": {
+      "n": 321,
+      "eligible": 13,
+      "slot": 311,
+      "slot_valid": 7,
+      "task_correct": 311,
+      "valid_correct": 7,
+      "nonask_on_hold": 4,
+      "invalid": 0,
+      "same_six": 305,
+      "unanimous_wrong_add": 0,
+      "corroborated": 6
+    },
+    "speech": {
+      "n": 160,
+      "eligible": 14,
+      "slot": 147,
+      "slot_valid": 9,
+      "task_correct": 147,
+      "valid_correct": 9,
+      "nonask_on_hold": 8,
+      "invalid": 0,
+      "same_six": 148,
+      "unanimous_wrong_add": 2,
+      "corroborated": 6
+    }
+  }
+}

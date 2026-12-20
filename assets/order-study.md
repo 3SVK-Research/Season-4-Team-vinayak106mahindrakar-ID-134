@@ -25,6 +25,20 @@ The first grammar reads the count and then looks up the item. This loses multiwo
 
 [First scores](portions-summary.json) · [Paired replication](alignment-summary.json) · [Last block](service-summary.json) · [Source hashes and decisions](../src/results/service.jsonl)
 
+## Can model agreement authorize a preview?
+
+We trained two Qwen3.5 adapters in Adaption AutoScientist on identical pairs with matching requested and selected rank, epochs and learning rate. The final block uses a fixed item assignment. A wrong addition means an incorrect ADD output before any guard. The preference metric is specific to each hosted evaluation.
+
+| Decision source | Platform preference | Exact valid actions | Wrong additions | Correct holds |
+|---|---:|---:|---:|---:|
+| Portions 4B | 81.64% | 6/8 | 15 | 596/611 |
+| Portions 2B | 96.14% | 8/8 | 4 | 607/611 |
+| Released interpreter | n/a | 4/8 | 0 | 611/611 |
+
+Both models proposed the same wrong action twice on the last 108 spoken turns. In a separate six-permutation test, both models returned the **same wrong action in all twelve readings** for one earlier spoken case. Permutation stability cannot substitute for a menu and quantity check. The 2B model is the recommended optional advisory model after seeing this comparison. Its overall advantage needs replication. Neither set of weights can issue a preview on its own in Decision Lab.
+
+[Model settings](models.md) · [Final model counts](final-models.json) · [Earlier six-way audit](portion-models.json) · [Paired counts](paired-counts.json) · [1,260 row comparisons](order-comparison.csv)
+
 ## Method and limitations
 
 An [IEEE study of joint intent and slot prediction](https://ieeexplore.ieee.org/abstract/document/10096195) motivated comparing item-only targets with joint item and count targets. [PICARD](https://aclanthology.org/2021.emnlp-main.779/) motivates checking admissible structures. Here constraints are applied to complete interpretations outside decoding. [CheckList](https://aclanthology.org/2020.acl-main.442/) inspired 3,024 generated positives and 10,584 negative checks, including menu permutations, changed party sizes and negation. These are metamorphic tests, not independent observations.

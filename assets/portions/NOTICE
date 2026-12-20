@@ -1,0 +1,2 @@
+CartEdit 4B is a text LoRA adapter trained through Adaption AutoScientist. The adapter weights are unchanged from the export. The configuration originally referenced togethercomputer/Qwen3.5-4B. It now points to Qwen/Qwen3.5-4B revision 851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a. Base model by the Qwen team.
+This Season 4 portions 4B adapter was trained on 8000 portions examples. No Qwen base model weights are distributed here. Use for research and preview evaluation. Inspect the model card in ../models.md before inference.
