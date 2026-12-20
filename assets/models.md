@@ -3,3 +3,24 @@ The two adapters were trained in Adaption AutoScientist during the prior HackCul
 * [4B adapter](https://huggingface.co/vinayak113/CartEdit-4B-AutoScientist) · [Kaggle mirror](https://www.kaggle.com/models/vinayakmahindrakar/cartedit-4b-autoscientist) · [run record](autoscientist-hosted4.json)
 * [2B V3 adapter](https://www.kaggle.com/models/vinayakmahindrakar/cartedit-2b-v3-autoscientist) · [run record](autoscientist-v3.json)
 * [Original release](https://github.com/Vinayak150/CartEdit/releases/tag/v4.0.0)
+
+## Pack 2B · New Season 4 checkpoint
+
+The [local adapter](pack2/) is a standalone PEFT LoRA trained for the new catalogue task with Qwen3.5-2B and Adaption AutoScientist. It is independent of the two prior adapters. [Run summary and SHA-256](autoscientist-pack2.json) · [Training script](../src/train_packs.py) · [Training pairs](../src/data/packtrain.csv).
+
+The service processed all 8,000 raw input rows and selected the first instruction-tuning iteration, with a 91.91% win rate against its preference baseline. Requested settings were rank 16, alpha 32, two epochs and cosine scheduling with peak learning rate 0.00005. Check the run summary for the returned configuration. The service comparison does not measure exact order execution.
+
+The exported adapter weights are unchanged. As for V3, the export named togethercomputer/Qwen3.5-2B. The configuration here resolves to the public Qwen/Qwen3.5-2B at revision 15852e8c16360a2fea060d615a32b45270f8a8fc. The public base file is verified against the pinned checksum, and all 192 LoRA tensors must match the adapter before merging. We have no byte comparison to the provider's internal base. Text only. The adapter is intended for synthetic single-turn evaluation with the pack header from season_data.py. It has no authority to place orders.
+
+### Offline scoring
+
+Existing predictions can be rescored with the Python standard library. For fresh inference on Apple Silicon use the merge and MLX environments described in [REPRODUCE.md](../src/REPRODUCE.md). Move the archived new2 prediction files aside in a scratch copy first. The evaluator resumes existing output files. From src with the pinned public base at checkpoints/base2, run
+
+```sh
+(cd ../assets/pack2 && shasum -a 256 -c SHA256SUMS)
+python merge_hosted.py checkpoints/base2 ../assets/pack2 checkpoints/pack-merged
+python evaluate.py checkpoints/pack-merged new2-sample134 --split sample134 --batch 8
+python evaluate.py checkpoints/pack-merged new2-pack --split pack --batch 8
+```
+
+Training is optional and consumes provider resources. For replication install adaption==0.21.0 in a separate environment. Set ADAPTION_API_KEY outside the repository. The original run supplied a voucher through the SDK. If applicable set ADAPTION_VOUCHER. Run train_packs.py with upload, then train after preprocessing completes, then status and download. The download may be a Zstandard tar archive even when its filename ends in .tgz.
