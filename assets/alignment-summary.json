@@ -1,0 +1,92 @@
+{
+  "dev-": {
+    "first": {
+      "n": 321,
+      "eligible": 13,
+      "served": 13,
+      "held_valid": 0,
+      "wrong": 0,
+      "held_required": 308
+    },
+    "span": {
+      "n": 321,
+      "eligible": 13,
+      "served": 13,
+      "held_valid": 0,
+      "wrong": 0,
+      "held_required": 308
+    }
+  },
+  "replay-speech": {
+    "first": {
+      "n": 160,
+      "eligible": 20,
+      "served": 12,
+      "held_valid": 8,
+      "wrong": 0,
+      "held_required": 140
+    },
+    "span": {
+      "n": 160,
+      "eligible": 20,
+      "served": 20,
+      "held_valid": 0,
+      "wrong": 0,
+      "held_required": 140
+    }
+  },
+  "replay-pizza": {
+    "first": {
+      "n": 1357,
+      "eligible": 15,
+      "served": 4,
+      "held_valid": 11,
+      "wrong": 0,
+      "held_required": 1342
+    },
+    "span": {
+      "n": 1357,
+      "eligible": 15,
+      "served": 15,
+      "held_valid": 0,
+      "wrong": 0,
+      "held_required": 1342
+    }
+  },
+  "speech": {
+    "first": {
+      "n": 160,
+      "eligible": 14,
+      "served": 4,
+      "held_valid": 10,
+      "wrong": 0,
+      "held_required": 146
+    },
+    "span": {
+      "n": 160,
+      "eligible": 14,
+      "served": 9,
+      "held_valid": 5,
+      "wrong": 0,
+      "held_required": 146
+    }
+  },
+  "pizza": {
+    "first": {
+      "n": 348,
+      "eligible": 1,
+      "served": 0,
+      "held_valid": 1,
+      "wrong": 0,
+      "held_required": 347
+    },
+    "span": {
+      "n": 348,
+      "eligible": 1,
+      "served": 1,
+      "held_valid": 0,
+      "wrong": 0,
+      "held_required": 347
+    }
+  }
+}
