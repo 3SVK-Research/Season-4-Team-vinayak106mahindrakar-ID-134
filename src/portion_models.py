@@ -12,16 +12,16 @@ import re,sys,json
 def queries(text,labels,model):
     for perm in permutations('ABC'):
         mapping=dict(zip('ABC',perm))
-        yield (joint if model=='portions' else prior)(text,{k:labels[v] for k,v in mapping.items()}),mapping
+        yield (joint if model.startswith('portions') else prior)(text,{k:labels[v] for k,v in mapping.items()}),mapping
 
 def decode(s,m,model):
     if s=='ASK':return s
-    match=re.fullmatch(r'ADD ([ABC])'+(r' ([1-9][0-9]{0,2})' if model=='portions' else ''),s)
+    match=re.fullmatch(r'ADD ([ABC])'+(r' ([1-9][0-9]{0,2})' if model.startswith('portions') else ''),s)
     if not match:return 'INVALID'
     return 'ADD '+m[match[1]]+s[5:]
 
 def run(folder,directory,model):
-    assert model in ('portions','bridge')
+    assert model in ('portions','bridge','portions2')
     rows=[(tag,i,t,l) for tag,i,t,l in inputs2(folder) if l]
     data=generate(directory,(q for _,_,t,l in rows for q,m in queries(t,l,model)))
     with open('results/'+model+'-paired.jsonl','x') as f:
@@ -30,13 +30,13 @@ def run(folder,directory,model):
             print(json.dumps([tag,i,h(t),votes]),file=f)
 def score():
     out={}
-    for model in ('bridge','portions'):
+    for model in ('bridge','portions','portions2'):
         stats={}
         for (tag,i,d,g,old,new),(name,j,digest,votes) in zip((r for r in joined() if 'pizza' not in r[0]),read(model+'-paired'),strict=True):
             assert (tag,i,d)==(name,j,digest) and len(votes)==6
             group='dev' if tag.startswith('dev-') else tag
             target='ADD '+g[1] if g else 'ASK'
-            exact=target+' '+str(g[2]) if g and model=='portions' else target
+            exact=target+' '+str(g[2]) if g and model.startswith('portions') else target
             raw=votes[0]
             slot=' '.join(raw.split()[:2])
             consensus=votes.count(raw)==6

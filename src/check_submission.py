@@ -28,7 +28,7 @@ for model in ['intent','arithmetic']:
     assert run['status']=='succeeded'
     assert run['adapter_sha256']==digest(assets/model/'adapter_model.safetensors')
     assert run['training_csv_sha256']==digest(src/'data'/(model+'.csv'))
-for p in [root/'README.md',root/'paper.md',assets/'models.md',assets/'intent-method.md',assets/'decision-lab.md',assets/'bridge-results.md']:
+for p in [root/'README.md',root/'paper.md',assets/'models.md',assets/'intent-method.md',assets/'decision-lab.md',assets/'bridge-results.md',assets/'order-study.md']:
     for href in re.findall(r'\]\(([^)]+)\)',p.read_text()):
         if not href.startswith('https://'):assert (p.parent/href.split('#')[0]).exists(),href
 ElementTree.parse(assets/'actionable.svg')
@@ -44,7 +44,8 @@ with tempfile.TemporaryDirectory() as folder:
                   'speech_probe.py','cascade_test.py','intent_study.py','route_view.py',
                   'target_test.py','stress_proof.py','test_worlds.py','vote_study.py','witness_test.py',
                   'planner_study.py','unseen.py','verify_extension.py',
-                  'train_bridge.py','unpack_bridge.py','test_bridge.py','verify_bridge.py','bridge_external.py']:
+                  'train_bridge.py','unpack_bridge.py','test_bridge.py','verify_bridge.py','bridge_external.py',
+                  'train_portions.py','test_service.py','portions_score.py','alignment_score.py','service_score.py']:
         r=subprocess.run([sys.executable,'-B',*entry.split()],cwd=dest/'src',capture_output=True,text=True)
         if r.returncode:raise RuntimeError(entry+'\n'+r.stdout[-500:]+'\n'+r.stderr[-900:])
         print('OK',entry, len(r.stdout.splitlines()) if entry=='verify.py' else '')

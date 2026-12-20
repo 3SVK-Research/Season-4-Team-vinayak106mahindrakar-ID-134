@@ -30,6 +30,18 @@ async function main(){
  await el('setCase').onclick()
  assert(el('bridgeResult').textContent.includes('8 → 3'))
  assert(el('bridgeEvidence').textContent.includes('SET B'))
+ await el('partyCase').onclick()
+ assert(el('portionResult').textContent.includes('2 × pizza'))
+ assert(el('portionTrace').textContent.includes('three people'))
+ await el('sideCase').onclick()
+ assert(el('portionResult').textContent.includes('1 × french fries'))
+ for(const k of ['eachCase','unsafeCase']){
+  await el(k).onclick()
+  assert(el('portionResult').textContent.startsWith('Hold'))
+ }
+ el('portionInput').oninput()
+ assert.equal(el('portionResult').textContent,'')
+ console.log('Verified party, serving, ambiguity and invalidation')
  console.log('Verified Bridge 4B panel')
  console.log('Passed live API, seven presets, branch selections, preview, apply, undo, negative and invalidation checks')
 }

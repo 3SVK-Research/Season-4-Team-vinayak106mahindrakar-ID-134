@@ -25,11 +25,25 @@ table{width:100%;border-collapse:collapse;text-align:left;font-size:14px}th,td{p
 .scroll{max-height:310px;overflow:auto}#votes{font:14px/1.8 monospace;overflow-wrap:anywhere}
 footer{margin-top:22px;color:#526663;font-size:13px}
 @media(max-width:790px){main{grid-template-columns:1fr}header small{font-size:10px}.grid{grid-template-columns:1fr 65px 1.2fr}nav{gap:5px}nav button{font-size:13px;padding:7px}}
+.portion{margin:18px 0;background:linear-gradient(112deg,#fff,#edf7ef);border:1px solid #bdd6c9;padding:22px}
+.portion .buttons{justify-content:start;margin:12px 0}.portion h2{margin:10px 0;font:normal 29px Georgia}
+#portionResult{font:bold 21px Georgia;color:#11554d}#portionTrace{margin:6px 0;overflow-wrap:anywhere}
 </style>
 <header><strong><i>±</i> CartEdit</strong><small>Decision lab &nbsp; / &nbsp; Local simulation</small></header>
 <h1>What would change the order?</h1>
 <p>Compare possible readings and pack sizes. Ask only when the answer changes the edit.</p>
 <nav id="examples" aria-label="Examples"></nav>
+<section class="portion" aria-label="Empty order preview">
+<div class="rail"><small>New order · empty cart</small><small>Preview only</small></div>
+<h2>How many pizzas for three people?</h2>
+<p>Order pizza, French fries or hot dogs. Each side of fries is one serving. Hot dogs are sold individually.</p>
+<div class="buttons"><button id="partyCase">Party of three</button><button id="sideCase">One side</button><button id="unsafeCase">Missing count</button><button id="eachCase">Per person</button></div>
+<label for="portionInput">Customer request</label>
+<input id="portionInput" maxlength="300" value="I'd like to order two pizzas for three people, please.">
+<div class="buttons"><button class="primary" id="portionRun">Preview order</button><button id="portionCheck">Compare six model readings</button></div>
+<div id="portionResult" role="status"></div>
+<p id="portionTrace"></p><small id="portionVote"></small>
+</section>
 <details id="bridgePanel"><summary>New · Bridge 4B verification</summary>
 <p class="hint">Try the two recovered basket corrections below. The basket starts with eight bottles each of water, lime water and cola. For a new sentence, the server needs a merged local checkpoint if the interpreter requests neural verification.</p>
 <div class="buttons"><button id="addCase">Add another two</button><button id="setCase">Leave just three</button></div>
@@ -150,6 +164,29 @@ el('bridgeRun').onclick=verifyCount
 el('bridgeInput').oninput=()=>{bridgeVersion++;el('bridgeResult').textContent='';el('bridgeEvidence').textContent=''}
 el('addCase').onclick=()=>{el('bridgeInput').value='I need another 2 bottles of water';return verifyCount()}
 el('setCase').onclick=()=>{el('bridgeInput').value='Leave just 3 bottles of lime water';return verifyCount()}
+let portionVersion=0
+async function showPortion(diagnose=false){
+ const id=++portionVersion, text=el('portionInput').value
+ el('portionVote').textContent=diagnose?'Checking all six item assignments locally…':''
+ el('portionTrace').textContent=''
+ el('portionResult').textContent='Checking request…'
+ try{
+  const response=await fetch('/preview',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({portions:true,text,diagnose})})
+  const r=await response.json()
+  if(id!==portionVersion)return
+  if(!response.ok)throw Error('Enter a request of up to 300 characters.')
+  el('portionResult').textContent=r.command?'Preview · '+r.command[2]+' × '+r.item:'Hold · '+r.reason
+  const a=r.readings[0]
+  el('portionTrace').textContent=r.command?['Count “'+a.quantity+'”','Item “'+a.item+'”',a.unit?'Unit “'+a.unit+'”':'',a.party?'Recipient “'+a.party+'” does not multiply the order':''].filter(Boolean).join('  /  '):'Specify one menu item and its total count. No changes made.'
+  el('portionVote').textContent=diagnose?(r.available?r.agreement+'/6 local 4B readings agree with the decision. The model cannot authorize changes.':'Local weights are optional. Start with --portions to compare model readings.'):''
+ }catch(e){if(id===portionVersion){el('portionResult').textContent=e.message;el('portionVote').textContent=''}}
+}
+for(const [key,example] of Object.entries({partyCase:"I'd like to order two pizzas for three people, please.",sideCase:'I want a side of French fries.',unsafeCase:'I want a side of hot dogs.',eachCase:'I want two pizzas for three people each.'})){
+ el(key).onclick=()=>{el('portionInput').value=example;return showPortion()}
+}
+el('portionRun').onclick=()=>showPortion()
+el('portionCheck').onclick=()=>showPortion(true)
+el('portionInput').oninput=()=>{portionVersion++;for(const name of ['portionVote','portionResult','portionTrace'])el(name).textContent=''}
 load(0)
 </script>
 <p class="hint">¹ Worst case among the choices supplied. If all paths hold, no listed answer can rescue the edit.</p>

@@ -12,8 +12,12 @@ def lookup(text,labels):
     except KeyError:return None
 
 BRIDGE=None
+PORTIONS=None
 def run(d):
     if not isinstance(d,dict):raise ValueError('Expected an object')
+    if d.get('portions') is True:
+        from service_ui import request
+        return request(d,PORTIONS)
     if d.get('bridge'):
         from bridge_ui import request
         return request(d,BRIDGE)
@@ -56,7 +60,9 @@ if __name__=='__main__':
     p=argparse.ArgumentParser()
     p.add_argument('--port',type=int,default=8134)
     p.add_argument('--bridge',help='Optional merged local 4B model for new single-count examples')
+    p.add_argument('--portions',help='Optional local joint item and quantity model')
     options=p.parse_args()
+    PORTIONS=options.portions
     BRIDGE=options.bridge
     server=HTTPServer(('127.0.0.1',options.port),Handler)
     print('http://127.0.0.1:'+str(server.server_port),flush=True)

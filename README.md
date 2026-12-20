@@ -4,7 +4,13 @@
 
 [Research paper](paper.md) · [Adaption evidence](assets/models.md) · [Results](assets/report.json) · [Decisions](assets/decisions.csv)
 
-## Bridge 4B · latest experiment
+## How many pizzas for three people?
+
+Try the **New order** panel in Decision Lab. Change the party size, compare servings with individual items and inspect the exact count, menu span and recipient. Nothing leaves the local machine.
+
+**All nine known unnecessary holds recovered** on the earlier 321 requests. The system retained all 308 required holds. On the final disjoint block it served **4/8** eligible requests and held all 611 unsupported ones. The other four valid requests still need clarification. [Read the study and see every test stage](assets/order-study.md).
+
+## Bridge 4B · earlier experiment
 
 Try “Leave just 3 bottles of lime water” in the Bridge panel. It shows the six catalogue permutations behind a preview. Run `python studio.py` from src for saved examples or `python studio.py --bridge checkpoints/bridge-merged` for live local inference with the [merged adapter](assets/models.md).
 

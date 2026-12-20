@@ -6,6 +6,8 @@
 
 Two language models can agree that adding 900 mL means adding 900 bottles. We test whether agreement reliably protects against wrong quantities by changing only the pack metadata behind a request. Across 960 synthetic cases, 78 of 161 agreed previews were wrong. A new Adaption-trained 2B adapter improved strict execution from 411 to 566 cases against the previous 2B adapter, but solved only five of 48 paired changes requiring different valid counts. Exact arithmetic with explicit abstention served 468 of 528 actionable requests without an observed wrong preview on the authored grammar. Separate boundary tests reveal how brittle that grammar remains. A follow-up operation classifier with a fixed calculator reached 927/960 and resolved 236 of 256 actionable transfer requests. On unfamiliar wording the first cascade withheld 169 of 328 valid edits. A subsequent parser revision recovered them on replay. An exact question planner reduced simulated follow-ups by 23.5% against a fixed order.
 
+A follow-up asks whether the system can separate the number of products from the number of people. The updated interpreter recovered nine known misses. On a final disjoint block it correctly served four of eight eligible requests and held all 611 unsupported ones. The final evidence is limited by the small number of positives.
+
 ## Research question
 
 A customer asks for two more litres of apple nectar. With 500 mL bottles the assistant should add four. With 250 mL bottles it should add eight. If the shop only lists “bottle”, the assistant should ask for the size. Can agreement between two adapted language models replace an explicit check against the catalogue?
@@ -176,6 +178,10 @@ For each supplied reading and catalogue combination, the interpreter returns a c
 ## Can a larger model safely reduce holds?
 
 We trained a joint 4B adapter on 10,000 synthetic pairs. A deterministic count parser proposes the quantity and a model checks operation and item across six permutations. All six development misses were recovered, also achievable with the count parser alone. On new English ordering benchmarks, raw operation and item or ASK accuracy rose from 267/321 to 304/321. Both guarded systems served only 4/13 eligible requests and held all 308 controls. The principal remaining bottleneck is translating natural requests into a fully grounded quantity and item without dropping qualifiers. A separate replay of real transactions with templated text produced 997 correct previews in 1,000 valid cases. [Protocol, source attribution, ablation and detailed results](assets/bridge-results.md).
+
+## Which number belongs to the product?
+
+The earlier nine misses motivated a three-stage study of single-item intake. We first assigned counts to serving units and recipients separately. Next we matched the whole catalogue entry before parsing both sides of its span. This changed correct previews from four to ten of fifteen on a disjoint replication with no losses. A final bounded extension covered additional request forms. On the last 108 dialogue turns, both versions served four of eight eligible turns, with no wrong previews. The 511 additional menu controls supplied only negative cases. Dialogue labels are assistant-assigned without independent adjudication. [Methods, data provenance, exact denominators and references](assets/order-study.md) accompany the preserved prediction logs.
 
 ## Reproduction and references
 
