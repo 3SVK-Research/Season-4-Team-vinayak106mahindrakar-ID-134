@@ -1,0 +1,40 @@
+{
+  "development": {
+    "held_top1": 61,
+    "held_top3": 71,
+    "new_correct": 206,
+    "new_held": 80,
+    "old_correct": 93,
+    "old_held": 193,
+    "recovered": 113,
+    "total": 286
+  },
+  "excluded": {
+    "alignment": 12,
+    "corrected": 20,
+    "empty_or_seen": 38,
+    "line_repeat": 17
+  },
+  "receipt_sha256": "75ddc959e732e2fcfab9e689cdaada32bbe64296f1857c4aa7ee5a54abb6b1d3",
+  "receipts": {
+    "catalogue": 49,
+    "correct": 2253,
+    "distinct": 87,
+    "held": 83,
+    "multi_correct": 135,
+    "multi_held": 6,
+    "orders": 917,
+    "rows": 2336,
+    "unknown_held": 1
+  },
+  "restatements": {
+    "held_top1": 47,
+    "held_top3": 52,
+    "new_correct": 27,
+    "new_held": 56,
+    "old_correct": 12,
+    "old_held": 71,
+    "recovered": 15,
+    "total": 83
+  }
+}
