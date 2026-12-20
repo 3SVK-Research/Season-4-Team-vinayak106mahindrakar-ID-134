@@ -7,7 +7,7 @@ from roles import preview
 from service import preview as old
 from bridge_eval import h
 
-def sample(path):
+def sample(path,limit=500):
     from openpyxl import load_workbook
     assert hashlib.sha256(path.read_bytes()).hexdigest()=='572e36277c2390fbfde10664750731e0a86f55e33470d91919085f0408e67bfb'
     with zipfile.ZipFile(path) as z:
@@ -21,14 +21,16 @@ def sample(path):
         if h(label) in seen:continue
         seen.add(h(label))
         rows.append((i,label,n))
-        if len(rows)==500:break
+        if len(rows)==limit:break
     book.close()
-    assert len(rows)==500
+    assert len(rows)==limit
     return rows
 
-def run(path):
-    rows=sample(path)
-    with open('results/role-retail.jsonl','w') as f:
+def run(path,second=False):
+    from literal_role import preview as literal
+    rows=sample(path,1000)[500:] if second else sample(path)
+    base,updated=(preview,literal) if second else (old,preview)
+    with open('results/role-replica.jsonl' if second else 'results/role-retail.jsonl','w') as f:
         for j,(idx,x,n) in enumerate(rows):
             labels=dict(zip('ABC',[rows[(j+offset)%500][1] for offset in (0,17,43)]))
             k='ABC'[j%3]
@@ -37,9 +39,9 @@ def run(path):
                 f'{n} orders of the {x}',f'Sure, I wanted to order {n} {x}',
                 f'I was thinking {n} orders of {x}',f'I want {x} for {n} people',
                 f'If available, add {n} {x}',f'Add {n} {x} per person']):
-                print(json.dumps([idx,h(x),n,i,k,old(t,labels),preview(t,labels)]),file=f)
-def score():
-    rows=[json.loads(x) for x in Path('results/role-retail.jsonl').read_text().splitlines()]
+                print(json.dumps([idx,h(x),n,i,k,base(t,labels),updated(t,labels)]),file=f)
+def score(second=False):
+    rows=[json.loads(x) for x in Path('results/role-replica.jsonl' if second else 'results/role-retail.jsonl').read_text().splitlines()]
     assert len(rows)==4000 and len({r[1] for r in rows})==500
     out={}
     for col in [5,6]:
@@ -51,9 +53,11 @@ def score():
             g=['add',r[4],r[2]] if r[3]<4 else None
             counts.update(valid=int(bool(g)),served=int(bool(cmd) and cmd==g),wrong=int(bool(cmd) and cmd!=g),
                 missed=int(bool(g) and not cmd),held_required=int(not g and not cmd))
-        out['original' if col==5 else 'roles']=counts
+        out[('roles' if col==5 else 'literal') if second else ('original' if col==5 else 'roles')]=counts
     print(out)
-    Path('../assets/role-retail.json').write_text(json.dumps(out,indent=2)+'\n')
+    Path('../assets/role-replica.json' if second else '../assets/role-retail.json').write_text(json.dumps(out,indent=2)+'\n')
 if __name__=='__main__':
     if len(sys.argv)>1:run(Path(sys.argv[1]))
     score()
+    if len(sys.argv)>1:run(Path(sys.argv[1]),True)
+    score(True)
