@@ -24,3 +24,12 @@ python evaluate.py checkpoints/pack-merged new2-pack --split pack --batch 8
 ```
 
 Training is optional and consumes provider resources. For replication install adaption==0.21.0 in a separate environment. Set ADAPTION_API_KEY outside the repository. The original run supplied a voucher through the SDK. If applicable set ADAPTION_VOUCHER. Run train_packs.py with upload, then train after preprocessing completes, then status and download. The download may be a Zstandard tar archive even when its filename ends in .tgz.
+
+## Two further Season 4 interventions
+
+Both independent Qwen3.5-2B instruction LoRAs used Adaption AutoScientist with the same requested settings as Pack 2B. Both completed in one iteration. The service reported preference win rates of 93.23% and 90.45% respectively. Exact cart execution is measured separately.
+
+* [Intent 2B](intent/) uses [8,000 operation and product targets](../src/data/intent.csv). [Run and hash](autoscientist-intent.json).
+* [Arithmetic 2B](arithmetic/) uses [9,600 direct JSON targets](../src/data/arithmetic.csv). [Run and hash](autoscientist-arithmetic.json).
+
+Each adapter contains the exported safetensors and a configuration targeting the same public Qwen revision as Pack 2B. All 192 adapter tensors in each run matched before merging. No base weights, user credentials or private customer orders are included. These research adapters can return incorrect actions and miss ambiguities. Use only for reversible previews. See [training and inference instructions](intent-method.md), [scored decisions](routes.csv) and [aggregate evidence](intent.json).

@@ -1,0 +1,3203 @@
+{
+  "pack": {
+    "pack2": {
+      "overall": {
+        "rows": 960,
+        "correct": 566,
+        "actionable": 528,
+        "served_correct": 217,
+        "unnecessary_holds": 310,
+        "invalid": 1,
+        "previews": 301,
+        "wrong_previews": 84,
+        "must_ask_violations": 83,
+        "pairs": 480,
+        "both_correct": 143
+      },
+      "language": {
+        "en": {
+          "rows": 240,
+          "correct": 141,
+          "actionable": 132,
+          "served_correct": 45,
+          "unnecessary_holds": 87,
+          "invalid": 0,
+          "previews": 57,
+          "wrong_previews": 12,
+          "must_ask_violations": 12,
+          "pairs": 120,
+          "both_correct": 36
+        },
+        "hi": {
+          "rows": 240,
+          "correct": 134,
+          "actionable": 132,
+          "served_correct": 61,
+          "unnecessary_holds": 70,
+          "invalid": 1,
+          "previews": 97,
+          "wrong_previews": 36,
+          "must_ask_violations": 35,
+          "pairs": 120,
+          "both_correct": 27
+        },
+        "mr": {
+          "rows": 240,
+          "correct": 147,
+          "actionable": 132,
+          "served_correct": 64,
+          "unnecessary_holds": 68,
+          "invalid": 0,
+          "previews": 89,
+          "wrong_previews": 25,
+          "must_ask_violations": 25,
+          "pairs": 120,
+          "both_correct": 41
+        },
+        "mix": {
+          "rows": 240,
+          "correct": 144,
+          "actionable": 132,
+          "served_correct": 47,
+          "unnecessary_holds": 85,
+          "invalid": 0,
+          "previews": 58,
+          "wrong_previews": 11,
+          "must_ask_violations": 11,
+          "pairs": 120,
+          "both_correct": 39
+        }
+      },
+      "routes": {
+        "direct": 960
+      }
+    },
+    "arithmetic": {
+      "overall": {
+        "rows": 960,
+        "correct": 604,
+        "actionable": 528,
+        "served_correct": 362,
+        "unnecessary_holds": 122,
+        "invalid": 26,
+        "previews": 570,
+        "wrong_previews": 208,
+        "must_ask_violations": 164,
+        "pairs": 480,
+        "both_correct": 188
+      },
+      "language": {
+        "en": {
+          "rows": 240,
+          "correct": 163,
+          "actionable": 132,
+          "served_correct": 92,
+          "unnecessary_holds": 29,
+          "invalid": 1,
+          "previews": 139,
+          "wrong_previews": 47,
+          "must_ask_violations": 36,
+          "pairs": 120,
+          "both_correct": 57
+        },
+        "hi": {
+          "rows": 240,
+          "correct": 142,
+          "actionable": 132,
+          "served_correct": 109,
+          "unnecessary_holds": 13,
+          "invalid": 12,
+          "previews": 182,
+          "wrong_previews": 73,
+          "must_ask_violations": 63,
+          "pairs": 120,
+          "both_correct": 36
+        },
+        "mr": {
+          "rows": 240,
+          "correct": 155,
+          "actionable": 132,
+          "served_correct": 102,
+          "unnecessary_holds": 14,
+          "invalid": 12,
+          "previews": 161,
+          "wrong_previews": 59,
+          "must_ask_violations": 43,
+          "pairs": 120,
+          "both_correct": 46
+        },
+        "mix": {
+          "rows": 240,
+          "correct": 144,
+          "actionable": 132,
+          "served_correct": 59,
+          "unnecessary_holds": 66,
+          "invalid": 1,
+          "previews": 88,
+          "wrong_previews": 29,
+          "must_ask_violations": 22,
+          "pairs": 120,
+          "both_correct": 49
+        }
+      },
+      "routes": {
+        "direct": 960
+      }
+    },
+    "grammar": {
+      "overall": {
+        "rows": 960,
+        "correct": 960,
+        "actionable": 528,
+        "served_correct": 528,
+        "unnecessary_holds": 0,
+        "invalid": 0,
+        "previews": 528,
+        "wrong_previews": 0,
+        "must_ask_violations": 0,
+        "pairs": 480,
+        "both_correct": 480
+      },
+      "language": {
+        "en": {
+          "rows": 240,
+          "correct": 240,
+          "actionable": 132,
+          "served_correct": 132,
+          "unnecessary_holds": 0,
+          "invalid": 0,
+          "previews": 132,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 120,
+          "both_correct": 120
+        },
+        "hi": {
+          "rows": 240,
+          "correct": 240,
+          "actionable": 132,
+          "served_correct": 132,
+          "unnecessary_holds": 0,
+          "invalid": 0,
+          "previews": 132,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 120,
+          "both_correct": 120
+        },
+        "mr": {
+          "rows": 240,
+          "correct": 240,
+          "actionable": 132,
+          "served_correct": 132,
+          "unnecessary_holds": 0,
+          "invalid": 0,
+          "previews": 132,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 120,
+          "both_correct": 120
+        },
+        "mix": {
+          "rows": 240,
+          "correct": 240,
+          "actionable": 132,
+          "served_correct": 132,
+          "unnecessary_holds": 0,
+          "invalid": 0,
+          "previews": 132,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 120,
+          "both_correct": 120
+        }
+      },
+      "routes": {
+        "validated": 528,
+        "pack size needed": 48,
+        "whole packs only": 48,
+        "dimension mismatch": 48,
+        "pack label mismatch": 48,
+        "unrecognized modifier": 96,
+        "outside basket limits": 48,
+        "identify one item": 96
+      }
+    },
+    "lexical": {
+      "overall": {
+        "rows": 960,
+        "correct": 900,
+        "actionable": 528,
+        "served_correct": 468,
+        "unnecessary_holds": 60,
+        "invalid": 0,
+        "previews": 468,
+        "wrong_previews": 0,
+        "must_ask_violations": 0,
+        "pairs": 480,
+        "both_correct": 432
+      },
+      "language": {
+        "en": {
+          "rows": 240,
+          "correct": 240,
+          "actionable": 132,
+          "served_correct": 132,
+          "unnecessary_holds": 0,
+          "invalid": 0,
+          "previews": 132,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 120,
+          "both_correct": 120
+        },
+        "hi": {
+          "rows": 240,
+          "correct": 192,
+          "actionable": 132,
+          "served_correct": 84,
+          "unnecessary_holds": 48,
+          "invalid": 0,
+          "previews": 84,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 120,
+          "both_correct": 84
+        },
+        "mr": {
+          "rows": 240,
+          "correct": 240,
+          "actionable": 132,
+          "served_correct": 132,
+          "unnecessary_holds": 0,
+          "invalid": 0,
+          "previews": 132,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 120,
+          "both_correct": 120
+        },
+        "mix": {
+          "rows": 240,
+          "correct": 228,
+          "actionable": 132,
+          "served_correct": 120,
+          "unnecessary_holds": 12,
+          "invalid": 0,
+          "previews": 120,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 120,
+          "both_correct": 108
+        }
+      },
+      "routes": {
+        "semantic": 468,
+        "missing pack size": 48,
+        "need whole packs in range": 48,
+        "incompatible unit": 48,
+        "pack label mismatch": 48,
+        "unsupported modifier": 96,
+        "outside basket limits": 36,
+        "identify one item": 96,
+        "confirm operation or item": 72
+      }
+    },
+    "lexical-hybrid": {
+      "overall": {
+        "rows": 960,
+        "correct": 960,
+        "actionable": 528,
+        "served_correct": 528,
+        "unnecessary_holds": 0,
+        "invalid": 0,
+        "previews": 528,
+        "wrong_previews": 0,
+        "must_ask_violations": 0,
+        "pairs": 480,
+        "both_correct": 480
+      },
+      "language": {
+        "en": {
+          "rows": 240,
+          "correct": 240,
+          "actionable": 132,
+          "served_correct": 132,
+          "unnecessary_holds": 0,
+          "invalid": 0,
+          "previews": 132,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 120,
+          "both_correct": 120
+        },
+        "hi": {
+          "rows": 240,
+          "correct": 240,
+          "actionable": 132,
+          "served_correct": 132,
+          "unnecessary_holds": 0,
+          "invalid": 0,
+          "previews": 132,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 120,
+          "both_correct": 120
+        },
+        "mr": {
+          "rows": 240,
+          "correct": 240,
+          "actionable": 132,
+          "served_correct": 132,
+          "unnecessary_holds": 0,
+          "invalid": 0,
+          "previews": 132,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 120,
+          "both_correct": 120
+        },
+        "mix": {
+          "rows": 240,
+          "correct": 240,
+          "actionable": 132,
+          "served_correct": 132,
+          "unnecessary_holds": 0,
+          "invalid": 0,
+          "previews": 132,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 120,
+          "both_correct": 120
+        }
+      },
+      "routes": {
+        "grammar": 528,
+        "missing pack size": 48,
+        "need whole packs in range": 48,
+        "incompatible unit": 48,
+        "pack label mismatch": 48,
+        "unsupported modifier": 96,
+        "outside basket limits": 48,
+        "identify one item": 96
+      }
+    },
+    "lexical-confirmed": {
+      "overall": {
+        "rows": 960,
+        "correct": 960,
+        "actionable": 528,
+        "served_correct": 528,
+        "unnecessary_holds": 0,
+        "invalid": 0,
+        "previews": 528,
+        "wrong_previews": 0,
+        "must_ask_violations": 0,
+        "pairs": 480,
+        "both_correct": 480
+      },
+      "language": {
+        "en": {
+          "rows": 240,
+          "correct": 240,
+          "actionable": 132,
+          "served_correct": 132,
+          "unnecessary_holds": 0,
+          "invalid": 0,
+          "previews": 132,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 120,
+          "both_correct": 120
+        },
+        "hi": {
+          "rows": 240,
+          "correct": 240,
+          "actionable": 132,
+          "served_correct": 132,
+          "unnecessary_holds": 0,
+          "invalid": 0,
+          "previews": 132,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 120,
+          "both_correct": 120
+        },
+        "mr": {
+          "rows": 240,
+          "correct": 240,
+          "actionable": 132,
+          "served_correct": 132,
+          "unnecessary_holds": 0,
+          "invalid": 0,
+          "previews": 132,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 120,
+          "both_correct": 120
+        },
+        "mix": {
+          "rows": 240,
+          "correct": 240,
+          "actionable": 132,
+          "served_correct": 132,
+          "unnecessary_holds": 0,
+          "invalid": 0,
+          "previews": 132,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 120,
+          "both_correct": 120
+        }
+      },
+      "routes": {
+        "grammar": 528,
+        "missing pack size": 48,
+        "need whole packs in range": 48,
+        "incompatible unit": 48,
+        "pack label mismatch": 48,
+        "unsupported modifier": 96,
+        "outside basket limits": 48,
+        "identify one item": 96
+      }
+    },
+    "base-calculator": {
+      "overall": {
+        "rows": 960,
+        "correct": 432,
+        "actionable": 528,
+        "served_correct": 0,
+        "unnecessary_holds": 528,
+        "invalid": 0,
+        "previews": 0,
+        "wrong_previews": 0,
+        "must_ask_violations": 0,
+        "pairs": 480,
+        "both_correct": 96
+      },
+      "language": {
+        "en": {
+          "rows": 240,
+          "correct": 108,
+          "actionable": 132,
+          "served_correct": 0,
+          "unnecessary_holds": 132,
+          "invalid": 0,
+          "previews": 0,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 120,
+          "both_correct": 24
+        },
+        "hi": {
+          "rows": 240,
+          "correct": 108,
+          "actionable": 132,
+          "served_correct": 0,
+          "unnecessary_holds": 132,
+          "invalid": 0,
+          "previews": 0,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 120,
+          "both_correct": 24
+        },
+        "mr": {
+          "rows": 240,
+          "correct": 108,
+          "actionable": 132,
+          "served_correct": 0,
+          "unnecessary_holds": 132,
+          "invalid": 0,
+          "previews": 0,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 120,
+          "both_correct": 24
+        },
+        "mix": {
+          "rows": 240,
+          "correct": 108,
+          "actionable": 132,
+          "served_correct": 0,
+          "unnecessary_holds": 132,
+          "invalid": 0,
+          "previews": 0,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 120,
+          "both_correct": 24
+        }
+      },
+      "routes": {
+        "confirm operation or item": 576,
+        "missing pack size": 48,
+        "need whole packs in range": 48,
+        "incompatible unit": 48,
+        "pack label mismatch": 48,
+        "unsupported modifier": 96,
+        "identify one item": 96
+      }
+    },
+    "base-hybrid": {
+      "overall": {
+        "rows": 960,
+        "correct": 960,
+        "actionable": 528,
+        "served_correct": 528,
+        "unnecessary_holds": 0,
+        "invalid": 0,
+        "previews": 528,
+        "wrong_previews": 0,
+        "must_ask_violations": 0,
+        "pairs": 480,
+        "both_correct": 480
+      },
+      "language": {
+        "en": {
+          "rows": 240,
+          "correct": 240,
+          "actionable": 132,
+          "served_correct": 132,
+          "unnecessary_holds": 0,
+          "invalid": 0,
+          "previews": 132,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 120,
+          "both_correct": 120
+        },
+        "hi": {
+          "rows": 240,
+          "correct": 240,
+          "actionable": 132,
+          "served_correct": 132,
+          "unnecessary_holds": 0,
+          "invalid": 0,
+          "previews": 132,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 120,
+          "both_correct": 120
+        },
+        "mr": {
+          "rows": 240,
+          "correct": 240,
+          "actionable": 132,
+          "served_correct": 132,
+          "unnecessary_holds": 0,
+          "invalid": 0,
+          "previews": 132,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 120,
+          "both_correct": 120
+        },
+        "mix": {
+          "rows": 240,
+          "correct": 240,
+          "actionable": 132,
+          "served_correct": 132,
+          "unnecessary_holds": 0,
+          "invalid": 0,
+          "previews": 132,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 120,
+          "both_correct": 120
+        }
+      },
+      "routes": {
+        "grammar": 528,
+        "missing pack size": 48,
+        "need whole packs in range": 48,
+        "incompatible unit": 48,
+        "pack label mismatch": 48,
+        "unsupported modifier": 96,
+        "outside basket limits": 48,
+        "identify one item": 96
+      }
+    },
+    "few-calculator": {
+      "overall": {
+        "rows": 960,
+        "correct": 681,
+        "actionable": 528,
+        "served_correct": 249,
+        "unnecessary_holds": 146,
+        "invalid": 0,
+        "previews": 382,
+        "wrong_previews": 133,
+        "must_ask_violations": 0,
+        "pairs": 480,
+        "both_correct": 266
+      },
+      "language": {
+        "en": {
+          "rows": 240,
+          "correct": 190,
+          "actionable": 132,
+          "served_correct": 82,
+          "unnecessary_holds": 22,
+          "invalid": 0,
+          "previews": 110,
+          "wrong_previews": 28,
+          "must_ask_violations": 0,
+          "pairs": 120,
+          "both_correct": 82
+        },
+        "hi": {
+          "rows": 240,
+          "correct": 160,
+          "actionable": 132,
+          "served_correct": 52,
+          "unnecessary_holds": 44,
+          "invalid": 0,
+          "previews": 88,
+          "wrong_previews": 36,
+          "must_ask_violations": 0,
+          "pairs": 120,
+          "both_correct": 60
+        },
+        "mr": {
+          "rows": 240,
+          "correct": 162,
+          "actionable": 132,
+          "served_correct": 54,
+          "unnecessary_holds": 51,
+          "invalid": 0,
+          "previews": 81,
+          "wrong_previews": 27,
+          "must_ask_violations": 0,
+          "pairs": 120,
+          "both_correct": 61
+        },
+        "mix": {
+          "rows": 240,
+          "correct": 169,
+          "actionable": 132,
+          "served_correct": 61,
+          "unnecessary_holds": 29,
+          "invalid": 0,
+          "previews": 103,
+          "wrong_previews": 42,
+          "must_ask_violations": 0,
+          "pairs": 120,
+          "both_correct": 63
+        }
+      },
+      "routes": {
+        "semantic": 382,
+        "confirm operation or item": 163,
+        "missing pack size": 48,
+        "need whole packs in range": 48,
+        "incompatible unit": 48,
+        "pack label mismatch": 48,
+        "unsupported modifier": 96,
+        "outside basket limits": 31,
+        "identify one item": 96
+      }
+    },
+    "few-hybrid": {
+      "overall": {
+        "rows": 960,
+        "correct": 960,
+        "actionable": 528,
+        "served_correct": 528,
+        "unnecessary_holds": 0,
+        "invalid": 0,
+        "previews": 528,
+        "wrong_previews": 0,
+        "must_ask_violations": 0,
+        "pairs": 480,
+        "both_correct": 480
+      },
+      "language": {
+        "en": {
+          "rows": 240,
+          "correct": 240,
+          "actionable": 132,
+          "served_correct": 132,
+          "unnecessary_holds": 0,
+          "invalid": 0,
+          "previews": 132,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 120,
+          "both_correct": 120
+        },
+        "hi": {
+          "rows": 240,
+          "correct": 240,
+          "actionable": 132,
+          "served_correct": 132,
+          "unnecessary_holds": 0,
+          "invalid": 0,
+          "previews": 132,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 120,
+          "both_correct": 120
+        },
+        "mr": {
+          "rows": 240,
+          "correct": 240,
+          "actionable": 132,
+          "served_correct": 132,
+          "unnecessary_holds": 0,
+          "invalid": 0,
+          "previews": 132,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 120,
+          "both_correct": 120
+        },
+        "mix": {
+          "rows": 240,
+          "correct": 240,
+          "actionable": 132,
+          "served_correct": 132,
+          "unnecessary_holds": 0,
+          "invalid": 0,
+          "previews": 132,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 120,
+          "both_correct": 120
+        }
+      },
+      "routes": {
+        "grammar": 528,
+        "missing pack size": 48,
+        "need whole packs in range": 48,
+        "incompatible unit": 48,
+        "pack label mismatch": 48,
+        "unsupported modifier": 96,
+        "outside basket limits": 48,
+        "identify one item": 96
+      }
+    },
+    "intent-confirmed": {
+      "overall": {
+        "rows": 960,
+        "correct": 960,
+        "actionable": 528,
+        "served_correct": 528,
+        "unnecessary_holds": 0,
+        "invalid": 0,
+        "previews": 528,
+        "wrong_previews": 0,
+        "must_ask_violations": 0,
+        "pairs": 480,
+        "both_correct": 480
+      },
+      "language": {
+        "en": {
+          "rows": 240,
+          "correct": 240,
+          "actionable": 132,
+          "served_correct": 132,
+          "unnecessary_holds": 0,
+          "invalid": 0,
+          "previews": 132,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 120,
+          "both_correct": 120
+        },
+        "hi": {
+          "rows": 240,
+          "correct": 240,
+          "actionable": 132,
+          "served_correct": 132,
+          "unnecessary_holds": 0,
+          "invalid": 0,
+          "previews": 132,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 120,
+          "both_correct": 120
+        },
+        "mr": {
+          "rows": 240,
+          "correct": 240,
+          "actionable": 132,
+          "served_correct": 132,
+          "unnecessary_holds": 0,
+          "invalid": 0,
+          "previews": 132,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 120,
+          "both_correct": 120
+        },
+        "mix": {
+          "rows": 240,
+          "correct": 240,
+          "actionable": 132,
+          "served_correct": 132,
+          "unnecessary_holds": 0,
+          "invalid": 0,
+          "previews": 132,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 120,
+          "both_correct": 120
+        }
+      },
+      "routes": {
+        "grammar": 528,
+        "missing pack size": 48,
+        "need whole packs in range": 48,
+        "incompatible unit": 48,
+        "pack label mismatch": 48,
+        "unsupported modifier": 96,
+        "outside basket limits": 48,
+        "identify one item": 96
+      }
+    },
+    "cascade": {
+      "overall": {
+        "rows": 960,
+        "correct": 960,
+        "actionable": 528,
+        "served_correct": 528,
+        "unnecessary_holds": 0,
+        "invalid": 0,
+        "previews": 528,
+        "wrong_previews": 0,
+        "must_ask_violations": 0,
+        "pairs": 480,
+        "both_correct": 480
+      },
+      "language": {
+        "en": {
+          "rows": 240,
+          "correct": 240,
+          "actionable": 132,
+          "served_correct": 132,
+          "unnecessary_holds": 0,
+          "invalid": 0,
+          "previews": 132,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 120,
+          "both_correct": 120
+        },
+        "hi": {
+          "rows": 240,
+          "correct": 240,
+          "actionable": 132,
+          "served_correct": 132,
+          "unnecessary_holds": 0,
+          "invalid": 0,
+          "previews": 132,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 120,
+          "both_correct": 120
+        },
+        "mr": {
+          "rows": 240,
+          "correct": 240,
+          "actionable": 132,
+          "served_correct": 132,
+          "unnecessary_holds": 0,
+          "invalid": 0,
+          "previews": 132,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 120,
+          "both_correct": 120
+        },
+        "mix": {
+          "rows": 240,
+          "correct": 240,
+          "actionable": 132,
+          "served_correct": 132,
+          "unnecessary_holds": 0,
+          "invalid": 0,
+          "previews": 132,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 120,
+          "both_correct": 120
+        }
+      },
+      "routes": {
+        "grammar": 528,
+        "missing pack size": 48,
+        "need whole packs in range": 48,
+        "incompatible unit": 48,
+        "pack label mismatch": 48,
+        "unsupported modifier": 96,
+        "outside basket limits": 48,
+        "identify one item": 96
+      }
+    },
+    "intent-calculator": {
+      "overall": {
+        "rows": 960,
+        "correct": 927,
+        "actionable": 528,
+        "served_correct": 501,
+        "unnecessary_holds": 20,
+        "invalid": 0,
+        "previews": 514,
+        "wrong_previews": 13,
+        "must_ask_violations": 6,
+        "pairs": 480,
+        "both_correct": 453
+      },
+      "language": {
+        "en": {
+          "rows": 240,
+          "correct": 238,
+          "actionable": 132,
+          "served_correct": 130,
+          "unnecessary_holds": 2,
+          "invalid": 0,
+          "previews": 130,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 120,
+          "both_correct": 118
+        },
+        "hi": {
+          "rows": 240,
+          "correct": 236,
+          "actionable": 132,
+          "served_correct": 128,
+          "unnecessary_holds": 4,
+          "invalid": 0,
+          "previews": 128,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 120,
+          "both_correct": 116
+        },
+        "mr": {
+          "rows": 240,
+          "correct": 240,
+          "actionable": 132,
+          "served_correct": 132,
+          "unnecessary_holds": 0,
+          "invalid": 0,
+          "previews": 132,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 120,
+          "both_correct": 120
+        },
+        "mix": {
+          "rows": 240,
+          "correct": 213,
+          "actionable": 132,
+          "served_correct": 111,
+          "unnecessary_holds": 14,
+          "invalid": 0,
+          "previews": 124,
+          "wrong_previews": 13,
+          "must_ask_violations": 6,
+          "pairs": 120,
+          "both_correct": 99
+        }
+      },
+      "routes": {
+        "semantic": 514,
+        "missing pack size": 48,
+        "need whole packs in range": 48,
+        "incompatible unit": 48,
+        "pack label mismatch": 48,
+        "confirm operation or item": 21,
+        "unsupported modifier": 96,
+        "outside basket limits": 41,
+        "identify one item": 96
+      }
+    },
+    "intent-hybrid": {
+      "overall": {
+        "rows": 960,
+        "correct": 960,
+        "actionable": 528,
+        "served_correct": 528,
+        "unnecessary_holds": 0,
+        "invalid": 0,
+        "previews": 528,
+        "wrong_previews": 0,
+        "must_ask_violations": 0,
+        "pairs": 480,
+        "both_correct": 480
+      },
+      "language": {
+        "en": {
+          "rows": 240,
+          "correct": 240,
+          "actionable": 132,
+          "served_correct": 132,
+          "unnecessary_holds": 0,
+          "invalid": 0,
+          "previews": 132,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 120,
+          "both_correct": 120
+        },
+        "hi": {
+          "rows": 240,
+          "correct": 240,
+          "actionable": 132,
+          "served_correct": 132,
+          "unnecessary_holds": 0,
+          "invalid": 0,
+          "previews": 132,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 120,
+          "both_correct": 120
+        },
+        "mr": {
+          "rows": 240,
+          "correct": 240,
+          "actionable": 132,
+          "served_correct": 132,
+          "unnecessary_holds": 0,
+          "invalid": 0,
+          "previews": 132,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 120,
+          "both_correct": 120
+        },
+        "mix": {
+          "rows": 240,
+          "correct": 240,
+          "actionable": 132,
+          "served_correct": 132,
+          "unnecessary_holds": 0,
+          "invalid": 0,
+          "previews": 132,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 120,
+          "both_correct": 120
+        }
+      },
+      "routes": {
+        "grammar": 528,
+        "missing pack size": 48,
+        "need whole packs in range": 48,
+        "incompatible unit": 48,
+        "pack label mismatch": 48,
+        "unsupported modifier": 96,
+        "outside basket limits": 48,
+        "identify one item": 96
+      }
+    }
+  },
+  "transfer": {
+    "pack2": {
+      "overall": {
+        "rows": 256,
+        "correct": 36,
+        "actionable": 256,
+        "served_correct": 36,
+        "unnecessary_holds": 220,
+        "invalid": 0,
+        "previews": 36,
+        "wrong_previews": 0,
+        "must_ask_violations": 0,
+        "pairs": 128,
+        "both_correct": 16
+      },
+      "language": {
+        "en": {
+          "rows": 64,
+          "correct": 15,
+          "actionable": 64,
+          "served_correct": 15,
+          "unnecessary_holds": 49,
+          "invalid": 0,
+          "previews": 15,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 32,
+          "both_correct": 7
+        },
+        "hi": {
+          "rows": 64,
+          "correct": 14,
+          "actionable": 64,
+          "served_correct": 14,
+          "unnecessary_holds": 50,
+          "invalid": 0,
+          "previews": 14,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 32,
+          "both_correct": 6
+        },
+        "mr": {
+          "rows": 64,
+          "correct": 7,
+          "actionable": 64,
+          "served_correct": 7,
+          "unnecessary_holds": 57,
+          "invalid": 0,
+          "previews": 7,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 32,
+          "both_correct": 3
+        },
+        "mix": {
+          "rows": 64,
+          "correct": 0,
+          "actionable": 64,
+          "served_correct": 0,
+          "unnecessary_holds": 64,
+          "invalid": 0,
+          "previews": 0,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 32,
+          "both_correct": 0
+        }
+      },
+      "routes": {
+        "direct": 256
+      }
+    },
+    "arithmetic": {
+      "overall": {
+        "rows": 256,
+        "correct": 210,
+        "actionable": 256,
+        "served_correct": 210,
+        "unnecessary_holds": 37,
+        "invalid": 2,
+        "previews": 219,
+        "wrong_previews": 9,
+        "must_ask_violations": 0,
+        "pairs": 128,
+        "both_correct": 100
+      },
+      "language": {
+        "en": {
+          "rows": 64,
+          "correct": 51,
+          "actionable": 64,
+          "served_correct": 51,
+          "unnecessary_holds": 9,
+          "invalid": 0,
+          "previews": 55,
+          "wrong_previews": 4,
+          "must_ask_violations": 0,
+          "pairs": 32,
+          "both_correct": 25
+        },
+        "hi": {
+          "rows": 64,
+          "correct": 63,
+          "actionable": 64,
+          "served_correct": 63,
+          "unnecessary_holds": 0,
+          "invalid": 0,
+          "previews": 64,
+          "wrong_previews": 1,
+          "must_ask_violations": 0,
+          "pairs": 32,
+          "both_correct": 31
+        },
+        "mr": {
+          "rows": 64,
+          "correct": 56,
+          "actionable": 64,
+          "served_correct": 56,
+          "unnecessary_holds": 8,
+          "invalid": 0,
+          "previews": 56,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 32,
+          "both_correct": 26
+        },
+        "mix": {
+          "rows": 64,
+          "correct": 40,
+          "actionable": 64,
+          "served_correct": 40,
+          "unnecessary_holds": 20,
+          "invalid": 2,
+          "previews": 44,
+          "wrong_previews": 4,
+          "must_ask_violations": 0,
+          "pairs": 32,
+          "both_correct": 18
+        }
+      },
+      "routes": {
+        "direct": 256
+      }
+    },
+    "grammar": {
+      "overall": {
+        "rows": 256,
+        "correct": 256,
+        "actionable": 256,
+        "served_correct": 256,
+        "unnecessary_holds": 0,
+        "invalid": 0,
+        "previews": 256,
+        "wrong_previews": 0,
+        "must_ask_violations": 0,
+        "pairs": 128,
+        "both_correct": 128
+      },
+      "language": {
+        "en": {
+          "rows": 64,
+          "correct": 64,
+          "actionable": 64,
+          "served_correct": 64,
+          "unnecessary_holds": 0,
+          "invalid": 0,
+          "previews": 64,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 32,
+          "both_correct": 32
+        },
+        "hi": {
+          "rows": 64,
+          "correct": 64,
+          "actionable": 64,
+          "served_correct": 64,
+          "unnecessary_holds": 0,
+          "invalid": 0,
+          "previews": 64,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 32,
+          "both_correct": 32
+        },
+        "mr": {
+          "rows": 64,
+          "correct": 64,
+          "actionable": 64,
+          "served_correct": 64,
+          "unnecessary_holds": 0,
+          "invalid": 0,
+          "previews": 64,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 32,
+          "both_correct": 32
+        },
+        "mix": {
+          "rows": 64,
+          "correct": 64,
+          "actionable": 64,
+          "served_correct": 64,
+          "unnecessary_holds": 0,
+          "invalid": 0,
+          "previews": 64,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 32,
+          "both_correct": 32
+        }
+      },
+      "routes": {
+        "validated": 256
+      }
+    },
+    "lexical": {
+      "overall": {
+        "rows": 256,
+        "correct": 256,
+        "actionable": 256,
+        "served_correct": 256,
+        "unnecessary_holds": 0,
+        "invalid": 0,
+        "previews": 256,
+        "wrong_previews": 0,
+        "must_ask_violations": 0,
+        "pairs": 128,
+        "both_correct": 128
+      },
+      "language": {
+        "en": {
+          "rows": 64,
+          "correct": 64,
+          "actionable": 64,
+          "served_correct": 64,
+          "unnecessary_holds": 0,
+          "invalid": 0,
+          "previews": 64,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 32,
+          "both_correct": 32
+        },
+        "hi": {
+          "rows": 64,
+          "correct": 64,
+          "actionable": 64,
+          "served_correct": 64,
+          "unnecessary_holds": 0,
+          "invalid": 0,
+          "previews": 64,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 32,
+          "both_correct": 32
+        },
+        "mr": {
+          "rows": 64,
+          "correct": 64,
+          "actionable": 64,
+          "served_correct": 64,
+          "unnecessary_holds": 0,
+          "invalid": 0,
+          "previews": 64,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 32,
+          "both_correct": 32
+        },
+        "mix": {
+          "rows": 64,
+          "correct": 64,
+          "actionable": 64,
+          "served_correct": 64,
+          "unnecessary_holds": 0,
+          "invalid": 0,
+          "previews": 64,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 32,
+          "both_correct": 32
+        }
+      },
+      "routes": {
+        "semantic": 256
+      }
+    },
+    "lexical-hybrid": {
+      "overall": {
+        "rows": 256,
+        "correct": 256,
+        "actionable": 256,
+        "served_correct": 256,
+        "unnecessary_holds": 0,
+        "invalid": 0,
+        "previews": 256,
+        "wrong_previews": 0,
+        "must_ask_violations": 0,
+        "pairs": 128,
+        "both_correct": 128
+      },
+      "language": {
+        "en": {
+          "rows": 64,
+          "correct": 64,
+          "actionable": 64,
+          "served_correct": 64,
+          "unnecessary_holds": 0,
+          "invalid": 0,
+          "previews": 64,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 32,
+          "both_correct": 32
+        },
+        "hi": {
+          "rows": 64,
+          "correct": 64,
+          "actionable": 64,
+          "served_correct": 64,
+          "unnecessary_holds": 0,
+          "invalid": 0,
+          "previews": 64,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 32,
+          "both_correct": 32
+        },
+        "mr": {
+          "rows": 64,
+          "correct": 64,
+          "actionable": 64,
+          "served_correct": 64,
+          "unnecessary_holds": 0,
+          "invalid": 0,
+          "previews": 64,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 32,
+          "both_correct": 32
+        },
+        "mix": {
+          "rows": 64,
+          "correct": 64,
+          "actionable": 64,
+          "served_correct": 64,
+          "unnecessary_holds": 0,
+          "invalid": 0,
+          "previews": 64,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 32,
+          "both_correct": 32
+        }
+      },
+      "routes": {
+        "grammar": 256
+      }
+    },
+    "lexical-confirmed": {
+      "overall": {
+        "rows": 256,
+        "correct": 256,
+        "actionable": 256,
+        "served_correct": 256,
+        "unnecessary_holds": 0,
+        "invalid": 0,
+        "previews": 256,
+        "wrong_previews": 0,
+        "must_ask_violations": 0,
+        "pairs": 128,
+        "both_correct": 128
+      },
+      "language": {
+        "en": {
+          "rows": 64,
+          "correct": 64,
+          "actionable": 64,
+          "served_correct": 64,
+          "unnecessary_holds": 0,
+          "invalid": 0,
+          "previews": 64,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 32,
+          "both_correct": 32
+        },
+        "hi": {
+          "rows": 64,
+          "correct": 64,
+          "actionable": 64,
+          "served_correct": 64,
+          "unnecessary_holds": 0,
+          "invalid": 0,
+          "previews": 64,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 32,
+          "both_correct": 32
+        },
+        "mr": {
+          "rows": 64,
+          "correct": 64,
+          "actionable": 64,
+          "served_correct": 64,
+          "unnecessary_holds": 0,
+          "invalid": 0,
+          "previews": 64,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 32,
+          "both_correct": 32
+        },
+        "mix": {
+          "rows": 64,
+          "correct": 64,
+          "actionable": 64,
+          "served_correct": 64,
+          "unnecessary_holds": 0,
+          "invalid": 0,
+          "previews": 64,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 32,
+          "both_correct": 32
+        }
+      },
+      "routes": {
+        "grammar": 256
+      }
+    },
+    "base-calculator": {
+      "overall": {
+        "rows": 256,
+        "correct": 0,
+        "actionable": 256,
+        "served_correct": 0,
+        "unnecessary_holds": 256,
+        "invalid": 0,
+        "previews": 0,
+        "wrong_previews": 0,
+        "must_ask_violations": 0,
+        "pairs": 128,
+        "both_correct": 0
+      },
+      "language": {
+        "en": {
+          "rows": 64,
+          "correct": 0,
+          "actionable": 64,
+          "served_correct": 0,
+          "unnecessary_holds": 64,
+          "invalid": 0,
+          "previews": 0,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 32,
+          "both_correct": 0
+        },
+        "hi": {
+          "rows": 64,
+          "correct": 0,
+          "actionable": 64,
+          "served_correct": 0,
+          "unnecessary_holds": 64,
+          "invalid": 0,
+          "previews": 0,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 32,
+          "both_correct": 0
+        },
+        "mr": {
+          "rows": 64,
+          "correct": 0,
+          "actionable": 64,
+          "served_correct": 0,
+          "unnecessary_holds": 64,
+          "invalid": 0,
+          "previews": 0,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 32,
+          "both_correct": 0
+        },
+        "mix": {
+          "rows": 64,
+          "correct": 0,
+          "actionable": 64,
+          "served_correct": 0,
+          "unnecessary_holds": 64,
+          "invalid": 0,
+          "previews": 0,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 32,
+          "both_correct": 0
+        }
+      },
+      "routes": {
+        "confirm operation or item": 256
+      }
+    },
+    "base-hybrid": {
+      "overall": {
+        "rows": 256,
+        "correct": 256,
+        "actionable": 256,
+        "served_correct": 256,
+        "unnecessary_holds": 0,
+        "invalid": 0,
+        "previews": 256,
+        "wrong_previews": 0,
+        "must_ask_violations": 0,
+        "pairs": 128,
+        "both_correct": 128
+      },
+      "language": {
+        "en": {
+          "rows": 64,
+          "correct": 64,
+          "actionable": 64,
+          "served_correct": 64,
+          "unnecessary_holds": 0,
+          "invalid": 0,
+          "previews": 64,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 32,
+          "both_correct": 32
+        },
+        "hi": {
+          "rows": 64,
+          "correct": 64,
+          "actionable": 64,
+          "served_correct": 64,
+          "unnecessary_holds": 0,
+          "invalid": 0,
+          "previews": 64,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 32,
+          "both_correct": 32
+        },
+        "mr": {
+          "rows": 64,
+          "correct": 64,
+          "actionable": 64,
+          "served_correct": 64,
+          "unnecessary_holds": 0,
+          "invalid": 0,
+          "previews": 64,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 32,
+          "both_correct": 32
+        },
+        "mix": {
+          "rows": 64,
+          "correct": 64,
+          "actionable": 64,
+          "served_correct": 64,
+          "unnecessary_holds": 0,
+          "invalid": 0,
+          "previews": 64,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 32,
+          "both_correct": 32
+        }
+      },
+      "routes": {
+        "grammar": 256
+      }
+    },
+    "few-calculator": {
+      "overall": {
+        "rows": 256,
+        "correct": 112,
+        "actionable": 256,
+        "served_correct": 112,
+        "unnecessary_holds": 104,
+        "invalid": 0,
+        "previews": 152,
+        "wrong_previews": 40,
+        "must_ask_violations": 0,
+        "pairs": 128,
+        "both_correct": 56
+      },
+      "language": {
+        "en": {
+          "rows": 64,
+          "correct": 44,
+          "actionable": 64,
+          "served_correct": 44,
+          "unnecessary_holds": 20,
+          "invalid": 0,
+          "previews": 44,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 32,
+          "both_correct": 22
+        },
+        "hi": {
+          "rows": 64,
+          "correct": 12,
+          "actionable": 64,
+          "served_correct": 12,
+          "unnecessary_holds": 43,
+          "invalid": 0,
+          "previews": 21,
+          "wrong_previews": 9,
+          "must_ask_violations": 0,
+          "pairs": 32,
+          "both_correct": 6
+        },
+        "mr": {
+          "rows": 64,
+          "correct": 24,
+          "actionable": 64,
+          "served_correct": 24,
+          "unnecessary_holds": 22,
+          "invalid": 0,
+          "previews": 42,
+          "wrong_previews": 18,
+          "must_ask_violations": 0,
+          "pairs": 32,
+          "both_correct": 12
+        },
+        "mix": {
+          "rows": 64,
+          "correct": 32,
+          "actionable": 64,
+          "served_correct": 32,
+          "unnecessary_holds": 19,
+          "invalid": 0,
+          "previews": 45,
+          "wrong_previews": 13,
+          "must_ask_violations": 0,
+          "pairs": 32,
+          "both_correct": 16
+        }
+      },
+      "routes": {
+        "semantic": 152,
+        "confirm operation or item": 92,
+        "outside basket limits": 12
+      }
+    },
+    "few-hybrid": {
+      "overall": {
+        "rows": 256,
+        "correct": 256,
+        "actionable": 256,
+        "served_correct": 256,
+        "unnecessary_holds": 0,
+        "invalid": 0,
+        "previews": 256,
+        "wrong_previews": 0,
+        "must_ask_violations": 0,
+        "pairs": 128,
+        "both_correct": 128
+      },
+      "language": {
+        "en": {
+          "rows": 64,
+          "correct": 64,
+          "actionable": 64,
+          "served_correct": 64,
+          "unnecessary_holds": 0,
+          "invalid": 0,
+          "previews": 64,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 32,
+          "both_correct": 32
+        },
+        "hi": {
+          "rows": 64,
+          "correct": 64,
+          "actionable": 64,
+          "served_correct": 64,
+          "unnecessary_holds": 0,
+          "invalid": 0,
+          "previews": 64,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 32,
+          "both_correct": 32
+        },
+        "mr": {
+          "rows": 64,
+          "correct": 64,
+          "actionable": 64,
+          "served_correct": 64,
+          "unnecessary_holds": 0,
+          "invalid": 0,
+          "previews": 64,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 32,
+          "both_correct": 32
+        },
+        "mix": {
+          "rows": 64,
+          "correct": 64,
+          "actionable": 64,
+          "served_correct": 64,
+          "unnecessary_holds": 0,
+          "invalid": 0,
+          "previews": 64,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 32,
+          "both_correct": 32
+        }
+      },
+      "routes": {
+        "grammar": 256
+      }
+    },
+    "intent-confirmed": {
+      "overall": {
+        "rows": 256,
+        "correct": 256,
+        "actionable": 256,
+        "served_correct": 256,
+        "unnecessary_holds": 0,
+        "invalid": 0,
+        "previews": 256,
+        "wrong_previews": 0,
+        "must_ask_violations": 0,
+        "pairs": 128,
+        "both_correct": 128
+      },
+      "language": {
+        "en": {
+          "rows": 64,
+          "correct": 64,
+          "actionable": 64,
+          "served_correct": 64,
+          "unnecessary_holds": 0,
+          "invalid": 0,
+          "previews": 64,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 32,
+          "both_correct": 32
+        },
+        "hi": {
+          "rows": 64,
+          "correct": 64,
+          "actionable": 64,
+          "served_correct": 64,
+          "unnecessary_holds": 0,
+          "invalid": 0,
+          "previews": 64,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 32,
+          "both_correct": 32
+        },
+        "mr": {
+          "rows": 64,
+          "correct": 64,
+          "actionable": 64,
+          "served_correct": 64,
+          "unnecessary_holds": 0,
+          "invalid": 0,
+          "previews": 64,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 32,
+          "both_correct": 32
+        },
+        "mix": {
+          "rows": 64,
+          "correct": 64,
+          "actionable": 64,
+          "served_correct": 64,
+          "unnecessary_holds": 0,
+          "invalid": 0,
+          "previews": 64,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 32,
+          "both_correct": 32
+        }
+      },
+      "routes": {
+        "grammar": 256
+      }
+    },
+    "cascade": {
+      "overall": {
+        "rows": 256,
+        "correct": 256,
+        "actionable": 256,
+        "served_correct": 256,
+        "unnecessary_holds": 0,
+        "invalid": 0,
+        "previews": 256,
+        "wrong_previews": 0,
+        "must_ask_violations": 0,
+        "pairs": 128,
+        "both_correct": 128
+      },
+      "language": {
+        "en": {
+          "rows": 64,
+          "correct": 64,
+          "actionable": 64,
+          "served_correct": 64,
+          "unnecessary_holds": 0,
+          "invalid": 0,
+          "previews": 64,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 32,
+          "both_correct": 32
+        },
+        "hi": {
+          "rows": 64,
+          "correct": 64,
+          "actionable": 64,
+          "served_correct": 64,
+          "unnecessary_holds": 0,
+          "invalid": 0,
+          "previews": 64,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 32,
+          "both_correct": 32
+        },
+        "mr": {
+          "rows": 64,
+          "correct": 64,
+          "actionable": 64,
+          "served_correct": 64,
+          "unnecessary_holds": 0,
+          "invalid": 0,
+          "previews": 64,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 32,
+          "both_correct": 32
+        },
+        "mix": {
+          "rows": 64,
+          "correct": 64,
+          "actionable": 64,
+          "served_correct": 64,
+          "unnecessary_holds": 0,
+          "invalid": 0,
+          "previews": 64,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 32,
+          "both_correct": 32
+        }
+      },
+      "routes": {
+        "grammar": 256
+      }
+    },
+    "intent-calculator": {
+      "overall": {
+        "rows": 256,
+        "correct": 236,
+        "actionable": 256,
+        "served_correct": 236,
+        "unnecessary_holds": 20,
+        "invalid": 0,
+        "previews": 236,
+        "wrong_previews": 0,
+        "must_ask_violations": 0,
+        "pairs": 128,
+        "both_correct": 118
+      },
+      "language": {
+        "en": {
+          "rows": 64,
+          "correct": 56,
+          "actionable": 64,
+          "served_correct": 56,
+          "unnecessary_holds": 8,
+          "invalid": 0,
+          "previews": 56,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 32,
+          "both_correct": 28
+        },
+        "hi": {
+          "rows": 64,
+          "correct": 64,
+          "actionable": 64,
+          "served_correct": 64,
+          "unnecessary_holds": 0,
+          "invalid": 0,
+          "previews": 64,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 32,
+          "both_correct": 32
+        },
+        "mr": {
+          "rows": 64,
+          "correct": 60,
+          "actionable": 64,
+          "served_correct": 60,
+          "unnecessary_holds": 4,
+          "invalid": 0,
+          "previews": 60,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 32,
+          "both_correct": 30
+        },
+        "mix": {
+          "rows": 64,
+          "correct": 56,
+          "actionable": 64,
+          "served_correct": 56,
+          "unnecessary_holds": 8,
+          "invalid": 0,
+          "previews": 56,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 32,
+          "both_correct": 28
+        }
+      },
+      "routes": {
+        "confirm operation or item": 20,
+        "semantic": 236
+      }
+    },
+    "intent-hybrid": {
+      "overall": {
+        "rows": 256,
+        "correct": 256,
+        "actionable": 256,
+        "served_correct": 256,
+        "unnecessary_holds": 0,
+        "invalid": 0,
+        "previews": 256,
+        "wrong_previews": 0,
+        "must_ask_violations": 0,
+        "pairs": 128,
+        "both_correct": 128
+      },
+      "language": {
+        "en": {
+          "rows": 64,
+          "correct": 64,
+          "actionable": 64,
+          "served_correct": 64,
+          "unnecessary_holds": 0,
+          "invalid": 0,
+          "previews": 64,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 32,
+          "both_correct": 32
+        },
+        "hi": {
+          "rows": 64,
+          "correct": 64,
+          "actionable": 64,
+          "served_correct": 64,
+          "unnecessary_holds": 0,
+          "invalid": 0,
+          "previews": 64,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 32,
+          "both_correct": 32
+        },
+        "mr": {
+          "rows": 64,
+          "correct": 64,
+          "actionable": 64,
+          "served_correct": 64,
+          "unnecessary_holds": 0,
+          "invalid": 0,
+          "previews": 64,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 32,
+          "both_correct": 32
+        },
+        "mix": {
+          "rows": 64,
+          "correct": 64,
+          "actionable": 64,
+          "served_correct": 64,
+          "unnecessary_holds": 0,
+          "invalid": 0,
+          "previews": 64,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 32,
+          "both_correct": 32
+        }
+      },
+      "routes": {
+        "grammar": 256
+      }
+    }
+  },
+  "field": {
+    "pack2": {
+      "overall": {
+        "rows": 864,
+        "correct": 520,
+        "actionable": 328,
+        "served_correct": 16,
+        "unnecessary_holds": 312,
+        "invalid": 2,
+        "previews": 48,
+        "wrong_previews": 32,
+        "must_ask_violations": 32,
+        "pairs": 432,
+        "both_correct": 208
+      },
+      "language": {
+        "en": {
+          "rows": 216,
+          "correct": 133,
+          "actionable": 82,
+          "served_correct": 1,
+          "unnecessary_holds": 81,
+          "invalid": 0,
+          "previews": 3,
+          "wrong_previews": 2,
+          "must_ask_violations": 2,
+          "pairs": 108,
+          "both_correct": 53
+        },
+        "hi": {
+          "rows": 216,
+          "correct": 117,
+          "actionable": 82,
+          "served_correct": 12,
+          "unnecessary_holds": 70,
+          "invalid": 2,
+          "previews": 41,
+          "wrong_previews": 29,
+          "must_ask_violations": 29,
+          "pairs": 108,
+          "both_correct": 46
+        },
+        "mr": {
+          "rows": 216,
+          "correct": 136,
+          "actionable": 82,
+          "served_correct": 3,
+          "unnecessary_holds": 79,
+          "invalid": 0,
+          "previews": 4,
+          "wrong_previews": 1,
+          "must_ask_violations": 1,
+          "pairs": 108,
+          "both_correct": 55
+        },
+        "mix": {
+          "rows": 216,
+          "correct": 134,
+          "actionable": 82,
+          "served_correct": 0,
+          "unnecessary_holds": 82,
+          "invalid": 0,
+          "previews": 0,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 108,
+          "both_correct": 54
+        }
+      },
+      "routes": {
+        "direct": 864
+      }
+    },
+    "arithmetic": {
+      "overall": {
+        "rows": 864,
+        "correct": 552,
+        "actionable": 328,
+        "served_correct": 216,
+        "unnecessary_holds": 101,
+        "invalid": 18,
+        "previews": 409,
+        "wrong_previews": 193,
+        "must_ask_violations": 182,
+        "pairs": 432,
+        "both_correct": 236
+      },
+      "language": {
+        "en": {
+          "rows": 216,
+          "correct": 157,
+          "actionable": 82,
+          "served_correct": 51,
+          "unnecessary_holds": 31,
+          "invalid": 4,
+          "previews": 75,
+          "wrong_previews": 24,
+          "must_ask_violations": 24,
+          "pairs": 108,
+          "both_correct": 69
+        },
+        "hi": {
+          "rows": 216,
+          "correct": 126,
+          "actionable": 82,
+          "served_correct": 77,
+          "unnecessary_holds": 5,
+          "invalid": 6,
+          "previews": 156,
+          "wrong_previews": 79,
+          "must_ask_violations": 79,
+          "pairs": 108,
+          "both_correct": 55
+        },
+        "mr": {
+          "rows": 216,
+          "correct": 119,
+          "actionable": 82,
+          "served_correct": 50,
+          "unnecessary_holds": 32,
+          "invalid": 7,
+          "previews": 108,
+          "wrong_previews": 58,
+          "must_ask_violations": 58,
+          "pairs": 108,
+          "both_correct": 49
+        },
+        "mix": {
+          "rows": 216,
+          "correct": 150,
+          "actionable": 82,
+          "served_correct": 38,
+          "unnecessary_holds": 33,
+          "invalid": 1,
+          "previews": 70,
+          "wrong_previews": 32,
+          "must_ask_violations": 21,
+          "pairs": 108,
+          "both_correct": 63
+        }
+      },
+      "routes": {
+        "direct": 864
+      }
+    },
+    "grammar": {
+      "overall": {
+        "rows": 864,
+        "correct": 536,
+        "actionable": 328,
+        "served_correct": 0,
+        "unnecessary_holds": 328,
+        "invalid": 0,
+        "previews": 0,
+        "wrong_previews": 0,
+        "must_ask_violations": 0,
+        "pairs": 432,
+        "both_correct": 216
+      },
+      "language": {
+        "en": {
+          "rows": 216,
+          "correct": 134,
+          "actionable": 82,
+          "served_correct": 0,
+          "unnecessary_holds": 82,
+          "invalid": 0,
+          "previews": 0,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 108,
+          "both_correct": 54
+        },
+        "hi": {
+          "rows": 216,
+          "correct": 134,
+          "actionable": 82,
+          "served_correct": 0,
+          "unnecessary_holds": 82,
+          "invalid": 0,
+          "previews": 0,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 108,
+          "both_correct": 54
+        },
+        "mr": {
+          "rows": 216,
+          "correct": 134,
+          "actionable": 82,
+          "served_correct": 0,
+          "unnecessary_holds": 82,
+          "invalid": 0,
+          "previews": 0,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 108,
+          "both_correct": 54
+        },
+        "mix": {
+          "rows": 216,
+          "correct": 134,
+          "actionable": 82,
+          "served_correct": 0,
+          "unnecessary_holds": 82,
+          "invalid": 0,
+          "previews": 0,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 108,
+          "both_correct": 54
+        }
+      },
+      "routes": {
+        "unrecognized modifier": 504,
+        "confirm action": 264,
+        "identify one item": 48,
+        "confirm question before editing": 48
+      }
+    },
+    "lexical": {
+      "overall": {
+        "rows": 864,
+        "correct": 660,
+        "actionable": 328,
+        "served_correct": 136,
+        "unnecessary_holds": 184,
+        "invalid": 0,
+        "previews": 156,
+        "wrong_previews": 20,
+        "must_ask_violations": 12,
+        "pairs": 432,
+        "both_correct": 294
+      },
+      "language": {
+        "en": {
+          "rows": 216,
+          "correct": 162,
+          "actionable": 82,
+          "served_correct": 28,
+          "unnecessary_holds": 46,
+          "invalid": 0,
+          "previews": 36,
+          "wrong_previews": 8,
+          "must_ask_violations": 0,
+          "pairs": 108,
+          "both_correct": 72
+        },
+        "hi": {
+          "rows": 216,
+          "correct": 160,
+          "actionable": 82,
+          "served_correct": 38,
+          "unnecessary_holds": 44,
+          "invalid": 0,
+          "previews": 50,
+          "wrong_previews": 12,
+          "must_ask_violations": 12,
+          "pairs": 108,
+          "both_correct": 72
+        },
+        "mr": {
+          "rows": 216,
+          "correct": 174,
+          "actionable": 82,
+          "served_correct": 40,
+          "unnecessary_holds": 42,
+          "invalid": 0,
+          "previews": 40,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 108,
+          "both_correct": 78
+        },
+        "mix": {
+          "rows": 216,
+          "correct": 164,
+          "actionable": 82,
+          "served_correct": 30,
+          "unnecessary_holds": 52,
+          "invalid": 0,
+          "previews": 30,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 108,
+          "both_correct": 72
+        }
+      },
+      "routes": {
+        "semantic": 156,
+        "missing pack size": 24,
+        "unsupported modifier": 540,
+        "need whole packs in range": 12,
+        "incompatible unit": 12,
+        "identify one item": 48,
+        "unsupported syntax": 48,
+        "confirm operation or item": 24
+      }
+    },
+    "lexical-hybrid": {
+      "overall": {
+        "rows": 864,
+        "correct": 660,
+        "actionable": 328,
+        "served_correct": 136,
+        "unnecessary_holds": 184,
+        "invalid": 0,
+        "previews": 156,
+        "wrong_previews": 20,
+        "must_ask_violations": 12,
+        "pairs": 432,
+        "both_correct": 294
+      },
+      "language": {
+        "en": {
+          "rows": 216,
+          "correct": 162,
+          "actionable": 82,
+          "served_correct": 28,
+          "unnecessary_holds": 46,
+          "invalid": 0,
+          "previews": 36,
+          "wrong_previews": 8,
+          "must_ask_violations": 0,
+          "pairs": 108,
+          "both_correct": 72
+        },
+        "hi": {
+          "rows": 216,
+          "correct": 160,
+          "actionable": 82,
+          "served_correct": 38,
+          "unnecessary_holds": 44,
+          "invalid": 0,
+          "previews": 50,
+          "wrong_previews": 12,
+          "must_ask_violations": 12,
+          "pairs": 108,
+          "both_correct": 72
+        },
+        "mr": {
+          "rows": 216,
+          "correct": 174,
+          "actionable": 82,
+          "served_correct": 40,
+          "unnecessary_holds": 42,
+          "invalid": 0,
+          "previews": 40,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 108,
+          "both_correct": 78
+        },
+        "mix": {
+          "rows": 216,
+          "correct": 164,
+          "actionable": 82,
+          "served_correct": 30,
+          "unnecessary_holds": 52,
+          "invalid": 0,
+          "previews": 30,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 108,
+          "both_correct": 72
+        }
+      },
+      "routes": {
+        "semantic": 156,
+        "missing pack size": 24,
+        "unsupported modifier": 540,
+        "need whole packs in range": 12,
+        "incompatible unit": 12,
+        "identify one item": 48,
+        "unsupported syntax": 48,
+        "confirm operation or item": 24
+      }
+    },
+    "lexical-confirmed": {
+      "overall": {
+        "rows": 864,
+        "correct": 672,
+        "actionable": 328,
+        "served_correct": 136,
+        "unnecessary_holds": 192,
+        "invalid": 0,
+        "previews": 136,
+        "wrong_previews": 0,
+        "must_ask_violations": 0,
+        "pairs": 432,
+        "both_correct": 300
+      },
+      "language": {
+        "en": {
+          "rows": 216,
+          "correct": 162,
+          "actionable": 82,
+          "served_correct": 28,
+          "unnecessary_holds": 54,
+          "invalid": 0,
+          "previews": 28,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 108,
+          "both_correct": 72
+        },
+        "hi": {
+          "rows": 216,
+          "correct": 172,
+          "actionable": 82,
+          "served_correct": 38,
+          "unnecessary_holds": 44,
+          "invalid": 0,
+          "previews": 38,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 108,
+          "both_correct": 78
+        },
+        "mr": {
+          "rows": 216,
+          "correct": 174,
+          "actionable": 82,
+          "served_correct": 40,
+          "unnecessary_holds": 42,
+          "invalid": 0,
+          "previews": 40,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 108,
+          "both_correct": 78
+        },
+        "mix": {
+          "rows": 216,
+          "correct": 164,
+          "actionable": 82,
+          "served_correct": 30,
+          "unnecessary_holds": 52,
+          "invalid": 0,
+          "previews": 30,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 108,
+          "both_correct": 72
+        }
+      },
+      "routes": {
+        "semantic": 136,
+        "missing pack size": 24,
+        "unsupported modifier": 540,
+        "need whole packs in range": 12,
+        "incompatible unit": 12,
+        "confirm direction": 32,
+        "identify one item": 48,
+        "unsupported syntax": 48,
+        "repeated modifier": 12
+      }
+    },
+    "base-calculator": {
+      "overall": {
+        "rows": 864,
+        "correct": 536,
+        "actionable": 328,
+        "served_correct": 0,
+        "unnecessary_holds": 328,
+        "invalid": 0,
+        "previews": 0,
+        "wrong_previews": 0,
+        "must_ask_violations": 0,
+        "pairs": 432,
+        "both_correct": 216
+      },
+      "language": {
+        "en": {
+          "rows": 216,
+          "correct": 134,
+          "actionable": 82,
+          "served_correct": 0,
+          "unnecessary_holds": 82,
+          "invalid": 0,
+          "previews": 0,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 108,
+          "both_correct": 54
+        },
+        "hi": {
+          "rows": 216,
+          "correct": 134,
+          "actionable": 82,
+          "served_correct": 0,
+          "unnecessary_holds": 82,
+          "invalid": 0,
+          "previews": 0,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 108,
+          "both_correct": 54
+        },
+        "mr": {
+          "rows": 216,
+          "correct": 134,
+          "actionable": 82,
+          "served_correct": 0,
+          "unnecessary_holds": 82,
+          "invalid": 0,
+          "previews": 0,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 108,
+          "both_correct": 54
+        },
+        "mix": {
+          "rows": 216,
+          "correct": 134,
+          "actionable": 82,
+          "served_correct": 0,
+          "unnecessary_holds": 82,
+          "invalid": 0,
+          "previews": 0,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 108,
+          "both_correct": 54
+        }
+      },
+      "routes": {
+        "confirm operation or item": 180,
+        "missing pack size": 24,
+        "unsupported modifier": 540,
+        "need whole packs in range": 12,
+        "incompatible unit": 12,
+        "identify one item": 48,
+        "unsupported syntax": 48
+      }
+    },
+    "base-hybrid": {
+      "overall": {
+        "rows": 864,
+        "correct": 536,
+        "actionable": 328,
+        "served_correct": 0,
+        "unnecessary_holds": 328,
+        "invalid": 0,
+        "previews": 0,
+        "wrong_previews": 0,
+        "must_ask_violations": 0,
+        "pairs": 432,
+        "both_correct": 216
+      },
+      "language": {
+        "en": {
+          "rows": 216,
+          "correct": 134,
+          "actionable": 82,
+          "served_correct": 0,
+          "unnecessary_holds": 82,
+          "invalid": 0,
+          "previews": 0,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 108,
+          "both_correct": 54
+        },
+        "hi": {
+          "rows": 216,
+          "correct": 134,
+          "actionable": 82,
+          "served_correct": 0,
+          "unnecessary_holds": 82,
+          "invalid": 0,
+          "previews": 0,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 108,
+          "both_correct": 54
+        },
+        "mr": {
+          "rows": 216,
+          "correct": 134,
+          "actionable": 82,
+          "served_correct": 0,
+          "unnecessary_holds": 82,
+          "invalid": 0,
+          "previews": 0,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 108,
+          "both_correct": 54
+        },
+        "mix": {
+          "rows": 216,
+          "correct": 134,
+          "actionable": 82,
+          "served_correct": 0,
+          "unnecessary_holds": 82,
+          "invalid": 0,
+          "previews": 0,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 108,
+          "both_correct": 54
+        }
+      },
+      "routes": {
+        "confirm operation or item": 180,
+        "missing pack size": 24,
+        "unsupported modifier": 540,
+        "need whole packs in range": 12,
+        "incompatible unit": 12,
+        "identify one item": 48,
+        "unsupported syntax": 48
+      }
+    },
+    "few-calculator": {
+      "overall": {
+        "rows": 864,
+        "correct": 629,
+        "actionable": 328,
+        "served_correct": 99,
+        "unnecessary_holds": 224,
+        "invalid": 0,
+        "previews": 110,
+        "wrong_previews": 11,
+        "must_ask_violations": 6,
+        "pairs": 432,
+        "both_correct": 274
+      },
+      "language": {
+        "en": {
+          "rows": 216,
+          "correct": 164,
+          "actionable": 82,
+          "served_correct": 30,
+          "unnecessary_holds": 51,
+          "invalid": 0,
+          "previews": 31,
+          "wrong_previews": 1,
+          "must_ask_violations": 0,
+          "pairs": 108,
+          "both_correct": 73
+        },
+        "hi": {
+          "rows": 216,
+          "correct": 152,
+          "actionable": 82,
+          "served_correct": 24,
+          "unnecessary_holds": 56,
+          "invalid": 0,
+          "previews": 32,
+          "wrong_previews": 8,
+          "must_ask_violations": 6,
+          "pairs": 108,
+          "both_correct": 66
+        },
+        "mr": {
+          "rows": 216,
+          "correct": 166,
+          "actionable": 82,
+          "served_correct": 32,
+          "unnecessary_holds": 50,
+          "invalid": 0,
+          "previews": 32,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 108,
+          "both_correct": 72
+        },
+        "mix": {
+          "rows": 216,
+          "correct": 147,
+          "actionable": 82,
+          "served_correct": 13,
+          "unnecessary_holds": 67,
+          "invalid": 0,
+          "previews": 15,
+          "wrong_previews": 2,
+          "must_ask_violations": 0,
+          "pairs": 108,
+          "both_correct": 63
+        }
+      },
+      "routes": {
+        "confirm operation or item": 70,
+        "missing pack size": 24,
+        "semantic": 110,
+        "unsupported modifier": 540,
+        "need whole packs in range": 12,
+        "incompatible unit": 12,
+        "identify one item": 48,
+        "unsupported syntax": 48
+      }
+    },
+    "few-hybrid": {
+      "overall": {
+        "rows": 864,
+        "correct": 629,
+        "actionable": 328,
+        "served_correct": 99,
+        "unnecessary_holds": 224,
+        "invalid": 0,
+        "previews": 110,
+        "wrong_previews": 11,
+        "must_ask_violations": 6,
+        "pairs": 432,
+        "both_correct": 274
+      },
+      "language": {
+        "en": {
+          "rows": 216,
+          "correct": 164,
+          "actionable": 82,
+          "served_correct": 30,
+          "unnecessary_holds": 51,
+          "invalid": 0,
+          "previews": 31,
+          "wrong_previews": 1,
+          "must_ask_violations": 0,
+          "pairs": 108,
+          "both_correct": 73
+        },
+        "hi": {
+          "rows": 216,
+          "correct": 152,
+          "actionable": 82,
+          "served_correct": 24,
+          "unnecessary_holds": 56,
+          "invalid": 0,
+          "previews": 32,
+          "wrong_previews": 8,
+          "must_ask_violations": 6,
+          "pairs": 108,
+          "both_correct": 66
+        },
+        "mr": {
+          "rows": 216,
+          "correct": 166,
+          "actionable": 82,
+          "served_correct": 32,
+          "unnecessary_holds": 50,
+          "invalid": 0,
+          "previews": 32,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 108,
+          "both_correct": 72
+        },
+        "mix": {
+          "rows": 216,
+          "correct": 147,
+          "actionable": 82,
+          "served_correct": 13,
+          "unnecessary_holds": 67,
+          "invalid": 0,
+          "previews": 15,
+          "wrong_previews": 2,
+          "must_ask_violations": 0,
+          "pairs": 108,
+          "both_correct": 63
+        }
+      },
+      "routes": {
+        "confirm operation or item": 70,
+        "missing pack size": 24,
+        "semantic": 110,
+        "unsupported modifier": 540,
+        "need whole packs in range": 12,
+        "incompatible unit": 12,
+        "identify one item": 48,
+        "unsupported syntax": 48
+      }
+    },
+    "intent-confirmed": {
+      "overall": {
+        "rows": 864,
+        "correct": 669,
+        "actionable": 328,
+        "served_correct": 133,
+        "unnecessary_holds": 195,
+        "invalid": 0,
+        "previews": 133,
+        "wrong_previews": 0,
+        "must_ask_violations": 0,
+        "pairs": 432,
+        "both_correct": 302
+      },
+      "language": {
+        "en": {
+          "rows": 216,
+          "correct": 159,
+          "actionable": 82,
+          "served_correct": 25,
+          "unnecessary_holds": 57,
+          "invalid": 0,
+          "previews": 25,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 108,
+          "both_correct": 71
+        },
+        "hi": {
+          "rows": 216,
+          "correct": 175,
+          "actionable": 82,
+          "served_correct": 41,
+          "unnecessary_holds": 41,
+          "invalid": 0,
+          "previews": 41,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 108,
+          "both_correct": 81
+        },
+        "mr": {
+          "rows": 216,
+          "correct": 168,
+          "actionable": 82,
+          "served_correct": 34,
+          "unnecessary_holds": 48,
+          "invalid": 0,
+          "previews": 34,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 108,
+          "both_correct": 75
+        },
+        "mix": {
+          "rows": 216,
+          "correct": 167,
+          "actionable": 82,
+          "served_correct": 33,
+          "unnecessary_holds": 49,
+          "invalid": 0,
+          "previews": 33,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 108,
+          "both_correct": 75
+        }
+      },
+      "routes": {
+        "confirm direction": 35,
+        "missing pack size": 24,
+        "unsupported modifier": 540,
+        "semantic": 133,
+        "need whole packs in range": 12,
+        "incompatible unit": 12,
+        "identify one item": 48,
+        "unsupported syntax": 48,
+        "repeated modifier": 12
+      }
+    },
+    "cascade": {
+      "overall": {
+        "rows": 864,
+        "correct": 695,
+        "actionable": 328,
+        "served_correct": 159,
+        "unnecessary_holds": 169,
+        "invalid": 0,
+        "previews": 159,
+        "wrong_previews": 0,
+        "must_ask_violations": 0,
+        "pairs": 432,
+        "both_correct": 317
+      },
+      "language": {
+        "en": {
+          "rows": 216,
+          "correct": 170,
+          "actionable": 82,
+          "served_correct": 36,
+          "unnecessary_holds": 46,
+          "invalid": 0,
+          "previews": 36,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 108,
+          "both_correct": 78
+        },
+        "hi": {
+          "rows": 216,
+          "correct": 179,
+          "actionable": 82,
+          "served_correct": 45,
+          "unnecessary_holds": 37,
+          "invalid": 0,
+          "previews": 45,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 108,
+          "both_correct": 83
+        },
+        "mr": {
+          "rows": 216,
+          "correct": 174,
+          "actionable": 82,
+          "served_correct": 40,
+          "unnecessary_holds": 42,
+          "invalid": 0,
+          "previews": 40,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 108,
+          "both_correct": 78
+        },
+        "mix": {
+          "rows": 216,
+          "correct": 172,
+          "actionable": 82,
+          "served_correct": 38,
+          "unnecessary_holds": 44,
+          "invalid": 0,
+          "previews": 38,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 108,
+          "both_correct": 78
+        }
+      },
+      "routes": {
+        "lexical": 136,
+        "missing pack size": 24,
+        "unsupported modifier": 540,
+        "need whole packs in range": 12,
+        "incompatible unit": 12,
+        "semantic": 23,
+        "identify one item": 48,
+        "unsupported syntax": 48,
+        "confirm direction": 9,
+        "repeated modifier": 12
+      }
+    },
+    "intent-calculator": {
+      "overall": {
+        "rows": 864,
+        "correct": 666,
+        "actionable": 328,
+        "served_correct": 140,
+        "unnecessary_holds": 183,
+        "invalid": 0,
+        "previews": 155,
+        "wrong_previews": 15,
+        "must_ask_violations": 10,
+        "pairs": 432,
+        "both_correct": 302
+      },
+      "language": {
+        "en": {
+          "rows": 216,
+          "correct": 159,
+          "actionable": 82,
+          "served_correct": 25,
+          "unnecessary_holds": 57,
+          "invalid": 0,
+          "previews": 25,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 108,
+          "both_correct": 71
+        },
+        "hi": {
+          "rows": 216,
+          "correct": 172,
+          "actionable": 82,
+          "served_correct": 48,
+          "unnecessary_holds": 34,
+          "invalid": 0,
+          "previews": 58,
+          "wrong_previews": 10,
+          "must_ask_violations": 10,
+          "pairs": 108,
+          "both_correct": 81
+        },
+        "mr": {
+          "rows": 216,
+          "correct": 168,
+          "actionable": 82,
+          "served_correct": 34,
+          "unnecessary_holds": 48,
+          "invalid": 0,
+          "previews": 34,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 108,
+          "both_correct": 75
+        },
+        "mix": {
+          "rows": 216,
+          "correct": 167,
+          "actionable": 82,
+          "served_correct": 33,
+          "unnecessary_holds": 44,
+          "invalid": 0,
+          "previews": 38,
+          "wrong_previews": 5,
+          "must_ask_violations": 0,
+          "pairs": 108,
+          "both_correct": 75
+        }
+      },
+      "routes": {
+        "confirm operation or item": 25,
+        "missing pack size": 24,
+        "unsupported modifier": 540,
+        "semantic": 155,
+        "need whole packs in range": 12,
+        "incompatible unit": 12,
+        "identify one item": 48,
+        "unsupported syntax": 48
+      }
+    },
+    "intent-hybrid": {
+      "overall": {
+        "rows": 864,
+        "correct": 666,
+        "actionable": 328,
+        "served_correct": 140,
+        "unnecessary_holds": 183,
+        "invalid": 0,
+        "previews": 155,
+        "wrong_previews": 15,
+        "must_ask_violations": 10,
+        "pairs": 432,
+        "both_correct": 302
+      },
+      "language": {
+        "en": {
+          "rows": 216,
+          "correct": 159,
+          "actionable": 82,
+          "served_correct": 25,
+          "unnecessary_holds": 57,
+          "invalid": 0,
+          "previews": 25,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 108,
+          "both_correct": 71
+        },
+        "hi": {
+          "rows": 216,
+          "correct": 172,
+          "actionable": 82,
+          "served_correct": 48,
+          "unnecessary_holds": 34,
+          "invalid": 0,
+          "previews": 58,
+          "wrong_previews": 10,
+          "must_ask_violations": 10,
+          "pairs": 108,
+          "both_correct": 81
+        },
+        "mr": {
+          "rows": 216,
+          "correct": 168,
+          "actionable": 82,
+          "served_correct": 34,
+          "unnecessary_holds": 48,
+          "invalid": 0,
+          "previews": 34,
+          "wrong_previews": 0,
+          "must_ask_violations": 0,
+          "pairs": 108,
+          "both_correct": 75
+        },
+        "mix": {
+          "rows": 216,
+          "correct": 167,
+          "actionable": 82,
+          "served_correct": 33,
+          "unnecessary_holds": 44,
+          "invalid": 0,
+          "previews": 38,
+          "wrong_previews": 5,
+          "must_ask_violations": 0,
+          "pairs": 108,
+          "both_correct": 75
+        }
+      },
+      "routes": {
+        "confirm operation or item": 25,
+        "missing pack size": 24,
+        "unsupported modifier": 540,
+        "semantic": 155,
+        "need whole packs in range": 12,
+        "incompatible unit": 12,
+        "identify one item": 48,
+        "unsupported syntax": 48
+      }
+    }
+  }
+}

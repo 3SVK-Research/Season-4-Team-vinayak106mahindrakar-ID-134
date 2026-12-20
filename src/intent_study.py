@@ -8,7 +8,7 @@ from intent_predict import inputs
 from resolver import resolve
 from guarded_preview import propose
 from lexical import classify
-from confirmed import confirmed
+from confirmed import confirmed,cascade
 from replay import replay
 
 def predictions(mode):
@@ -53,7 +53,7 @@ def summarize(rows):
 def study(partial=False):
     validate()
     semantic={'base':predictions('base'),'few':predictions('few')}
-    if not partial:semantic['intent']=predictions('intent')
+    if not partial or Path("results/intent-programs.jsonl").exists():semantic['intent']=predictions('intent')
     for outputs in semantic.values():assert set(outputs)==set(inputs())
     report={}
     logs=[]
@@ -84,7 +84,9 @@ def study(partial=False):
             log('lexical-hybrid',lexical,*resolve(*args,lexical))
             log('lexical-confirmed',lexical,*confirmed(*args,lexical))
             for name,outputs in semantic.items():
-                if name=='intent':log('intent-confirmed',outputs[key],*confirmed(*args,outputs[key]))
+                if name=='intent':
+                    log('intent-confirmed',outputs[key],*confirmed(*args,outputs[key]))
+                    log('cascade',outputs[key],*cascade(*args,outputs[key]))
                 for hybrid in [False,True]:
                     out=outputs[key]
                     log(name+('-hybrid' if hybrid else '-calculator'),out,*resolve(*args,out,hybrid))

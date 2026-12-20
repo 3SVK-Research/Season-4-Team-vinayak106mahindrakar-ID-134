@@ -23,3 +23,12 @@ def confirmed(text,labels,packs,cart,program=None):
     if len(directions)!=1 or program.strip()!=next(iter(directions))+' '+key:
         return None,'confirm direction'
     return resolve(*args,program)
+
+def cascade(text,labels,packs,cart,program=None):
+    """Try the lexical route first. Ask for model support only on unresolved direction."""
+    args=text,labels,packs,cart
+    cmd,why=confirmed(*args)
+    if why=='semantic':return cmd,'lexical'
+    if why!='confirm direction' or program is None:return cmd,why
+    # Explicit direction, SKU, and all physical checks are still required.
+    return confirmed(*args,program)

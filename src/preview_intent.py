@@ -1,28 +1,25 @@
 """Single-request inference, no side effects. Run from src."""
 import argparse,json
-from confirmed import confirmed
+from confirmed import cascade
 from spoken import spoken
 from intent_data import prompt
-from lexical import classify
 from replay import replay
 
 def preview(text,labels,packs,cart,model=None):
     text=spoken(text,labels)
     args=text,labels,packs,cart
-    cmd,reason=confirmed(*args,'ASK')
+    cmd,reason=cascade(*args)
     program=None
-    if cmd is None and reason=='confirm direction':
-        if model:
-            from mlx_lm import load,generate
-            lm,tok=load(model)
-            tokens=tok.apply_chat_template([dict(role='user',content=prompt(text,labels))],
-                tokenize=True,enable_thinking=False,add_generation_prompt=True)
-            program=generate(lm,tok,prompt=tokens,max_tokens=12,verbose=False)
-        else:program=classify(*args)
-        cmd,reason=confirmed(*args,program)
+    if model and cmd is None and reason=='confirm direction':
+        from mlx_lm import load,generate
+        lm,tok=load(model)
+        tokens=tok.apply_chat_template([dict(role='user',content=prompt(text,labels))],
+            tokenize=True,enable_thinking=False,add_generation_prompt=True)
+        program=generate(lm,tok,prompt=tokens,max_tokens=12,verbose=False)
+        cmd,reason=cascade(*args,program)
     return dict(before=cart,proposed=replay(cart,[[cmd]])[1] if cmd else None,
                 command=cmd,program=program,reason=reason,
-                method='grammar' if program is None else 'intent' if model else 'lexical',
+                method='intent' if program is not None else reason if cmd else 'hold',
                 confirmation_required=True)
 
 if __name__=='__main__':

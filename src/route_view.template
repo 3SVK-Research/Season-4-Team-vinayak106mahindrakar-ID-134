@@ -1,0 +1,70 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CartEdit · Decision inspector</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1140px;padding:3vw;color:#132d34;background:#f4f3ed;font:16px/1.5 system-ui}header,nav,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+h1,h2,h3,p{margin:.4em 0}h1{font:normal clamp(32px,5vw,60px)/1.12 Georgia}header,b,small{font:600 12px/1.6 ui-monospace,monospace;letter-spacing:.06em;text-transform:uppercase}
+header{padding-bottom:16px;border-bottom:1px solid #9ba9a8}nav{justify-content:start;margin:24px 0 14px}select,button{font:inherit;background:white;padding:10px;border:1px solid #aebeba;border-radius:8px;color:inherit}button{cursor:pointer}button:hover,button:focus-visible{background:#e3efea}
+#stats{background:#103f44;color:white;padding:18px;border-radius:12px}#stats strong{font:500 26px system-ui;display:block}#stats small{color:#ace3d3}
+main{background:#fff;border:1px solid #dee1dd;border-radius:12px;padding:22px;margin:14px 0}
+table{width:100%;border-collapse:collapse;text-align:left;margin:12px 0}th,td{border-bottom:1px solid #dde5e4;padding:9px 4px;overflow-wrap:anywhere}
+th{font-size:13px;color:#54696e}code{overflow-wrap:anywhere;white-space:pre-wrap}article{padding:16px;border-radius:8px;background:#f4f6f6;border-top:4px solid #afbcc1;min-width:0}
+article.good{border-color:#038167}article.bad{border-color:#cb502b}.good b{color:#007054}.bad b{color:#ae3319}
+#cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:12px;margin-top:18px}
+footer{color:#506367;font-size:14px}#query{font-size:clamp(19px,3vw,28px)}[hidden]{display:none}
+</style>
+<header><span>CartEdit &nbsp; / &nbsp; Team 134</span><span>Offline study · Recorded responses</span></header>
+<h1>When should the cart change?</h1>
+<p>Compare the same request across models. Switch pack worlds to see when the right answer changes.</p>
+<nav>
+<select id="split" aria-label="Test set"><option value="transfer">Transfer · 256</option><option value="pack">Original · 960</option><option value="field">New wording · 864</option></select>
+<select id="model" aria-label="Scored method"><option value="cascade">CartEdit cascade</option><option value="arithmetic">Arithmetic 2B</option><option value="pack2">Pack 2B</option><option value="intent-calculator">Intent + calculator</option><option value="grammar">Revised grammar</option><option value="lexical-confirmed">Lexical + guard</option></select>
+<select id="lang" aria-label="Language"><option value="">All languages</option><option value="en">English</option><option value="hi">Hindi</option><option value="mr">Marathi</option><option value="mix">Mixed</option></select>
+<select id="filter" aria-label="Request filter"><option value="all">All decisions</option><option value="rescued">Pack 2B hold resolved</option><option value="held">Unnecessary holds</option><option value="wrong">Wrong previews</option><option value="ask">Must clarify</option></select>
+</nav>
+<div class="row" id="stats" aria-live="polite"></div>
+<main><div class="row"><b id="where"></b><div><button id="prev" aria-label="Previous request">←</button> <button id="pair">Switch world</button> <button id="next" aria-label="Next request">→</button></div></div>
+<section id="detail"><h2 id="query"></h2>
+<table><thead><tr><th>Item</th><th>Pack</th><th>Before</th><th>Expected</th></tr></thead><tbody id="items"></tbody></table>
+<div>Reference &nbsp; <code id="ref"></code></div><div id="cards"></div></section></main>
+<footer>Counts above cover the selected method and filters. Switching worlds also shows the partner outside the filter. Raw outputs use nested JSON. Guarded methods show a single command or a hold. A model hint is used only on the semantic route. All orders are synthetic. No inference or purchase takes place here.</footer>
+<script>
+const data=DATA_HERE
+const el=id=>document.getElementById(id),node=(tag,text)=>{const x=document.createElement(tag);x.textContent=text;return x}
+const names={'pack2':'Pack 2B','arithmetic':'Arithmetic 2B','grammar':'Revised grammar','intent-calculator':'Intent + calculator','lexical-confirmed':'Lexical + guard','cascade':'CartEdit cascade'}
+let rows,indices,pos,world
+function show(){
+ const empty=!indices.length
+ el('detail').hidden=empty
+ for(const id of ['prev','pair','next'])el(id).disabled=empty
+ if(empty){el('where').textContent='No matching decisions';return}
+ const idx=indices[pos]^world,r=rows[idx]
+ el('where').textContent=(pos+1)+' / '+indices.length+' · line '+(idx+1)+' · '+r.l+' · '+r.k+(world?' · partner':'')
+ el('query').textContent=r.q
+ el('ref').textContent=r.answer
+ el('items').replaceChildren(...r.items.map(([k,label,size,n,after])=>{
+  const tr=node('tr','');for(const v of [k+' · '+label,size,n,r.act?after:'Hold'])tr.append(node('td',v));return tr}))
+ el('cards').replaceChildren(...Object.keys(names).map(key=>{
+  const [ok,held,route,out,hint]=r.p[key],card=node('article','')
+  card.className=ok?'good':'bad'
+  card.append(node('b',ok?(held?'Correct hold':'Correct preview'):(held?'Missed / invalid':'Wrong preview')),node('h3',names[key]),node('code',out==='null'?'Hold':out),node('p',route))
+  if(hint&&route==='semantic')card.append(node('small','Model · '+hint))
+  return card}))
+}
+function refresh(){
+ rows=data[el('split').value];indices=[];pos=world=0
+ const lang=el('lang').value,filter=el('filter').value,model=el('model').value
+ let correct=0,served=0,missed=0,wrong=0
+ rows.forEach((r,i)=>{
+  const [ok,held]=r.p[model]
+  if(lang&&r.l!==lang)return
+  if(!({all:true,rescued:r.act&&r.p.pack2[1]&&ok,held:r.act&&held,wrong:!held&&!ok,ask:!r.act})[filter])return
+  indices.push(i);correct+=ok;served+=Number(ok&&!held);missed+=Number(r.act&&held);wrong+=Number(!ok&&!held)
+ })
+ el('stats').replaceChildren(...[['Correct',correct+' / '+indices.length],['Correct edits',served],['Needless holds',missed],['Wrong previews',wrong]].map(([label,n])=>{const d=node('div','');d.append(node('small',label),node('strong',n));return d}))
+ show()
+}
+for(const id of ['split','model','lang','filter'])el(id).onchange=refresh
+el('pair').onclick=()=>{world^=1;show()}
+for(const [id,step] of [['prev',-1],['next',1]])el(id).onclick=()=>{pos=(pos+step+indices.length)%indices.length;world=0;show()}
+refresh()
+</script></html>

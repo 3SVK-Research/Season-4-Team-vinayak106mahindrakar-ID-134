@@ -4,19 +4,46 @@
 
 [Research paper](paper.md) · [Adaption evidence](assets/models.md) · [Results](assets/report.json) · [Decisions](assets/decisions.csv)
 
+## Can we resolve 220 unnecessary clarifications?
+
+**Yes, on the controlled transfer probe.** The new Intent 2B adapter identifies the operation and item. An exact calculator determines how many packs to edit. Together they reduce unnecessary holds from 220 to 20. Adding the existing grammar resolves the other 20. The grammar already passed both development sets on its own.
+
+[Download the offline inspector](assets/route-view.html) · [Training and evaluation](assets/intent-method.md) · [All results](assets/intent.json) · [Row log](assets/routes.csv)
+
+| Method | Original correct / 960 | Transfer correct / 256 | Transfer holds | Field edits correct / 328 | Field wrong previews |
+|---|---:|---:|---:|---:|---:|
+| Pack 2B · direct | 566 | 36 | 220 | 16 | 32 |
+| Arithmetic 2B · direct | 604 | 210 | 37 | 216 | 193 |
+| Base 2B · four examples + calculator | 681 | 112 | 104 | 99 | 11 |
+| Intent 2B + calculator | 927 | 236 | 20 | 140 | 15 |
+| Revised grammar | 960 | 256 | 0 | 0 | 0 |
+| Grammar + confirmed lexical | 960 | 256 | 0 | 136 | 0 |
+| Grammar + confirmed Intent 2B | 960 | 256 | 0 | 133 | 0 |
+| CartEdit cascade | 960 | 256 | 0 | 159 | 0 |
+
+The new wording test is the harder comparison. The old grammar withheld every request. The final cascade served 159 actionable requests, withheld the other 169 and held all 536 controls. These are synthetic development results. See [what the model actually contributed](paper.md#separating-language-from-arithmetic).
+
+Try the lightweight version from the repository root.
+
+```sh
+(cd src && python3 preview_intent.py "add one and a half litres of iced tea")
+```
+
+## Original agreement experiment
+
 **New for Season 4** · [Pack 2B adapter](assets/pack2/) · [Matched experiment](assets/new2-pack.json) · [Offline comparison](assets/compare.html)
 
-The new model solved 566/960 synthetic requests versus 411/960 for the prior 2B adapter. Both older models agreed on 161 previews and got 78 of those wrong. Open the comparison to see why.
+Pack 2B solved 566/960 synthetic requests versus 411/960 for the prior 2B adapter. Both older models agreed on 161 previews and got 78 of those wrong. Open the comparison to see why.
 
 In a basket with six bottles of apple nectar, “add 2 litres” means ten bottles at 500 mL or fourteen at 250 mL. The first two rows of [the benchmark](src/data/pack.jsonl) show this exact comparison. All experiments use simulated orders.
 
 ![Actionable requests by model](assets/actionable.svg)
 
-On a second, all-actionable transfer probe, the new model solved 36/256 and asked questions on the remaining 220. The revised grammar handled all 256 controlled cases. [Probe results](assets/transfer.csv) · [Limits and interpretation](paper.md#transfer-probe-with-no-ambiguous-requests)
+On a second, all-actionable transfer probe, Pack 2B solved 36/256 and asked questions on the remaining 220. The revised grammar handled all 256 controlled cases. [Probe results](assets/transfer.csv) · [Limits and interpretation](paper.md#transfer-probe-with-no-ambiguous-requests)
 
 ## Reproduce locally
 
-From the repository root, run **`python3 src/check_submission.py`** with Python 3.10+ on macOS or Linux. It rebuilds evidence in a temporary copy, checks local links and the new adapter checksum, then compares regenerated files byte for byte. Allow about 150 MB of temporary space. For individual checks, use the commands below. Scoring the saved model outputs requires no SDK, inference credits or GPU.
+From the repository root, run **`python3 src/check_submission.py`** with Python 3.10+ on macOS or Linux. It rebuilds evidence in a temporary copy, checks local links and the new adapter checksum, then compares regenerated files byte for byte. Allow about 400 MB of temporary space. For individual checks, use the commands below. Scoring the saved model outputs requires no SDK, inference credits or GPU.
 
 ```sh
 cd src
@@ -49,12 +76,17 @@ python3 transfer134.py score
 python3 figures.py
 python3 explorer134.py
 node test_explorer.cjs
+node test_routes.cjs
 ```
 
 All participant-created examples in this study are synthetic. Development used AI assistance for implementation, test generation and writing. Claims in the paper are tied to executable checks and archived predictions.
 
 Run `python3 sensitivity.py` from src for the paired-world diagnostics and ten-type cluster sensitivity analysis.
-\n## Follow-up protocol\n\nBefore checkpoint evaluation we selected one random order per scenario with seed 134 (160 rows, all 80 scenarios). This low-compute comparison preserves both worlds per pair. All controls were rescored on exactly those prompts. All six orders were then evaluated separately. The primary outcome is strict execution against the previous 2B V3 model. For the new run the only training input is data/packtrain.csv. Run \`python3 followup.py prepare\` to reconstruct the matched subset.\n
+
+## Follow-up protocol
+
+Before checkpoint evaluation we selected one random order per scenario with seed 134 (160 rows, all 80 scenarios). This low-compute comparison preserves both worlds per pair. All controls were rescored on exactly those prompts. All six orders were then evaluated separately. The primary outcome is strict execution against the previous 2B V3 model. For the original Pack 2B run the only training input is data/packtrain.csv. Run `python3 followup.py prepare` to reconstruct the matched subset.
+
 ## Try a live correction
 
 From src, these two commands use the post-audit guard on the same text. The first previews three additional bottles. The second holds the basket unchanged. To compare a live model alongside the guard, append `--model checkpoints/pack-merged` after following [the merge guide](assets/models.md). This local tool writes no orders.

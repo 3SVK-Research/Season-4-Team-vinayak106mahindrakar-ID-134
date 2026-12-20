@@ -18,6 +18,7 @@ MEASURE=re.compile(r'(?<!'+EDGE+r')('+alternatives(NUMBERS)+r')(?=\s+(?:'+altern
 def spoken(text,labels):
     if not isinstance(text,str) or len(text)>300 or not isinstance(labels,dict):return text
     t=norm(text)
+    if not MEASURE.search(t):return text
     if any(not isinstance(label,str) or MEASURE.search(norm(label)) for label in labels.values()):
         return text
     return MEASURE.sub(lambda m:NUMBERS[m[1]],t)

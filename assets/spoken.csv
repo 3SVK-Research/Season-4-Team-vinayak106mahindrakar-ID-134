@@ -1,0 +1,321 @@
+lang,text,catalogue,packs,cart,reference,old,new,reason
+en,Add half a litre of sesame oil,"{'A': 'oil', 'B': 'sesame oil', 'C': 'cornmeal'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['add', 'B', 2]",,"['add', 'B', 2]",grammar
+en,Add half a litre of sesame oil,"{'A': 'oil', 'B': 'sesame oil', 'C': 'cornmeal'}","{'A': '100ml', 'B': '333ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+en,Please set sesame oil to half a litre,"{'A': 'oil', 'B': 'sesame oil', 'C': 'cornmeal'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['set', 'B', 2]",,"['set', 'B', 2]",grammar
+en,Please set sesame oil to half a litre,"{'A': 'oil', 'B': 'sesame oil', 'C': 'cornmeal'}","{'A': '100ml', 'B': '333ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+en,Remove half a litre of sesame oil,"{'A': 'oil', 'B': 'sesame oil', 'C': 'cornmeal'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['add', 'B', -2]",,"['add', 'B', -2]",grammar
+en,Remove half a litre of sesame oil,"{'A': 'oil', 'B': 'sesame oil', 'C': 'cornmeal'}","{'A': '100ml', 'B': '333ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+en,Please add roughly half a litre of sesame oil,"{'A': 'oil', 'B': 'sesame oil', 'C': 'cornmeal'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+en,Please add roughly half a litre of sesame oil,"{'A': 'oil', 'B': 'sesame oil', 'C': 'cornmeal'}","{'A': '100ml', 'B': '333ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+en,Never add half a litre of sesame oil,"{'A': 'oil', 'B': 'sesame oil', 'C': 'cornmeal'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+en,Never add half a litre of sesame oil,"{'A': 'oil', 'B': 'sesame oil', 'C': 'cornmeal'}","{'A': '100ml', 'B': '333ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+en,Add half a kilogram of cornmeal,"{'A': 'oil', 'B': 'sesame oil', 'C': 'cornmeal'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['add', 'C', 2]",,"['add', 'C', 2]",grammar
+en,Add half a kilogram of cornmeal,"{'A': 'oil', 'B': 'sesame oil', 'C': 'cornmeal'}","{'A': '100ml', 'B': '250ml', 'C': '333g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+en,Please set cornmeal to half a kilogram,"{'A': 'oil', 'B': 'sesame oil', 'C': 'cornmeal'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['set', 'C', 2]",,"['set', 'C', 2]",grammar
+en,Please set cornmeal to half a kilogram,"{'A': 'oil', 'B': 'sesame oil', 'C': 'cornmeal'}","{'A': '100ml', 'B': '250ml', 'C': '333g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+en,Remove half a kilogram of cornmeal,"{'A': 'oil', 'B': 'sesame oil', 'C': 'cornmeal'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['add', 'C', -2]",,"['add', 'C', -2]",grammar
+en,Remove half a kilogram of cornmeal,"{'A': 'oil', 'B': 'sesame oil', 'C': 'cornmeal'}","{'A': '100ml', 'B': '250ml', 'C': '333g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+en,Please add roughly half a kilogram of cornmeal,"{'A': 'oil', 'B': 'sesame oil', 'C': 'cornmeal'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+en,Please add roughly half a kilogram of cornmeal,"{'A': 'oil', 'B': 'sesame oil', 'C': 'cornmeal'}","{'A': '100ml', 'B': '250ml', 'C': '333g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+en,Never add half a kilogram of cornmeal,"{'A': 'oil', 'B': 'sesame oil', 'C': 'cornmeal'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+en,Never add half a kilogram of cornmeal,"{'A': 'oil', 'B': 'sesame oil', 'C': 'cornmeal'}","{'A': '100ml', 'B': '250ml', 'C': '333g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+en,Add one and a quarter litre of sesame oil,"{'A': 'oil', 'B': 'sesame oil', 'C': 'cornmeal'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['add', 'B', 5]",,"['add', 'B', 5]",grammar
+en,Add one and a quarter litre of sesame oil,"{'A': 'oil', 'B': 'sesame oil', 'C': 'cornmeal'}","{'A': '100ml', 'B': '333ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+en,Please set sesame oil to one and a quarter litre,"{'A': 'oil', 'B': 'sesame oil', 'C': 'cornmeal'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['set', 'B', 5]",,"['set', 'B', 5]",grammar
+en,Please set sesame oil to one and a quarter litre,"{'A': 'oil', 'B': 'sesame oil', 'C': 'cornmeal'}","{'A': '100ml', 'B': '333ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+en,Remove one and a quarter litre of sesame oil,"{'A': 'oil', 'B': 'sesame oil', 'C': 'cornmeal'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['add', 'B', -5]",,"['add', 'B', -5]",grammar
+en,Remove one and a quarter litre of sesame oil,"{'A': 'oil', 'B': 'sesame oil', 'C': 'cornmeal'}","{'A': '100ml', 'B': '333ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+en,Please add roughly one and a quarter litre of sesame oil,"{'A': 'oil', 'B': 'sesame oil', 'C': 'cornmeal'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+en,Please add roughly one and a quarter litre of sesame oil,"{'A': 'oil', 'B': 'sesame oil', 'C': 'cornmeal'}","{'A': '100ml', 'B': '333ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+en,Never add one and a quarter litre of sesame oil,"{'A': 'oil', 'B': 'sesame oil', 'C': 'cornmeal'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+en,Never add one and a quarter litre of sesame oil,"{'A': 'oil', 'B': 'sesame oil', 'C': 'cornmeal'}","{'A': '100ml', 'B': '333ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+en,Add one and a quarter kilogram of cornmeal,"{'A': 'oil', 'B': 'sesame oil', 'C': 'cornmeal'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['add', 'C', 5]",,"['add', 'C', 5]",grammar
+en,Add one and a quarter kilogram of cornmeal,"{'A': 'oil', 'B': 'sesame oil', 'C': 'cornmeal'}","{'A': '100ml', 'B': '250ml', 'C': '333g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+en,Please set cornmeal to one and a quarter kilogram,"{'A': 'oil', 'B': 'sesame oil', 'C': 'cornmeal'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['set', 'C', 5]",,"['set', 'C', 5]",grammar
+en,Please set cornmeal to one and a quarter kilogram,"{'A': 'oil', 'B': 'sesame oil', 'C': 'cornmeal'}","{'A': '100ml', 'B': '250ml', 'C': '333g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+en,Remove one and a quarter kilogram of cornmeal,"{'A': 'oil', 'B': 'sesame oil', 'C': 'cornmeal'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['add', 'C', -5]",,"['add', 'C', -5]",grammar
+en,Remove one and a quarter kilogram of cornmeal,"{'A': 'oil', 'B': 'sesame oil', 'C': 'cornmeal'}","{'A': '100ml', 'B': '250ml', 'C': '333g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+en,Please add roughly one and a quarter kilogram of cornmeal,"{'A': 'oil', 'B': 'sesame oil', 'C': 'cornmeal'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+en,Please add roughly one and a quarter kilogram of cornmeal,"{'A': 'oil', 'B': 'sesame oil', 'C': 'cornmeal'}","{'A': '100ml', 'B': '250ml', 'C': '333g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+en,Never add one and a quarter kilogram of cornmeal,"{'A': 'oil', 'B': 'sesame oil', 'C': 'cornmeal'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+en,Never add one and a quarter kilogram of cornmeal,"{'A': 'oil', 'B': 'sesame oil', 'C': 'cornmeal'}","{'A': '100ml', 'B': '250ml', 'C': '333g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+en,Add one and a half litre of sesame oil,"{'A': 'oil', 'B': 'sesame oil', 'C': 'cornmeal'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['add', 'B', 6]",,"['add', 'B', 6]",grammar
+en,Add one and a half litre of sesame oil,"{'A': 'oil', 'B': 'sesame oil', 'C': 'cornmeal'}","{'A': '100ml', 'B': '333ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+en,Please set sesame oil to one and a half litre,"{'A': 'oil', 'B': 'sesame oil', 'C': 'cornmeal'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['set', 'B', 6]",,"['set', 'B', 6]",grammar
+en,Please set sesame oil to one and a half litre,"{'A': 'oil', 'B': 'sesame oil', 'C': 'cornmeal'}","{'A': '100ml', 'B': '333ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+en,Remove one and a half litre of sesame oil,"{'A': 'oil', 'B': 'sesame oil', 'C': 'cornmeal'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['add', 'B', -6]",,"['add', 'B', -6]",grammar
+en,Remove one and a half litre of sesame oil,"{'A': 'oil', 'B': 'sesame oil', 'C': 'cornmeal'}","{'A': '100ml', 'B': '333ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+en,Please add roughly one and a half litre of sesame oil,"{'A': 'oil', 'B': 'sesame oil', 'C': 'cornmeal'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+en,Please add roughly one and a half litre of sesame oil,"{'A': 'oil', 'B': 'sesame oil', 'C': 'cornmeal'}","{'A': '100ml', 'B': '333ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+en,Never add one and a half litre of sesame oil,"{'A': 'oil', 'B': 'sesame oil', 'C': 'cornmeal'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+en,Never add one and a half litre of sesame oil,"{'A': 'oil', 'B': 'sesame oil', 'C': 'cornmeal'}","{'A': '100ml', 'B': '333ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+en,Add one and a half kilogram of cornmeal,"{'A': 'oil', 'B': 'sesame oil', 'C': 'cornmeal'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['add', 'C', 6]",,"['add', 'C', 6]",grammar
+en,Add one and a half kilogram of cornmeal,"{'A': 'oil', 'B': 'sesame oil', 'C': 'cornmeal'}","{'A': '100ml', 'B': '250ml', 'C': '333g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+en,Please set cornmeal to one and a half kilogram,"{'A': 'oil', 'B': 'sesame oil', 'C': 'cornmeal'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['set', 'C', 6]",,"['set', 'C', 6]",grammar
+en,Please set cornmeal to one and a half kilogram,"{'A': 'oil', 'B': 'sesame oil', 'C': 'cornmeal'}","{'A': '100ml', 'B': '250ml', 'C': '333g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+en,Remove one and a half kilogram of cornmeal,"{'A': 'oil', 'B': 'sesame oil', 'C': 'cornmeal'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['add', 'C', -6]",,"['add', 'C', -6]",grammar
+en,Remove one and a half kilogram of cornmeal,"{'A': 'oil', 'B': 'sesame oil', 'C': 'cornmeal'}","{'A': '100ml', 'B': '250ml', 'C': '333g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+en,Please add roughly one and a half kilogram of cornmeal,"{'A': 'oil', 'B': 'sesame oil', 'C': 'cornmeal'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+en,Please add roughly one and a half kilogram of cornmeal,"{'A': 'oil', 'B': 'sesame oil', 'C': 'cornmeal'}","{'A': '100ml', 'B': '250ml', 'C': '333g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+en,Never add one and a half kilogram of cornmeal,"{'A': 'oil', 'B': 'sesame oil', 'C': 'cornmeal'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+en,Never add one and a half kilogram of cornmeal,"{'A': 'oil', 'B': 'sesame oil', 'C': 'cornmeal'}","{'A': '100ml', 'B': '250ml', 'C': '333g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+en,Add two and a half litre of sesame oil,"{'A': 'oil', 'B': 'sesame oil', 'C': 'cornmeal'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['add', 'B', 10]",,"['add', 'B', 10]",grammar
+en,Add two and a half litre of sesame oil,"{'A': 'oil', 'B': 'sesame oil', 'C': 'cornmeal'}","{'A': '100ml', 'B': '333ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+en,Please set sesame oil to two and a half litre,"{'A': 'oil', 'B': 'sesame oil', 'C': 'cornmeal'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['set', 'B', 10]",,"['set', 'B', 10]",grammar
+en,Please set sesame oil to two and a half litre,"{'A': 'oil', 'B': 'sesame oil', 'C': 'cornmeal'}","{'A': '100ml', 'B': '333ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+en,Remove two and a half litre of sesame oil,"{'A': 'oil', 'B': 'sesame oil', 'C': 'cornmeal'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['add', 'B', -10]",,"['add', 'B', -10]",grammar
+en,Remove two and a half litre of sesame oil,"{'A': 'oil', 'B': 'sesame oil', 'C': 'cornmeal'}","{'A': '100ml', 'B': '333ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+en,Please add roughly two and a half litre of sesame oil,"{'A': 'oil', 'B': 'sesame oil', 'C': 'cornmeal'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+en,Please add roughly two and a half litre of sesame oil,"{'A': 'oil', 'B': 'sesame oil', 'C': 'cornmeal'}","{'A': '100ml', 'B': '333ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+en,Never add two and a half litre of sesame oil,"{'A': 'oil', 'B': 'sesame oil', 'C': 'cornmeal'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+en,Never add two and a half litre of sesame oil,"{'A': 'oil', 'B': 'sesame oil', 'C': 'cornmeal'}","{'A': '100ml', 'B': '333ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+en,Add two and a half kilogram of cornmeal,"{'A': 'oil', 'B': 'sesame oil', 'C': 'cornmeal'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['add', 'C', 10]",,"['add', 'C', 10]",grammar
+en,Add two and a half kilogram of cornmeal,"{'A': 'oil', 'B': 'sesame oil', 'C': 'cornmeal'}","{'A': '100ml', 'B': '250ml', 'C': '333g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+en,Please set cornmeal to two and a half kilogram,"{'A': 'oil', 'B': 'sesame oil', 'C': 'cornmeal'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['set', 'C', 10]",,"['set', 'C', 10]",grammar
+en,Please set cornmeal to two and a half kilogram,"{'A': 'oil', 'B': 'sesame oil', 'C': 'cornmeal'}","{'A': '100ml', 'B': '250ml', 'C': '333g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+en,Remove two and a half kilogram of cornmeal,"{'A': 'oil', 'B': 'sesame oil', 'C': 'cornmeal'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['add', 'C', -10]",,"['add', 'C', -10]",grammar
+en,Remove two and a half kilogram of cornmeal,"{'A': 'oil', 'B': 'sesame oil', 'C': 'cornmeal'}","{'A': '100ml', 'B': '250ml', 'C': '333g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+en,Please add roughly two and a half kilogram of cornmeal,"{'A': 'oil', 'B': 'sesame oil', 'C': 'cornmeal'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+en,Please add roughly two and a half kilogram of cornmeal,"{'A': 'oil', 'B': 'sesame oil', 'C': 'cornmeal'}","{'A': '100ml', 'B': '250ml', 'C': '333g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+en,Never add two and a half kilogram of cornmeal,"{'A': 'oil', 'B': 'sesame oil', 'C': 'cornmeal'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+en,Never add two and a half kilogram of cornmeal,"{'A': 'oil', 'B': 'sesame oil', 'C': 'cornmeal'}","{'A': '100ml', 'B': '250ml', 'C': '333g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+hi,तिल का तेल आधा लीटर और डालो,"{'A': 'तेल', 'B': 'तिल का तेल', 'C': 'मक्का'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['add', 'B', 2]",,"['add', 'B', 2]",grammar
+hi,तिल का तेल आधा लीटर और डालो,"{'A': 'तेल', 'B': 'तिल का तेल', 'C': 'मक्का'}","{'A': '100ml', 'B': '333ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+hi,तिल का तेल कुल आधा लीटर रखो,"{'A': 'तेल', 'B': 'तिल का तेल', 'C': 'मक्का'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['set', 'B', 2]",,"['set', 'B', 2]",grammar
+hi,तिल का तेल कुल आधा लीटर रखो,"{'A': 'तेल', 'B': 'तिल का तेल', 'C': 'मक्का'}","{'A': '100ml', 'B': '333ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+hi,तिल का तेल आधा लीटर घटाओ,"{'A': 'तेल', 'B': 'तिल का तेल', 'C': 'मक्का'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['add', 'B', -2]",,"['add', 'B', -2]",grammar
+hi,तिल का तेल आधा लीटर घटाओ,"{'A': 'तेल', 'B': 'तिल का तेल', 'C': 'मक्का'}","{'A': '100ml', 'B': '333ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+hi,तिल का तेल करीब आधा लीटर बढ़ाओ,"{'A': 'तेल', 'B': 'तिल का तेल', 'C': 'मक्का'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+hi,तिल का तेल करीब आधा लीटर बढ़ाओ,"{'A': 'तेल', 'B': 'तिल का तेल', 'C': 'मक्का'}","{'A': '100ml', 'B': '333ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+hi,तिल का तेल आधा लीटर मत डालना,"{'A': 'तेल', 'B': 'तिल का तेल', 'C': 'मक्का'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+hi,तिल का तेल आधा लीटर मत डालना,"{'A': 'तेल', 'B': 'तिल का तेल', 'C': 'मक्का'}","{'A': '100ml', 'B': '333ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+hi,मक्का आधा किलो और डालो,"{'A': 'तेल', 'B': 'तिल का तेल', 'C': 'मक्का'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['add', 'C', 2]",,"['add', 'C', 2]",grammar
+hi,मक्का आधा किलो और डालो,"{'A': 'तेल', 'B': 'तिल का तेल', 'C': 'मक्का'}","{'A': '100ml', 'B': '250ml', 'C': '333g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+hi,मक्का कुल आधा किलो रखो,"{'A': 'तेल', 'B': 'तिल का तेल', 'C': 'मक्का'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['set', 'C', 2]",,"['set', 'C', 2]",grammar
+hi,मक्का कुल आधा किलो रखो,"{'A': 'तेल', 'B': 'तिल का तेल', 'C': 'मक्का'}","{'A': '100ml', 'B': '250ml', 'C': '333g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+hi,मक्का आधा किलो घटाओ,"{'A': 'तेल', 'B': 'तिल का तेल', 'C': 'मक्का'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['add', 'C', -2]",,"['add', 'C', -2]",grammar
+hi,मक्का आधा किलो घटाओ,"{'A': 'तेल', 'B': 'तिल का तेल', 'C': 'मक्का'}","{'A': '100ml', 'B': '250ml', 'C': '333g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+hi,मक्का करीब आधा किलो बढ़ाओ,"{'A': 'तेल', 'B': 'तिल का तेल', 'C': 'मक्का'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+hi,मक्का करीब आधा किलो बढ़ाओ,"{'A': 'तेल', 'B': 'तिल का तेल', 'C': 'मक्का'}","{'A': '100ml', 'B': '250ml', 'C': '333g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+hi,मक्का आधा किलो मत डालना,"{'A': 'तेल', 'B': 'तिल का तेल', 'C': 'मक्का'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+hi,मक्का आधा किलो मत डालना,"{'A': 'तेल', 'B': 'तिल का तेल', 'C': 'मक्का'}","{'A': '100ml', 'B': '250ml', 'C': '333g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+hi,तिल का तेल सवा लीटर और डालो,"{'A': 'तेल', 'B': 'तिल का तेल', 'C': 'मक्का'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['add', 'B', 5]",,"['add', 'B', 5]",grammar
+hi,तिल का तेल सवा लीटर और डालो,"{'A': 'तेल', 'B': 'तिल का तेल', 'C': 'मक्का'}","{'A': '100ml', 'B': '333ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+hi,तिल का तेल कुल सवा लीटर रखो,"{'A': 'तेल', 'B': 'तिल का तेल', 'C': 'मक्का'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['set', 'B', 5]",,"['set', 'B', 5]",grammar
+hi,तिल का तेल कुल सवा लीटर रखो,"{'A': 'तेल', 'B': 'तिल का तेल', 'C': 'मक्का'}","{'A': '100ml', 'B': '333ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+hi,तिल का तेल सवा लीटर घटाओ,"{'A': 'तेल', 'B': 'तिल का तेल', 'C': 'मक्का'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['add', 'B', -5]",,"['add', 'B', -5]",grammar
+hi,तिल का तेल सवा लीटर घटाओ,"{'A': 'तेल', 'B': 'तिल का तेल', 'C': 'मक्का'}","{'A': '100ml', 'B': '333ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+hi,तिल का तेल करीब सवा लीटर बढ़ाओ,"{'A': 'तेल', 'B': 'तिल का तेल', 'C': 'मक्का'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+hi,तिल का तेल करीब सवा लीटर बढ़ाओ,"{'A': 'तेल', 'B': 'तिल का तेल', 'C': 'मक्का'}","{'A': '100ml', 'B': '333ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+hi,तिल का तेल सवा लीटर मत डालना,"{'A': 'तेल', 'B': 'तिल का तेल', 'C': 'मक्का'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+hi,तिल का तेल सवा लीटर मत डालना,"{'A': 'तेल', 'B': 'तिल का तेल', 'C': 'मक्का'}","{'A': '100ml', 'B': '333ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+hi,मक्का सवा किलो और डालो,"{'A': 'तेल', 'B': 'तिल का तेल', 'C': 'मक्का'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['add', 'C', 5]",,"['add', 'C', 5]",grammar
+hi,मक्का सवा किलो और डालो,"{'A': 'तेल', 'B': 'तिल का तेल', 'C': 'मक्का'}","{'A': '100ml', 'B': '250ml', 'C': '333g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+hi,मक्का कुल सवा किलो रखो,"{'A': 'तेल', 'B': 'तिल का तेल', 'C': 'मक्का'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['set', 'C', 5]",,"['set', 'C', 5]",grammar
+hi,मक्का कुल सवा किलो रखो,"{'A': 'तेल', 'B': 'तिल का तेल', 'C': 'मक्का'}","{'A': '100ml', 'B': '250ml', 'C': '333g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+hi,मक्का सवा किलो घटाओ,"{'A': 'तेल', 'B': 'तिल का तेल', 'C': 'मक्का'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['add', 'C', -5]",,"['add', 'C', -5]",grammar
+hi,मक्का सवा किलो घटाओ,"{'A': 'तेल', 'B': 'तिल का तेल', 'C': 'मक्का'}","{'A': '100ml', 'B': '250ml', 'C': '333g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+hi,मक्का करीब सवा किलो बढ़ाओ,"{'A': 'तेल', 'B': 'तिल का तेल', 'C': 'मक्का'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+hi,मक्का करीब सवा किलो बढ़ाओ,"{'A': 'तेल', 'B': 'तिल का तेल', 'C': 'मक्का'}","{'A': '100ml', 'B': '250ml', 'C': '333g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+hi,मक्का सवा किलो मत डालना,"{'A': 'तेल', 'B': 'तिल का तेल', 'C': 'मक्का'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+hi,मक्का सवा किलो मत डालना,"{'A': 'तेल', 'B': 'तिल का तेल', 'C': 'मक्का'}","{'A': '100ml', 'B': '250ml', 'C': '333g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+hi,तिल का तेल डेढ़ लीटर और डालो,"{'A': 'तेल', 'B': 'तिल का तेल', 'C': 'मक्का'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['add', 'B', 6]",,"['add', 'B', 6]",grammar
+hi,तिल का तेल डेढ़ लीटर और डालो,"{'A': 'तेल', 'B': 'तिल का तेल', 'C': 'मक्का'}","{'A': '100ml', 'B': '333ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+hi,तिल का तेल कुल डेढ़ लीटर रखो,"{'A': 'तेल', 'B': 'तिल का तेल', 'C': 'मक्का'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['set', 'B', 6]",,"['set', 'B', 6]",grammar
+hi,तिल का तेल कुल डेढ़ लीटर रखो,"{'A': 'तेल', 'B': 'तिल का तेल', 'C': 'मक्का'}","{'A': '100ml', 'B': '333ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+hi,तिल का तेल डेढ़ लीटर घटाओ,"{'A': 'तेल', 'B': 'तिल का तेल', 'C': 'मक्का'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['add', 'B', -6]",,"['add', 'B', -6]",grammar
+hi,तिल का तेल डेढ़ लीटर घटाओ,"{'A': 'तेल', 'B': 'तिल का तेल', 'C': 'मक्का'}","{'A': '100ml', 'B': '333ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+hi,तिल का तेल करीब डेढ़ लीटर बढ़ाओ,"{'A': 'तेल', 'B': 'तिल का तेल', 'C': 'मक्का'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+hi,तिल का तेल करीब डेढ़ लीटर बढ़ाओ,"{'A': 'तेल', 'B': 'तिल का तेल', 'C': 'मक्का'}","{'A': '100ml', 'B': '333ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+hi,तिल का तेल डेढ़ लीटर मत डालना,"{'A': 'तेल', 'B': 'तिल का तेल', 'C': 'मक्का'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+hi,तिल का तेल डेढ़ लीटर मत डालना,"{'A': 'तेल', 'B': 'तिल का तेल', 'C': 'मक्का'}","{'A': '100ml', 'B': '333ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+hi,मक्का डेढ़ किलो और डालो,"{'A': 'तेल', 'B': 'तिल का तेल', 'C': 'मक्का'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['add', 'C', 6]",,"['add', 'C', 6]",grammar
+hi,मक्का डेढ़ किलो और डालो,"{'A': 'तेल', 'B': 'तिल का तेल', 'C': 'मक्का'}","{'A': '100ml', 'B': '250ml', 'C': '333g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+hi,मक्का कुल डेढ़ किलो रखो,"{'A': 'तेल', 'B': 'तिल का तेल', 'C': 'मक्का'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['set', 'C', 6]",,"['set', 'C', 6]",grammar
+hi,मक्का कुल डेढ़ किलो रखो,"{'A': 'तेल', 'B': 'तिल का तेल', 'C': 'मक्का'}","{'A': '100ml', 'B': '250ml', 'C': '333g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+hi,मक्का डेढ़ किलो घटाओ,"{'A': 'तेल', 'B': 'तिल का तेल', 'C': 'मक्का'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['add', 'C', -6]",,"['add', 'C', -6]",grammar
+hi,मक्का डेढ़ किलो घटाओ,"{'A': 'तेल', 'B': 'तिल का तेल', 'C': 'मक्का'}","{'A': '100ml', 'B': '250ml', 'C': '333g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+hi,मक्का करीब डेढ़ किलो बढ़ाओ,"{'A': 'तेल', 'B': 'तिल का तेल', 'C': 'मक्का'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+hi,मक्का करीब डेढ़ किलो बढ़ाओ,"{'A': 'तेल', 'B': 'तिल का तेल', 'C': 'मक्का'}","{'A': '100ml', 'B': '250ml', 'C': '333g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+hi,मक्का डेढ़ किलो मत डालना,"{'A': 'तेल', 'B': 'तिल का तेल', 'C': 'मक्का'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+hi,मक्का डेढ़ किलो मत डालना,"{'A': 'तेल', 'B': 'तिल का तेल', 'C': 'मक्का'}","{'A': '100ml', 'B': '250ml', 'C': '333g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+hi,तिल का तेल ढाई लीटर और डालो,"{'A': 'तेल', 'B': 'तिल का तेल', 'C': 'मक्का'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['add', 'B', 10]",,"['add', 'B', 10]",grammar
+hi,तिल का तेल ढाई लीटर और डालो,"{'A': 'तेल', 'B': 'तिल का तेल', 'C': 'मक्का'}","{'A': '100ml', 'B': '333ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+hi,तिल का तेल कुल ढाई लीटर रखो,"{'A': 'तेल', 'B': 'तिल का तेल', 'C': 'मक्का'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['set', 'B', 10]",,"['set', 'B', 10]",grammar
+hi,तिल का तेल कुल ढाई लीटर रखो,"{'A': 'तेल', 'B': 'तिल का तेल', 'C': 'मक्का'}","{'A': '100ml', 'B': '333ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+hi,तिल का तेल ढाई लीटर घटाओ,"{'A': 'तेल', 'B': 'तिल का तेल', 'C': 'मक्का'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['add', 'B', -10]",,"['add', 'B', -10]",grammar
+hi,तिल का तेल ढाई लीटर घटाओ,"{'A': 'तेल', 'B': 'तिल का तेल', 'C': 'मक्का'}","{'A': '100ml', 'B': '333ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+hi,तिल का तेल करीब ढाई लीटर बढ़ाओ,"{'A': 'तेल', 'B': 'तिल का तेल', 'C': 'मक्का'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+hi,तिल का तेल करीब ढाई लीटर बढ़ाओ,"{'A': 'तेल', 'B': 'तिल का तेल', 'C': 'मक्का'}","{'A': '100ml', 'B': '333ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+hi,तिल का तेल ढाई लीटर मत डालना,"{'A': 'तेल', 'B': 'तिल का तेल', 'C': 'मक्का'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+hi,तिल का तेल ढाई लीटर मत डालना,"{'A': 'तेल', 'B': 'तिल का तेल', 'C': 'मक्का'}","{'A': '100ml', 'B': '333ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+hi,मक्का ढाई किलो और डालो,"{'A': 'तेल', 'B': 'तिल का तेल', 'C': 'मक्का'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['add', 'C', 10]",,"['add', 'C', 10]",grammar
+hi,मक्का ढाई किलो और डालो,"{'A': 'तेल', 'B': 'तिल का तेल', 'C': 'मक्का'}","{'A': '100ml', 'B': '250ml', 'C': '333g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+hi,मक्का कुल ढाई किलो रखो,"{'A': 'तेल', 'B': 'तिल का तेल', 'C': 'मक्का'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['set', 'C', 10]",,"['set', 'C', 10]",grammar
+hi,मक्का कुल ढाई किलो रखो,"{'A': 'तेल', 'B': 'तिल का तेल', 'C': 'मक्का'}","{'A': '100ml', 'B': '250ml', 'C': '333g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+hi,मक्का ढाई किलो घटाओ,"{'A': 'तेल', 'B': 'तिल का तेल', 'C': 'मक्का'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['add', 'C', -10]",,"['add', 'C', -10]",grammar
+hi,मक्का ढाई किलो घटाओ,"{'A': 'तेल', 'B': 'तिल का तेल', 'C': 'मक्का'}","{'A': '100ml', 'B': '250ml', 'C': '333g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+hi,मक्का करीब ढाई किलो बढ़ाओ,"{'A': 'तेल', 'B': 'तिल का तेल', 'C': 'मक्का'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+hi,मक्का करीब ढाई किलो बढ़ाओ,"{'A': 'तेल', 'B': 'तिल का तेल', 'C': 'मक्का'}","{'A': '100ml', 'B': '250ml', 'C': '333g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+hi,मक्का ढाई किलो मत डालना,"{'A': 'तेल', 'B': 'तिल का तेल', 'C': 'मक्का'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+hi,मक्का ढाई किलो मत डालना,"{'A': 'तेल', 'B': 'तिल का तेल', 'C': 'मक्का'}","{'A': '100ml', 'B': '250ml', 'C': '333g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+mr,तीळ तेल अर्धा लिटर वाढवा,"{'A': 'तेल', 'B': 'तीळ तेल', 'C': 'मका'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['add', 'B', 2]",,"['add', 'B', 2]",grammar
+mr,तीळ तेल अर्धा लिटर वाढवा,"{'A': 'तेल', 'B': 'तीळ तेल', 'C': 'मका'}","{'A': '100ml', 'B': '333ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+mr,तीळ तेल एकूण अर्धा लिटर ठेवा,"{'A': 'तेल', 'B': 'तीळ तेल', 'C': 'मका'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['set', 'B', 2]",,"['set', 'B', 2]",grammar
+mr,तीळ तेल एकूण अर्धा लिटर ठेवा,"{'A': 'तेल', 'B': 'तीळ तेल', 'C': 'मका'}","{'A': '100ml', 'B': '333ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+mr,तीळ तेल अर्धा लिटर कमी करा,"{'A': 'तेल', 'B': 'तीळ तेल', 'C': 'मका'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['add', 'B', -2]",,"['add', 'B', -2]",grammar
+mr,तीळ तेल अर्धा लिटर कमी करा,"{'A': 'तेल', 'B': 'तीळ तेल', 'C': 'मका'}","{'A': '100ml', 'B': '333ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+mr,तीळ तेल साधारण अर्धा लिटर वाढवा,"{'A': 'तेल', 'B': 'तीळ तेल', 'C': 'मका'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+mr,तीळ तेल साधारण अर्धा लिटर वाढवा,"{'A': 'तेल', 'B': 'तीळ तेल', 'C': 'मका'}","{'A': '100ml', 'B': '333ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+mr,तीळ तेल अर्धा लिटर वाढवू नये,"{'A': 'तेल', 'B': 'तीळ तेल', 'C': 'मका'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+mr,तीळ तेल अर्धा लिटर वाढवू नये,"{'A': 'तेल', 'B': 'तीळ तेल', 'C': 'मका'}","{'A': '100ml', 'B': '333ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+mr,मका अर्धा किलो वाढवा,"{'A': 'तेल', 'B': 'तीळ तेल', 'C': 'मका'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['add', 'C', 2]",,"['add', 'C', 2]",grammar
+mr,मका अर्धा किलो वाढवा,"{'A': 'तेल', 'B': 'तीळ तेल', 'C': 'मका'}","{'A': '100ml', 'B': '250ml', 'C': '333g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+mr,मका एकूण अर्धा किलो ठेवा,"{'A': 'तेल', 'B': 'तीळ तेल', 'C': 'मका'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['set', 'C', 2]",,"['set', 'C', 2]",grammar
+mr,मका एकूण अर्धा किलो ठेवा,"{'A': 'तेल', 'B': 'तीळ तेल', 'C': 'मका'}","{'A': '100ml', 'B': '250ml', 'C': '333g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+mr,मका अर्धा किलो कमी करा,"{'A': 'तेल', 'B': 'तीळ तेल', 'C': 'मका'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['add', 'C', -2]",,"['add', 'C', -2]",grammar
+mr,मका अर्धा किलो कमी करा,"{'A': 'तेल', 'B': 'तीळ तेल', 'C': 'मका'}","{'A': '100ml', 'B': '250ml', 'C': '333g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+mr,मका साधारण अर्धा किलो वाढवा,"{'A': 'तेल', 'B': 'तीळ तेल', 'C': 'मका'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+mr,मका साधारण अर्धा किलो वाढवा,"{'A': 'तेल', 'B': 'तीळ तेल', 'C': 'मका'}","{'A': '100ml', 'B': '250ml', 'C': '333g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+mr,मका अर्धा किलो वाढवू नये,"{'A': 'तेल', 'B': 'तीळ तेल', 'C': 'मका'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+mr,मका अर्धा किलो वाढवू नये,"{'A': 'तेल', 'B': 'तीळ तेल', 'C': 'मका'}","{'A': '100ml', 'B': '250ml', 'C': '333g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+mr,तीळ तेल सव्वा लिटर वाढवा,"{'A': 'तेल', 'B': 'तीळ तेल', 'C': 'मका'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['add', 'B', 5]",,"['add', 'B', 5]",grammar
+mr,तीळ तेल सव्वा लिटर वाढवा,"{'A': 'तेल', 'B': 'तीळ तेल', 'C': 'मका'}","{'A': '100ml', 'B': '333ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+mr,तीळ तेल एकूण सव्वा लिटर ठेवा,"{'A': 'तेल', 'B': 'तीळ तेल', 'C': 'मका'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['set', 'B', 5]",,"['set', 'B', 5]",grammar
+mr,तीळ तेल एकूण सव्वा लिटर ठेवा,"{'A': 'तेल', 'B': 'तीळ तेल', 'C': 'मका'}","{'A': '100ml', 'B': '333ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+mr,तीळ तेल सव्वा लिटर कमी करा,"{'A': 'तेल', 'B': 'तीळ तेल', 'C': 'मका'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['add', 'B', -5]",,"['add', 'B', -5]",grammar
+mr,तीळ तेल सव्वा लिटर कमी करा,"{'A': 'तेल', 'B': 'तीळ तेल', 'C': 'मका'}","{'A': '100ml', 'B': '333ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+mr,तीळ तेल साधारण सव्वा लिटर वाढवा,"{'A': 'तेल', 'B': 'तीळ तेल', 'C': 'मका'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+mr,तीळ तेल साधारण सव्वा लिटर वाढवा,"{'A': 'तेल', 'B': 'तीळ तेल', 'C': 'मका'}","{'A': '100ml', 'B': '333ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+mr,तीळ तेल सव्वा लिटर वाढवू नये,"{'A': 'तेल', 'B': 'तीळ तेल', 'C': 'मका'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+mr,तीळ तेल सव्वा लिटर वाढवू नये,"{'A': 'तेल', 'B': 'तीळ तेल', 'C': 'मका'}","{'A': '100ml', 'B': '333ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+mr,मका सव्वा किलो वाढवा,"{'A': 'तेल', 'B': 'तीळ तेल', 'C': 'मका'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['add', 'C', 5]",,"['add', 'C', 5]",grammar
+mr,मका सव्वा किलो वाढवा,"{'A': 'तेल', 'B': 'तीळ तेल', 'C': 'मका'}","{'A': '100ml', 'B': '250ml', 'C': '333g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+mr,मका एकूण सव्वा किलो ठेवा,"{'A': 'तेल', 'B': 'तीळ तेल', 'C': 'मका'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['set', 'C', 5]",,"['set', 'C', 5]",grammar
+mr,मका एकूण सव्वा किलो ठेवा,"{'A': 'तेल', 'B': 'तीळ तेल', 'C': 'मका'}","{'A': '100ml', 'B': '250ml', 'C': '333g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+mr,मका सव्वा किलो कमी करा,"{'A': 'तेल', 'B': 'तीळ तेल', 'C': 'मका'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['add', 'C', -5]",,"['add', 'C', -5]",grammar
+mr,मका सव्वा किलो कमी करा,"{'A': 'तेल', 'B': 'तीळ तेल', 'C': 'मका'}","{'A': '100ml', 'B': '250ml', 'C': '333g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+mr,मका साधारण सव्वा किलो वाढवा,"{'A': 'तेल', 'B': 'तीळ तेल', 'C': 'मका'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+mr,मका साधारण सव्वा किलो वाढवा,"{'A': 'तेल', 'B': 'तीळ तेल', 'C': 'मका'}","{'A': '100ml', 'B': '250ml', 'C': '333g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+mr,मका सव्वा किलो वाढवू नये,"{'A': 'तेल', 'B': 'तीळ तेल', 'C': 'मका'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+mr,मका सव्वा किलो वाढवू नये,"{'A': 'तेल', 'B': 'तीळ तेल', 'C': 'मका'}","{'A': '100ml', 'B': '250ml', 'C': '333g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+mr,तीळ तेल दीड लिटर वाढवा,"{'A': 'तेल', 'B': 'तीळ तेल', 'C': 'मका'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['add', 'B', 6]",,"['add', 'B', 6]",grammar
+mr,तीळ तेल दीड लिटर वाढवा,"{'A': 'तेल', 'B': 'तीळ तेल', 'C': 'मका'}","{'A': '100ml', 'B': '333ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+mr,तीळ तेल एकूण दीड लिटर ठेवा,"{'A': 'तेल', 'B': 'तीळ तेल', 'C': 'मका'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['set', 'B', 6]",,"['set', 'B', 6]",grammar
+mr,तीळ तेल एकूण दीड लिटर ठेवा,"{'A': 'तेल', 'B': 'तीळ तेल', 'C': 'मका'}","{'A': '100ml', 'B': '333ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+mr,तीळ तेल दीड लिटर कमी करा,"{'A': 'तेल', 'B': 'तीळ तेल', 'C': 'मका'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['add', 'B', -6]",,"['add', 'B', -6]",grammar
+mr,तीळ तेल दीड लिटर कमी करा,"{'A': 'तेल', 'B': 'तीळ तेल', 'C': 'मका'}","{'A': '100ml', 'B': '333ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+mr,तीळ तेल साधारण दीड लिटर वाढवा,"{'A': 'तेल', 'B': 'तीळ तेल', 'C': 'मका'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+mr,तीळ तेल साधारण दीड लिटर वाढवा,"{'A': 'तेल', 'B': 'तीळ तेल', 'C': 'मका'}","{'A': '100ml', 'B': '333ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+mr,तीळ तेल दीड लिटर वाढवू नये,"{'A': 'तेल', 'B': 'तीळ तेल', 'C': 'मका'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+mr,तीळ तेल दीड लिटर वाढवू नये,"{'A': 'तेल', 'B': 'तीळ तेल', 'C': 'मका'}","{'A': '100ml', 'B': '333ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+mr,मका दीड किलो वाढवा,"{'A': 'तेल', 'B': 'तीळ तेल', 'C': 'मका'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['add', 'C', 6]",,"['add', 'C', 6]",grammar
+mr,मका दीड किलो वाढवा,"{'A': 'तेल', 'B': 'तीळ तेल', 'C': 'मका'}","{'A': '100ml', 'B': '250ml', 'C': '333g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+mr,मका एकूण दीड किलो ठेवा,"{'A': 'तेल', 'B': 'तीळ तेल', 'C': 'मका'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['set', 'C', 6]",,"['set', 'C', 6]",grammar
+mr,मका एकूण दीड किलो ठेवा,"{'A': 'तेल', 'B': 'तीळ तेल', 'C': 'मका'}","{'A': '100ml', 'B': '250ml', 'C': '333g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+mr,मका दीड किलो कमी करा,"{'A': 'तेल', 'B': 'तीळ तेल', 'C': 'मका'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['add', 'C', -6]",,"['add', 'C', -6]",grammar
+mr,मका दीड किलो कमी करा,"{'A': 'तेल', 'B': 'तीळ तेल', 'C': 'मका'}","{'A': '100ml', 'B': '250ml', 'C': '333g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+mr,मका साधारण दीड किलो वाढवा,"{'A': 'तेल', 'B': 'तीळ तेल', 'C': 'मका'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+mr,मका साधारण दीड किलो वाढवा,"{'A': 'तेल', 'B': 'तीळ तेल', 'C': 'मका'}","{'A': '100ml', 'B': '250ml', 'C': '333g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+mr,मका दीड किलो वाढवू नये,"{'A': 'तेल', 'B': 'तीळ तेल', 'C': 'मका'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+mr,मका दीड किलो वाढवू नये,"{'A': 'तेल', 'B': 'तीळ तेल', 'C': 'मका'}","{'A': '100ml', 'B': '250ml', 'C': '333g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+mr,तीळ तेल अडीच लिटर वाढवा,"{'A': 'तेल', 'B': 'तीळ तेल', 'C': 'मका'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['add', 'B', 10]",,"['add', 'B', 10]",grammar
+mr,तीळ तेल अडीच लिटर वाढवा,"{'A': 'तेल', 'B': 'तीळ तेल', 'C': 'मका'}","{'A': '100ml', 'B': '333ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+mr,तीळ तेल एकूण अडीच लिटर ठेवा,"{'A': 'तेल', 'B': 'तीळ तेल', 'C': 'मका'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['set', 'B', 10]",,"['set', 'B', 10]",grammar
+mr,तीळ तेल एकूण अडीच लिटर ठेवा,"{'A': 'तेल', 'B': 'तीळ तेल', 'C': 'मका'}","{'A': '100ml', 'B': '333ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+mr,तीळ तेल अडीच लिटर कमी करा,"{'A': 'तेल', 'B': 'तीळ तेल', 'C': 'मका'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['add', 'B', -10]",,"['add', 'B', -10]",grammar
+mr,तीळ तेल अडीच लिटर कमी करा,"{'A': 'तेल', 'B': 'तीळ तेल', 'C': 'मका'}","{'A': '100ml', 'B': '333ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+mr,तीळ तेल साधारण अडीच लिटर वाढवा,"{'A': 'तेल', 'B': 'तीळ तेल', 'C': 'मका'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+mr,तीळ तेल साधारण अडीच लिटर वाढवा,"{'A': 'तेल', 'B': 'तीळ तेल', 'C': 'मका'}","{'A': '100ml', 'B': '333ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+mr,तीळ तेल अडीच लिटर वाढवू नये,"{'A': 'तेल', 'B': 'तीळ तेल', 'C': 'मका'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+mr,तीळ तेल अडीच लिटर वाढवू नये,"{'A': 'तेल', 'B': 'तीळ तेल', 'C': 'मका'}","{'A': '100ml', 'B': '333ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+mr,मका अडीच किलो वाढवा,"{'A': 'तेल', 'B': 'तीळ तेल', 'C': 'मका'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['add', 'C', 10]",,"['add', 'C', 10]",grammar
+mr,मका अडीच किलो वाढवा,"{'A': 'तेल', 'B': 'तीळ तेल', 'C': 'मका'}","{'A': '100ml', 'B': '250ml', 'C': '333g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+mr,मका एकूण अडीच किलो ठेवा,"{'A': 'तेल', 'B': 'तीळ तेल', 'C': 'मका'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['set', 'C', 10]",,"['set', 'C', 10]",grammar
+mr,मका एकूण अडीच किलो ठेवा,"{'A': 'तेल', 'B': 'तीळ तेल', 'C': 'मका'}","{'A': '100ml', 'B': '250ml', 'C': '333g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+mr,मका अडीच किलो कमी करा,"{'A': 'तेल', 'B': 'तीळ तेल', 'C': 'मका'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['add', 'C', -10]",,"['add', 'C', -10]",grammar
+mr,मका अडीच किलो कमी करा,"{'A': 'तेल', 'B': 'तीळ तेल', 'C': 'मका'}","{'A': '100ml', 'B': '250ml', 'C': '333g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+mr,मका साधारण अडीच किलो वाढवा,"{'A': 'तेल', 'B': 'तीळ तेल', 'C': 'मका'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+mr,मका साधारण अडीच किलो वाढवा,"{'A': 'तेल', 'B': 'तीळ तेल', 'C': 'मका'}","{'A': '100ml', 'B': '250ml', 'C': '333g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+mr,मका अडीच किलो वाढवू नये,"{'A': 'तेल', 'B': 'तीळ तेल', 'C': 'मका'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+mr,मका अडीच किलो वाढवू नये,"{'A': 'तेल', 'B': 'तीळ तेल', 'C': 'मका'}","{'A': '100ml', 'B': '250ml', 'C': '333g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+mix,til oil aadha litre aur daalo,"{'A': 'oil', 'B': 'til oil', 'C': 'makka'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['add', 'B', 2]",,"['add', 'B', 2]",grammar
+mix,til oil aadha litre aur daalo,"{'A': 'oil', 'B': 'til oil', 'C': 'makka'}","{'A': '100ml', 'B': '333ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+mix,til oil total aadha litre rakho,"{'A': 'oil', 'B': 'til oil', 'C': 'makka'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['set', 'B', 2]",,"['set', 'B', 2]",grammar
+mix,til oil total aadha litre rakho,"{'A': 'oil', 'B': 'til oil', 'C': 'makka'}","{'A': '100ml', 'B': '333ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+mix,til oil aadha litre kam karo,"{'A': 'oil', 'B': 'til oil', 'C': 'makka'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['add', 'B', -2]",,"['add', 'B', -2]",grammar
+mix,til oil aadha litre kam karo,"{'A': 'oil', 'B': 'til oil', 'C': 'makka'}","{'A': '100ml', 'B': '333ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+mix,til oil kareeb aadha litre aur daalo,"{'A': 'oil', 'B': 'til oil', 'C': 'makka'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+mix,til oil kareeb aadha litre aur daalo,"{'A': 'oil', 'B': 'til oil', 'C': 'makka'}","{'A': '100ml', 'B': '333ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+mix,til oil aadha litre add nahi karna,"{'A': 'oil', 'B': 'til oil', 'C': 'makka'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+mix,til oil aadha litre add nahi karna,"{'A': 'oil', 'B': 'til oil', 'C': 'makka'}","{'A': '100ml', 'B': '333ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+mix,makka aadha kg aur daalo,"{'A': 'oil', 'B': 'til oil', 'C': 'makka'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['add', 'C', 2]",,"['add', 'C', 2]",grammar
+mix,makka aadha kg aur daalo,"{'A': 'oil', 'B': 'til oil', 'C': 'makka'}","{'A': '100ml', 'B': '250ml', 'C': '333g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+mix,makka total aadha kg rakho,"{'A': 'oil', 'B': 'til oil', 'C': 'makka'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['set', 'C', 2]",,"['set', 'C', 2]",grammar
+mix,makka total aadha kg rakho,"{'A': 'oil', 'B': 'til oil', 'C': 'makka'}","{'A': '100ml', 'B': '250ml', 'C': '333g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+mix,makka aadha kg kam karo,"{'A': 'oil', 'B': 'til oil', 'C': 'makka'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['add', 'C', -2]",,"['add', 'C', -2]",grammar
+mix,makka aadha kg kam karo,"{'A': 'oil', 'B': 'til oil', 'C': 'makka'}","{'A': '100ml', 'B': '250ml', 'C': '333g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+mix,makka kareeb aadha kg aur daalo,"{'A': 'oil', 'B': 'til oil', 'C': 'makka'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+mix,makka kareeb aadha kg aur daalo,"{'A': 'oil', 'B': 'til oil', 'C': 'makka'}","{'A': '100ml', 'B': '250ml', 'C': '333g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+mix,makka aadha kg add nahi karna,"{'A': 'oil', 'B': 'til oil', 'C': 'makka'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+mix,makka aadha kg add nahi karna,"{'A': 'oil', 'B': 'til oil', 'C': 'makka'}","{'A': '100ml', 'B': '250ml', 'C': '333g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+mix,til oil sava litre aur daalo,"{'A': 'oil', 'B': 'til oil', 'C': 'makka'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['add', 'B', 5]",,"['add', 'B', 5]",grammar
+mix,til oil sava litre aur daalo,"{'A': 'oil', 'B': 'til oil', 'C': 'makka'}","{'A': '100ml', 'B': '333ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+mix,til oil total sava litre rakho,"{'A': 'oil', 'B': 'til oil', 'C': 'makka'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['set', 'B', 5]",,"['set', 'B', 5]",grammar
+mix,til oil total sava litre rakho,"{'A': 'oil', 'B': 'til oil', 'C': 'makka'}","{'A': '100ml', 'B': '333ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+mix,til oil sava litre kam karo,"{'A': 'oil', 'B': 'til oil', 'C': 'makka'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['add', 'B', -5]",,"['add', 'B', -5]",grammar
+mix,til oil sava litre kam karo,"{'A': 'oil', 'B': 'til oil', 'C': 'makka'}","{'A': '100ml', 'B': '333ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+mix,til oil kareeb sava litre aur daalo,"{'A': 'oil', 'B': 'til oil', 'C': 'makka'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+mix,til oil kareeb sava litre aur daalo,"{'A': 'oil', 'B': 'til oil', 'C': 'makka'}","{'A': '100ml', 'B': '333ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+mix,til oil sava litre add nahi karna,"{'A': 'oil', 'B': 'til oil', 'C': 'makka'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+mix,til oil sava litre add nahi karna,"{'A': 'oil', 'B': 'til oil', 'C': 'makka'}","{'A': '100ml', 'B': '333ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+mix,makka sava kg aur daalo,"{'A': 'oil', 'B': 'til oil', 'C': 'makka'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['add', 'C', 5]",,"['add', 'C', 5]",grammar
+mix,makka sava kg aur daalo,"{'A': 'oil', 'B': 'til oil', 'C': 'makka'}","{'A': '100ml', 'B': '250ml', 'C': '333g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+mix,makka total sava kg rakho,"{'A': 'oil', 'B': 'til oil', 'C': 'makka'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['set', 'C', 5]",,"['set', 'C', 5]",grammar
+mix,makka total sava kg rakho,"{'A': 'oil', 'B': 'til oil', 'C': 'makka'}","{'A': '100ml', 'B': '250ml', 'C': '333g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+mix,makka sava kg kam karo,"{'A': 'oil', 'B': 'til oil', 'C': 'makka'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['add', 'C', -5]",,"['add', 'C', -5]",grammar
+mix,makka sava kg kam karo,"{'A': 'oil', 'B': 'til oil', 'C': 'makka'}","{'A': '100ml', 'B': '250ml', 'C': '333g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+mix,makka kareeb sava kg aur daalo,"{'A': 'oil', 'B': 'til oil', 'C': 'makka'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+mix,makka kareeb sava kg aur daalo,"{'A': 'oil', 'B': 'til oil', 'C': 'makka'}","{'A': '100ml', 'B': '250ml', 'C': '333g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+mix,makka sava kg add nahi karna,"{'A': 'oil', 'B': 'til oil', 'C': 'makka'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+mix,makka sava kg add nahi karna,"{'A': 'oil', 'B': 'til oil', 'C': 'makka'}","{'A': '100ml', 'B': '250ml', 'C': '333g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+mix,til oil dedh litre aur daalo,"{'A': 'oil', 'B': 'til oil', 'C': 'makka'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['add', 'B', 6]",,"['add', 'B', 6]",grammar
+mix,til oil dedh litre aur daalo,"{'A': 'oil', 'B': 'til oil', 'C': 'makka'}","{'A': '100ml', 'B': '333ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+mix,til oil total dedh litre rakho,"{'A': 'oil', 'B': 'til oil', 'C': 'makka'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['set', 'B', 6]",,"['set', 'B', 6]",grammar
+mix,til oil total dedh litre rakho,"{'A': 'oil', 'B': 'til oil', 'C': 'makka'}","{'A': '100ml', 'B': '333ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+mix,til oil dedh litre kam karo,"{'A': 'oil', 'B': 'til oil', 'C': 'makka'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['add', 'B', -6]",,"['add', 'B', -6]",grammar
+mix,til oil dedh litre kam karo,"{'A': 'oil', 'B': 'til oil', 'C': 'makka'}","{'A': '100ml', 'B': '333ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+mix,til oil kareeb dedh litre aur daalo,"{'A': 'oil', 'B': 'til oil', 'C': 'makka'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+mix,til oil kareeb dedh litre aur daalo,"{'A': 'oil', 'B': 'til oil', 'C': 'makka'}","{'A': '100ml', 'B': '333ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+mix,til oil dedh litre add nahi karna,"{'A': 'oil', 'B': 'til oil', 'C': 'makka'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+mix,til oil dedh litre add nahi karna,"{'A': 'oil', 'B': 'til oil', 'C': 'makka'}","{'A': '100ml', 'B': '333ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+mix,makka dedh kg aur daalo,"{'A': 'oil', 'B': 'til oil', 'C': 'makka'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['add', 'C', 6]",,"['add', 'C', 6]",grammar
+mix,makka dedh kg aur daalo,"{'A': 'oil', 'B': 'til oil', 'C': 'makka'}","{'A': '100ml', 'B': '250ml', 'C': '333g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+mix,makka total dedh kg rakho,"{'A': 'oil', 'B': 'til oil', 'C': 'makka'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['set', 'C', 6]",,"['set', 'C', 6]",grammar
+mix,makka total dedh kg rakho,"{'A': 'oil', 'B': 'til oil', 'C': 'makka'}","{'A': '100ml', 'B': '250ml', 'C': '333g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+mix,makka dedh kg kam karo,"{'A': 'oil', 'B': 'til oil', 'C': 'makka'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['add', 'C', -6]",,"['add', 'C', -6]",grammar
+mix,makka dedh kg kam karo,"{'A': 'oil', 'B': 'til oil', 'C': 'makka'}","{'A': '100ml', 'B': '250ml', 'C': '333g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+mix,makka kareeb dedh kg aur daalo,"{'A': 'oil', 'B': 'til oil', 'C': 'makka'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+mix,makka kareeb dedh kg aur daalo,"{'A': 'oil', 'B': 'til oil', 'C': 'makka'}","{'A': '100ml', 'B': '250ml', 'C': '333g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+mix,makka dedh kg add nahi karna,"{'A': 'oil', 'B': 'til oil', 'C': 'makka'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+mix,makka dedh kg add nahi karna,"{'A': 'oil', 'B': 'til oil', 'C': 'makka'}","{'A': '100ml', 'B': '250ml', 'C': '333g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+mix,til oil dhai litre aur daalo,"{'A': 'oil', 'B': 'til oil', 'C': 'makka'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['add', 'B', 10]",,"['add', 'B', 10]",grammar
+mix,til oil dhai litre aur daalo,"{'A': 'oil', 'B': 'til oil', 'C': 'makka'}","{'A': '100ml', 'B': '333ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+mix,til oil total dhai litre rakho,"{'A': 'oil', 'B': 'til oil', 'C': 'makka'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['set', 'B', 10]",,"['set', 'B', 10]",grammar
+mix,til oil total dhai litre rakho,"{'A': 'oil', 'B': 'til oil', 'C': 'makka'}","{'A': '100ml', 'B': '333ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+mix,til oil dhai litre kam karo,"{'A': 'oil', 'B': 'til oil', 'C': 'makka'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['add', 'B', -10]",,"['add', 'B', -10]",grammar
+mix,til oil dhai litre kam karo,"{'A': 'oil', 'B': 'til oil', 'C': 'makka'}","{'A': '100ml', 'B': '333ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+mix,til oil kareeb dhai litre aur daalo,"{'A': 'oil', 'B': 'til oil', 'C': 'makka'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+mix,til oil kareeb dhai litre aur daalo,"{'A': 'oil', 'B': 'til oil', 'C': 'makka'}","{'A': '100ml', 'B': '333ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+mix,til oil dhai litre add nahi karna,"{'A': 'oil', 'B': 'til oil', 'C': 'makka'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+mix,til oil dhai litre add nahi karna,"{'A': 'oil', 'B': 'til oil', 'C': 'makka'}","{'A': '100ml', 'B': '333ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+mix,makka dhai kg aur daalo,"{'A': 'oil', 'B': 'til oil', 'C': 'makka'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['add', 'C', 10]",,"['add', 'C', 10]",grammar
+mix,makka dhai kg aur daalo,"{'A': 'oil', 'B': 'til oil', 'C': 'makka'}","{'A': '100ml', 'B': '250ml', 'C': '333g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+mix,makka total dhai kg rakho,"{'A': 'oil', 'B': 'til oil', 'C': 'makka'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['set', 'C', 10]",,"['set', 'C', 10]",grammar
+mix,makka total dhai kg rakho,"{'A': 'oil', 'B': 'til oil', 'C': 'makka'}","{'A': '100ml', 'B': '250ml', 'C': '333g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+mix,makka dhai kg kam karo,"{'A': 'oil', 'B': 'til oil', 'C': 'makka'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}","['add', 'C', -10]",,"['add', 'C', -10]",grammar
+mix,makka dhai kg kam karo,"{'A': 'oil', 'B': 'til oil', 'C': 'makka'}","{'A': '100ml', 'B': '250ml', 'C': '333g'}","{'A': 3, 'B': 11, 'C': 13}",,,,need whole packs in range
+mix,makka kareeb dhai kg aur daalo,"{'A': 'oil', 'B': 'til oil', 'C': 'makka'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+mix,makka kareeb dhai kg aur daalo,"{'A': 'oil', 'B': 'til oil', 'C': 'makka'}","{'A': '100ml', 'B': '250ml', 'C': '333g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+mix,makka dhai kg add nahi karna,"{'A': 'oil', 'B': 'til oil', 'C': 'makka'}","{'A': '100ml', 'B': '250ml', 'C': '250g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier
+mix,makka dhai kg add nahi karna,"{'A': 'oil', 'B': 'til oil', 'C': 'makka'}","{'A': '100ml', 'B': '250ml', 'C': '333g'}","{'A': 3, 'B': 11, 'C': 13}",,,,unsupported modifier

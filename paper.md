@@ -4,7 +4,7 @@
 
 ## Abstract
 
-Two language models can agree that adding 900 mL means adding 900 bottles. We test whether agreement reliably protects against wrong quantities by changing only the pack metadata behind a request. Across 960 synthetic cases, 78 of 161 agreed previews were wrong. A new Adaption-trained 2B adapter improved strict execution from 411 to 566 cases against the previous 2B adapter, but solved only five of 48 paired changes requiring different valid counts. Exact arithmetic with explicit abstention served 468 of 528 actionable requests without an observed wrong preview on the authored grammar. Separate boundary tests reveal how brittle that grammar remains.
+Two language models can agree that adding 900 mL means adding 900 bottles. We test whether agreement reliably protects against wrong quantities by changing only the pack metadata behind a request. Across 960 synthetic cases, 78 of 161 agreed previews were wrong. A new Adaption-trained 2B adapter improved strict execution from 411 to 566 cases against the previous 2B adapter, but solved only five of 48 paired changes requiring different valid counts. Exact arithmetic with explicit abstention served 468 of 528 actionable requests without an observed wrong preview on the authored grammar. Separate boundary tests reveal how brittle that grammar remains. A follow-up operation classifier with a fixed calculator reached 927/960 and resolved 236 of 256 actionable transfer requests. On unfamiliar wording our final preview system still withheld 169 of 328 valid edits.
 
 ## Research question
 
@@ -135,6 +135,31 @@ The [transfer decisions](assets/transfer.csv) also show a limit of this test. Th
 ## Limits and implications
 
 Sixty actionable requests were withheld by the parser, including explicit count and decimal cases. Zero observed wrong previews does not establish zero risk. Narrow vocabulary, identical product-order permutations and known templates favor explicit parsing. A separate test should use unseen speakers, novel pack labels and multi-turn changes, then score whether clarification actually resolves the request. Until then, show a reversible preview and require human confirmation. There is no checkout integration.
+
+## Separating language from arithmetic
+
+What happens if we stop asking the model to divide? We ran two additional Adaption AutoScientist experiments. Arithmetic 2B retained the full JSON target with 9,600 diverse direct examples. Intent 2B learned operation and item codes from 8,000 examples. The second system delegates unit checks and arithmetic to a deterministic interpreter, following the motivation of [Gao et al., ICML 2023](https://proceedings.mlr.press/v202/gao23f.html). Both runs start from the pinned Qwen3.5-2B base. No exact customer sentence from either training CSV occurs in any of these three evaluations.
+
+| Method | Original correct / 960 | Transfer correct / 256 | Transfer holds | Field edits correct / 328 | Field wrong previews |
+|---|---:|---:|---:|---:|---:|
+| Pack 2B · direct | 566 | 36 | 220 | 16 | 32 |
+| Arithmetic 2B · direct | 604 | 210 | 37 | 216 | 193 |
+| Base 2B · four examples + calculator | 681 | 112 | 104 | 99 | 11 |
+| Intent 2B + calculator | 927 | 236 | 20 | 140 | 15 |
+| Revised grammar | 960 | 256 | 0 | 0 | 0 |
+| Grammar + confirmed lexical | 960 | 256 | 0 | 136 | 0 |
+| Grammar + confirmed Intent 2B | 960 | 256 | 0 | 133 | 0 |
+| CartEdit cascade | 960 | 256 | 0 | 159 | 0 |
+
+The direct retrain reached 604/960 with 208 wrong previews. On transfer it gave 210 correct edits, 9 wrong previews and 37 holds (35 explicit questions and two invalid responses). Resolving more requests is valuable only if the additional edits remain reliable. Intent 2B with the calculator produced 501 correct edits, 20 unnecessary holds and 13 wrong previews on the original test. Six wrong previews violated a required clarification. All 236 previews on transfer were correct. The remaining 20 transfer requests were held.
+
+The revised grammar already solves both known suites. We therefore added **Field**, 72 new written templates across four language settings, each crossed with six product contexts and two package worlds. Of 864 rows, 328 have an actionable reference. The remaining 536 require clarification. The last column counts any incorrect preview across all 864 rows. An always-hold policy gets 536 correct without serving anyone.
+
+On Field the unguarded lexical classifier misread “less” as an increase and misinterpreted an upper bound as an exact quantity. We added an explicit direction check and rejected repeated modifiers. The final cascade accepts the grammar first, then a confirmed lexical edit, then a confirmed model suggestion. On Field the lexical route served 136 cases and Intent 2B added 23. The total was **695/864** with zero observed wrong previews. A total of 160 actionable requests had unsupported wording and nine lacked direction confirmation. The independent [written-fraction probe](assets/spoken.csv) exercises a separate input normalizer.
+
+Field was frozen before scoring, but the author knew the templates and selected safeguards after error analysis. These are exploratory development measurements. Correlated permutations, synthetic labels and template reuse limit generalization. The next evaluation needs separately authored customer requests and an independent multilingual review. No claim of zero real-world risk follows from these tests.
+
+[Methods and inference](assets/intent-method.md) · [Interactive inspector](assets/route-view.html) · [Scored rows](assets/routes.csv) · [Language breakdown](assets/intent.json)
 
 ## Reproduction and references
 
