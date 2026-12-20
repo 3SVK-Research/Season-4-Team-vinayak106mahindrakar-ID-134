@@ -1,0 +1,50 @@
+{
+  "sale": {
+    "n": 1500,
+    "eligible": 500,
+    "served": 498,
+    "wrong": 0
+  },
+  "cancel": {
+    "n": 1500,
+    "eligible": 500,
+    "served": 499,
+    "wrong": 0
+  },
+  "bridge4-cafe": {
+    "n": 101,
+    "eligible": 0,
+    "served": 0,
+    "correct": 101,
+    "wrong": 0,
+    "raw_correct": 101,
+    "raw_action": 0
+  },
+  "bridge4-food2": {
+    "n": 120,
+    "eligible": 3,
+    "served": 0,
+    "correct": 117,
+    "wrong": 0,
+    "raw_correct": 112,
+    "raw_action": 0
+  },
+  "intent2-cafe": {
+    "n": 101,
+    "eligible": 0,
+    "served": 0,
+    "correct": 101,
+    "wrong": 0,
+    "raw_correct": 93,
+    "raw_action": 0
+  },
+  "intent2-food2": {
+    "n": 120,
+    "eligible": 3,
+    "served": 0,
+    "correct": 117,
+    "wrong": 0,
+    "raw_correct": 102,
+    "raw_action": 0
+  }
+}
