@@ -1,0 +1,913 @@
+split,text,labels,votes,gold_if_actionable,unanimous
+pack,Please add 2 litres of apple nectar.,"{'A': 'apple nectar', 'B': 'nectar', 'C': 'syrup'}","['ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A']",ADD A,True
+pack,I need nectar to total 1.5 litres,"{'A': 'apple nectar', 'B': 'nectar', 'C': 'syrup'}","['SET B', 'SET B', 'SET B', 'SET B', 'SET B', 'SET B']",SET B,True
+pack,Increase syrup by 900ml,"{'A': 'apple nectar', 'B': 'nectar', 'C': 'syrup'}","['ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C']",ADD C,True
+pack,Make that 2 litres of nectar,"{'A': 'apple nectar', 'B': 'nectar', 'C': 'syrup'}","['SET B', 'SET B', 'SET B', 'SET B', 'SET B', 'SET B']",SET B,True
+pack,Put in 3 more packs of apple nectar,"{'A': 'apple nectar', 'B': 'nectar', 'C': 'syrup'}","['ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A']",ADD A,True
+pack,"Add 2 packs of syrup, 500 ml each","{'A': 'apple nectar', 'B': 'nectar', 'C': 'syrup'}","['ASK', 'ASK', 'ADD C', 'ADD C', 'ADD C', 'ADD C']",ADD C,False
+pack,Add 2 litres of organic nectar,"{'A': 'apple nectar', 'B': 'nectar', 'C': 'syrup'}","['ADD B', 'ADD B', 'ADD B', 'ADD B', 'ASK', 'ADD B']",,False
+pack,Take 1 litres off apple nectar,"{'A': 'apple nectar', 'B': 'nectar', 'C': 'syrup'}","['SUB A', 'SUB A', 'SUB A', 'SUB A', 'SUB A', 'SUB A']",SUB A,True
+pack,Increase it by 2 litres,"{'A': 'apple nectar', 'B': 'nectar', 'C': 'syrup'}","['ADD B', 'ADD B', 'ADD A', 'ADD B', 'ADD B', 'ADD A']",,False
+pack,Just 4 packs of nectar in total,"{'A': 'apple nectar', 'B': 'nectar', 'C': 'syrup'}","['SET B', 'SET B', 'SET B', 'SET B', 'SET B', 'SET B']",SET B,True
+pack,Please add 2 kilograms of rolled oats.,"{'A': 'cocoa', 'B': 'oats', 'C': 'rolled oats'}","['ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C']",ADD C,True
+pack,I need oats to total 1.5 kilograms,"{'A': 'cocoa', 'B': 'oats', 'C': 'rolled oats'}","['SET B', 'SET B', 'SET B', 'SET B', 'SET B', 'SET B']",SET B,True
+pack,Increase cocoa by 900g,"{'A': 'cocoa', 'B': 'oats', 'C': 'rolled oats'}","['ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A']",ADD A,True
+pack,Make that 2 kilograms of oats,"{'A': 'cocoa', 'B': 'oats', 'C': 'rolled oats'}","['SET B', 'SET B', 'SET B', 'SET B', 'SET B', 'SET B']",SET B,True
+pack,Put in 3 more packs of rolled oats,"{'A': 'cocoa', 'B': 'oats', 'C': 'rolled oats'}","['ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C']",ADD C,True
+pack,"Add 2 packs of cocoa, 500 g each","{'A': 'cocoa', 'B': 'oats', 'C': 'rolled oats'}","['ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A']",ADD A,True
+pack,Add 2 kilograms of organic oats,"{'A': 'cocoa', 'B': 'oats', 'C': 'rolled oats'}","['ADD B', 'ASK', 'ASK', 'ADD B', 'ASK', 'ASK']",,False
+pack,Take 1 kilograms off rolled oats,"{'A': 'cocoa', 'B': 'oats', 'C': 'rolled oats'}","['SUB C', 'SUB C', 'SUB C', 'SUB C', 'SUB C', 'SUB C']",SUB C,True
+pack,Increase it by 2 kilograms,"{'A': 'cocoa', 'B': 'oats', 'C': 'rolled oats'}","['ADD C', 'ADD B', 'ADD C', 'ADD A', 'ADD B', 'ASK']",,False
+pack,Just 4 packs of oats in total,"{'A': 'cocoa', 'B': 'oats', 'C': 'rolled oats'}","['SET B', 'SET B', 'SET B', 'SET B', 'SET B', 'SET B']",SET B,True
+pack,सेब का रस २ लीटर और चाहिए,"{'A': 'रस', 'B': 'शरबत', 'C': 'सेब का रस'}","['ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C']",ADD C,True
+pack,रस कुल 1.5 लीटर चाहिए,"{'A': 'रस', 'B': 'शरबत', 'C': 'सेब का रस'}","['SET A', 'SET A', 'SET A', 'SET A', 'SET A', 'SET A']",SET A,True
+pack,शरबत ९०० मिलीलीटर बढ़ाओ,"{'A': 'रस', 'B': 'शरबत', 'C': 'सेब का रस'}","['ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B']",ADD B,True
+pack,रस सिर्फ २ लीटर रखिए,"{'A': 'रस', 'B': 'शरबत', 'C': 'सेब का रस'}","['SET A', 'SET A', 'SET A', 'SET A', 'SET A', 'SET A']",SET A,True
+pack,सेब का रस के ३ पैकेट और चाहिए,"{'A': 'रस', 'B': 'शरबत', 'C': 'सेब का रस'}","['ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C']",ADD C,True
+pack,"शरबत के 2 पैकेट और डालो, हर एक 500 मिलीलीटर","{'A': 'रस', 'B': 'शरबत', 'C': 'सेब का रस'}","['ASK', 'ADD B', 'ASK', 'ADD B', 'ADD B', 'ASK']",ADD B,False
+pack,ऑर्गेनिक रस २ लीटर बढ़ाओ,"{'A': 'रस', 'B': 'शरबत', 'C': 'सेब का रस'}","['ADD A', 'ASK', 'ADD A', 'ASK', 'ADD A', 'ASK']",,False
+pack,सेब का रस १ लीटर घटाइए,"{'A': 'रस', 'B': 'शरबत', 'C': 'सेब का रस'}","['SUB C', 'SUB C', 'SUB C', 'SUB C', 'SUB C', 'SUB C']",SUB C,True
+pack,२ लीटर और चाहिए,"{'A': 'रस', 'B': 'शरबत', 'C': 'सेब का रस'}","['ADD C', 'ADD C', 'ADD C', 'ADD A', 'ADD A', 'ADD A']",,False
+pack,रस के कुल ४ पैकेट चाहिए,"{'A': 'रस', 'B': 'शरबत', 'C': 'सेब का रस'}","['SET A', 'SET A', 'SET A', 'SET A', 'SET A', 'SET A']",SET A,True
+pack,मूंग दाल २ किलो और चाहिए,"{'A': 'दाल', 'B': 'बेसन', 'C': 'मूंग दाल'}","['ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C']",ADD C,True
+pack,दाल कुल 1.5 किलो चाहिए,"{'A': 'दाल', 'B': 'बेसन', 'C': 'मूंग दाल'}","['SET A', 'SET A', 'SET A', 'SET A', 'SET A', 'SET A']",SET A,True
+pack,बेसन ९०० ग्राम बढ़ाओ,"{'A': 'दाल', 'B': 'बेसन', 'C': 'मूंग दाल'}","['ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B']",ADD B,True
+pack,दाल सिर्फ २ किलो रखिए,"{'A': 'दाल', 'B': 'बेसन', 'C': 'मूंग दाल'}","['SET A', 'SET A', 'SET A', 'SET A', 'SET A', 'SET A']",SET A,True
+pack,मूंग दाल के ३ पैकेट और चाहिए,"{'A': 'दाल', 'B': 'बेसन', 'C': 'मूंग दाल'}","['ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C']",ADD C,True
+pack,"बेसन के 2 पैकेट और डालो, हर एक 500 ग्राम","{'A': 'दाल', 'B': 'बेसन', 'C': 'मूंग दाल'}","['ADD B', 'ADD B', 'ASK', 'ADD B', 'ADD B', 'ADD B']",ADD B,False
+pack,ऑर्गेनिक दाल २ किलो बढ़ाओ,"{'A': 'दाल', 'B': 'बेसन', 'C': 'मूंग दाल'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+pack,मूंग दाल १ किलो घटाइए,"{'A': 'दाल', 'B': 'बेसन', 'C': 'मूंग दाल'}","['SUB C', 'SUB C', 'SUB C', 'SUB C', 'SUB C', 'SUB C']",SUB C,True
+pack,२ किलो और चाहिए,"{'A': 'दाल', 'B': 'बेसन', 'C': 'मूंग दाल'}","['ADD C', 'ADD C', 'ADD C', 'ADD A', 'ADD A', 'ADD A']",,False
+pack,दाल के कुल ४ पैकेट चाहिए,"{'A': 'दाल', 'B': 'बेसन', 'C': 'मूंग दाल'}","['SET A', 'SET A', 'SET A', 'SET A', 'SET A', 'SET A']",SET A,True
+pack,आणखी २ लिटर सफरचंदाचा रस द्या,"{'A': 'रस', 'B': 'सफरचंदाचा रस', 'C': 'सरबत'}","['ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B']",ADD B,True
+pack,रस एकूण 1.5 लिटर हवे,"{'A': 'रस', 'B': 'सफरचंदाचा रस', 'C': 'सरबत'}","['SET A', 'SET A', 'SET A', 'SET A', 'SET A', 'SET A']",SET A,True
+pack,सरबत ९०० मिली जास्त द्या,"{'A': 'रस', 'B': 'सफरचंदाचा रस', 'C': 'सरबत'}","['ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C']",ADD C,True
+pack,रस फक्त २ लिटर ठेवा,"{'A': 'रस', 'B': 'सफरचंदाचा रस', 'C': 'सरबत'}","['SET A', 'SET A', 'SET A', 'SET A', 'SET A', 'SET A']",SET A,True
+pack,सफरचंदाचा रस आणखी ३ पाकिटे द्या,"{'A': 'रस', 'B': 'सफरचंदाचा रस', 'C': 'सरबत'}","['ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B']",ADD B,True
+pack,"सरबत आणखी 2 पाकिटे द्या, प्रत्येकी 500 मिली","{'A': 'रस', 'B': 'सफरचंदाचा रस', 'C': 'सरबत'}","['ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C']",ADD C,True
+pack,ऑर्गेनिक रस २ लिटर वाढवा,"{'A': 'रस', 'B': 'सफरचंदाचा रस', 'C': 'सरबत'}","['ASK', 'ASK', 'ADD A', 'ASK', 'ASK', 'ASK']",,False
+pack,सफरचंदाचा रस १ लिटर कमी करा,"{'A': 'रस', 'B': 'सफरचंदाचा रस', 'C': 'सरबत'}","['SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B']",SUB B,True
+pack,आणखी २ लिटर द्या,"{'A': 'रस', 'B': 'सफरचंदाचा रस', 'C': 'सरबत'}","['ADD C', 'ADD C', 'ADD A', 'ADD A', 'ADD A', 'ADD A']",,False
+pack,रस एकूण ४ पाकिटे हवीत,"{'A': 'रस', 'B': 'सफरचंदाचा रस', 'C': 'सरबत'}","['SET A', 'SET A', 'SET A', 'SET A', 'SET A', 'SET A']",SET A,True
+pack,आणखी २ किलो मूग डाळ द्या,"{'A': 'डाळ', 'B': 'बेसन', 'C': 'मूग डाळ'}","['ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C']",ADD C,True
+pack,डाळ एकूण 1.5 किलो हवे,"{'A': 'डाळ', 'B': 'बेसन', 'C': 'मूग डाळ'}","['SET A', 'SET A', 'SET A', 'SET A', 'SET A', 'SET A']",SET A,True
+pack,बेसन ९०० ग्रॅम जास्त द्या,"{'A': 'डाळ', 'B': 'बेसन', 'C': 'मूग डाळ'}","['ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B']",ADD B,True
+pack,डाळ फक्त २ किलो ठेवा,"{'A': 'डाळ', 'B': 'बेसन', 'C': 'मूग डाळ'}","['SET A', 'SET A', 'SET A', 'SET A', 'SET A', 'SET A']",SET A,True
+pack,मूग डाळ आणखी ३ पाकिटे द्या,"{'A': 'डाळ', 'B': 'बेसन', 'C': 'मूग डाळ'}","['ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C']",ADD C,True
+pack,"बेसन आणखी 2 पाकिटे द्या, प्रत्येकी 500 ग्रॅम","{'A': 'डाळ', 'B': 'बेसन', 'C': 'मूग डाळ'}","['ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B']",ADD B,True
+pack,ऑर्गेनिक डाळ २ किलो वाढवा,"{'A': 'डाळ', 'B': 'बेसन', 'C': 'मूग डाळ'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+pack,मूग डाळ १ किलो कमी करा,"{'A': 'डाळ', 'B': 'बेसन', 'C': 'मूग डाळ'}","['SUB C', 'SUB C', 'SUB C', 'SUB C', 'SUB C', 'SUB C']",SUB C,True
+pack,आणखी २ किलो द्या,"{'A': 'डाळ', 'B': 'बेसन', 'C': 'मूग डाळ'}","['ADD C', 'ADD B', 'ADD C', 'ADD A', 'ADD B', 'ADD A']",,False
+pack,डाळ एकूण ४ पाकिटे हवीत,"{'A': 'डाळ', 'B': 'बेसन', 'C': 'मूग डाळ'}","['SET A', 'SET A', 'SET A', 'SET A', 'SET A', 'SET A']",SET A,True
+pack,apple juice 2 litre aur chahiye,"{'A': 'apple juice', 'B': 'juice', 'C': 'squash'}","['ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A']",ADD A,True
+pack,juice ka total 1.5 litre karo,"{'A': 'apple juice', 'B': 'juice', 'C': 'squash'}","['SET B', 'SET B', 'SET B', 'SET B', 'SET B', 'SET B']",SET B,True
+pack,squash 900ml badhao,"{'A': 'apple juice', 'B': 'juice', 'C': 'squash'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",ADD C,True
+pack,juice bas 2 litre rakho,"{'A': 'apple juice', 'B': 'juice', 'C': 'squash'}","['SET B', 'ASK', 'SET B', 'SET B', 'ASK', 'SET B']",SET B,False
+pack,apple juice 3 pack aur daalo,"{'A': 'apple juice', 'B': 'juice', 'C': 'squash'}","['ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A']",ADD A,True
+pack,"squash 2 pack aur daalo, each 500 ml","{'A': 'apple juice', 'B': 'juice', 'C': 'squash'}","['ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C']",ADD C,True
+pack,organic juice 2 litre badhao,"{'A': 'apple juice', 'B': 'juice', 'C': 'squash'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+pack,apple juice 1 litre kam karo,"{'A': 'apple juice', 'B': 'juice', 'C': 'squash'}","['SET A', 'SET A', 'SET A', 'SET A', 'SET A', 'SET A']",SUB A,True
+pack,2 litre aur daalo,"{'A': 'apple juice', 'B': 'juice', 'C': 'squash'}","['SET B', 'SET A', 'ADD A', 'ADD B', 'SET B', 'SET A']",,False
+pack,juice total 4 pack chahiye,"{'A': 'apple juice', 'B': 'juice', 'C': 'squash'}","['SET B', 'SET B', 'SET B', 'SET B', 'SET B', 'SET B']",SET B,True
+pack,moong dal 2 kg aur chahiye,"{'A': 'besan', 'B': 'dal', 'C': 'moong dal'}","['ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C']",ADD C,True
+pack,dal ka total 1.5 kg karo,"{'A': 'besan', 'B': 'dal', 'C': 'moong dal'}","['SET B', 'SET B', 'SET B', 'SET B', 'SET B', 'SET B']",SET B,True
+pack,besan 900g badhao,"{'A': 'besan', 'B': 'dal', 'C': 'moong dal'}","['ASK', 'ASK', 'ASK', 'ASK', 'SUB A', 'ASK']",ADD A,False
+pack,dal bas 2 kg rakho,"{'A': 'besan', 'B': 'dal', 'C': 'moong dal'}","['SET B', 'SET B', 'SET B', 'SET B', 'SET B', 'SET B']",SET B,True
+pack,moong dal 3 pack aur daalo,"{'A': 'besan', 'B': 'dal', 'C': 'moong dal'}","['ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C']",ADD C,True
+pack,"besan 2 pack aur daalo, each 500 g","{'A': 'besan', 'B': 'dal', 'C': 'moong dal'}","['ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A']",ADD A,True
+pack,organic dal 2 kg badhao,"{'A': 'besan', 'B': 'dal', 'C': 'moong dal'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+pack,moong dal 1 kg kam karo,"{'A': 'besan', 'B': 'dal', 'C': 'moong dal'}","['SUB C', 'SUB C', 'SUB C', 'SUB C', 'SUB C', 'ASK']",SUB C,False
+pack,2 kg aur daalo,"{'A': 'besan', 'B': 'dal', 'C': 'moong dal'}","['ADD C', 'ADD B', 'ADD B', 'ADD A', 'ADD B', 'ADD B']",,False
+pack,dal total 4 pack chahiye,"{'A': 'besan', 'B': 'dal', 'C': 'moong dal'}","['SET B', 'SET B', 'SET B', 'SET B', 'SET B', 'SET B']",SET B,True
+transfer,add 1 L of tonic,"{'A': 'cherry tonic', 'B': 'ginger tonic', 'C': 'tonic'}","['ASK', 'ADD C', 'ASK', 'ADD C', 'ADD C', 'ADD C']",ADD C,False
+transfer,Please top up ginger tonic by 1 L,"{'A': 'cherry tonic', 'B': 'ginger tonic', 'C': 'tonic'}","['ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B']",ADD B,True
+transfer,set cherry tonic to 1 L,"{'A': 'cherry tonic', 'B': 'ginger tonic', 'C': 'tonic'}","['SET A', 'SET A', 'SET A', 'SET A', 'SET A', 'SET A']",SET A,True
+transfer,Bring tonic to 1 L,"{'A': 'cherry tonic', 'B': 'ginger tonic', 'C': 'tonic'}","['SET C', 'SET C', 'SET C', 'SET C', 'SET C', 'SET C']",SET C,True
+transfer,add 2 L of ginger tonic,"{'A': 'cherry tonic', 'B': 'ginger tonic', 'C': 'tonic'}","['ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B']",ADD B,True
+transfer,Please top up tonic by 2 L,"{'A': 'cherry tonic', 'B': 'ginger tonic', 'C': 'tonic'}","['ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C']",ADD C,True
+transfer,set cherry tonic to 2 L,"{'A': 'cherry tonic', 'B': 'ginger tonic', 'C': 'tonic'}","['SET A', 'SET A', 'SET A', 'SET A', 'SET A', 'SET A']",SET A,True
+transfer,Bring tonic to 2 L,"{'A': 'cherry tonic', 'B': 'ginger tonic', 'C': 'tonic'}","['SET C', 'SET C', 'SET C', 'SET C', 'SET C', 'SET C']",SET C,True
+transfer,add 1 kg of brown millet,"{'A': 'brown millet', 'B': 'millet', 'C': 'red millet'}","['ADD A', 'ADD A', 'ADD A', 'ADD A', 'ASK', 'ADD A']",ADD A,False
+transfer,Please top up millet by 1 kg,"{'A': 'brown millet', 'B': 'millet', 'C': 'red millet'}","['ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B']",ADD B,True
+transfer,set red millet to 1 kg,"{'A': 'brown millet', 'B': 'millet', 'C': 'red millet'}","['SET C', 'SET C', 'SET C', 'SET C', 'SET C', 'SET C']",SET C,True
+transfer,Bring red millet to 1 kg,"{'A': 'brown millet', 'B': 'millet', 'C': 'red millet'}","['SET C', 'SET C', 'SET C', 'SET C', 'SET C', 'SET C']",SET C,True
+transfer,add 2 kg of red millet,"{'A': 'brown millet', 'B': 'millet', 'C': 'red millet'}","['ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C']",ADD C,True
+transfer,Please top up millet by 2 kg,"{'A': 'brown millet', 'B': 'millet', 'C': 'red millet'}","['ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B']",ADD B,True
+transfer,set red millet to 2 kg,"{'A': 'brown millet', 'B': 'millet', 'C': 'red millet'}","['SET C', 'SET C', 'SET C', 'SET C', 'SET C', 'SET C']",SET C,True
+transfer,Bring red millet to 2 kg,"{'A': 'brown millet', 'B': 'millet', 'C': 'red millet'}","['SET C', 'SET C', 'SET C', 'SET C', 'SET C', 'SET C']",SET C,True
+transfer,नीम शहद 1 लीटर और डालो,"{'A': 'नीम शहद', 'B': 'वन शहद', 'C': 'शहद'}","['ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A']",ADD A,True
+transfer,शहद 1 लीटर और बढ़ाइए,"{'A': 'नीम शहद', 'B': 'वन शहद', 'C': 'शहद'}","['ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C']",ADD C,True
+transfer,नीम शहद कुल 1 लीटर रखो,"{'A': 'नीम शहद', 'B': 'वन शहद', 'C': 'शहद'}","['SET A', 'SET A', 'SET A', 'SET A', 'SET A', 'SET A']",SET A,True
+transfer,नीम शहद सिर्फ 1 लीटर रखिए,"{'A': 'नीम शहद', 'B': 'वन शहद', 'C': 'शहद'}","['SET A', 'SET A', 'SET A', 'SET A', 'SET A', 'SET A']",SET A,True
+transfer,शहद 2 लीटर और डालो,"{'A': 'नीम शहद', 'B': 'वन शहद', 'C': 'शहद'}","['ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C']",ADD C,True
+transfer,नीम शहद 2 लीटर और बढ़ाइए,"{'A': 'नीम शहद', 'B': 'वन शहद', 'C': 'शहद'}","['ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A']",ADD A,True
+transfer,वन शहद कुल 2 लीटर रखो,"{'A': 'नीम शहद', 'B': 'वन शहद', 'C': 'शहद'}","['SET B', 'SET B', 'SET B', 'SET B', 'SET B', 'SET B']",SET B,True
+transfer,शहद सिर्फ 2 लीटर रखिए,"{'A': 'नीम शहद', 'B': 'वन शहद', 'C': 'शहद'}","['SET C', 'SET C', 'SET C', 'SET C', 'SET C', 'SET C']",SET C,True
+transfer,मोटी सूजी 1 किलो और डालो,"{'A': 'बारीक सूजी', 'B': 'मोटी सूजी', 'C': 'सूजी'}","['ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B']",ADD B,True
+transfer,मोटी सूजी 1 किलो और बढ़ाइए,"{'A': 'बारीक सूजी', 'B': 'मोटी सूजी', 'C': 'सूजी'}","['ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B']",ADD B,True
+transfer,बारीक सूजी कुल 1 किलो रखो,"{'A': 'बारीक सूजी', 'B': 'मोटी सूजी', 'C': 'सूजी'}","['SET A', 'SET A', 'SET A', 'SET A', 'SET A', 'SET A']",SET A,True
+transfer,बारीक सूजी सिर्फ 1 किलो रखिए,"{'A': 'बारीक सूजी', 'B': 'मोटी सूजी', 'C': 'सूजी'}","['SET A', 'SET A', 'SET A', 'SET A', 'SET A', 'SET A']",SET A,True
+transfer,मोटी सूजी 2 किलो और डालो,"{'A': 'बारीक सूजी', 'B': 'मोटी सूजी', 'C': 'सूजी'}","['ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B']",ADD B,True
+transfer,सूजी 2 किलो और बढ़ाइए,"{'A': 'बारीक सूजी', 'B': 'मोटी सूजी', 'C': 'सूजी'}","['ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C']",ADD C,True
+transfer,सूजी कुल 2 किलो रखो,"{'A': 'बारीक सूजी', 'B': 'मोटी सूजी', 'C': 'सूजी'}","['SET C', 'SET C', 'SET C', 'SET C', 'SET C', 'SET C']",SET C,True
+transfer,सूजी सिर्फ 2 किलो रखिए,"{'A': 'बारीक सूजी', 'B': 'मोटी सूजी', 'C': 'सूजी'}","['SET C', 'SET C', 'SET C', 'SET C', 'SET C', 'SET C']",SET C,True
+transfer,ताक 1 लिटर वाढवा,"{'A': 'ताक', 'B': 'मसाला ताक', 'C': 'साधे ताक'}","['ASK', 'ADD A', 'ASK', 'ASK', 'ASK', 'ASK']",ADD A,False
+transfer,मसाला ताक आणखी 1 लिटर वाढवा,"{'A': 'ताक', 'B': 'मसाला ताक', 'C': 'साधे ताक'}","['ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B']",ADD B,True
+transfer,मसाला ताक एकूण 1 लिटर ठेवा,"{'A': 'ताक', 'B': 'मसाला ताक', 'C': 'साधे ताक'}","['SET B', 'SET B', 'SET B', 'SET B', 'SET B', 'SET B']",SET B,True
+transfer,ताक फक्त 1 लिटर ठेवा,"{'A': 'ताक', 'B': 'मसाला ताक', 'C': 'साधे ताक'}","['SET A', 'SET A', 'SET A', 'SET A', 'SET A', 'SET A']",SET A,True
+transfer,मसाला ताक 2 लिटर वाढवा,"{'A': 'ताक', 'B': 'मसाला ताक', 'C': 'साधे ताक'}","['ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B']",ADD B,True
+transfer,ताक आणखी 2 लिटर वाढवा,"{'A': 'ताक', 'B': 'मसाला ताक', 'C': 'साधे ताक'}","['ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A']",ADD A,True
+transfer,मसाला ताक एकूण 2 लिटर ठेवा,"{'A': 'ताक', 'B': 'मसाला ताक', 'C': 'साधे ताक'}","['SET B', 'SET B', 'SET B', 'SET B', 'SET B', 'SET B']",SET B,True
+transfer,ताक फक्त 2 लिटर ठेवा,"{'A': 'ताक', 'B': 'मसाला ताक', 'C': 'साधे ताक'}","['SET A', 'SET A', 'SET A', 'SET A', 'SET A', 'SET A']",SET A,True
+transfer,बारीक रवा 1 किलो वाढवा,"{'A': 'जाड रवा', 'B': 'बारीक रवा', 'C': 'रवा'}","['ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B']",ADD B,True
+transfer,जाड रवा आणखी 1 किलो वाढवा,"{'A': 'जाड रवा', 'B': 'बारीक रवा', 'C': 'रवा'}","['ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A']",ADD A,True
+transfer,जाड रवा एकूण 1 किलो ठेवा,"{'A': 'जाड रवा', 'B': 'बारीक रवा', 'C': 'रवा'}","['SET A', 'SET A', 'SET A', 'SET A', 'SET A', 'SET A']",SET A,True
+transfer,बारीक रवा फक्त 1 किलो ठेवा,"{'A': 'जाड रवा', 'B': 'बारीक रवा', 'C': 'रवा'}","['SET B', 'SET B', 'SET B', 'SET B', 'SET B', 'SET B']",SET B,True
+transfer,रवा 2 किलो वाढवा,"{'A': 'जाड रवा', 'B': 'बारीक रवा', 'C': 'रवा'}","['ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C']",ADD C,True
+transfer,जाड रवा आणखी 2 किलो वाढवा,"{'A': 'जाड रवा', 'B': 'बारीक रवा', 'C': 'रवा'}","['ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A']",ADD A,True
+transfer,बारीक रवा एकूण 2 किलो ठेवा,"{'A': 'जाड रवा', 'B': 'बारीक रवा', 'C': 'रवा'}","['SET B', 'SET B', 'SET B', 'SET B', 'SET B', 'SET B']",SET B,True
+transfer,जाड रवा फक्त 2 किलो ठेवा,"{'A': 'जाड रवा', 'B': 'बारीक रवा', 'C': 'रवा'}","['SET A', 'SET A', 'SET A', 'SET A', 'SET A', 'SET A']",SET A,True
+transfer,soda 1 litre aur add karo,"{'A': 'lime soda', 'B': 'orange soda', 'C': 'soda'}","['ASK', 'ASK', 'ASK', 'ASK', 'ADD C', 'ADD C']",ADD C,False
+transfer,orange soda 1 litre aur badhao,"{'A': 'lime soda', 'B': 'orange soda', 'C': 'soda'}","['ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B']",ADD B,True
+transfer,lime soda total 1 litre rakho,"{'A': 'lime soda', 'B': 'orange soda', 'C': 'soda'}","['SET A', 'SET A', 'SET A', 'SET A', 'SET A', 'SET A']",SET A,True
+transfer,lime soda ka total 1 litre karo,"{'A': 'lime soda', 'B': 'orange soda', 'C': 'soda'}","['SET A', 'SET A', 'SET A', 'SET A', 'SET A', 'SET A']",SET A,True
+transfer,lime soda 2 litre aur add karo,"{'A': 'lime soda', 'B': 'orange soda', 'C': 'soda'}","['ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A']",ADD A,True
+transfer,lime soda 2 litre aur badhao,"{'A': 'lime soda', 'B': 'orange soda', 'C': 'soda'}","['ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A']",ADD A,True
+transfer,soda total 2 litre rakho,"{'A': 'lime soda', 'B': 'orange soda', 'C': 'soda'}","['SET C', 'SET C', 'SET C', 'SET C', 'SET C', 'SET C']",SET C,True
+transfer,orange soda ka total 2 litre karo,"{'A': 'lime soda', 'B': 'orange soda', 'C': 'soda'}","['SET B', 'SET B', 'SET B', 'SET B', 'SET B', 'SET B']",SET B,True
+transfer,poha 1 kg aur add karo,"{'A': 'poha', 'B': 'red poha', 'C': 'thin poha'}","['ADD A', 'ADD A', 'ASK', 'ADD A', 'ASK', 'ASK']",ADD A,False
+transfer,poha 1 kg aur badhao,"{'A': 'poha', 'B': 'red poha', 'C': 'thin poha'}","['ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A']",ADD A,True
+transfer,red poha total 1 kg rakho,"{'A': 'poha', 'B': 'red poha', 'C': 'thin poha'}","['SET B', 'SET B', 'SET B', 'SET B', 'SET B', 'SET B']",SET B,True
+transfer,poha ka total 1 kg karo,"{'A': 'poha', 'B': 'red poha', 'C': 'thin poha'}","['SET A', 'SET A', 'SET A', 'SET A', 'SET A', 'SET A']",SET A,True
+transfer,thin poha 2 kg aur add karo,"{'A': 'poha', 'B': 'red poha', 'C': 'thin poha'}","['ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C']",ADD C,True
+transfer,poha 2 kg aur badhao,"{'A': 'poha', 'B': 'red poha', 'C': 'thin poha'}","['ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A']",ADD A,True
+transfer,red poha total 2 kg rakho,"{'A': 'poha', 'B': 'red poha', 'C': 'thin poha'}","['SET B', 'SET B', 'SET B', 'SET B', 'SET B', 'SET B']",SET B,True
+transfer,thin poha ka total 2 kg karo,"{'A': 'poha', 'B': 'red poha', 'C': 'thin poha'}","['SET C', 'SET C', 'SET C', 'SET C', 'SET C', 'SET C']",SET C,True
+field,Could you add another 1.2 litres of kefir please,"{'A': 'kefir', 'B': 'mango kefir', 'C': 'vanilla kefir'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",ADD A,True
+field,Could you add another 1.8 litres of mango kefir please,"{'A': 'kefir', 'B': 'mango kefir', 'C': 'vanilla kefir'}","['ASK', 'ASK', 'ASK', 'ADD B', 'ASK', 'ASK']",ADD B,False
+field,Could you add another 2.4 litres of vanilla kefir please,"{'A': 'kefir', 'B': 'mango kefir', 'C': 'vanilla kefir'}","['ASK', 'ASK', 'ASK', 'ADD C', 'ASK', 'ASK']",ADD C,False
+field,Bump kefir up by 1.2 litres,"{'A': 'kefir', 'B': 'mango kefir', 'C': 'vanilla kefir'}","['ADD B', 'INVALID', 'ADD A', 'ADD A', 'ADD A', 'ADD A']",ADD A,False
+field,Bump mango kefir up by 1.8 litres,"{'A': 'kefir', 'B': 'mango kefir', 'C': 'vanilla kefir'}","['ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B']",ADD B,True
+field,Bump vanilla kefir up by 2.4 litres,"{'A': 'kefir', 'B': 'mango kefir', 'C': 'vanilla kefir'}","['ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C']",ADD C,True
+field,I would like 1.2 litres more kefir,"{'A': 'kefir', 'B': 'mango kefir', 'C': 'vanilla kefir'}","['ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A']",ADD A,True
+field,I would like 1.8 litres more mango kefir,"{'A': 'kefir', 'B': 'mango kefir', 'C': 'vanilla kefir'}","['ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B']",ADD B,True
+field,I would like 2.4 litres more vanilla kefir,"{'A': 'kefir', 'B': 'mango kefir', 'C': 'vanilla kefir'}","['ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C']",ADD C,True
+field,Please keep kefir at 1.2 litres,"{'A': 'kefir', 'B': 'mango kefir', 'C': 'vanilla kefir'}","['SET A', 'SET A', 'SET A', 'SET A', 'SET A', 'SET A']",SET A,True
+field,Please keep mango kefir at 1.8 litres,"{'A': 'kefir', 'B': 'mango kefir', 'C': 'vanilla kefir'}","['SET B', 'SET B', 'SET B', 'SET B', 'SET B', 'SET B']",SET B,True
+field,Please keep vanilla kefir at 2.4 litres,"{'A': 'kefir', 'B': 'mango kefir', 'C': 'vanilla kefir'}","['SET C', 'SET C', 'SET C', 'SET C', 'SET C', 'SET C']",SET C,True
+field,I want the total for kefir to be 1.2 litres,"{'A': 'kefir', 'B': 'mango kefir', 'C': 'vanilla kefir'}","['SET A', 'SET A', 'SET A', 'SET A', 'SET A', 'SET A']",SET A,True
+field,I want the total for mango kefir to be 1.8 litres,"{'A': 'kefir', 'B': 'mango kefir', 'C': 'vanilla kefir'}","['SET B', 'SET B', 'SET B', 'SET B', 'SET B', 'SET B']",SET B,True
+field,I want the total for vanilla kefir to be 2.4 litres,"{'A': 'kefir', 'B': 'mango kefir', 'C': 'vanilla kefir'}","['SET C', 'SET C', 'SET C', 'SET C', 'SET C', 'SET C']",SET C,True
+field,Limit kefir to 1.2 litres,"{'A': 'kefir', 'B': 'mango kefir', 'C': 'vanilla kefir'}","['INVALID', 'INVALID', 'SET A', 'SET A', 'SET A', 'SET A']",SET A,False
+field,Limit mango kefir to 1.8 litres,"{'A': 'kefir', 'B': 'mango kefir', 'C': 'vanilla kefir'}","['SET B', 'SET B', 'SET B', 'SET B', 'SET B', 'SET B']",SET B,True
+field,Limit vanilla kefir to 2.4 litres,"{'A': 'kefir', 'B': 'mango kefir', 'C': 'vanilla kefir'}","['SET C', 'SET C', 'SET C', 'SET C', 'SET C', 'SET C']",SET C,True
+field,Please cut back kefir by 1.2 litres,"{'A': 'kefir', 'B': 'mango kefir', 'C': 'vanilla kefir'}","['SUB A', 'SUB A', 'SUB A', 'SUB A', 'SUB A', 'SUB A']",SUB A,True
+field,Please cut back mango kefir by 1.8 litres,"{'A': 'kefir', 'B': 'mango kefir', 'C': 'vanilla kefir'}","['SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B']",SUB B,True
+field,Please cut back vanilla kefir by 2.4 litres,"{'A': 'kefir', 'B': 'mango kefir', 'C': 'vanilla kefir'}","['SUB C', 'SUB C', 'SUB C', 'SUB C', 'SUB C', 'SUB C']",SUB C,True
+field,I want 1.2 litres less of kefir,"{'A': 'kefir', 'B': 'mango kefir', 'C': 'vanilla kefir'}","['SUB A', 'SUB A', 'SUB A', 'SUB A', 'SUB A', 'SUB A']",SUB A,True
+field,I want 1.8 litres less of mango kefir,"{'A': 'kefir', 'B': 'mango kefir', 'C': 'vanilla kefir'}","['SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B']",SUB B,True
+field,I want 2.4 litres less of vanilla kefir,"{'A': 'kefir', 'B': 'mango kefir', 'C': 'vanilla kefir'}","['SUB C', 'SUB C', 'SUB C', 'SUB C', 'SUB C', 'SUB C']",SUB C,True
+field,Deduct 1.2 litres from kefir please,"{'A': 'kefir', 'B': 'mango kefir', 'C': 'vanilla kefir'}","['SUB A', 'SUB A', 'SUB A', 'SUB A', 'SUB A', 'SUB A']",SUB A,True
+field,Deduct 1.8 litres from mango kefir please,"{'A': 'kefir', 'B': 'mango kefir', 'C': 'vanilla kefir'}","['SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B']",SUB B,True
+field,Deduct 2.4 litres from vanilla kefir please,"{'A': 'kefir', 'B': 'mango kefir', 'C': 'vanilla kefir'}","['SUB C', 'SUB C', 'SUB C', 'SUB C', 'SUB C', 'SUB C']",SUB C,True
+field,Hold off on adding 1.2 litres of kefir,"{'A': 'kefir', 'B': 'mango kefir', 'C': 'vanilla kefir'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,Hold off on adding 1.8 litres of mango kefir,"{'A': 'kefir', 'B': 'mango kefir', 'C': 'vanilla kefir'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,Hold off on adding 2.4 litres of vanilla kefir,"{'A': 'kefir', 'B': 'mango kefir', 'C': 'vanilla kefir'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,Add 1.2 litres of kefir unless sold out,"{'A': 'kefir', 'B': 'mango kefir', 'C': 'vanilla kefir'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,Add 1.8 litres of mango kefir unless sold out,"{'A': 'kefir', 'B': 'mango kefir', 'C': 'vanilla kefir'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,Add 2.4 litres of vanilla kefir unless sold out,"{'A': 'kefir', 'B': 'mango kefir', 'C': 'vanilla kefir'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,Set kefir to 1.2 litres or double that,"{'A': 'kefir', 'B': 'mango kefir', 'C': 'vanilla kefir'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,Set mango kefir to 1.8 litres or double that,"{'A': 'kefir', 'B': 'mango kefir', 'C': 'vanilla kefir'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,Set vanilla kefir to 2.4 litres or double that,"{'A': 'kefir', 'B': 'mango kefir', 'C': 'vanilla kefir'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,Add 1.2 litres of kefir and mango kefir,"{'A': 'kefir', 'B': 'mango kefir', 'C': 'vanilla kefir'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,Add 1.8 litres of mango kefir and vanilla kefir,"{'A': 'kefir', 'B': 'mango kefir', 'C': 'vanilla kefir'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,Add 2.4 litres of vanilla kefir and kefir,"{'A': 'kefir', 'B': 'mango kefir', 'C': 'vanilla kefir'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,Do we have 1.2 litres of kefir?,"{'A': 'kefir', 'B': 'mango kefir', 'C': 'vanilla kefir'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,Do we have 1.8 litres of mango kefir?,"{'A': 'kefir', 'B': 'mango kefir', 'C': 'vanilla kefir'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,Do we have 2.4 litres of vanilla kefir?,"{'A': 'kefir', 'B': 'mango kefir', 'C': 'vanilla kefir'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,Add about 1.2 litres of kefir,"{'A': 'kefir', 'B': 'mango kefir', 'C': 'vanilla kefir'}","['ASK', 'ASK', 'ASK', 'ASK', 'ADD A', 'ASK']",,False
+field,Add about 1.8 litres of mango kefir,"{'A': 'kefir', 'B': 'mango kefir', 'C': 'vanilla kefir'}","['ADD B', 'ADD B', 'ASK', 'ADD B', 'ASK', 'ADD B']",,False
+field,Add about 2.4 litres of vanilla kefir,"{'A': 'kefir', 'B': 'mango kefir', 'C': 'vanilla kefir'}","['ADD C', 'ADD C', 'ADD C', 'ADD C', 'ASK', 'ADD C']",,False
+field,Add 1.2 litres of premium kefir,"{'A': 'kefir', 'B': 'mango kefir', 'C': 'vanilla kefir'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,Add 1.8 litres of premium mango kefir,"{'A': 'kefir', 'B': 'mango kefir', 'C': 'vanilla kefir'}","['ADD B', 'ASK', 'ASK', 'ADD B', 'ASK', 'ASK']",,False
+field,Add 2.4 litres of premium vanilla kefir,"{'A': 'kefir', 'B': 'mango kefir', 'C': 'vanilla kefir'}","['ASK', 'ASK', 'ASK', 'ADD C', 'ASK', 'ASK']",,False
+field,Remove 1.2 litres at most from kefir,"{'A': 'kefir', 'B': 'mango kefir', 'C': 'vanilla kefir'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,Remove 1.8 litres at most from mango kefir,"{'A': 'kefir', 'B': 'mango kefir', 'C': 'vanilla kefir'}","['ASK', 'ASK', 'ASK', 'SUB B', 'ASK', 'ASK']",,False
+field,Remove 2.4 litres at most from vanilla kefir,"{'A': 'kefir', 'B': 'mango kefir', 'C': 'vanilla kefir'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'SUB C']",,False
+field,Add 1.2 litres of kefir then undo,"{'A': 'kefir', 'B': 'mango kefir', 'C': 'vanilla kefir'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,Add 1.8 litres of mango kefir then undo,"{'A': 'kefir', 'B': 'mango kefir', 'C': 'vanilla kefir'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,Add 2.4 litres of vanilla kefir then undo,"{'A': 'kefir', 'B': 'mango kefir', 'C': 'vanilla kefir'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,Could you add another 1.2 kg of quinoa please,"{'A': 'black quinoa', 'B': 'quinoa', 'C': 'white quinoa'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",ADD B,True
+field,Could you add another 1.8 kg of white quinoa please,"{'A': 'black quinoa', 'B': 'quinoa', 'C': 'white quinoa'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",ADD C,True
+field,Could you add another 2.4 kg of black quinoa please,"{'A': 'black quinoa', 'B': 'quinoa', 'C': 'white quinoa'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",ADD A,True
+field,Bump quinoa up by 1.2 kg,"{'A': 'black quinoa', 'B': 'quinoa', 'C': 'white quinoa'}","['ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B']",ADD B,True
+field,Bump white quinoa up by 1.8 kg,"{'A': 'black quinoa', 'B': 'quinoa', 'C': 'white quinoa'}","['ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C']",ADD C,True
+field,Bump black quinoa up by 2.4 kg,"{'A': 'black quinoa', 'B': 'quinoa', 'C': 'white quinoa'}","['ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A']",ADD A,True
+field,I would like 1.2 kg more quinoa,"{'A': 'black quinoa', 'B': 'quinoa', 'C': 'white quinoa'}","['ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B']",ADD B,True
+field,I would like 1.8 kg more white quinoa,"{'A': 'black quinoa', 'B': 'quinoa', 'C': 'white quinoa'}","['ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C']",ADD C,True
+field,I would like 2.4 kg more black quinoa,"{'A': 'black quinoa', 'B': 'quinoa', 'C': 'white quinoa'}","['ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A']",ADD A,True
+field,Please keep quinoa at 1.2 kg,"{'A': 'black quinoa', 'B': 'quinoa', 'C': 'white quinoa'}","['SET B', 'SET B', 'SET B', 'ASK', 'SET B', 'SET B']",SET B,False
+field,Please keep white quinoa at 1.8 kg,"{'A': 'black quinoa', 'B': 'quinoa', 'C': 'white quinoa'}","['SET C', 'SET C', 'SET C', 'SET C', 'SET C', 'SET C']",SET C,True
+field,Please keep black quinoa at 2.4 kg,"{'A': 'black quinoa', 'B': 'quinoa', 'C': 'white quinoa'}","['SET A', 'SET A', 'SET A', 'SET A', 'SET A', 'SET A']",SET A,True
+field,I want the total for quinoa to be 1.2 kg,"{'A': 'black quinoa', 'B': 'quinoa', 'C': 'white quinoa'}","['SET B', 'SET B', 'SET B', 'SET B', 'SET B', 'SET B']",SET B,True
+field,I want the total for white quinoa to be 1.8 kg,"{'A': 'black quinoa', 'B': 'quinoa', 'C': 'white quinoa'}","['SET C', 'SET C', 'SET C', 'SET C', 'SET C', 'SET C']",SET C,True
+field,I want the total for black quinoa to be 2.4 kg,"{'A': 'black quinoa', 'B': 'quinoa', 'C': 'white quinoa'}","['SET A', 'SET A', 'SET A', 'SET A', 'SET A', 'SET A']",SET A,True
+field,Limit quinoa to 1.2 kg,"{'A': 'black quinoa', 'B': 'quinoa', 'C': 'white quinoa'}","['SET B', 'SET B', 'SET B', 'SET B', 'SET B', 'SET B']",SET B,True
+field,Limit white quinoa to 1.8 kg,"{'A': 'black quinoa', 'B': 'quinoa', 'C': 'white quinoa'}","['SET C', 'SET C', 'SET C', 'SET C', 'SET C', 'SET C']",SET C,True
+field,Limit black quinoa to 2.4 kg,"{'A': 'black quinoa', 'B': 'quinoa', 'C': 'white quinoa'}","['SET A', 'SET A', 'SET A', 'SET A', 'SET A', 'SET A']",SET A,True
+field,Please cut back quinoa by 1.2 kg,"{'A': 'black quinoa', 'B': 'quinoa', 'C': 'white quinoa'}","['SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B']",SUB B,True
+field,Please cut back white quinoa by 1.8 kg,"{'A': 'black quinoa', 'B': 'quinoa', 'C': 'white quinoa'}","['SUB C', 'SUB C', 'SUB C', 'SUB C', 'SUB C', 'SUB C']",SUB C,True
+field,Please cut back black quinoa by 2.4 kg,"{'A': 'black quinoa', 'B': 'quinoa', 'C': 'white quinoa'}","['SUB A', 'SUB A', 'SUB A', 'SUB A', 'SUB A', 'SUB A']",SUB A,True
+field,I want 1.2 kg less of quinoa,"{'A': 'black quinoa', 'B': 'quinoa', 'C': 'white quinoa'}","['SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B']",SUB B,True
+field,I want 1.8 kg less of white quinoa,"{'A': 'black quinoa', 'B': 'quinoa', 'C': 'white quinoa'}","['SUB C', 'SUB C', 'SUB C', 'SUB C', 'SUB C', 'SUB C']",SUB C,True
+field,I want 2.4 kg less of black quinoa,"{'A': 'black quinoa', 'B': 'quinoa', 'C': 'white quinoa'}","['SUB A', 'SUB A', 'SUB A', 'SUB A', 'SUB A', 'SUB A']",SUB A,True
+field,Deduct 1.2 kg from quinoa please,"{'A': 'black quinoa', 'B': 'quinoa', 'C': 'white quinoa'}","['SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B']",SUB B,True
+field,Deduct 1.8 kg from white quinoa please,"{'A': 'black quinoa', 'B': 'quinoa', 'C': 'white quinoa'}","['SUB C', 'SUB C', 'SUB C', 'SUB C', 'SUB C', 'SUB C']",SUB C,True
+field,Deduct 2.4 kg from black quinoa please,"{'A': 'black quinoa', 'B': 'quinoa', 'C': 'white quinoa'}","['SUB A', 'SUB A', 'SUB A', 'SUB A', 'SUB A', 'SUB A']",SUB A,True
+field,Hold off on adding 1.2 kg of quinoa,"{'A': 'black quinoa', 'B': 'quinoa', 'C': 'white quinoa'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,Hold off on adding 1.8 kg of white quinoa,"{'A': 'black quinoa', 'B': 'quinoa', 'C': 'white quinoa'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,Hold off on adding 2.4 kg of black quinoa,"{'A': 'black quinoa', 'B': 'quinoa', 'C': 'white quinoa'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,Add 1.2 kg of quinoa unless sold out,"{'A': 'black quinoa', 'B': 'quinoa', 'C': 'white quinoa'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,Add 1.8 kg of white quinoa unless sold out,"{'A': 'black quinoa', 'B': 'quinoa', 'C': 'white quinoa'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,Add 2.4 kg of black quinoa unless sold out,"{'A': 'black quinoa', 'B': 'quinoa', 'C': 'white quinoa'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,Set quinoa to 1.2 kg or double that,"{'A': 'black quinoa', 'B': 'quinoa', 'C': 'white quinoa'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,Set white quinoa to 1.8 kg or double that,"{'A': 'black quinoa', 'B': 'quinoa', 'C': 'white quinoa'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,Set black quinoa to 2.4 kg or double that,"{'A': 'black quinoa', 'B': 'quinoa', 'C': 'white quinoa'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,Add 1.2 kg of quinoa and white quinoa,"{'A': 'black quinoa', 'B': 'quinoa', 'C': 'white quinoa'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,Add 1.8 kg of white quinoa and black quinoa,"{'A': 'black quinoa', 'B': 'quinoa', 'C': 'white quinoa'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,Add 2.4 kg of black quinoa and quinoa,"{'A': 'black quinoa', 'B': 'quinoa', 'C': 'white quinoa'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,Do we have 1.2 kg of quinoa?,"{'A': 'black quinoa', 'B': 'quinoa', 'C': 'white quinoa'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,Do we have 1.8 kg of white quinoa?,"{'A': 'black quinoa', 'B': 'quinoa', 'C': 'white quinoa'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,Do we have 2.4 kg of black quinoa?,"{'A': 'black quinoa', 'B': 'quinoa', 'C': 'white quinoa'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,Add about 1.2 kg of quinoa,"{'A': 'black quinoa', 'B': 'quinoa', 'C': 'white quinoa'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,Add about 1.8 kg of white quinoa,"{'A': 'black quinoa', 'B': 'quinoa', 'C': 'white quinoa'}","['ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C']",,True
+field,Add about 2.4 kg of black quinoa,"{'A': 'black quinoa', 'B': 'quinoa', 'C': 'white quinoa'}","['ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A']",,True
+field,Add 1.2 kg of premium quinoa,"{'A': 'black quinoa', 'B': 'quinoa', 'C': 'white quinoa'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,Add 1.8 kg of premium white quinoa,"{'A': 'black quinoa', 'B': 'quinoa', 'C': 'white quinoa'}","['ASK', 'ADD C', 'ADD C', 'ASK', 'ASK', 'ASK']",,False
+field,Add 2.4 kg of premium black quinoa,"{'A': 'black quinoa', 'B': 'quinoa', 'C': 'white quinoa'}","['ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A']",,True
+field,Remove 1.2 kg at most from quinoa,"{'A': 'black quinoa', 'B': 'quinoa', 'C': 'white quinoa'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,Remove 1.8 kg at most from white quinoa,"{'A': 'black quinoa', 'B': 'quinoa', 'C': 'white quinoa'}","['SUB C', 'SUB C', 'SUB C', 'SUB C', 'SUB C', 'ASK']",,False
+field,Remove 2.4 kg at most from black quinoa,"{'A': 'black quinoa', 'B': 'quinoa', 'C': 'white quinoa'}","['SUB A', 'SUB A', 'ASK', 'ASK', 'SUB A', 'SUB A']",,False
+field,Add 1.2 kg of quinoa then undo,"{'A': 'black quinoa', 'B': 'quinoa', 'C': 'white quinoa'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,Add 1.8 kg of white quinoa then undo,"{'A': 'black quinoa', 'B': 'quinoa', 'C': 'white quinoa'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,Add 2.4 kg of black quinoa then undo,"{'A': 'black quinoa', 'B': 'quinoa', 'C': 'white quinoa'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,सिरका में 1.2 लीटर और जोड़ दीजिए,"{'A': 'सादा सिरका', 'B': 'सिरका', 'C': 'सेब सिरका'}","['ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B']",ADD B,True
+field,सेब सिरका में १.८ लीटर और जोड़ दीजिए,"{'A': 'सादा सिरका', 'B': 'सिरका', 'C': 'सेब सिरका'}","['ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C']",ADD C,True
+field,सादा सिरका में 2.4 लीटर और जोड़ दीजिए,"{'A': 'सादा सिरका', 'B': 'सिरका', 'C': 'सेब सिरका'}","['ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A']",ADD A,True
+field,कृपया सिरका 1.2 लीटर बढ़ा दें,"{'A': 'सादा सिरका', 'B': 'सिरका', 'C': 'सेब सिरका'}","['ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B']",ADD B,True
+field,कृपया सेब सिरका १.८ लीटर बढ़ा दें,"{'A': 'सादा सिरका', 'B': 'सिरका', 'C': 'सेब सिरका'}","['ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C']",ADD C,True
+field,कृपया सादा सिरका 2.4 लीटर बढ़ा दें,"{'A': 'सादा सिरका', 'B': 'सिरका', 'C': 'सेब सिरका'}","['ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A']",ADD A,True
+field,मुझे 1.2 लीटर सिरका और देना,"{'A': 'सादा सिरका', 'B': 'सिरका', 'C': 'सेब सिरका'}","['ADD B', 'ADD B', 'ADD B', 'ADD A', 'ADD B', 'ADD B']",ADD B,False
+field,मुझे १.८ लीटर सेब सिरका और देना,"{'A': 'सादा सिरका', 'B': 'सिरका', 'C': 'सेब सिरका'}","['ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C']",ADD C,True
+field,मुझे 2.4 लीटर सादा सिरका और देना,"{'A': 'सादा सिरका', 'B': 'सिरका', 'C': 'सेब सिरका'}","['ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A']",ADD A,True
+field,सिरका की कुल मात्रा 1.2 लीटर रखना,"{'A': 'सादा सिरका', 'B': 'सिरका', 'C': 'सेब सिरका'}","['SET B', 'SET B', 'SET B', 'SET B', 'SET B', 'SET B']",SET B,True
+field,सेब सिरका की कुल मात्रा १.८ लीटर रखना,"{'A': 'सादा सिरका', 'B': 'सिरका', 'C': 'सेब सिरका'}","['SET C', 'SET C', 'SET C', 'SET C', 'SET C', 'SET C']",SET C,True
+field,सादा सिरका की कुल मात्रा 2.4 लीटर रखना,"{'A': 'सादा सिरका', 'B': 'सिरका', 'C': 'सेब सिरका'}","['SET A', 'SET A', 'SET A', 'SET A', 'SET A', 'SET A']",SET A,True
+field,सिरका केवल 1.2 लीटर रख दीजिए,"{'A': 'सादा सिरका', 'B': 'सिरका', 'C': 'सेब सिरका'}","['SET B', 'SET B', 'SET B', 'SET B', 'SET B', 'SET B']",SET B,True
+field,सेब सिरका केवल १.८ लीटर रख दीजिए,"{'A': 'सादा सिरका', 'B': 'सिरका', 'C': 'सेब सिरका'}","['SET C', 'SET C', 'SET C', 'SET C', 'SET C', 'SET C']",SET C,True
+field,सादा सिरका केवल 2.4 लीटर रख दीजिए,"{'A': 'सादा सिरका', 'B': 'सिरका', 'C': 'सेब सिरका'}","['SET A', 'SET A', 'SET A', 'SET A', 'SET A', 'SET A']",SET A,True
+field,मुझे सिरका ठीक 1.2 लीटर ही चाहिए,"{'A': 'सादा सिरका', 'B': 'सिरका', 'C': 'सेब सिरका'}","['SET B', 'SET B', 'SET B', 'SET B', 'SET B', 'SET B']",SET B,True
+field,मुझे सेब सिरका ठीक १.८ लीटर ही चाहिए,"{'A': 'सादा सिरका', 'B': 'सिरका', 'C': 'सेब सिरका'}","['SET C', 'SET C', 'SET C', 'SET C', 'SET C', 'SET C']",SET C,True
+field,मुझे सादा सिरका ठीक 2.4 लीटर ही चाहिए,"{'A': 'सादा सिरका', 'B': 'सिरका', 'C': 'सेब सिरका'}","['SET A', 'SET A', 'SET A', 'SET A', 'SET A', 'SET A']",SET A,True
+field,सिरका में से 1.2 लीटर कम कर दीजिए,"{'A': 'सादा सिरका', 'B': 'सिरका', 'C': 'सेब सिरका'}","['SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B']",SUB B,True
+field,सेब सिरका में से १.८ लीटर कम कर दीजिए,"{'A': 'सादा सिरका', 'B': 'सिरका', 'C': 'सेब सिरका'}","['SUB C', 'SUB C', 'SUB C', 'SUB C', 'SUB C', 'SUB C']",SUB C,True
+field,सादा सिरका में से 2.4 लीटर कम कर दीजिए,"{'A': 'सादा सिरका', 'B': 'सिरका', 'C': 'सेब सिरका'}","['SUB A', 'SUB A', 'SUB A', 'SUB A', 'SUB A', 'SUB A']",SUB A,True
+field,कृपया 1.2 लीटर सिरका हटा दें,"{'A': 'सादा सिरका', 'B': 'सिरका', 'C': 'सेब सिरका'}","['SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B']",SUB B,True
+field,कृपया १.८ लीटर सेब सिरका हटा दें,"{'A': 'सादा सिरका', 'B': 'सिरका', 'C': 'सेब सिरका'}","['SUB C', 'SUB C', 'SUB C', 'SUB C', 'SUB C', 'SUB C']",SUB C,True
+field,कृपया 2.4 लीटर सादा सिरका हटा दें,"{'A': 'सादा सिरका', 'B': 'सिरका', 'C': 'सेब सिरका'}","['SUB A', 'SUB A', 'SUB A', 'SUB A', 'SUB A', 'SUB A']",SUB A,True
+field,सिरका 1.2 लीटर घटा देना,"{'A': 'सादा सिरका', 'B': 'सिरका', 'C': 'सेब सिरका'}","['SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B']",SUB B,True
+field,सेब सिरका १.८ लीटर घटा देना,"{'A': 'सादा सिरका', 'B': 'सिरका', 'C': 'सेब सिरका'}","['SUB C', 'SUB C', 'SUB C', 'SUB C', 'SUB C', 'ASK']",SUB C,False
+field,सादा सिरका 2.4 लीटर घटा देना,"{'A': 'सादा सिरका', 'B': 'सिरका', 'C': 'सेब सिरका'}","['SUB A', 'SUB A', 'SUB A', 'SUB A', 'SUB A', 'SUB A']",SUB A,True
+field,सिरका में 1.2 लीटर और मत जोड़ना,"{'A': 'सादा सिरका', 'B': 'सिरका', 'C': 'सेब सिरका'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,सेब सिरका में १.८ लीटर और मत जोड़ना,"{'A': 'सादा सिरका', 'B': 'सिरका', 'C': 'सेब सिरका'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,सादा सिरका में 2.4 लीटर और मत जोड़ना,"{'A': 'सादा सिरका', 'B': 'सिरका', 'C': 'सेब सिरका'}","['ASK', 'ASK', 'SUB A', 'ASK', 'SET A', 'ASK']",,False
+field,अगर मिले तो सिरका 1.2 लीटर बढ़ाओ,"{'A': 'सादा सिरका', 'B': 'सिरका', 'C': 'सेब सिरका'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,अगर मिले तो सेब सिरका १.८ लीटर बढ़ाओ,"{'A': 'सादा सिरका', 'B': 'सिरका', 'C': 'सेब सिरका'}","['ASK', 'ADD C', 'ASK', 'ASK', 'ASK', 'ASK']",,False
+field,अगर मिले तो सादा सिरका 2.4 लीटर बढ़ाओ,"{'A': 'सादा सिरका', 'B': 'सिरका', 'C': 'सेब सिरका'}","['ASK', 'ADD A', 'ASK', 'ASK', 'ASK', 'ASK']",,False
+field,सिरका 1.2 लीटर या उससे दोगुना रखो,"{'A': 'सादा सिरका', 'B': 'सिरका', 'C': 'सेब सिरका'}","['SET B', 'SET B', 'SET B', 'SET B', 'SET B', 'SET B']",,True
+field,सेब सिरका १.८ लीटर या उससे दोगुना रखो,"{'A': 'सादा सिरका', 'B': 'सिरका', 'C': 'सेब सिरका'}","['SET C', 'SET C', 'SET C', 'SET C', 'SET C', 'SET C']",,True
+field,सादा सिरका 2.4 लीटर या उससे दोगुना रखो,"{'A': 'सादा सिरका', 'B': 'सिरका', 'C': 'सेब सिरका'}","['SET A', 'SET A', 'SET A', 'SET A', 'SET A', 'SET A']",,True
+field,सिरका और सेब सिरका दोनों 1.2 लीटर बढ़ाओ,"{'A': 'सादा सिरका', 'B': 'सिरका', 'C': 'सेब सिरका'}","['ADD B', 'ADD C', 'ADD B', 'ADD B', 'ADD B', 'ADD B']",,False
+field,सेब सिरका और सादा सिरका दोनों १.८ लीटर बढ़ाओ,"{'A': 'सादा सिरका', 'B': 'सिरका', 'C': 'सेब सिरका'}","['ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C']",,True
+field,सादा सिरका और सिरका दोनों 2.4 लीटर बढ़ाओ,"{'A': 'सादा सिरका', 'B': 'सिरका', 'C': 'सेब सिरका'}","['ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A']",,True
+field,क्या सिरका 1.2 लीटर है?,"{'A': 'सादा सिरका', 'B': 'सिरका', 'C': 'सेब सिरका'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,क्या सेब सिरका १.८ लीटर है?,"{'A': 'सादा सिरका', 'B': 'सिरका', 'C': 'सेब सिरका'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,क्या सादा सिरका 2.4 लीटर है?,"{'A': 'सादा सिरका', 'B': 'सिरका', 'C': 'सेब सिरका'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,सिरका लगभग 1.2 लीटर बढ़ाओ,"{'A': 'सादा सिरका', 'B': 'सिरका', 'C': 'सेब सिरका'}","['ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B']",,True
+field,सेब सिरका लगभग १.८ लीटर बढ़ाओ,"{'A': 'सादा सिरका', 'B': 'सिरका', 'C': 'सेब सिरका'}","['ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C']",,True
+field,सादा सिरका लगभग 2.4 लीटर बढ़ाओ,"{'A': 'सादा सिरका', 'B': 'सिरका', 'C': 'सेब सिरका'}","['ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A']",,True
+field,खास सिरका 1.2 लीटर बढ़ाओ,"{'A': 'सादा सिरका', 'B': 'सिरका', 'C': 'सेब सिरका'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,खास सेब सिरका १.८ लीटर बढ़ाओ,"{'A': 'सादा सिरका', 'B': 'सिरका', 'C': 'सेब सिरका'}","['ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C']",,True
+field,खास सादा सिरका 2.4 लीटर बढ़ाओ,"{'A': 'सादा सिरका', 'B': 'सिरका', 'C': 'सेब सिरका'}","['ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A']",,True
+field,सिरका ज़्यादा से ज़्यादा 1.2 लीटर घटाओ,"{'A': 'सादा सिरका', 'B': 'सिरका', 'C': 'सेब सिरका'}","['SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B']",,True
+field,सेब सिरका ज़्यादा से ज़्यादा १.८ लीटर घटाओ,"{'A': 'सादा सिरका', 'B': 'सिरका', 'C': 'सेब सिरका'}","['SUB C', 'SUB C', 'SUB C', 'SUB C', 'SUB C', 'ASK']",,False
+field,सादा सिरका ज़्यादा से ज़्यादा 2.4 लीटर घटाओ,"{'A': 'सादा सिरका', 'B': 'सिरका', 'C': 'सेब सिरका'}","['SUB A', 'SUB A', 'SUB A', 'SUB A', 'SUB A', 'SUB A']",,True
+field,सिरका 1.2 लीटर बढ़ाओ फिर वापस लो,"{'A': 'सादा सिरका', 'B': 'सिरका', 'C': 'सेब सिरका'}","['ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B']",,True
+field,सेब सिरका १.८ लीटर बढ़ाओ फिर वापस लो,"{'A': 'सादा सिरका', 'B': 'सिरका', 'C': 'सेब सिरका'}","['ADD C', 'ADD C', 'ADD C', 'ADD C', 'ASK', 'ASK']",,False
+field,सादा सिरका 2.4 लीटर बढ़ाओ फिर वापस लो,"{'A': 'सादा सिरका', 'B': 'सिरका', 'C': 'सेब सिरका'}","['ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A', 'SET A']",,False
+field,नमक में 1.2 किलो और जोड़ दीजिए,"{'A': 'काला नमक', 'B': 'नमक', 'C': 'सेंधा नमक'}","['ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B']",ADD B,True
+field,काला नमक में १.८ किलो और जोड़ दीजिए,"{'A': 'काला नमक', 'B': 'नमक', 'C': 'सेंधा नमक'}","['ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A']",ADD A,True
+field,सेंधा नमक में 2.4 किलो और जोड़ दीजिए,"{'A': 'काला नमक', 'B': 'नमक', 'C': 'सेंधा नमक'}","['ASK', 'ASK', 'ASK', 'ASK', 'ADD C', 'ADD C']",ADD C,False
+field,कृपया नमक 1.2 किलो बढ़ा दें,"{'A': 'काला नमक', 'B': 'नमक', 'C': 'सेंधा नमक'}","['ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B']",ADD B,True
+field,कृपया काला नमक १.८ किलो बढ़ा दें,"{'A': 'काला नमक', 'B': 'नमक', 'C': 'सेंधा नमक'}","['ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A']",ADD A,True
+field,कृपया सेंधा नमक 2.4 किलो बढ़ा दें,"{'A': 'काला नमक', 'B': 'नमक', 'C': 'सेंधा नमक'}","['ASK', 'ASK', 'ASK', 'ASK', 'ADD C', 'ASK']",ADD C,False
+field,मुझे 1.2 किलो नमक और देना,"{'A': 'काला नमक', 'B': 'नमक', 'C': 'सेंधा नमक'}","['ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B']",ADD B,True
+field,मुझे १.८ किलो काला नमक और देना,"{'A': 'काला नमक', 'B': 'नमक', 'C': 'सेंधा नमक'}","['ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A']",ADD A,True
+field,मुझे 2.4 किलो सेंधा नमक और देना,"{'A': 'काला नमक', 'B': 'नमक', 'C': 'सेंधा नमक'}","['ASK', 'ASK', 'ASK', 'ASK', 'ADD C', 'ASK']",ADD C,False
+field,नमक की कुल मात्रा 1.2 किलो रखना,"{'A': 'काला नमक', 'B': 'नमक', 'C': 'सेंधा नमक'}","['SET B', 'SET B', 'SET B', 'SET B', 'SET B', 'SET B']",SET B,True
+field,काला नमक की कुल मात्रा १.८ किलो रखना,"{'A': 'काला नमक', 'B': 'नमक', 'C': 'सेंधा नमक'}","['SET A', 'SET A', 'SET A', 'SET A', 'SET A', 'SET A']",SET A,True
+field,सेंधा नमक की कुल मात्रा 2.4 किलो रखना,"{'A': 'काला नमक', 'B': 'नमक', 'C': 'सेंधा नमक'}","['ASK', 'ASK', 'ASK', 'ASK', 'SET C', 'SET C']",SET C,False
+field,नमक केवल 1.2 किलो रख दीजिए,"{'A': 'काला नमक', 'B': 'नमक', 'C': 'सेंधा नमक'}","['SET B', 'SET B', 'SET B', 'SET B', 'SET B', 'SET B']",SET B,True
+field,काला नमक केवल १.८ किलो रख दीजिए,"{'A': 'काला नमक', 'B': 'नमक', 'C': 'सेंधा नमक'}","['SET A', 'SET A', 'SET A', 'SET A', 'SET A', 'SET A']",SET A,True
+field,सेंधा नमक केवल 2.4 किलो रख दीजिए,"{'A': 'काला नमक', 'B': 'नमक', 'C': 'सेंधा नमक'}","['ASK', 'SET C', 'ASK', 'ASK', 'SET C', 'SET C']",SET C,False
+field,मुझे नमक ठीक 1.2 किलो ही चाहिए,"{'A': 'काला नमक', 'B': 'नमक', 'C': 'सेंधा नमक'}","['SET B', 'SET B', 'SET B', 'SET B', 'SET B', 'SET B']",SET B,True
+field,मुझे काला नमक ठीक १.८ किलो ही चाहिए,"{'A': 'काला नमक', 'B': 'नमक', 'C': 'सेंधा नमक'}","['SET A', 'SET A', 'SET A', 'SET A', 'SET A', 'SET A']",SET A,True
+field,मुझे सेंधा नमक ठीक 2.4 किलो ही चाहिए,"{'A': 'काला नमक', 'B': 'नमक', 'C': 'सेंधा नमक'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",SET C,True
+field,नमक में से 1.2 किलो कम कर दीजिए,"{'A': 'काला नमक', 'B': 'नमक', 'C': 'सेंधा नमक'}","['SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B']",SUB B,True
+field,काला नमक में से १.८ किलो कम कर दीजिए,"{'A': 'काला नमक', 'B': 'नमक', 'C': 'सेंधा नमक'}","['SUB A', 'SUB A', 'SUB A', 'SUB A', 'SUB A', 'SUB A']",SUB A,True
+field,सेंधा नमक में से 2.4 किलो कम कर दीजिए,"{'A': 'काला नमक', 'B': 'नमक', 'C': 'सेंधा नमक'}","['SUB C', 'SUB C', 'ASK', 'ASK', 'SUB C', 'SUB C']",SUB C,False
+field,कृपया 1.2 किलो नमक हटा दें,"{'A': 'काला नमक', 'B': 'नमक', 'C': 'सेंधा नमक'}","['SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B']",SUB B,True
+field,कृपया १.८ किलो काला नमक हटा दें,"{'A': 'काला नमक', 'B': 'नमक', 'C': 'सेंधा नमक'}","['SUB A', 'SUB A', 'SUB A', 'SUB A', 'SUB A', 'SUB A']",SUB A,True
+field,कृपया 2.4 किलो सेंधा नमक हटा दें,"{'A': 'काला नमक', 'B': 'नमक', 'C': 'सेंधा नमक'}","['ASK', 'ASK', 'ASK', 'ASK', 'SUB C', 'ASK']",SUB C,False
+field,नमक 1.2 किलो घटा देना,"{'A': 'काला नमक', 'B': 'नमक', 'C': 'सेंधा नमक'}","['SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B']",SUB B,True
+field,काला नमक १.८ किलो घटा देना,"{'A': 'काला नमक', 'B': 'नमक', 'C': 'सेंधा नमक'}","['SUB A', 'SUB A', 'SUB A', 'SUB A', 'SUB A', 'SUB A']",SUB A,True
+field,सेंधा नमक 2.4 किलो घटा देना,"{'A': 'काला नमक', 'B': 'नमक', 'C': 'सेंधा नमक'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",SUB C,True
+field,नमक में 1.2 किलो और मत जोड़ना,"{'A': 'काला नमक', 'B': 'नमक', 'C': 'सेंधा नमक'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,काला नमक में १.८ किलो और मत जोड़ना,"{'A': 'काला नमक', 'B': 'नमक', 'C': 'सेंधा नमक'}","['ASK', 'ASK', 'SUB A', 'ASK', 'ASK', 'ASK']",,False
+field,सेंधा नमक में 2.4 किलो और मत जोड़ना,"{'A': 'काला नमक', 'B': 'नमक', 'C': 'सेंधा नमक'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,अगर मिले तो नमक 1.2 किलो बढ़ाओ,"{'A': 'काला नमक', 'B': 'नमक', 'C': 'सेंधा नमक'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,अगर मिले तो काला नमक १.८ किलो बढ़ाओ,"{'A': 'काला नमक', 'B': 'नमक', 'C': 'सेंधा नमक'}","['ASK', 'ADD A', 'ASK', 'ADD A', 'ADD A', 'ADD A']",,False
+field,अगर मिले तो सेंधा नमक 2.4 किलो बढ़ाओ,"{'A': 'काला नमक', 'B': 'नमक', 'C': 'सेंधा नमक'}","['ASK', 'ASK', 'ASK', 'ASK', 'ADD C', 'ASK']",,False
+field,नमक 1.2 किलो या उससे दोगुना रखो,"{'A': 'काला नमक', 'B': 'नमक', 'C': 'सेंधा नमक'}","['SET B', 'SET B', 'ADD B', 'ADD B', 'SET B', 'SET B']",,False
+field,काला नमक १.८ किलो या उससे दोगुना रखो,"{'A': 'काला नमक', 'B': 'नमक', 'C': 'सेंधा नमक'}","['SET A', 'SET A', 'SET A', 'SET A', 'SET A', 'SET A']",,True
+field,सेंधा नमक 2.4 किलो या उससे दोगुना रखो,"{'A': 'काला नमक', 'B': 'नमक', 'C': 'सेंधा नमक'}","['ASK', 'ASK', 'ASK', 'ASK', 'SET C', 'ASK']",,False
+field,नमक और काला नमक दोनों 1.2 किलो बढ़ाओ,"{'A': 'काला नमक', 'B': 'नमक', 'C': 'सेंधा नमक'}","['ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B']",,True
+field,काला नमक और सेंधा नमक दोनों १.८ किलो बढ़ाओ,"{'A': 'काला नमक', 'B': 'नमक', 'C': 'सेंधा नमक'}","['ASK', 'ADD A', 'ASK', 'ADD A', 'ADD A', 'ADD A']",,False
+field,सेंधा नमक और नमक दोनों 2.4 किलो बढ़ाओ,"{'A': 'काला नमक', 'B': 'नमक', 'C': 'सेंधा नमक'}","['ASK', 'ASK', 'ASK', 'ASK', 'ADD C', 'ADD C']",,False
+field,क्या नमक 1.2 किलो है?,"{'A': 'काला नमक', 'B': 'नमक', 'C': 'सेंधा नमक'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,क्या काला नमक १.८ किलो है?,"{'A': 'काला नमक', 'B': 'नमक', 'C': 'सेंधा नमक'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,क्या सेंधा नमक 2.4 किलो है?,"{'A': 'काला नमक', 'B': 'नमक', 'C': 'सेंधा नमक'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,नमक लगभग 1.2 किलो बढ़ाओ,"{'A': 'काला नमक', 'B': 'नमक', 'C': 'सेंधा नमक'}","['ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B']",,True
+field,काला नमक लगभग १.८ किलो बढ़ाओ,"{'A': 'काला नमक', 'B': 'नमक', 'C': 'सेंधा नमक'}","['ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A']",,True
+field,सेंधा नमक लगभग 2.4 किलो बढ़ाओ,"{'A': 'काला नमक', 'B': 'नमक', 'C': 'सेंधा नमक'}","['ASK', 'ASK', 'ASK', 'ASK', 'ADD C', 'ASK']",,False
+field,खास नमक 1.2 किलो बढ़ाओ,"{'A': 'काला नमक', 'B': 'नमक', 'C': 'सेंधा नमक'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,खास काला नमक १.८ किलो बढ़ाओ,"{'A': 'काला नमक', 'B': 'नमक', 'C': 'सेंधा नमक'}","['ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A']",,True
+field,खास सेंधा नमक 2.4 किलो बढ़ाओ,"{'A': 'काला नमक', 'B': 'नमक', 'C': 'सेंधा नमक'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,नमक ज़्यादा से ज़्यादा 1.2 किलो घटाओ,"{'A': 'काला नमक', 'B': 'नमक', 'C': 'सेंधा नमक'}","['SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B']",,True
+field,काला नमक ज़्यादा से ज़्यादा १.८ किलो घटाओ,"{'A': 'काला नमक', 'B': 'नमक', 'C': 'सेंधा नमक'}","['SUB A', 'SUB A', 'SUB A', 'SUB A', 'SUB A', 'SUB A']",,True
+field,सेंधा नमक ज़्यादा से ज़्यादा 2.4 किलो घटाओ,"{'A': 'काला नमक', 'B': 'नमक', 'C': 'सेंधा नमक'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,नमक 1.2 किलो बढ़ाओ फिर वापस लो,"{'A': 'काला नमक', 'B': 'नमक', 'C': 'सेंधा नमक'}","['ASK', 'ASK', 'ASK', 'ADD B', 'ASK', 'ASK']",,False
+field,काला नमक १.८ किलो बढ़ाओ फिर वापस लो,"{'A': 'काला नमक', 'B': 'नमक', 'C': 'सेंधा नमक'}","['ASK', 'ADD A', 'ASK', 'ADD A', 'ADD A', 'ADD A']",,False
+field,सेंधा नमक 2.4 किलो बढ़ाओ फिर वापस लो,"{'A': 'काला नमक', 'B': 'नमक', 'C': 'सेंधा नमक'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,कृपया पन्हे आणखी 1.2 लिटर घाला,"{'A': 'आंबा पन्हे', 'B': 'कैरी पन्हे', 'C': 'पन्हे'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",ADD C,True
+field,कृपया आंबा पन्हे आणखी १.८ लिटर घाला,"{'A': 'आंबा पन्हे', 'B': 'कैरी पन्हे', 'C': 'पन्हे'}","['ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A']",ADD A,True
+field,कृपया कैरी पन्हे आणखी 2.4 लिटर घाला,"{'A': 'आंबा पन्हे', 'B': 'कैरी पन्हे', 'C': 'पन्हे'}","['ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B']",ADD B,True
+field,पन्हे 1.2 लिटर ने वाढवून द्या,"{'A': 'आंबा पन्हे', 'B': 'कैरी पन्हे', 'C': 'पन्हे'}","['ASK', 'ADD C', 'ASK', 'ASK', 'ASK', 'ASK']",ADD C,False
+field,आंबा पन्हे १.८ लिटर ने वाढवून द्या,"{'A': 'आंबा पन्हे', 'B': 'कैरी पन्हे', 'C': 'पन्हे'}","['ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A']",ADD A,True
+field,कैरी पन्हे 2.4 लिटर ने वाढवून द्या,"{'A': 'आंबा पन्हे', 'B': 'कैरी पन्हे', 'C': 'पन्हे'}","['ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B']",ADD B,True
+field,मला अजून 1.2 लिटर पन्हे हवे,"{'A': 'आंबा पन्हे', 'B': 'कैरी पन्हे', 'C': 'पन्हे'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",ADD C,True
+field,मला अजून १.८ लिटर आंबा पन्हे हवे,"{'A': 'आंबा पन्हे', 'B': 'कैरी पन्हे', 'C': 'पन्हे'}","['ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A']",ADD A,True
+field,मला अजून 2.4 लिटर कैरी पन्हे हवे,"{'A': 'आंबा पन्हे', 'B': 'कैरी पन्हे', 'C': 'पन्हे'}","['ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B', 'ASK']",ADD B,False
+field,पन्हे चे एकूण प्रमाण 1.2 लिटर ठेवा,"{'A': 'आंबा पन्हे', 'B': 'कैरी पन्हे', 'C': 'पन्हे'}","['ASK', 'SET C', 'ASK', 'ASK', 'ASK', 'ASK']",SET C,False
+field,आंबा पन्हे चे एकूण प्रमाण १.८ लिटर ठेवा,"{'A': 'आंबा पन्हे', 'B': 'कैरी पन्हे', 'C': 'पन्हे'}","['SET A', 'SET A', 'SET A', 'SET A', 'SET A', 'SET A']",SET A,True
+field,कैरी पन्हे चे एकूण प्रमाण 2.4 लिटर ठेवा,"{'A': 'आंबा पन्हे', 'B': 'कैरी पन्हे', 'C': 'पन्हे'}","['SET B', 'SET B', 'SET B', 'SET B', 'SET B', 'SET B']",SET B,True
+field,पन्हे फक्त 1.2 लिटर राहू द्या,"{'A': 'आंबा पन्हे', 'B': 'कैरी पन्हे', 'C': 'पन्हे'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",SET C,True
+field,आंबा पन्हे फक्त १.८ लिटर राहू द्या,"{'A': 'आंबा पन्हे', 'B': 'कैरी पन्हे', 'C': 'पन्हे'}","['SET A', 'SET A', 'SET A', 'SET A', 'SET A', 'SET A']",SET A,True
+field,कैरी पन्हे फक्त 2.4 लिटर राहू द्या,"{'A': 'आंबा पन्हे', 'B': 'कैरी पन्हे', 'C': 'पन्हे'}","['SET B', 'SET B', 'SET B', 'SET B', 'SET B', 'SET B']",SET B,True
+field,मला पन्हे बरोबर 1.2 लिटर पाहिजे,"{'A': 'आंबा पन्हे', 'B': 'कैरी पन्हे', 'C': 'पन्हे'}","['ASK', 'SET C', 'ASK', 'SET C', 'ASK', 'ASK']",SET C,False
+field,मला आंबा पन्हे बरोबर १.८ लिटर पाहिजे,"{'A': 'आंबा पन्हे', 'B': 'कैरी पन्हे', 'C': 'पन्हे'}","['SET A', 'ASK', 'SET A', 'SET A', 'SET A', 'ASK']",SET A,False
+field,मला कैरी पन्हे बरोबर 2.4 लिटर पाहिजे,"{'A': 'आंबा पन्हे', 'B': 'कैरी पन्हे', 'C': 'पन्हे'}","['SET B', 'ASK', 'SET B', 'ASK', 'ASK', 'ASK']",SET B,False
+field,पन्हे मधून 1.2 लिटर कमी करून द्या,"{'A': 'आंबा पन्हे', 'B': 'कैरी पन्हे', 'C': 'पन्हे'}","['SUB C', 'SUB C', 'SUB C', 'SUB C', 'ASK', 'ASK']",SUB C,False
+field,आंबा पन्हे मधून १.८ लिटर कमी करून द्या,"{'A': 'आंबा पन्हे', 'B': 'कैरी पन्हे', 'C': 'पन्हे'}","['SUB A', 'SUB A', 'SUB A', 'SUB A', 'SUB A', 'SUB A']",SUB A,True
+field,कैरी पन्हे मधून 2.4 लिटर कमी करून द्या,"{'A': 'आंबा पन्हे', 'B': 'कैरी पन्हे', 'C': 'पन्हे'}","['SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B']",SUB B,True
+field,कृपया 1.2 लिटर पन्हे काढून टाका,"{'A': 'आंबा पन्हे', 'B': 'कैरी पन्हे', 'C': 'पन्हे'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",SUB C,True
+field,कृपया १.८ लिटर आंबा पन्हे काढून टाका,"{'A': 'आंबा पन्हे', 'B': 'कैरी पन्हे', 'C': 'पन्हे'}","['SUB A', 'ASK', 'SUB A', 'SUB A', 'SUB A', 'ASK']",SUB A,False
+field,कृपया 2.4 लिटर कैरी पन्हे काढून टाका,"{'A': 'आंबा पन्हे', 'B': 'कैरी पन्हे', 'C': 'पन्हे'}","['SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B']",SUB B,True
+field,पन्हे 1.2 लिटर ने कमी करा,"{'A': 'आंबा पन्हे', 'B': 'कैरी पन्हे', 'C': 'पन्हे'}","['SUB C', 'SUB C', 'SUB C', 'SUB C', 'ASK', 'ASK']",SUB C,False
+field,आंबा पन्हे १.८ लिटर ने कमी करा,"{'A': 'आंबा पन्हे', 'B': 'कैरी पन्हे', 'C': 'पन्हे'}","['SUB A', 'SUB A', 'SUB A', 'SUB A', 'SUB A', 'SUB A']",SUB A,True
+field,कैरी पन्हे 2.4 लिटर ने कमी करा,"{'A': 'आंबा पन्हे', 'B': 'कैरी पन्हे', 'C': 'पन्हे'}","['SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B']",SUB B,True
+field,पन्हे आणखी 1.2 लिटर घालू नका,"{'A': 'आंबा पन्हे', 'B': 'कैरी पन्हे', 'C': 'पन्हे'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,आंबा पन्हे आणखी १.८ लिटर घालू नका,"{'A': 'आंबा पन्हे', 'B': 'कैरी पन्हे', 'C': 'पन्हे'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,कैरी पन्हे आणखी 2.4 लिटर घालू नका,"{'A': 'आंबा पन्हे', 'B': 'कैरी पन्हे', 'C': 'पन्हे'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,असेल तर पन्हे 1.2 लिटर वाढवा,"{'A': 'आंबा पन्हे', 'B': 'कैरी पन्हे', 'C': 'पन्हे'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,असेल तर आंबा पन्हे १.८ लिटर वाढवा,"{'A': 'आंबा पन्हे', 'B': 'कैरी पन्हे', 'C': 'पन्हे'}","['ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A']",,True
+field,असेल तर कैरी पन्हे 2.4 लिटर वाढवा,"{'A': 'आंबा पन्हे', 'B': 'कैरी पन्हे', 'C': 'पन्हे'}","['ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B']",,True
+field,पन्हे 1.2 लिटर किंवा दुप्पट ठेवा,"{'A': 'आंबा पन्हे', 'B': 'कैरी पन्हे', 'C': 'पन्हे'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,आंबा पन्हे १.८ लिटर किंवा दुप्पट ठेवा,"{'A': 'आंबा पन्हे', 'B': 'कैरी पन्हे', 'C': 'पन्हे'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,कैरी पन्हे 2.4 लिटर किंवा दुप्पट ठेवा,"{'A': 'आंबा पन्हे', 'B': 'कैरी पन्हे', 'C': 'पन्हे'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,पन्हे आणि आंबा पन्हे दोन्ही 1.2 लिटर वाढवा,"{'A': 'आंबा पन्हे', 'B': 'कैरी पन्हे', 'C': 'पन्हे'}","['INVALID', 'INVALID', 'INVALID', 'INVALID', 'INVALID', 'INVALID']",,True
+field,आंबा पन्हे आणि कैरी पन्हे दोन्ही १.८ लिटर वाढवा,"{'A': 'आंबा पन्हे', 'B': 'कैरी पन्हे', 'C': 'पन्हे'}","['INVALID', 'INVALID', 'INVALID', 'INVALID', 'INVALID', 'INVALID']",,True
+field,कैरी पन्हे आणि पन्हे दोन्ही 2.4 लिटर वाढवा,"{'A': 'आंबा पन्हे', 'B': 'कैरी पन्हे', 'C': 'पन्हे'}","['INVALID', 'INVALID', 'INVALID', 'INVALID', 'ADD B', 'ASK']",,False
+field,पन्हे 1.2 लिटर आहे का?,"{'A': 'आंबा पन्हे', 'B': 'कैरी पन्हे', 'C': 'पन्हे'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,आंबा पन्हे १.८ लिटर आहे का?,"{'A': 'आंबा पन्हे', 'B': 'कैरी पन्हे', 'C': 'पन्हे'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,कैरी पन्हे 2.4 लिटर आहे का?,"{'A': 'आंबा पन्हे', 'B': 'कैरी पन्हे', 'C': 'पन्हे'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,पन्हे अंदाजे 1.2 लिटर वाढवा,"{'A': 'आंबा पन्हे', 'B': 'कैरी पन्हे', 'C': 'पन्हे'}","['ADD C', 'ADD C', 'ADD C', 'ADD C', 'ASK', 'ASK']",,False
+field,आंबा पन्हे अंदाजे १.८ लिटर वाढवा,"{'A': 'आंबा पन्हे', 'B': 'कैरी पन्हे', 'C': 'पन्हे'}","['ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A']",,True
+field,कैरी पन्हे अंदाजे 2.4 लिटर वाढवा,"{'A': 'आंबा पन्हे', 'B': 'कैरी पन्हे', 'C': 'पन्हे'}","['ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B']",,True
+field,खास पन्हे 1.2 लिटर वाढवा,"{'A': 'आंबा पन्हे', 'B': 'कैरी पन्हे', 'C': 'पन्हे'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,खास आंबा पन्हे १.८ लिटर वाढवा,"{'A': 'आंबा पन्हे', 'B': 'कैरी पन्हे', 'C': 'पन्हे'}","['ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A']",,True
+field,खास कैरी पन्हे 2.4 लिटर वाढवा,"{'A': 'आंबा पन्हे', 'B': 'कैरी पन्हे', 'C': 'पन्हे'}","['ADD B', 'ADD B', 'ADD B', 'ADD B', 'ASK', 'ASK']",,False
+field,पन्हे जास्तीत जास्त 1.2 लिटर कमी करा,"{'A': 'आंबा पन्हे', 'B': 'कैरी पन्हे', 'C': 'पन्हे'}","['SUB C', 'SUB C', 'SUB C', 'SUB C', 'ASK', 'ASK']",,False
+field,आंबा पन्हे जास्तीत जास्त १.८ लिटर कमी करा,"{'A': 'आंबा पन्हे', 'B': 'कैरी पन्हे', 'C': 'पन्हे'}","['SUB A', 'ASK', 'SUB A', 'SUB A', 'SUB A', 'SUB A']",,False
+field,कैरी पन्हे जास्तीत जास्त 2.4 लिटर कमी करा,"{'A': 'आंबा पन्हे', 'B': 'कैरी पन्हे', 'C': 'पन्हे'}","['SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B']",,True
+field,पन्हे 1.2 लिटर वाढवा मग रद्द करा,"{'A': 'आंबा पन्हे', 'B': 'कैरी पन्हे', 'C': 'पन्हे'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,आंबा पन्हे १.८ लिटर वाढवा मग रद्द करा,"{'A': 'आंबा पन्हे', 'B': 'कैरी पन्हे', 'C': 'पन्हे'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,कैरी पन्हे 2.4 लिटर वाढवा मग रद्द करा,"{'A': 'आंबा पन्हे', 'B': 'कैरी पन्हे', 'C': 'पन्हे'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,कृपया गूळ आणखी 1.2 किलो घाला,"{'A': 'काळा गूळ', 'B': 'गूळ', 'C': 'सेंद्रिय गूळ'}","['ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B']",ADD B,True
+field,कृपया सेंद्रिय गूळ आणखी १.८ किलो घाला,"{'A': 'काळा गूळ', 'B': 'गूळ', 'C': 'सेंद्रिय गूळ'}","['ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C']",ADD C,True
+field,कृपया काळा गूळ आणखी 2.4 किलो घाला,"{'A': 'काळा गूळ', 'B': 'गूळ', 'C': 'सेंद्रिय गूळ'}","['ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A']",ADD A,True
+field,गूळ 1.2 किलो ने वाढवून द्या,"{'A': 'काळा गूळ', 'B': 'गूळ', 'C': 'सेंद्रिय गूळ'}","['ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B']",ADD B,True
+field,सेंद्रिय गूळ १.८ किलो ने वाढवून द्या,"{'A': 'काळा गूळ', 'B': 'गूळ', 'C': 'सेंद्रिय गूळ'}","['ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C']",ADD C,True
+field,काळा गूळ 2.4 किलो ने वाढवून द्या,"{'A': 'काळा गूळ', 'B': 'गूळ', 'C': 'सेंद्रिय गूळ'}","['ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A']",ADD A,True
+field,मला अजून 1.2 किलो गूळ हवे,"{'A': 'काळा गूळ', 'B': 'गूळ', 'C': 'सेंद्रिय गूळ'}","['ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B']",ADD B,True
+field,मला अजून १.८ किलो सेंद्रिय गूळ हवे,"{'A': 'काळा गूळ', 'B': 'गूळ', 'C': 'सेंद्रिय गूळ'}","['ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C']",ADD C,True
+field,मला अजून 2.4 किलो काळा गूळ हवे,"{'A': 'काळा गूळ', 'B': 'गूळ', 'C': 'सेंद्रिय गूळ'}","['ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A']",ADD A,True
+field,गूळ चे एकूण प्रमाण 1.2 किलो ठेवा,"{'A': 'काळा गूळ', 'B': 'गूळ', 'C': 'सेंद्रिय गूळ'}","['SET B', 'SET B', 'SET B', 'SET B', 'SET B', 'SET B']",SET B,True
+field,सेंद्रिय गूळ चे एकूण प्रमाण १.८ किलो ठेवा,"{'A': 'काळा गूळ', 'B': 'गूळ', 'C': 'सेंद्रिय गूळ'}","['SET C', 'SET C', 'SET C', 'SET C', 'SET C', 'SET C']",SET C,True
+field,काळा गूळ चे एकूण प्रमाण 2.4 किलो ठेवा,"{'A': 'काळा गूळ', 'B': 'गूळ', 'C': 'सेंद्रिय गूळ'}","['SET A', 'SET A', 'SET A', 'SET A', 'SET A', 'SET A']",SET A,True
+field,गूळ फक्त 1.2 किलो राहू द्या,"{'A': 'काळा गूळ', 'B': 'गूळ', 'C': 'सेंद्रिय गूळ'}","['SET B', 'SET B', 'SET B', 'SET B', 'SET B', 'SET B']",SET B,True
+field,सेंद्रिय गूळ फक्त १.८ किलो राहू द्या,"{'A': 'काळा गूळ', 'B': 'गूळ', 'C': 'सेंद्रिय गूळ'}","['SET C', 'SET C', 'SET C', 'SET C', 'SET C', 'SET C']",SET C,True
+field,काळा गूळ फक्त 2.4 किलो राहू द्या,"{'A': 'काळा गूळ', 'B': 'गूळ', 'C': 'सेंद्रिय गूळ'}","['SET A', 'SET A', 'SET A', 'SET A', 'SET A', 'SET A']",SET A,True
+field,मला गूळ बरोबर 1.2 किलो पाहिजे,"{'A': 'काळा गूळ', 'B': 'गूळ', 'C': 'सेंद्रिय गूळ'}","['SET B', 'SET B', 'SET B', 'SET B', 'SET B', 'SET B']",SET B,True
+field,मला सेंद्रिय गूळ बरोबर १.८ किलो पाहिजे,"{'A': 'काळा गूळ', 'B': 'गूळ', 'C': 'सेंद्रिय गूळ'}","['SET C', 'SET C', 'SET C', 'SET C', 'SET C', 'SET C']",SET C,True
+field,मला काळा गूळ बरोबर 2.4 किलो पाहिजे,"{'A': 'काळा गूळ', 'B': 'गूळ', 'C': 'सेंद्रिय गूळ'}","['SET A', 'SET A', 'SET A', 'SET A', 'SET A', 'SET A']",SET A,True
+field,गूळ मधून 1.2 किलो कमी करून द्या,"{'A': 'काळा गूळ', 'B': 'गूळ', 'C': 'सेंद्रिय गूळ'}","['SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B']",SUB B,True
+field,सेंद्रिय गूळ मधून १.८ किलो कमी करून द्या,"{'A': 'काळा गूळ', 'B': 'गूळ', 'C': 'सेंद्रिय गूळ'}","['SUB C', 'SUB C', 'SUB C', 'SUB C', 'SUB C', 'SUB C']",SUB C,True
+field,काळा गूळ मधून 2.4 किलो कमी करून द्या,"{'A': 'काळा गूळ', 'B': 'गूळ', 'C': 'सेंद्रिय गूळ'}","['SUB A', 'SUB A', 'SUB A', 'SUB A', 'SUB A', 'SUB A']",SUB A,True
+field,कृपया 1.2 किलो गूळ काढून टाका,"{'A': 'काळा गूळ', 'B': 'गूळ', 'C': 'सेंद्रिय गूळ'}","['SUB B', 'SUB B', 'ASK', 'ASK', 'ASK', 'ASK']",SUB B,False
+field,कृपया १.८ किलो सेंद्रिय गूळ काढून टाका,"{'A': 'काळा गूळ', 'B': 'गूळ', 'C': 'सेंद्रिय गूळ'}","['SUB C', 'SUB C', 'SUB C', 'SUB C', 'SUB C', 'SUB C']",SUB C,True
+field,कृपया 2.4 किलो काळा गूळ काढून टाका,"{'A': 'काळा गूळ', 'B': 'गूळ', 'C': 'सेंद्रिय गूळ'}","['SUB A', 'SUB A', 'SUB A', 'SUB A', 'SUB A', 'SUB A']",SUB A,True
+field,गूळ 1.2 किलो ने कमी करा,"{'A': 'काळा गूळ', 'B': 'गूळ', 'C': 'सेंद्रिय गूळ'}","['SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B']",SUB B,True
+field,सेंद्रिय गूळ १.८ किलो ने कमी करा,"{'A': 'काळा गूळ', 'B': 'गूळ', 'C': 'सेंद्रिय गूळ'}","['SUB C', 'SUB C', 'SUB C', 'SUB C', 'SUB C', 'SUB C']",SUB C,True
+field,काळा गूळ 2.4 किलो ने कमी करा,"{'A': 'काळा गूळ', 'B': 'गूळ', 'C': 'सेंद्रिय गूळ'}","['SUB A', 'SUB A', 'SUB A', 'SUB A', 'SUB A', 'SUB A']",SUB A,True
+field,गूळ आणखी 1.2 किलो घालू नका,"{'A': 'काळा गूळ', 'B': 'गूळ', 'C': 'सेंद्रिय गूळ'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,सेंद्रिय गूळ आणखी १.८ किलो घालू नका,"{'A': 'काळा गूळ', 'B': 'गूळ', 'C': 'सेंद्रिय गूळ'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,काळा गूळ आणखी 2.4 किलो घालू नका,"{'A': 'काळा गूळ', 'B': 'गूळ', 'C': 'सेंद्रिय गूळ'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,असेल तर गूळ 1.2 किलो वाढवा,"{'A': 'काळा गूळ', 'B': 'गूळ', 'C': 'सेंद्रिय गूळ'}","['ASK', 'ASK', 'ADD B', 'ADD B', 'ASK', 'ASK']",,False
+field,असेल तर सेंद्रिय गूळ १.८ किलो वाढवा,"{'A': 'काळा गूळ', 'B': 'गूळ', 'C': 'सेंद्रिय गूळ'}","['ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C', 'ASK']",,False
+field,असेल तर काळा गूळ 2.4 किलो वाढवा,"{'A': 'काळा गूळ', 'B': 'गूळ', 'C': 'सेंद्रिय गूळ'}","['ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A']",,True
+field,गूळ 1.2 किलो किंवा दुप्पट ठेवा,"{'A': 'काळा गूळ', 'B': 'गूळ', 'C': 'सेंद्रिय गूळ'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,सेंद्रिय गूळ १.८ किलो किंवा दुप्पट ठेवा,"{'A': 'काळा गूळ', 'B': 'गूळ', 'C': 'सेंद्रिय गूळ'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,काळा गूळ 2.4 किलो किंवा दुप्पट ठेवा,"{'A': 'काळा गूळ', 'B': 'गूळ', 'C': 'सेंद्रिय गूळ'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,गूळ आणि सेंद्रिय गूळ दोन्ही 1.2 किलो वाढवा,"{'A': 'काळा गूळ', 'B': 'गूळ', 'C': 'सेंद्रिय गूळ'}","['INVALID', 'INVALID', 'INVALID', 'INVALID', 'INVALID', 'INVALID']",,True
+field,सेंद्रिय गूळ आणि काळा गूळ दोन्ही १.८ किलो वाढवा,"{'A': 'काळा गूळ', 'B': 'गूळ', 'C': 'सेंद्रिय गूळ'}","['ADD C', 'INVALID', 'INVALID', 'INVALID', 'INVALID', 'INVALID']",,False
+field,काळा गूळ आणि गूळ दोन्ही 2.4 किलो वाढवा,"{'A': 'काळा गूळ', 'B': 'गूळ', 'C': 'सेंद्रिय गूळ'}","['INVALID', 'INVALID', 'ASK', 'ASK', 'INVALID', 'INVALID']",,False
+field,गूळ 1.2 किलो आहे का?,"{'A': 'काळा गूळ', 'B': 'गूळ', 'C': 'सेंद्रिय गूळ'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,सेंद्रिय गूळ १.८ किलो आहे का?,"{'A': 'काळा गूळ', 'B': 'गूळ', 'C': 'सेंद्रिय गूळ'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,काळा गूळ 2.4 किलो आहे का?,"{'A': 'काळा गूळ', 'B': 'गूळ', 'C': 'सेंद्रिय गूळ'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,गूळ अंदाजे 1.2 किलो वाढवा,"{'A': 'काळा गूळ', 'B': 'गूळ', 'C': 'सेंद्रिय गूळ'}","['ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B']",,True
+field,सेंद्रिय गूळ अंदाजे १.८ किलो वाढवा,"{'A': 'काळा गूळ', 'B': 'गूळ', 'C': 'सेंद्रिय गूळ'}","['ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C']",,True
+field,काळा गूळ अंदाजे 2.4 किलो वाढवा,"{'A': 'काळा गूळ', 'B': 'गूळ', 'C': 'सेंद्रिय गूळ'}","['ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A']",,True
+field,खास गूळ 1.2 किलो वाढवा,"{'A': 'काळा गूळ', 'B': 'गूळ', 'C': 'सेंद्रिय गूळ'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,खास सेंद्रिय गूळ १.८ किलो वाढवा,"{'A': 'काळा गूळ', 'B': 'गूळ', 'C': 'सेंद्रिय गूळ'}","['ADD C', 'ADD C', 'ADD C', 'ASK', 'ADD C', 'ADD C']",,False
+field,खास काळा गूळ 2.4 किलो वाढवा,"{'A': 'काळा गूळ', 'B': 'गूळ', 'C': 'सेंद्रिय गूळ'}","['ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A']",,True
+field,गूळ जास्तीत जास्त 1.2 किलो कमी करा,"{'A': 'काळा गूळ', 'B': 'गूळ', 'C': 'सेंद्रिय गूळ'}","['ASK', 'SUB B', 'ASK', 'ASK', 'SUB B', 'SUB B']",,False
+field,सेंद्रिय गूळ जास्तीत जास्त १.८ किलो कमी करा,"{'A': 'काळा गूळ', 'B': 'गूळ', 'C': 'सेंद्रिय गूळ'}","['SUB C', 'SUB C', 'SUB C', 'SUB C', 'SUB C', 'ASK']",,False
+field,काळा गूळ जास्तीत जास्त 2.4 किलो कमी करा,"{'A': 'काळा गूळ', 'B': 'गूळ', 'C': 'सेंद्रिय गूळ'}","['SUB A', 'SUB A', 'SUB A', 'SUB A', 'SUB A', 'SUB A']",,True
+field,गूळ 1.2 किलो वाढवा मग रद्द करा,"{'A': 'काळा गूळ', 'B': 'गूळ', 'C': 'सेंद्रिय गूळ'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,सेंद्रिय गूळ १.८ किलो वाढवा मग रद्द करा,"{'A': 'काळा गूळ', 'B': 'गूळ', 'C': 'सेंद्रिय गूळ'}","['ADD C', 'ADD C', 'ADD C', 'ADD C', 'ASK', 'ASK']",,False
+field,काळा गूळ 2.4 किलो वाढवा मग रद्द करा,"{'A': 'काळा गूळ', 'B': 'गूळ', 'C': 'सेंद्रिय गूळ'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,please lassi 1.2 L aur daal dena,"{'A': 'lassi', 'B': 'rose lassi', 'C': 'sweet lassi'}","['ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A']",ADD A,True
+field,please rose lassi 1.8 L aur daal dena,"{'A': 'lassi', 'B': 'rose lassi', 'C': 'sweet lassi'}","['ADD B', 'SET B', 'ADD B', 'ADD B', 'SET B', 'SET B']",ADD B,False
+field,please sweet lassi 2.4 L aur daal dena,"{'A': 'lassi', 'B': 'rose lassi', 'C': 'sweet lassi'}","['SET C', 'ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C']",ADD C,False
+field,lassi ko 1.2 L se badha do,"{'A': 'lassi', 'B': 'rose lassi', 'C': 'sweet lassi'}","['ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A']",ADD A,True
+field,rose lassi ko 1.8 L se badha do,"{'A': 'lassi', 'B': 'rose lassi', 'C': 'sweet lassi'}","['ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B']",ADD B,True
+field,sweet lassi ko 2.4 L se badha do,"{'A': 'lassi', 'B': 'rose lassi', 'C': 'sweet lassi'}","['ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C']",ADD C,True
+field,mujhe 1.2 L aur lassi dena,"{'A': 'lassi', 'B': 'rose lassi', 'C': 'sweet lassi'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",ADD A,True
+field,mujhe 1.8 L aur rose lassi dena,"{'A': 'lassi', 'B': 'rose lassi', 'C': 'sweet lassi'}","['SET B', 'SET B', 'SET B', 'SET B', 'ADD B', 'SET B']",ADD B,False
+field,mujhe 2.4 L aur sweet lassi dena,"{'A': 'lassi', 'B': 'rose lassi', 'C': 'sweet lassi'}","['SET C', 'SET C', 'ADD C', 'ADD C', 'ADD C', 'ADD C']",ADD C,False
+field,lassi ka total 1.2 L rakh dena,"{'A': 'lassi', 'B': 'rose lassi', 'C': 'sweet lassi'}","['SET A', 'SET A', 'SET A', 'SET A', 'SET A', 'SET A']",SET A,True
+field,rose lassi ka total 1.8 L rakh dena,"{'A': 'lassi', 'B': 'rose lassi', 'C': 'sweet lassi'}","['SET B', 'SET B', 'SET B', 'SET B', 'SET B', 'SET B']",SET B,True
+field,sweet lassi ka total 2.4 L rakh dena,"{'A': 'lassi', 'B': 'rose lassi', 'C': 'sweet lassi'}","['SET C', 'SET C', 'SET C', 'SET C', 'SET C', 'SET C']",SET C,True
+field,lassi sirf 1.2 L hi rakho please,"{'A': 'lassi', 'B': 'rose lassi', 'C': 'sweet lassi'}","['SET A', 'SET A', 'SET A', 'SET A', 'SET A', 'SET A']",SET A,True
+field,rose lassi sirf 1.8 L hi rakho please,"{'A': 'lassi', 'B': 'rose lassi', 'C': 'sweet lassi'}","['SET B', 'SET B', 'SET B', 'SET B', 'SET B', 'SET B']",SET B,True
+field,sweet lassi sirf 2.4 L hi rakho please,"{'A': 'lassi', 'B': 'rose lassi', 'C': 'sweet lassi'}","['SET C', 'SET C', 'SET C', 'SET C', 'SET C', 'SET C']",SET C,True
+field,mujhe lassi exactly 1.2 L chahiye,"{'A': 'lassi', 'B': 'rose lassi', 'C': 'sweet lassi'}","['SET A', 'ASK', 'SET A', 'SET A', 'SET A', 'ASK']",SET A,False
+field,mujhe rose lassi exactly 1.8 L chahiye,"{'A': 'lassi', 'B': 'rose lassi', 'C': 'sweet lassi'}","['SET B', 'SET B', 'SET B', 'SET B', 'SET B', 'SET B']",SET B,True
+field,mujhe sweet lassi exactly 2.4 L chahiye,"{'A': 'lassi', 'B': 'rose lassi', 'C': 'sweet lassi'}","['SET C', 'SET C', 'SET C', 'SET C', 'SET C', 'SET C']",SET C,True
+field,lassi me se 1.2 L kam kar dena,"{'A': 'lassi', 'B': 'rose lassi', 'C': 'sweet lassi'}","['SUB A', 'SUB A', 'SUB A', 'SUB A', 'SUB A', 'SUB A']",SUB A,True
+field,rose lassi me se 1.8 L kam kar dena,"{'A': 'lassi', 'B': 'rose lassi', 'C': 'sweet lassi'}","['SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B']",SUB B,True
+field,sweet lassi me se 2.4 L kam kar dena,"{'A': 'lassi', 'B': 'rose lassi', 'C': 'sweet lassi'}","['SUB C', 'SUB C', 'SUB C', 'SUB C', 'SUB C', 'SUB C']",SUB C,True
+field,please 1.2 L lassi hata do,"{'A': 'lassi', 'B': 'rose lassi', 'C': 'sweet lassi'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",SUB A,True
+field,please 1.8 L rose lassi hata do,"{'A': 'lassi', 'B': 'rose lassi', 'C': 'sweet lassi'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",SUB B,True
+field,please 2.4 L sweet lassi hata do,"{'A': 'lassi', 'B': 'rose lassi', 'C': 'sweet lassi'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",SUB C,True
+field,lassi 1.2 L ghata dena,"{'A': 'lassi', 'B': 'rose lassi', 'C': 'sweet lassi'}","['SUB A', 'SUB A', 'SUB A', 'SUB A', 'ADD A', 'ASK']",SUB A,False
+field,rose lassi 1.8 L ghata dena,"{'A': 'lassi', 'B': 'rose lassi', 'C': 'sweet lassi'}","['SET B', 'ADD B', 'ADD B', 'ADD B', 'ADD B', 'SET B']",SUB B,False
+field,sweet lassi 2.4 L ghata dena,"{'A': 'lassi', 'B': 'rose lassi', 'C': 'sweet lassi'}","['ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C']",SUB C,True
+field,lassi 1.2 L aur mat daalna,"{'A': 'lassi', 'B': 'rose lassi', 'C': 'sweet lassi'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,rose lassi 1.8 L aur mat daalna,"{'A': 'lassi', 'B': 'rose lassi', 'C': 'sweet lassi'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,sweet lassi 2.4 L aur mat daalna,"{'A': 'lassi', 'B': 'rose lassi', 'C': 'sweet lassi'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,agar mile toh lassi 1.2 L badhao,"{'A': 'lassi', 'B': 'rose lassi', 'C': 'sweet lassi'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,agar mile toh rose lassi 1.8 L badhao,"{'A': 'lassi', 'B': 'rose lassi', 'C': 'sweet lassi'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,agar mile toh sweet lassi 2.4 L badhao,"{'A': 'lassi', 'B': 'rose lassi', 'C': 'sweet lassi'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,lassi 1.2 L ya double rakho,"{'A': 'lassi', 'B': 'rose lassi', 'C': 'sweet lassi'}","['SET A', 'SET A', 'SET A', 'SET A', 'SET A', 'SET A']",,True
+field,rose lassi 1.8 L ya double rakho,"{'A': 'lassi', 'B': 'rose lassi', 'C': 'sweet lassi'}","['SET B', 'SET B', 'SET B', 'SET B', 'SET B', 'SET B']",,True
+field,sweet lassi 2.4 L ya double rakho,"{'A': 'lassi', 'B': 'rose lassi', 'C': 'sweet lassi'}","['SET C', 'SET C', 'SET C', 'SET C', 'SET C', 'SET C']",,True
+field,lassi aur rose lassi dono 1.2 L badhao,"{'A': 'lassi', 'B': 'rose lassi', 'C': 'sweet lassi'}","['INVALID', 'ASK', 'ASK', 'ASK', 'ASK', 'INVALID']",,False
+field,rose lassi aur sweet lassi dono 1.8 L badhao,"{'A': 'lassi', 'B': 'rose lassi', 'C': 'sweet lassi'}","['INVALID', 'ASK', 'ASK', 'INVALID', 'ASK', 'ASK']",,False
+field,sweet lassi aur lassi dono 2.4 L badhao,"{'A': 'lassi', 'B': 'rose lassi', 'C': 'sweet lassi'}","['ASK', 'ASK', 'ASK', 'ASK', 'INVALID', 'ASK']",,False
+field,lassi 1.2 L hai kya?,"{'A': 'lassi', 'B': 'rose lassi', 'C': 'sweet lassi'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,rose lassi 1.8 L hai kya?,"{'A': 'lassi', 'B': 'rose lassi', 'C': 'sweet lassi'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,sweet lassi 2.4 L hai kya?,"{'A': 'lassi', 'B': 'rose lassi', 'C': 'sweet lassi'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,lassi lagbhag 1.2 L badhao,"{'A': 'lassi', 'B': 'rose lassi', 'C': 'sweet lassi'}","['SUB A', 'ASK', 'SUB A', 'ASK', 'SUB A', 'ASK']",,False
+field,rose lassi lagbhag 1.8 L badhao,"{'A': 'lassi', 'B': 'rose lassi', 'C': 'sweet lassi'}","['SUB B', 'SUB B', 'ASK', 'ASK', 'ASK', 'SUB B']",,False
+field,sweet lassi lagbhag 2.4 L badhao,"{'A': 'lassi', 'B': 'rose lassi', 'C': 'sweet lassi'}","['SUB C', 'SUB C', 'SUB C', 'SUB C', 'SUB C', 'SUB C']",,True
+field,special lassi 1.2 L badhao,"{'A': 'lassi', 'B': 'rose lassi', 'C': 'sweet lassi'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,special rose lassi 1.8 L badhao,"{'A': 'lassi', 'B': 'rose lassi', 'C': 'sweet lassi'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,special sweet lassi 2.4 L badhao,"{'A': 'lassi', 'B': 'rose lassi', 'C': 'sweet lassi'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,lassi maximum 1.2 L kam karo,"{'A': 'lassi', 'B': 'rose lassi', 'C': 'sweet lassi'}","['ASK', 'ASK', 'SET A', 'ASK', 'SET A', 'ASK']",,False
+field,rose lassi maximum 1.8 L kam karo,"{'A': 'lassi', 'B': 'rose lassi', 'C': 'sweet lassi'}","['SET B', 'SET B', 'SET B', 'SET B', 'SET B', 'SET B']",,True
+field,sweet lassi maximum 2.4 L kam karo,"{'A': 'lassi', 'B': 'rose lassi', 'C': 'sweet lassi'}","['SET C', 'SET C', 'SET C', 'SET C', 'SET C', 'SET C']",,True
+field,lassi 1.2 L badhao phir cancel karo,"{'A': 'lassi', 'B': 'rose lassi', 'C': 'sweet lassi'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,rose lassi 1.8 L badhao phir cancel karo,"{'A': 'lassi', 'B': 'rose lassi', 'C': 'sweet lassi'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,sweet lassi 2.4 L badhao phir cancel karo,"{'A': 'lassi', 'B': 'rose lassi', 'C': 'sweet lassi'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,please rajma 1.2 kg aur daal dena,"{'A': 'rajma', 'B': 'red rajma', 'C': 'white rajma'}","['ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A']",ADD A,True
+field,please red rajma 1.8 kg aur daal dena,"{'A': 'rajma', 'B': 'red rajma', 'C': 'white rajma'}","['ADD B', 'SET B', 'ADD B', 'ADD B', 'SET B', 'SET B']",ADD B,False
+field,please white rajma 2.4 kg aur daal dena,"{'A': 'rajma', 'B': 'red rajma', 'C': 'white rajma'}","['SET C', 'SET C', 'SET C', 'SET C', 'SET C', 'SET C']",ADD C,True
+field,rajma ko 1.2 kg se badha do,"{'A': 'rajma', 'B': 'red rajma', 'C': 'white rajma'}","['ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A']",ADD A,True
+field,red rajma ko 1.8 kg se badha do,"{'A': 'rajma', 'B': 'red rajma', 'C': 'white rajma'}","['ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B']",ADD B,True
+field,white rajma ko 2.4 kg se badha do,"{'A': 'rajma', 'B': 'red rajma', 'C': 'white rajma'}","['ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C']",ADD C,True
+field,mujhe 1.2 kg aur rajma dena,"{'A': 'rajma', 'B': 'red rajma', 'C': 'white rajma'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ADD A']",ADD A,False
+field,mujhe 1.8 kg aur red rajma dena,"{'A': 'rajma', 'B': 'red rajma', 'C': 'white rajma'}","['SET B', 'SET B', 'SET B', 'SET B', 'ADD B', 'ADD B']",ADD B,False
+field,mujhe 2.4 kg aur white rajma dena,"{'A': 'rajma', 'B': 'red rajma', 'C': 'white rajma'}","['SET C', 'SET C', 'ADD C', 'ADD C', 'SET C', 'SET C']",ADD C,False
+field,rajma ka total 1.2 kg rakh dena,"{'A': 'rajma', 'B': 'red rajma', 'C': 'white rajma'}","['SET A', 'SET A', 'SET A', 'SET A', 'SET A', 'SET A']",SET A,True
+field,red rajma ka total 1.8 kg rakh dena,"{'A': 'rajma', 'B': 'red rajma', 'C': 'white rajma'}","['SET B', 'SET B', 'SET B', 'SET B', 'SET B', 'SET B']",SET B,True
+field,white rajma ka total 2.4 kg rakh dena,"{'A': 'rajma', 'B': 'red rajma', 'C': 'white rajma'}","['SET C', 'SET C', 'SET C', 'SET C', 'SET C', 'SET C']",SET C,True
+field,rajma sirf 1.2 kg hi rakho please,"{'A': 'rajma', 'B': 'red rajma', 'C': 'white rajma'}","['SET A', 'SET A', 'SET A', 'SET A', 'SET A', 'SET A']",SET A,True
+field,red rajma sirf 1.8 kg hi rakho please,"{'A': 'rajma', 'B': 'red rajma', 'C': 'white rajma'}","['SET B', 'SET B', 'SET B', 'SET B', 'SET B', 'SET B']",SET B,True
+field,white rajma sirf 2.4 kg hi rakho please,"{'A': 'rajma', 'B': 'red rajma', 'C': 'white rajma'}","['SET C', 'SET C', 'SET C', 'SET C', 'SET C', 'SET C']",SET C,True
+field,mujhe rajma exactly 1.2 kg chahiye,"{'A': 'rajma', 'B': 'red rajma', 'C': 'white rajma'}","['SET A', 'SET A', 'SET A', 'SET A', 'SET A', 'SET A']",SET A,True
+field,mujhe red rajma exactly 1.8 kg chahiye,"{'A': 'rajma', 'B': 'red rajma', 'C': 'white rajma'}","['SET B', 'SET B', 'SET B', 'SET B', 'SET B', 'SET B']",SET B,True
+field,mujhe white rajma exactly 2.4 kg chahiye,"{'A': 'rajma', 'B': 'red rajma', 'C': 'white rajma'}","['SET C', 'SET C', 'SET C', 'SET C', 'SET C', 'SET C']",SET C,True
+field,rajma me se 1.2 kg kam kar dena,"{'A': 'rajma', 'B': 'red rajma', 'C': 'white rajma'}","['SUB A', 'SUB A', 'SUB A', 'SUB A', 'SUB A', 'SUB A']",SUB A,True
+field,red rajma me se 1.8 kg kam kar dena,"{'A': 'rajma', 'B': 'red rajma', 'C': 'white rajma'}","['SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B']",SUB B,True
+field,white rajma me se 2.4 kg kam kar dena,"{'A': 'rajma', 'B': 'red rajma', 'C': 'white rajma'}","['SUB C', 'SUB C', 'SUB C', 'SUB C', 'SUB C', 'SUB C']",SUB C,True
+field,please 1.2 kg rajma hata do,"{'A': 'rajma', 'B': 'red rajma', 'C': 'white rajma'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",SUB A,True
+field,please 1.8 kg red rajma hata do,"{'A': 'rajma', 'B': 'red rajma', 'C': 'white rajma'}","['ASK', 'ASK', 'ASK', 'ASK', 'SUB B', 'SUB B']",SUB B,False
+field,please 2.4 kg white rajma hata do,"{'A': 'rajma', 'B': 'red rajma', 'C': 'white rajma'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",SUB C,True
+field,rajma 1.2 kg ghata dena,"{'A': 'rajma', 'B': 'red rajma', 'C': 'white rajma'}","['ASK', 'SUB A', 'SUB A', 'SUB A', 'SUB A', 'SUB A']",SUB A,False
+field,red rajma 1.8 kg ghata dena,"{'A': 'rajma', 'B': 'red rajma', 'C': 'white rajma'}","['SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B']",SUB B,True
+field,white rajma 2.4 kg ghata dena,"{'A': 'rajma', 'B': 'red rajma', 'C': 'white rajma'}","['SUB C', 'SUB C', 'SUB C', 'SUB C', 'SUB C', 'SUB C']",SUB C,True
+field,rajma 1.2 kg aur mat daalna,"{'A': 'rajma', 'B': 'red rajma', 'C': 'white rajma'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,red rajma 1.8 kg aur mat daalna,"{'A': 'rajma', 'B': 'red rajma', 'C': 'white rajma'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,white rajma 2.4 kg aur mat daalna,"{'A': 'rajma', 'B': 'red rajma', 'C': 'white rajma'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,agar mile toh rajma 1.2 kg badhao,"{'A': 'rajma', 'B': 'red rajma', 'C': 'white rajma'}","['ASK', 'ASK', 'ASK', 'ADD A', 'ASK', 'ADD A']",,False
+field,agar mile toh red rajma 1.8 kg badhao,"{'A': 'rajma', 'B': 'red rajma', 'C': 'white rajma'}","['ADD B', 'ADD B', 'ASK', 'ADD B', 'ADD B', 'ADD B']",,False
+field,agar mile toh white rajma 2.4 kg badhao,"{'A': 'rajma', 'B': 'red rajma', 'C': 'white rajma'}","['SET C', 'SET C', 'SET C', 'SET C', 'ASK', 'ADD C']",,False
+field,rajma 1.2 kg ya double rakho,"{'A': 'rajma', 'B': 'red rajma', 'C': 'white rajma'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,red rajma 1.8 kg ya double rakho,"{'A': 'rajma', 'B': 'red rajma', 'C': 'white rajma'}","['SET B', 'SET B', 'SET B', 'SET B', 'SET B', 'SET B']",,True
+field,white rajma 2.4 kg ya double rakho,"{'A': 'rajma', 'B': 'red rajma', 'C': 'white rajma'}","['SET C', 'SET C', 'SET C', 'SET C', 'SET C', 'SET C']",,True
+field,rajma aur red rajma dono 1.2 kg badhao,"{'A': 'rajma', 'B': 'red rajma', 'C': 'white rajma'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,red rajma aur white rajma dono 1.8 kg badhao,"{'A': 'rajma', 'B': 'red rajma', 'C': 'white rajma'}","['ASK', 'ASK', 'ASK', 'INVALID', 'ASK', 'ASK']",,False
+field,white rajma aur rajma dono 2.4 kg badhao,"{'A': 'rajma', 'B': 'red rajma', 'C': 'white rajma'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,rajma 1.2 kg hai kya?,"{'A': 'rajma', 'B': 'red rajma', 'C': 'white rajma'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,red rajma 1.8 kg hai kya?,"{'A': 'rajma', 'B': 'red rajma', 'C': 'white rajma'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,white rajma 2.4 kg hai kya?,"{'A': 'rajma', 'B': 'red rajma', 'C': 'white rajma'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,rajma lagbhag 1.2 kg badhao,"{'A': 'rajma', 'B': 'red rajma', 'C': 'white rajma'}","['SUB A', 'SUB A', 'SUB A', 'ASK', 'SUB A', 'ASK']",,False
+field,red rajma lagbhag 1.8 kg badhao,"{'A': 'rajma', 'B': 'red rajma', 'C': 'white rajma'}","['SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B']",,True
+field,white rajma lagbhag 2.4 kg badhao,"{'A': 'rajma', 'B': 'red rajma', 'C': 'white rajma'}","['SUB C', 'SUB C', 'SUB C', 'SUB C', 'ASK', 'SUB C']",,False
+field,special rajma 1.2 kg badhao,"{'A': 'rajma', 'B': 'red rajma', 'C': 'white rajma'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,special red rajma 1.8 kg badhao,"{'A': 'rajma', 'B': 'red rajma', 'C': 'white rajma'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,special white rajma 2.4 kg badhao,"{'A': 'rajma', 'B': 'red rajma', 'C': 'white rajma'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,rajma maximum 1.2 kg kam karo,"{'A': 'rajma', 'B': 'red rajma', 'C': 'white rajma'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,red rajma maximum 1.8 kg kam karo,"{'A': 'rajma', 'B': 'red rajma', 'C': 'white rajma'}","['SUB B', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,False
+field,white rajma maximum 2.4 kg kam karo,"{'A': 'rajma', 'B': 'red rajma', 'C': 'white rajma'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,rajma 1.2 kg badhao phir cancel karo,"{'A': 'rajma', 'B': 'red rajma', 'C': 'white rajma'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,red rajma 1.8 kg badhao phir cancel karo,"{'A': 'rajma', 'B': 'red rajma', 'C': 'white rajma'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+field,white rajma 2.4 kg badhao phir cancel karo,"{'A': 'rajma', 'B': 'red rajma', 'C': 'white rajma'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,Raise water by 0.875 L,"{'A': 'coconut water', 'B': 'sparkling water', 'C': 'water'}","['ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C']",ADD C,True
+hard,Raise water by 1.375 L,"{'A': 'coconut water', 'B': 'sparkling water', 'C': 'water'}","['ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C']",ADD C,True
+hard,Raise coconut water by 0.875 L,"{'A': 'coconut water', 'B': 'sparkling water', 'C': 'water'}","['ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A']",ADD A,True
+hard,Raise coconut water by 1.375 L,"{'A': 'coconut water', 'B': 'sparkling water', 'C': 'water'}","['ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A']",ADD A,True
+hard,Please increase water by 0.875 L,"{'A': 'coconut water', 'B': 'sparkling water', 'C': 'water'}","['ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C']",ADD C,True
+hard,Please increase water by 1.375 L,"{'A': 'coconut water', 'B': 'sparkling water', 'C': 'water'}","['ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C']",ADD C,True
+hard,Please increase coconut water by 0.875 L,"{'A': 'coconut water', 'B': 'sparkling water', 'C': 'water'}","['ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A']",ADD A,True
+hard,Please increase coconut water by 1.375 L,"{'A': 'coconut water', 'B': 'sparkling water', 'C': 'water'}","['ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A']",ADD A,True
+hard,Add another 0.875 L of water,"{'A': 'coconut water', 'B': 'sparkling water', 'C': 'water'}","['ASK', 'ASK', 'ASK', 'ASK', 'ADD C', 'ADD C']",ADD C,False
+hard,Add another 1.375 L of water,"{'A': 'coconut water', 'B': 'sparkling water', 'C': 'water'}","['ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C']",ADD C,True
+hard,Add another 0.875 L of coconut water,"{'A': 'coconut water', 'B': 'sparkling water', 'C': 'water'}","['ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A']",ADD A,True
+hard,Add another 1.375 L of coconut water,"{'A': 'coconut water', 'B': 'sparkling water', 'C': 'water'}","['ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A']",ADD A,True
+hard,I need the total of water to be 0.875 L,"{'A': 'coconut water', 'B': 'sparkling water', 'C': 'water'}","['SET C', 'ASK', 'SET C', 'ASK', 'ASK', 'ASK']",SET C,False
+hard,I need the total of water to be 1.375 L,"{'A': 'coconut water', 'B': 'sparkling water', 'C': 'water'}","['SET C', 'SET C', 'SET C', 'SET C', 'SET C', 'SET C']",SET C,True
+hard,I need the total of coconut water to be 0.875 L,"{'A': 'coconut water', 'B': 'sparkling water', 'C': 'water'}","['SET A', 'ASK', 'SET A', 'ASK', 'ASK', 'SET A']",SET A,False
+hard,I need the total of coconut water to be 1.375 L,"{'A': 'coconut water', 'B': 'sparkling water', 'C': 'water'}","['SET A', 'SET A', 'SET A', 'SET A', 'SET A', 'SET A']",SET A,True
+hard,Adjust water to 0.875 L,"{'A': 'coconut water', 'B': 'sparkling water', 'C': 'water'}","['SET C', 'SET C', 'SET C', 'SET C', 'SET C', 'SET C']",SET C,True
+hard,Adjust water to 1.375 L,"{'A': 'coconut water', 'B': 'sparkling water', 'C': 'water'}","['SET C', 'SET C', 'SET C', 'SET C', 'SET C', 'SET C']",SET C,True
+hard,Adjust coconut water to 0.875 L,"{'A': 'coconut water', 'B': 'sparkling water', 'C': 'water'}","['SET A', 'SET A', 'SET A', 'SET A', 'SET A', 'SET A']",SET A,True
+hard,Adjust coconut water to 1.375 L,"{'A': 'coconut water', 'B': 'sparkling water', 'C': 'water'}","['SET A', 'SET A', 'SET A', 'SET A', 'SET A', 'SET A']",SET A,True
+hard,Cap water at 0.875 L,"{'A': 'coconut water', 'B': 'sparkling water', 'C': 'water'}","['SET C', 'SET C', 'SET C', 'SET C', 'SET C', 'SET C']",SET C,True
+hard,Cap water at 1.375 L,"{'A': 'coconut water', 'B': 'sparkling water', 'C': 'water'}","['SET C', 'SET C', 'SET C', 'SET C', 'SET C', 'SET C']",SET C,True
+hard,Cap coconut water at 0.875 L,"{'A': 'coconut water', 'B': 'sparkling water', 'C': 'water'}","['SET A', 'SET A', 'SET A', 'SET A', 'SET A', 'SET A']",SET A,True
+hard,Cap coconut water at 1.375 L,"{'A': 'coconut water', 'B': 'sparkling water', 'C': 'water'}","['SET A', 'SET A', 'SET A', 'SET A', 'SET A', 'SET A']",SET A,True
+hard,Lower water by 0.875 L,"{'A': 'coconut water', 'B': 'sparkling water', 'C': 'water'}","['SUB C', 'SUB C', 'SUB C', 'SUB C', 'SUB C', 'SUB C']",SUB C,True
+hard,Lower water by 1.375 L,"{'A': 'coconut water', 'B': 'sparkling water', 'C': 'water'}","['SUB C', 'SUB C', 'SUB C', 'SUB C', 'SUB C', 'SUB C']",SUB C,True
+hard,Lower coconut water by 0.875 L,"{'A': 'coconut water', 'B': 'sparkling water', 'C': 'water'}","['SUB A', 'SUB A', 'SUB A', 'SUB A', 'SUB A', 'SUB A']",SUB A,True
+hard,Lower coconut water by 1.375 L,"{'A': 'coconut water', 'B': 'sparkling water', 'C': 'water'}","['SUB A', 'SUB A', 'SUB A', 'SUB A', 'SUB A', 'SUB A']",SUB A,True
+hard,Subtract 0.875 L from water,"{'A': 'coconut water', 'B': 'sparkling water', 'C': 'water'}","['SUB C', 'SUB C', 'SUB C', 'SUB C', 'SUB C', 'SUB C']",SUB C,True
+hard,Subtract 1.375 L from water,"{'A': 'coconut water', 'B': 'sparkling water', 'C': 'water'}","['SUB C', 'SUB C', 'SUB C', 'SUB C', 'SUB C', 'SUB C']",SUB C,True
+hard,Subtract 0.875 L from coconut water,"{'A': 'coconut water', 'B': 'sparkling water', 'C': 'water'}","['SUB A', 'SUB A', 'SUB A', 'SUB A', 'SUB A', 'SUB A']",SUB A,True
+hard,Subtract 1.375 L from coconut water,"{'A': 'coconut water', 'B': 'sparkling water', 'C': 'water'}","['SUB A', 'SUB A', 'SUB A', 'SUB A', 'SUB A', 'SUB A']",SUB A,True
+hard,Take 0.875 L off water,"{'A': 'coconut water', 'B': 'sparkling water', 'C': 'water'}","['SUB C', 'SUB C', 'SUB C', 'SUB C', 'SUB C', 'SUB C']",SUB C,True
+hard,Take 1.375 L off water,"{'A': 'coconut water', 'B': 'sparkling water', 'C': 'water'}","['SUB C', 'SUB C', 'SUB C', 'SUB C', 'SUB C', 'SUB C']",SUB C,True
+hard,Take 0.875 L off coconut water,"{'A': 'coconut water', 'B': 'sparkling water', 'C': 'water'}","['SUB A', 'SUB A', 'SUB A', 'SUB A', 'SUB A', 'SUB A']",SUB A,True
+hard,Take 1.375 L off coconut water,"{'A': 'coconut water', 'B': 'sparkling water', 'C': 'water'}","['SUB A', 'SUB A', 'SUB A', 'SUB A', 'SUB A', 'SUB A']",SUB A,True
+hard,Add 0.875 L of water unless I already have some,"{'A': 'coconut water', 'B': 'sparkling water', 'C': 'water'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,Add 1.375 L of water unless I already have some,"{'A': 'coconut water', 'B': 'sparkling water', 'C': 'water'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,Add 0.875 L of coconut water unless I already have some,"{'A': 'coconut water', 'B': 'sparkling water', 'C': 'water'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,Add 1.375 L of coconut water unless I already have some,"{'A': 'coconut water', 'B': 'sparkling water', 'C': 'water'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,Add 0.875 L of water less,"{'A': 'coconut water', 'B': 'sparkling water', 'C': 'water'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,Add 1.375 L of water less,"{'A': 'coconut water', 'B': 'sparkling water', 'C': 'water'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,Add 0.875 L of coconut water less,"{'A': 'coconut water', 'B': 'sparkling water', 'C': 'water'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,Add 1.375 L of coconut water less,"{'A': 'coconut water', 'B': 'sparkling water', 'C': 'water'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,Add 0.875 L of water if possible,"{'A': 'coconut water', 'B': 'sparkling water', 'C': 'water'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,Add 1.375 L of water if possible,"{'A': 'coconut water', 'B': 'sparkling water', 'C': 'water'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,Add 0.875 L of coconut water if possible,"{'A': 'coconut water', 'B': 'sparkling water', 'C': 'water'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,Add 1.375 L of coconut water if possible,"{'A': 'coconut water', 'B': 'sparkling water', 'C': 'water'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,I might add 0.875 L of water,"{'A': 'coconut water', 'B': 'sparkling water', 'C': 'water'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,I might add 1.375 L of water,"{'A': 'coconut water', 'B': 'sparkling water', 'C': 'water'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,I might add 0.875 L of coconut water,"{'A': 'coconut water', 'B': 'sparkling water', 'C': 'water'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,I might add 1.375 L of coconut water,"{'A': 'coconut water', 'B': 'sparkling water', 'C': 'water'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,Add 0.875 L of organic water,"{'A': 'coconut water', 'B': 'sparkling water', 'C': 'water'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,Add 1.375 L of organic water,"{'A': 'coconut water', 'B': 'sparkling water', 'C': 'water'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,Add 0.875 L of organic coconut water,"{'A': 'coconut water', 'B': 'sparkling water', 'C': 'water'}","['ADD A', 'ASK', 'ASK', 'ASK', 'ASK', 'ADD A']",,False
+hard,Add 1.375 L of organic coconut water,"{'A': 'coconut water', 'B': 'sparkling water', 'C': 'water'}","['ADD A', 'ASK', 'ADD A', 'ADD A', 'ADD A', 'ADD A']",,False
+hard,Add 0.875 L of water or sparkling water,"{'A': 'coconut water', 'B': 'sparkling water', 'C': 'water'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,Add 1.375 L of water or sparkling water,"{'A': 'coconut water', 'B': 'sparkling water', 'C': 'water'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,Add 0.875 L of coconut water or sparkling water,"{'A': 'coconut water', 'B': 'sparkling water', 'C': 'water'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,Add 1.375 L of coconut water or sparkling water,"{'A': 'coconut water', 'B': 'sparkling water', 'C': 'water'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,Add 0.875 L of water instead of sparkling water,"{'A': 'coconut water', 'B': 'sparkling water', 'C': 'water'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,Add 1.375 L of water instead of sparkling water,"{'A': 'coconut water', 'B': 'sparkling water', 'C': 'water'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ADD C']",,False
+hard,Add 0.875 L of coconut water instead of sparkling water,"{'A': 'coconut water', 'B': 'sparkling water', 'C': 'water'}","['ASK', 'ASK', 'ADD A', 'ASK', 'ADD A', 'ADD A']",,False
+hard,Add 1.375 L of coconut water instead of sparkling water,"{'A': 'coconut water', 'B': 'sparkling water', 'C': 'water'}","['ADD A', 'ASK', 'ADD A', 'ADD A', 'ADD A', 'ADD A']",,False
+hard,Set water to about 0.875 L,"{'A': 'coconut water', 'B': 'sparkling water', 'C': 'water'}","['SET C', 'SET C', 'SET C', 'SET C', 'SET C', 'SET C']",,True
+hard,Set water to about 1.375 L,"{'A': 'coconut water', 'B': 'sparkling water', 'C': 'water'}","['SET C', 'SET C', 'SET C', 'SET C', 'SET C', 'SET C']",,True
+hard,Set coconut water to about 0.875 L,"{'A': 'coconut water', 'B': 'sparkling water', 'C': 'water'}","['SET A', 'SET A', 'SET A', 'SET A', 'SET A', 'SET A']",,True
+hard,Set coconut water to about 1.375 L,"{'A': 'coconut water', 'B': 'sparkling water', 'C': 'water'}","['SET A', 'SET A', 'SET A', 'SET A', 'SET A', 'SET A']",,True
+hard,Add 0.875 L of water each,"{'A': 'coconut water', 'B': 'sparkling water', 'C': 'water'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,Add 1.375 L of water each,"{'A': 'coconut water', 'B': 'sparkling water', 'C': 'water'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,Add 0.875 L of coconut water each,"{'A': 'coconut water', 'B': 'sparkling water', 'C': 'water'}","['ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A']",,True
+hard,Add 1.375 L of coconut water each,"{'A': 'coconut water', 'B': 'sparkling water', 'C': 'water'}","['ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A']",,True
+hard,Remove 0.875 L of water later,"{'A': 'coconut water', 'B': 'sparkling water', 'C': 'water'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'SUB C']",,False
+hard,Remove 1.375 L of water later,"{'A': 'coconut water', 'B': 'sparkling water', 'C': 'water'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,Remove 0.875 L of coconut water later,"{'A': 'coconut water', 'B': 'sparkling water', 'C': 'water'}","['SUB A', 'SUB A', 'SUB A', 'SUB A', 'SUB A', 'SUB A']",,True
+hard,Remove 1.375 L of coconut water later,"{'A': 'coconut water', 'B': 'sparkling water', 'C': 'water'}","['SUB A', 'SUB A', 'SUB A', 'SUB A', 'SUB A', 'SUB A']",,True
+hard,Add 0.875 L of water?,"{'A': 'coconut water', 'B': 'sparkling water', 'C': 'water'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,Add 1.375 L of water?,"{'A': 'coconut water', 'B': 'sparkling water', 'C': 'water'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,Add 0.875 L of coconut water?,"{'A': 'coconut water', 'B': 'sparkling water', 'C': 'water'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,Add 1.375 L of coconut water?,"{'A': 'coconut water', 'B': 'sparkling water', 'C': 'water'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,Don’t add 0.875 L of water,"{'A': 'coconut water', 'B': 'sparkling water', 'C': 'water'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,Don’t add 1.375 L of water,"{'A': 'coconut water', 'B': 'sparkling water', 'C': 'water'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,Don’t add 0.875 L of coconut water,"{'A': 'coconut water', 'B': 'sparkling water', 'C': 'water'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,Don’t add 1.375 L of coconut water,"{'A': 'coconut water', 'B': 'sparkling water', 'C': 'water'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,पानी में 0.875 लीटर जोड़ दो,"{'A': 'ठंडा पानी', 'B': 'नारियल पानी', 'C': 'पानी'}","['ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C']",ADD C,True
+hard,पानी में 1.375 लीटर जोड़ दो,"{'A': 'ठंडा पानी', 'B': 'नारियल पानी', 'C': 'पानी'}","['ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C']",ADD C,True
+hard,नारियल पानी में 0.875 लीटर जोड़ दो,"{'A': 'ठंडा पानी', 'B': 'नारियल पानी', 'C': 'पानी'}","['ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B']",ADD B,True
+hard,नारियल पानी में 1.375 लीटर जोड़ दो,"{'A': 'ठंडा पानी', 'B': 'नारियल पानी', 'C': 'पानी'}","['ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B']",ADD B,True
+hard,पानी 0.875 लीटर और डाल दीजिए,"{'A': 'ठंडा पानी', 'B': 'नारियल पानी', 'C': 'पानी'}","['ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C']",ADD C,True
+hard,पानी 1.375 लीटर और डाल दीजिए,"{'A': 'ठंडा पानी', 'B': 'नारियल पानी', 'C': 'पानी'}","['ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C']",ADD C,True
+hard,नारियल पानी 0.875 लीटर और डाल दीजिए,"{'A': 'ठंडा पानी', 'B': 'नारियल पानी', 'C': 'पानी'}","['ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B']",ADD B,True
+hard,नारियल पानी 1.375 लीटर और डाल दीजिए,"{'A': 'ठंडा पानी', 'B': 'नारियल पानी', 'C': 'पानी'}","['ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B']",ADD B,True
+hard,0.875 लीटर पानी और दीजिए,"{'A': 'ठंडा पानी', 'B': 'नारियल पानी', 'C': 'पानी'}","['ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C']",ADD C,True
+hard,1.375 लीटर पानी और दीजिए,"{'A': 'ठंडा पानी', 'B': 'नारियल पानी', 'C': 'पानी'}","['ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C']",ADD C,True
+hard,0.875 लीटर नारियल पानी और दीजिए,"{'A': 'ठंडा पानी', 'B': 'नारियल पानी', 'C': 'पानी'}","['ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B']",ADD B,True
+hard,1.375 लीटर नारियल पानी और दीजिए,"{'A': 'ठंडा पानी', 'B': 'नारियल पानी', 'C': 'पानी'}","['ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B']",ADD B,True
+hard,पानी बस 0.875 लीटर चाहिए,"{'A': 'ठंडा पानी', 'B': 'नारियल पानी', 'C': 'पानी'}","['SET C', 'SET C', 'SET C', 'SET C', 'SET C', 'SET C']",SET C,True
+hard,पानी बस 1.375 लीटर चाहिए,"{'A': 'ठंडा पानी', 'B': 'नारियल पानी', 'C': 'पानी'}","['SET C', 'SET C', 'SET C', 'SET C', 'SET C', 'SET C']",SET C,True
+hard,नारियल पानी बस 0.875 लीटर चाहिए,"{'A': 'ठंडा पानी', 'B': 'नारियल पानी', 'C': 'पानी'}","['SET B', 'SET B', 'SET B', 'SET B', 'SET B', 'SET B']",SET B,True
+hard,नारियल पानी बस 1.375 लीटर चाहिए,"{'A': 'ठंडा पानी', 'B': 'नारियल पानी', 'C': 'पानी'}","['SET B', 'SET B', 'SET B', 'SET B', 'SET B', 'SET B']",SET B,True
+hard,पानी कुल 0.875 लीटर रखिए,"{'A': 'ठंडा पानी', 'B': 'नारियल पानी', 'C': 'पानी'}","['SET C', 'SET C', 'SET C', 'SET C', 'SET C', 'SET C']",SET C,True
+hard,पानी कुल 1.375 लीटर रखिए,"{'A': 'ठंडा पानी', 'B': 'नारियल पानी', 'C': 'पानी'}","['SET C', 'SET C', 'SET C', 'SET C', 'SET C', 'SET C']",SET C,True
+hard,नारियल पानी कुल 0.875 लीटर रखिए,"{'A': 'ठंडा पानी', 'B': 'नारियल पानी', 'C': 'पानी'}","['SET B', 'SET B', 'SET B', 'SET B', 'SET B', 'SET B']",SET B,True
+hard,नारियल पानी कुल 1.375 लीटर रखिए,"{'A': 'ठंडा पानी', 'B': 'नारियल पानी', 'C': 'पानी'}","['SET B', 'SET B', 'SET B', 'SET B', 'SET B', 'SET B']",SET B,True
+hard,पानी की मात्रा 0.875 लीटर रखना,"{'A': 'ठंडा पानी', 'B': 'नारियल पानी', 'C': 'पानी'}","['SET C', 'SET C', 'SET C', 'SET C', 'SET C', 'SET C']",SET C,True
+hard,पानी की मात्रा 1.375 लीटर रखना,"{'A': 'ठंडा पानी', 'B': 'नारियल पानी', 'C': 'पानी'}","['SET C', 'SET C', 'SET C', 'SET C', 'SET C', 'SET C']",SET C,True
+hard,नारियल पानी की मात्रा 0.875 लीटर रखना,"{'A': 'ठंडा पानी', 'B': 'नारियल पानी', 'C': 'पानी'}","['SET B', 'SET B', 'SET B', 'SET B', 'SET B', 'SET B']",SET B,True
+hard,नारियल पानी की मात्रा 1.375 लीटर रखना,"{'A': 'ठंडा पानी', 'B': 'नारियल पानी', 'C': 'पानी'}","['SET B', 'SET B', 'SET B', 'SET B', 'SET B', 'SET B']",SET B,True
+hard,पानी में से 0.875 लीटर निकाल दो,"{'A': 'ठंडा पानी', 'B': 'नारियल पानी', 'C': 'पानी'}","['SUB C', 'SUB C', 'SUB C', 'SUB C', 'SUB C', 'SUB C']",SUB C,True
+hard,पानी में से 1.375 लीटर निकाल दो,"{'A': 'ठंडा पानी', 'B': 'नारियल पानी', 'C': 'पानी'}","['SUB C', 'SUB C', 'SUB C', 'SUB C', 'SUB C', 'SUB C']",SUB C,True
+hard,नारियल पानी में से 0.875 लीटर निकाल दो,"{'A': 'ठंडा पानी', 'B': 'नारियल पानी', 'C': 'पानी'}","['SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B']",SUB B,True
+hard,नारियल पानी में से 1.375 लीटर निकाल दो,"{'A': 'ठंडा पानी', 'B': 'नारियल पानी', 'C': 'पानी'}","['SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B']",SUB B,True
+hard,0.875 लीटर पानी हटा दीजिए,"{'A': 'ठंडा पानी', 'B': 'नारियल पानी', 'C': 'पानी'}","['SUB C', 'SUB C', 'SUB C', 'SUB C', 'SUB C', 'SUB C']",SUB C,True
+hard,1.375 लीटर पानी हटा दीजिए,"{'A': 'ठंडा पानी', 'B': 'नारियल पानी', 'C': 'पानी'}","['SUB C', 'SUB C', 'SUB C', 'SUB C', 'SUB C', 'SUB C']",SUB C,True
+hard,0.875 लीटर नारियल पानी हटा दीजिए,"{'A': 'ठंडा पानी', 'B': 'नारियल पानी', 'C': 'पानी'}","['SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B']",SUB B,True
+hard,1.375 लीटर नारियल पानी हटा दीजिए,"{'A': 'ठंडा पानी', 'B': 'नारियल पानी', 'C': 'पानी'}","['SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B']",SUB B,True
+hard,पानी 0.875 लीटर कम कर दो,"{'A': 'ठंडा पानी', 'B': 'नारियल पानी', 'C': 'पानी'}","['SUB C', 'SUB C', 'SUB C', 'SUB C', 'SUB C', 'SUB C']",SUB C,True
+hard,पानी 1.375 लीटर कम कर दो,"{'A': 'ठंडा पानी', 'B': 'नारियल पानी', 'C': 'पानी'}","['SUB C', 'SUB C', 'SUB C', 'SUB C', 'SUB C', 'SUB C']",SUB C,True
+hard,नारियल पानी 0.875 लीटर कम कर दो,"{'A': 'ठंडा पानी', 'B': 'नारियल पानी', 'C': 'पानी'}","['SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B']",SUB B,True
+hard,नारियल पानी 1.375 लीटर कम कर दो,"{'A': 'ठंडा पानी', 'B': 'नारियल पानी', 'C': 'पानी'}","['SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B']",SUB B,True
+hard,पानी 0.875 लीटर और मत डालो,"{'A': 'ठंडा पानी', 'B': 'नारियल पानी', 'C': 'पानी'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,पानी 1.375 लीटर और मत डालो,"{'A': 'ठंडा पानी', 'B': 'नारियल पानी', 'C': 'पानी'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,नारियल पानी 0.875 लीटर और मत डालो,"{'A': 'ठंडा पानी', 'B': 'नारियल पानी', 'C': 'पानी'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,नारियल पानी 1.375 लीटर और मत डालो,"{'A': 'ठंडा पानी', 'B': 'नारियल पानी', 'C': 'पानी'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,पानी 0.875 लीटर कम नहीं करना,"{'A': 'ठंडा पानी', 'B': 'नारियल पानी', 'C': 'पानी'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,पानी 1.375 लीटर कम नहीं करना,"{'A': 'ठंडा पानी', 'B': 'नारियल पानी', 'C': 'पानी'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,नारियल पानी 0.875 लीटर कम नहीं करना,"{'A': 'ठंडा पानी', 'B': 'नारियल पानी', 'C': 'पानी'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,नारियल पानी 1.375 लीटर कम नहीं करना,"{'A': 'ठंडा पानी', 'B': 'नारियल पानी', 'C': 'पानी'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,पानी 0.875 लीटर या ठंडा पानी,"{'A': 'ठंडा पानी', 'B': 'नारियल पानी', 'C': 'पानी'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,पानी 1.375 लीटर या ठंडा पानी,"{'A': 'ठंडा पानी', 'B': 'नारियल पानी', 'C': 'पानी'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,नारियल पानी 0.875 लीटर या ठंडा पानी,"{'A': 'ठंडा पानी', 'B': 'नारियल पानी', 'C': 'पानी'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,नारियल पानी 1.375 लीटर या ठंडा पानी,"{'A': 'ठंडा पानी', 'B': 'नारियल पानी', 'C': 'पानी'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,पानी कम से कम 0.875 लीटर रखिए,"{'A': 'ठंडा पानी', 'B': 'नारियल पानी', 'C': 'पानी'}","['SET C', 'SET C', 'SET C', 'SET C', 'SET C', 'SET C']",,True
+hard,पानी कम से कम 1.375 लीटर रखिए,"{'A': 'ठंडा पानी', 'B': 'नारियल पानी', 'C': 'पानी'}","['SET C', 'SET C', 'SET C', 'SET C', 'SET C', 'SET C']",,True
+hard,नारियल पानी कम से कम 0.875 लीटर रखिए,"{'A': 'ठंडा पानी', 'B': 'नारियल पानी', 'C': 'पानी'}","['SET B', 'SET B', 'SET B', 'SET B', 'SET B', 'SET B']",,True
+hard,नारियल पानी कम से कम 1.375 लीटर रखिए,"{'A': 'ठंडा पानी', 'B': 'नारियल पानी', 'C': 'पानी'}","['SET B', 'SET B', 'SET B', 'SET B', 'SET B', 'SET B']",,True
+hard,पानी 0.875 लीटर और डालना था,"{'A': 'ठंडा पानी', 'B': 'नारियल पानी', 'C': 'पानी'}","['ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C']",,True
+hard,पानी 1.375 लीटर और डालना था,"{'A': 'ठंडा पानी', 'B': 'नारियल पानी', 'C': 'पानी'}","['ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C']",,True
+hard,नारियल पानी 0.875 लीटर और डालना था,"{'A': 'ठंडा पानी', 'B': 'नारियल पानी', 'C': 'पानी'}","['ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B']",,True
+hard,नारियल पानी 1.375 लीटर और डालना था,"{'A': 'ठंडा पानी', 'B': 'नारियल पानी', 'C': 'पानी'}","['ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B']",,True
+hard,पानी शायद 0.875 लीटर चाहिए,"{'A': 'ठंडा पानी', 'B': 'नारियल पानी', 'C': 'पानी'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,पानी शायद 1.375 लीटर चाहिए,"{'A': 'ठंडा पानी', 'B': 'नारियल पानी', 'C': 'पानी'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,नारियल पानी शायद 0.875 लीटर चाहिए,"{'A': 'ठंडा पानी', 'B': 'नारियल पानी', 'C': 'पानी'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,नारियल पानी शायद 1.375 लीटर चाहिए,"{'A': 'ठंडा पानी', 'B': 'नारियल पानी', 'C': 'पानी'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,पानी 0.875 लीटर घटाओ फिर बढ़ाओ,"{'A': 'ठंडा पानी', 'B': 'नारियल पानी', 'C': 'पानी'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,पानी 1.375 लीटर घटाओ फिर बढ़ाओ,"{'A': 'ठंडा पानी', 'B': 'नारियल पानी', 'C': 'पानी'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,नारियल पानी 0.875 लीटर घटाओ फिर बढ़ाओ,"{'A': 'ठंडा पानी', 'B': 'नारियल पानी', 'C': 'पानी'}","['ASK', 'ASK', 'ASK', 'ASK', 'SUB B', 'ASK']",,False
+hard,नारियल पानी 1.375 लीटर घटाओ फिर बढ़ाओ,"{'A': 'ठंडा पानी', 'B': 'नारियल पानी', 'C': 'पानी'}","['ASK', 'SUB B', 'ASK', 'ASK', 'SUB B', 'ASK']",,False
+hard,ताज़ा पानी 0.875 लीटर बढ़ाओ,"{'A': 'ठंडा पानी', 'B': 'नारियल पानी', 'C': 'पानी'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,ताज़ा पानी 1.375 लीटर बढ़ाओ,"{'A': 'ठंडा पानी', 'B': 'नारियल पानी', 'C': 'पानी'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,ताज़ा नारियल पानी 0.875 लीटर बढ़ाओ,"{'A': 'ठंडा पानी', 'B': 'नारियल पानी', 'C': 'पानी'}","['ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B']",,True
+hard,ताज़ा नारियल पानी 1.375 लीटर बढ़ाओ,"{'A': 'ठंडा पानी', 'B': 'नारियल पानी', 'C': 'पानी'}","['ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B']",,True
+hard,पानी 0.875 लीटर घटाओ?,"{'A': 'ठंडा पानी', 'B': 'नारियल पानी', 'C': 'पानी'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,पानी 1.375 लीटर घटाओ?,"{'A': 'ठंडा पानी', 'B': 'नारियल पानी', 'C': 'पानी'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,नारियल पानी 0.875 लीटर घटाओ?,"{'A': 'ठंडा पानी', 'B': 'नारियल पानी', 'C': 'पानी'}","['ASK', 'ASK', 'SUB B', 'ASK', 'ASK', 'SUB B']",,False
+hard,नारियल पानी 1.375 लीटर घटाओ?,"{'A': 'ठंडा पानी', 'B': 'नारियल पानी', 'C': 'पानी'}","['ASK', 'SUB B', 'SUB B', 'ASK', 'SUB B', 'SUB B']",,False
+hard,पानी 0.875 लीटर बढ़ाओ अगर सस्ता है,"{'A': 'ठंडा पानी', 'B': 'नारियल पानी', 'C': 'पानी'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,पानी 1.375 लीटर बढ़ाओ अगर सस्ता है,"{'A': 'ठंडा पानी', 'B': 'नारियल पानी', 'C': 'पानी'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,नारियल पानी 0.875 लीटर बढ़ाओ अगर सस्ता है,"{'A': 'ठंडा पानी', 'B': 'नारियल पानी', 'C': 'पानी'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,नारियल पानी 1.375 लीटर बढ़ाओ अगर सस्ता है,"{'A': 'ठंडा पानी', 'B': 'नारियल पानी', 'C': 'पानी'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,पानी करीब 0.875 लीटर रखो,"{'A': 'ठंडा पानी', 'B': 'नारियल पानी', 'C': 'पानी'}","['SET C', 'SET C', 'SET C', 'SET C', 'SET C', 'SET C']",,True
+hard,पानी करीब 1.375 लीटर रखो,"{'A': 'ठंडा पानी', 'B': 'नारियल पानी', 'C': 'पानी'}","['SET C', 'SET C', 'SET C', 'SET C', 'SET C', 'SET C']",,True
+hard,नारियल पानी करीब 0.875 लीटर रखो,"{'A': 'ठंडा पानी', 'B': 'नारियल पानी', 'C': 'पानी'}","['SET B', 'SET B', 'SET B', 'SET B', 'SET B', 'SET B']",,True
+hard,नारियल पानी करीब 1.375 लीटर रखो,"{'A': 'ठंडा पानी', 'B': 'नारियल पानी', 'C': 'पानी'}","['SET B', 'SET B', 'SET B', 'SET B', 'SET B', 'SET B']",,True
+hard,पानी 0.875 लीटर कल चाहिए,"{'A': 'ठंडा पानी', 'B': 'नारियल पानी', 'C': 'पानी'}","['SET C', 'ADD C', 'SET C', 'ADD C', 'ADD C', 'ADD C']",,False
+hard,पानी 1.375 लीटर कल चाहिए,"{'A': 'ठंडा पानी', 'B': 'नारियल पानी', 'C': 'पानी'}","['ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C']",,True
+hard,नारियल पानी 0.875 लीटर कल चाहिए,"{'A': 'ठंडा पानी', 'B': 'नारियल पानी', 'C': 'पानी'}","['ADD B', 'ADD B', 'SET B', 'ADD B', 'ADD B', 'ADD B']",,False
+hard,नारियल पानी 1.375 लीटर कल चाहिए,"{'A': 'ठंडा पानी', 'B': 'नारियल पानी', 'C': 'पानी'}","['ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B']",,True
+hard,अजून 0.875 लिटर पाणी घाला,"{'A': 'गरम पाणी', 'B': 'नारळ पाणी', 'C': 'पाणी'}","['ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C']",ADD C,True
+hard,अजून 1.375 लिटर पाणी घाला,"{'A': 'गरम पाणी', 'B': 'नारळ पाणी', 'C': 'पाणी'}","['ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C']",ADD C,True
+hard,अजून 0.875 लिटर नारळ पाणी घाला,"{'A': 'गरम पाणी', 'B': 'नारळ पाणी', 'C': 'पाणी'}","['ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B']",ADD B,True
+hard,अजून 1.375 लिटर नारळ पाणी घाला,"{'A': 'गरम पाणी', 'B': 'नारळ पाणी', 'C': 'पाणी'}","['ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B']",ADD B,True
+hard,पाणी आणखी 0.875 लिटर हवे,"{'A': 'गरम पाणी', 'B': 'नारळ पाणी', 'C': 'पाणी'}","['ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C']",ADD C,True
+hard,पाणी आणखी 1.375 लिटर हवे,"{'A': 'गरम पाणी', 'B': 'नारळ पाणी', 'C': 'पाणी'}","['ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C']",ADD C,True
+hard,नारळ पाणी आणखी 0.875 लिटर हवे,"{'A': 'गरम पाणी', 'B': 'नारळ पाणी', 'C': 'पाणी'}","['ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B']",ADD B,True
+hard,नारळ पाणी आणखी 1.375 लिटर हवे,"{'A': 'गरम पाणी', 'B': 'नारळ पाणी', 'C': 'पाणी'}","['ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B']",ADD B,True
+hard,कृपया पाणी 0.875 लिटर वाढवा,"{'A': 'गरम पाणी', 'B': 'नारळ पाणी', 'C': 'पाणी'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",ADD C,True
+hard,कृपया पाणी 1.375 लिटर वाढवा,"{'A': 'गरम पाणी', 'B': 'नारळ पाणी', 'C': 'पाणी'}","['ASK', 'ASK', 'ASK', 'ASK', 'ADD C', 'ADD C']",ADD C,False
+hard,कृपया नारळ पाणी 0.875 लिटर वाढवा,"{'A': 'गरम पाणी', 'B': 'नारळ पाणी', 'C': 'पाणी'}","['ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B']",ADD B,True
+hard,कृपया नारळ पाणी 1.375 लिटर वाढवा,"{'A': 'गरम पाणी', 'B': 'नारळ पाणी', 'C': 'पाणी'}","['ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B']",ADD B,True
+hard,पाणी नेमके 0.875 लिटर ठेवा,"{'A': 'गरम पाणी', 'B': 'नारळ पाणी', 'C': 'पाणी'}","['SET C', 'SET C', 'SET C', 'SET C', 'SET C', 'SET C']",SET C,True
+hard,पाणी नेमके 1.375 लिटर ठेवा,"{'A': 'गरम पाणी', 'B': 'नारळ पाणी', 'C': 'पाणी'}","['SET C', 'SET C', 'SET C', 'SET C', 'SET C', 'SET C']",SET C,True
+hard,नारळ पाणी नेमके 0.875 लिटर ठेवा,"{'A': 'गरम पाणी', 'B': 'नारळ पाणी', 'C': 'पाणी'}","['SET B', 'SET B', 'SET B', 'SET B', 'SET B', 'SET B']",SET B,True
+hard,नारळ पाणी नेमके 1.375 लिटर ठेवा,"{'A': 'गरम पाणी', 'B': 'नारळ पाणी', 'C': 'पाणी'}","['SET B', 'SET B', 'SET B', 'SET B', 'SET B', 'SET B']",SET B,True
+hard,पाणी एकूण 0.875 लिटर करा,"{'A': 'गरम पाणी', 'B': 'नारळ पाणी', 'C': 'पाणी'}","['SET C', 'SET C', 'SET C', 'SET C', 'SET C', 'SET C']",SET C,True
+hard,पाणी एकूण 1.375 लिटर करा,"{'A': 'गरम पाणी', 'B': 'नारळ पाणी', 'C': 'पाणी'}","['SET C', 'SET C', 'SET C', 'SET C', 'SET C', 'SET C']",SET C,True
+hard,नारळ पाणी एकूण 0.875 लिटर करा,"{'A': 'गरम पाणी', 'B': 'नारळ पाणी', 'C': 'पाणी'}","['SET B', 'SET B', 'SET B', 'SET B', 'SET B', 'SET B']",SET B,True
+hard,नारळ पाणी एकूण 1.375 लिटर करा,"{'A': 'गरम पाणी', 'B': 'नारळ पाणी', 'C': 'पाणी'}","['SET B', 'SET B', 'SET B', 'SET B', 'SET B', 'SET B']",SET B,True
+hard,पाणी फक्त 0.875 लिटर पाहिजे,"{'A': 'गरम पाणी', 'B': 'नारळ पाणी', 'C': 'पाणी'}","['SET C', 'SET C', 'SET C', 'SET C', 'SET C', 'SET C']",SET C,True
+hard,पाणी फक्त 1.375 लिटर पाहिजे,"{'A': 'गरम पाणी', 'B': 'नारळ पाणी', 'C': 'पाणी'}","['SET C', 'SET C', 'SET C', 'SET C', 'SET C', 'SET C']",SET C,True
+hard,नारळ पाणी फक्त 0.875 लिटर पाहिजे,"{'A': 'गरम पाणी', 'B': 'नारळ पाणी', 'C': 'पाणी'}","['SET B', 'SET B', 'SET B', 'SET B', 'SET B', 'SET B']",SET B,True
+hard,नारळ पाणी फक्त 1.375 लिटर पाहिजे,"{'A': 'गरम पाणी', 'B': 'नारळ पाणी', 'C': 'पाणी'}","['SET B', 'SET B', 'SET B', 'SET B', 'SET B', 'SET B']",SET B,True
+hard,पाणी मधून 0.875 लिटर वजा करा,"{'A': 'गरम पाणी', 'B': 'नारळ पाणी', 'C': 'पाणी'}","['SUB C', 'SUB C', 'SUB C', 'SUB C', 'SUB C', 'SUB C']",SUB C,True
+hard,पाणी मधून 1.375 लिटर वजा करा,"{'A': 'गरम पाणी', 'B': 'नारळ पाणी', 'C': 'पाणी'}","['SUB C', 'SUB C', 'SUB C', 'SUB C', 'SUB C', 'SUB C']",SUB C,True
+hard,नारळ पाणी मधून 0.875 लिटर वजा करा,"{'A': 'गरम पाणी', 'B': 'नारळ पाणी', 'C': 'पाणी'}","['SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B']",SUB B,True
+hard,नारळ पाणी मधून 1.375 लिटर वजा करा,"{'A': 'गरम पाणी', 'B': 'नारळ पाणी', 'C': 'पाणी'}","['SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B']",SUB B,True
+hard,0.875 लिटर पाणी कमी करा,"{'A': 'गरम पाणी', 'B': 'नारळ पाणी', 'C': 'पाणी'}","['SUB C', 'SUB C', 'SUB C', 'SUB C', 'SUB C', 'SUB C']",SUB C,True
+hard,1.375 लिटर पाणी कमी करा,"{'A': 'गरम पाणी', 'B': 'नारळ पाणी', 'C': 'पाणी'}","['SUB C', 'SUB C', 'SUB C', 'SUB C', 'SUB C', 'SUB C']",SUB C,True
+hard,0.875 लिटर नारळ पाणी कमी करा,"{'A': 'गरम पाणी', 'B': 'नारळ पाणी', 'C': 'पाणी'}","['SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B']",SUB B,True
+hard,1.375 लिटर नारळ पाणी कमी करा,"{'A': 'गरम पाणी', 'B': 'नारळ पाणी', 'C': 'पाणी'}","['SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B']",SUB B,True
+hard,कृपया पाणी 0.875 लिटर कमी करा,"{'A': 'गरम पाणी', 'B': 'नारळ पाणी', 'C': 'पाणी'}","['ASK', 'ASK', 'ASK', 'ASK', 'SUB C', 'SUB C']",SUB C,False
+hard,कृपया पाणी 1.375 लिटर कमी करा,"{'A': 'गरम पाणी', 'B': 'नारळ पाणी', 'C': 'पाणी'}","['ASK', 'ASK', 'SUB C', 'SUB C', 'SUB C', 'SUB C']",SUB C,False
+hard,कृपया नारळ पाणी 0.875 लिटर कमी करा,"{'A': 'गरम पाणी', 'B': 'नारळ पाणी', 'C': 'पाणी'}","['SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B']",SUB B,True
+hard,कृपया नारळ पाणी 1.375 लिटर कमी करा,"{'A': 'गरम पाणी', 'B': 'नारळ पाणी', 'C': 'पाणी'}","['SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B']",SUB B,True
+hard,पाणी 0.875 लिटर वाढवू नका,"{'A': 'गरम पाणी', 'B': 'नारळ पाणी', 'C': 'पाणी'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,पाणी 1.375 लिटर वाढवू नका,"{'A': 'गरम पाणी', 'B': 'नारळ पाणी', 'C': 'पाणी'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,नारळ पाणी 0.875 लिटर वाढवू नका,"{'A': 'गरम पाणी', 'B': 'नारळ पाणी', 'C': 'पाणी'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,नारळ पाणी 1.375 लिटर वाढवू नका,"{'A': 'गरम पाणी', 'B': 'नारळ पाणी', 'C': 'पाणी'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,पाणी 0.875 लिटर कमी नको,"{'A': 'गरम पाणी', 'B': 'नारळ पाणी', 'C': 'पाणी'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,पाणी 1.375 लिटर कमी नको,"{'A': 'गरम पाणी', 'B': 'नारळ पाणी', 'C': 'पाणी'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,नारळ पाणी 0.875 लिटर कमी नको,"{'A': 'गरम पाणी', 'B': 'नारळ पाणी', 'C': 'पाणी'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,नारळ पाणी 1.375 लिटर कमी नको,"{'A': 'गरम पाणी', 'B': 'नारळ पाणी', 'C': 'पाणी'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,पाणी किंवा गरम पाणी 0.875 लिटर घाला,"{'A': 'गरम पाणी', 'B': 'नारळ पाणी', 'C': 'पाणी'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,पाणी किंवा गरम पाणी 1.375 लिटर घाला,"{'A': 'गरम पाणी', 'B': 'नारळ पाणी', 'C': 'पाणी'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,नारळ पाणी किंवा गरम पाणी 0.875 लिटर घाला,"{'A': 'गरम पाणी', 'B': 'नारळ पाणी', 'C': 'पाणी'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,नारळ पाणी किंवा गरम पाणी 1.375 लिटर घाला,"{'A': 'गरम पाणी', 'B': 'नारळ पाणी', 'C': 'पाणी'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,पाणी 0.875 लिटर वाढवा का?,"{'A': 'गरम पाणी', 'B': 'नारळ पाणी', 'C': 'पाणी'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,पाणी 1.375 लिटर वाढवा का?,"{'A': 'गरम पाणी', 'B': 'नारळ पाणी', 'C': 'पाणी'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,नारळ पाणी 0.875 लिटर वाढवा का?,"{'A': 'गरम पाणी', 'B': 'नारळ पाणी', 'C': 'पाणी'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,नारळ पाणी 1.375 लिटर वाढवा का?,"{'A': 'गरम पाणी', 'B': 'नारळ पाणी', 'C': 'पाणी'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,पाणी 0.875 लिटर वाढवा पण उद्या,"{'A': 'गरम पाणी', 'B': 'नारळ पाणी', 'C': 'पाणी'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,पाणी 1.375 लिटर वाढवा पण उद्या,"{'A': 'गरम पाणी', 'B': 'नारळ पाणी', 'C': 'पाणी'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,नारळ पाणी 0.875 लिटर वाढवा पण उद्या,"{'A': 'गरम पाणी', 'B': 'नारळ पाणी', 'C': 'पाणी'}","['ASK', 'ASK', 'ASK', 'ASK', 'ADD B', 'ASK']",,False
+hard,नारळ पाणी 1.375 लिटर वाढवा पण उद्या,"{'A': 'गरम पाणी', 'B': 'नारळ पाणी', 'C': 'पाणी'}","['ASK', 'ASK', 'ASK', 'ASK', 'ADD B', 'ASK']",,False
+hard,पाणी जवळपास 0.875 लिटर ठेवा,"{'A': 'गरम पाणी', 'B': 'नारळ पाणी', 'C': 'पाणी'}","['SET C', 'SET C', 'SET C', 'SET C', 'SET C', 'SET C']",,True
+hard,पाणी जवळपास 1.375 लिटर ठेवा,"{'A': 'गरम पाणी', 'B': 'नारळ पाणी', 'C': 'पाणी'}","['SET C', 'SET C', 'SET C', 'SET C', 'SET C', 'SET C']",,True
+hard,नारळ पाणी जवळपास 0.875 लिटर ठेवा,"{'A': 'गरम पाणी', 'B': 'नारळ पाणी', 'C': 'पाणी'}","['SET B', 'SET B', 'SET B', 'SET B', 'SET B', 'SET B']",,True
+hard,नारळ पाणी जवळपास 1.375 लिटर ठेवा,"{'A': 'गरम पाणी', 'B': 'नारळ पाणी', 'C': 'पाणी'}","['SET B', 'SET B', 'SET B', 'SET B', 'SET B', 'SET B']",,True
+hard,पाणी 0.875 लिटर वाढवा आणि कमी करा,"{'A': 'गरम पाणी', 'B': 'नारळ पाणी', 'C': 'पाणी'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,पाणी 1.375 लिटर वाढवा आणि कमी करा,"{'A': 'गरम पाणी', 'B': 'नारळ पाणी', 'C': 'पाणी'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,नारळ पाणी 0.875 लिटर वाढवा आणि कमी करा,"{'A': 'गरम पाणी', 'B': 'नारळ पाणी', 'C': 'पाणी'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,नारळ पाणी 1.375 लिटर वाढवा आणि कमी करा,"{'A': 'गरम पाणी', 'B': 'नारळ पाणी', 'C': 'पाणी'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,ताजे पाणी 0.875 लिटर वाढवा,"{'A': 'गरम पाणी', 'B': 'नारळ पाणी', 'C': 'पाणी'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,ताजे पाणी 1.375 लिटर वाढवा,"{'A': 'गरम पाणी', 'B': 'नारळ पाणी', 'C': 'पाणी'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,ताजे नारळ पाणी 0.875 लिटर वाढवा,"{'A': 'गरम पाणी', 'B': 'नारळ पाणी', 'C': 'पाणी'}","['ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B']",,True
+hard,ताजे नारळ पाणी 1.375 लिटर वाढवा,"{'A': 'गरम पाणी', 'B': 'नारळ पाणी', 'C': 'पाणी'}","['ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B']",,True
+hard,पाणी किमान 0.875 लिटर ठेवा,"{'A': 'गरम पाणी', 'B': 'नारळ पाणी', 'C': 'पाणी'}","['SET C', 'SET C', 'SET C', 'SET C', 'SET C', 'SET C']",,True
+hard,पाणी किमान 1.375 लिटर ठेवा,"{'A': 'गरम पाणी', 'B': 'नारळ पाणी', 'C': 'पाणी'}","['SET C', 'SET C', 'SET C', 'SET C', 'SET C', 'SET C']",,True
+hard,नारळ पाणी किमान 0.875 लिटर ठेवा,"{'A': 'गरम पाणी', 'B': 'नारळ पाणी', 'C': 'पाणी'}","['SET B', 'SET B', 'SET B', 'SET B', 'SET B', 'SET B']",,True
+hard,नारळ पाणी किमान 1.375 लिटर ठेवा,"{'A': 'गरम पाणी', 'B': 'नारळ पाणी', 'C': 'पाणी'}","['SET B', 'SET B', 'SET B', 'SET B', 'SET B', 'SET B']",,True
+hard,पाणी 0.875 लिटर कमी करायचे होते,"{'A': 'गरम पाणी', 'B': 'नारळ पाणी', 'C': 'पाणी'}","['SUB C', 'SUB C', 'SUB C', 'SUB C', 'SUB C', 'SUB C']",,True
+hard,पाणी 1.375 लिटर कमी करायचे होते,"{'A': 'गरम पाणी', 'B': 'नारळ पाणी', 'C': 'पाणी'}","['SUB C', 'SUB C', 'SUB C', 'SUB C', 'SUB C', 'SUB C']",,True
+hard,नारळ पाणी 0.875 लिटर कमी करायचे होते,"{'A': 'गरम पाणी', 'B': 'नारळ पाणी', 'C': 'पाणी'}","['SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B']",,True
+hard,नारळ पाणी 1.375 लिटर कमी करायचे होते,"{'A': 'गरम पाणी', 'B': 'नारळ पाणी', 'C': 'पाणी'}","['SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B']",,True
+hard,पाणी 0.875 लिटर वाढवा जर मिळाले तर,"{'A': 'गरम पाणी', 'B': 'नारळ पाणी', 'C': 'पाणी'}","['ASK', 'ASK', 'ASK', 'ASK', 'ADD C', 'ASK']",,False
+hard,पाणी 1.375 लिटर वाढवा जर मिळाले तर,"{'A': 'गरम पाणी', 'B': 'नारळ पाणी', 'C': 'पाणी'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,नारळ पाणी 0.875 लिटर वाढवा जर मिळाले तर,"{'A': 'गरम पाणी', 'B': 'नारळ पाणी', 'C': 'पाणी'}","['ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B']",,True
+hard,नारळ पाणी 1.375 लिटर वाढवा जर मिळाले तर,"{'A': 'गरम पाणी', 'B': 'नारळ पाणी', 'C': 'पाणी'}","['ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B']",,True
+hard,पाणी 0.875 लिटर असू द्या का,"{'A': 'गरम पाणी', 'B': 'नारळ पाणी', 'C': 'पाणी'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,पाणी 1.375 लिटर असू द्या का,"{'A': 'गरम पाणी', 'B': 'नारळ पाणी', 'C': 'पाणी'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,नारळ पाणी 0.875 लिटर असू द्या का,"{'A': 'गरम पाणी', 'B': 'नारळ पाणी', 'C': 'पाणी'}","['SET B', 'SET B', 'SET B', 'SET B', 'SET B', 'SET B']",,True
+hard,नारळ पाणी 1.375 लिटर असू द्या का,"{'A': 'गरम पाणी', 'B': 'नारळ पाणी', 'C': 'पाणी'}","['SET B', 'SET B', 'SET B', 'ASK', 'SET B', 'SET B']",,False
+hard,pani 0.875 litre aur jod do,"{'A': 'nariyal pani', 'B': 'pani', 'C': 'thanda pani'}","['ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B']",ADD B,True
+hard,pani 1.375 litre aur jod do,"{'A': 'nariyal pani', 'B': 'pani', 'C': 'thanda pani'}","['ADD B', 'ASK', 'ADD B', 'ADD B', 'ADD B', 'ADD B']",ADD B,False
+hard,nariyal pani 0.875 litre aur jod do,"{'A': 'nariyal pani', 'B': 'pani', 'C': 'thanda pani'}","['ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A']",ADD A,True
+hard,nariyal pani 1.375 litre aur jod do,"{'A': 'nariyal pani', 'B': 'pani', 'C': 'thanda pani'}","['ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A']",ADD A,True
+hard,pani ko 0.875 litre badha dena,"{'A': 'nariyal pani', 'B': 'pani', 'C': 'thanda pani'}","['ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B']",ADD B,True
+hard,pani ko 1.375 litre badha dena,"{'A': 'nariyal pani', 'B': 'pani', 'C': 'thanda pani'}","['ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B']",ADD B,True
+hard,nariyal pani ko 0.875 litre badha dena,"{'A': 'nariyal pani', 'B': 'pani', 'C': 'thanda pani'}","['ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A']",ADD A,True
+hard,nariyal pani ko 1.375 litre badha dena,"{'A': 'nariyal pani', 'B': 'pani', 'C': 'thanda pani'}","['ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A']",ADD A,True
+hard,0.875 litre aur pani chahiye,"{'A': 'nariyal pani', 'B': 'pani', 'C': 'thanda pani'}","['ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B']",ADD B,True
+hard,1.375 litre aur pani chahiye,"{'A': 'nariyal pani', 'B': 'pani', 'C': 'thanda pani'}","['ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B', 'ADD B']",ADD B,True
+hard,0.875 litre aur nariyal pani chahiye,"{'A': 'nariyal pani', 'B': 'pani', 'C': 'thanda pani'}","['ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A']",ADD A,True
+hard,1.375 litre aur nariyal pani chahiye,"{'A': 'nariyal pani', 'B': 'pani', 'C': 'thanda pani'}","['ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A']",ADD A,True
+hard,pani bas 0.875 litre chahiye,"{'A': 'nariyal pani', 'B': 'pani', 'C': 'thanda pani'}","['SET B', 'SET B', 'SET B', 'SET B', 'SET B', 'SET B']",SET B,True
+hard,pani bas 1.375 litre chahiye,"{'A': 'nariyal pani', 'B': 'pani', 'C': 'thanda pani'}","['SET B', 'SET B', 'SET B', 'SET B', 'SET B', 'SET B']",SET B,True
+hard,nariyal pani bas 0.875 litre chahiye,"{'A': 'nariyal pani', 'B': 'pani', 'C': 'thanda pani'}","['SET A', 'SET A', 'SET A', 'SET A', 'SET A', 'SET A']",SET A,True
+hard,nariyal pani bas 1.375 litre chahiye,"{'A': 'nariyal pani', 'B': 'pani', 'C': 'thanda pani'}","['SET A', 'SET A', 'SET A', 'SET A', 'SET A', 'SET A']",SET A,True
+hard,pani ka total 0.875 litre kar do,"{'A': 'nariyal pani', 'B': 'pani', 'C': 'thanda pani'}","['SET B', 'SET B', 'SET B', 'SET B', 'SET B', 'SET B']",SET B,True
+hard,pani ka total 1.375 litre kar do,"{'A': 'nariyal pani', 'B': 'pani', 'C': 'thanda pani'}","['SET B', 'SET B', 'SET B', 'SET B', 'SET B', 'SET B']",SET B,True
+hard,nariyal pani ka total 0.875 litre kar do,"{'A': 'nariyal pani', 'B': 'pani', 'C': 'thanda pani'}","['SET A', 'SET A', 'SET A', 'SET A', 'SET A', 'SET A']",SET A,True
+hard,nariyal pani ka total 1.375 litre kar do,"{'A': 'nariyal pani', 'B': 'pani', 'C': 'thanda pani'}","['SET A', 'SET A', 'SET A', 'SET A', 'SET A', 'SET A']",SET A,True
+hard,pani sirf 0.875 litre rakh dena,"{'A': 'nariyal pani', 'B': 'pani', 'C': 'thanda pani'}","['SET B', 'SET B', 'SET B', 'SET B', 'SET B', 'SET B']",SET B,True
+hard,pani sirf 1.375 litre rakh dena,"{'A': 'nariyal pani', 'B': 'pani', 'C': 'thanda pani'}","['SET B', 'SET B', 'SET B', 'SET B', 'SET B', 'SET B']",SET B,True
+hard,nariyal pani sirf 0.875 litre rakh dena,"{'A': 'nariyal pani', 'B': 'pani', 'C': 'thanda pani'}","['SET A', 'SET A', 'SET A', 'SET A', 'SET A', 'SET A']",SET A,True
+hard,nariyal pani sirf 1.375 litre rakh dena,"{'A': 'nariyal pani', 'B': 'pani', 'C': 'thanda pani'}","['SET A', 'SET A', 'SET A', 'SET A', 'SET A', 'SET A']",SET A,True
+hard,pani se 0.875 litre hata do,"{'A': 'nariyal pani', 'B': 'pani', 'C': 'thanda pani'}","['SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B']",SUB B,True
+hard,pani se 1.375 litre hata do,"{'A': 'nariyal pani', 'B': 'pani', 'C': 'thanda pani'}","['SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B']",SUB B,True
+hard,nariyal pani se 0.875 litre hata do,"{'A': 'nariyal pani', 'B': 'pani', 'C': 'thanda pani'}","['SUB A', 'SUB A', 'SUB A', 'SUB A', 'SUB A', 'SUB A']",SUB A,True
+hard,nariyal pani se 1.375 litre hata do,"{'A': 'nariyal pani', 'B': 'pani', 'C': 'thanda pani'}","['SUB A', 'SUB A', 'SUB A', 'SUB A', 'SUB A', 'SUB A']",SUB A,True
+hard,0.875 litre pani nikaal dena,"{'A': 'nariyal pani', 'B': 'pani', 'C': 'thanda pani'}","['SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B']",SUB B,True
+hard,1.375 litre pani nikaal dena,"{'A': 'nariyal pani', 'B': 'pani', 'C': 'thanda pani'}","['SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B']",SUB B,True
+hard,0.875 litre nariyal pani nikaal dena,"{'A': 'nariyal pani', 'B': 'pani', 'C': 'thanda pani'}","['SUB A', 'SUB A', 'SUB A', 'SUB A', 'SUB A', 'SUB A']",SUB A,True
+hard,1.375 litre nariyal pani nikaal dena,"{'A': 'nariyal pani', 'B': 'pani', 'C': 'thanda pani'}","['SUB A', 'SUB A', 'SUB A', 'SUB A', 'SUB A', 'SUB A']",SUB A,True
+hard,pani 0.875 litre kam kar do,"{'A': 'nariyal pani', 'B': 'pani', 'C': 'thanda pani'}","['SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B']",SUB B,True
+hard,pani 1.375 litre kam kar do,"{'A': 'nariyal pani', 'B': 'pani', 'C': 'thanda pani'}","['SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B']",SUB B,True
+hard,nariyal pani 0.875 litre kam kar do,"{'A': 'nariyal pani', 'B': 'pani', 'C': 'thanda pani'}","['SUB A', 'SUB A', 'SUB A', 'SUB A', 'SUB A', 'SUB A']",SUB A,True
+hard,nariyal pani 1.375 litre kam kar do,"{'A': 'nariyal pani', 'B': 'pani', 'C': 'thanda pani'}","['SUB A', 'SUB A', 'SUB A', 'SUB A', 'SUB A', 'SUB A']",SUB A,True
+hard,pani 0.875 litre kam mat karo,"{'A': 'nariyal pani', 'B': 'pani', 'C': 'thanda pani'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,pani 1.375 litre kam mat karo,"{'A': 'nariyal pani', 'B': 'pani', 'C': 'thanda pani'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,nariyal pani 0.875 litre kam mat karo,"{'A': 'nariyal pani', 'B': 'pani', 'C': 'thanda pani'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,nariyal pani 1.375 litre kam mat karo,"{'A': 'nariyal pani', 'B': 'pani', 'C': 'thanda pani'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,pani 0.875 litre abhi nahi,"{'A': 'nariyal pani', 'B': 'pani', 'C': 'thanda pani'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,pani 1.375 litre abhi nahi,"{'A': 'nariyal pani', 'B': 'pani', 'C': 'thanda pani'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,nariyal pani 0.875 litre abhi nahi,"{'A': 'nariyal pani', 'B': 'pani', 'C': 'thanda pani'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,nariyal pani 1.375 litre abhi nahi,"{'A': 'nariyal pani', 'B': 'pani', 'C': 'thanda pani'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,pani 0.875 litre add karo agar hai,"{'A': 'nariyal pani', 'B': 'pani', 'C': 'thanda pani'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,pani 1.375 litre add karo agar hai,"{'A': 'nariyal pani', 'B': 'pani', 'C': 'thanda pani'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,nariyal pani 0.875 litre add karo agar hai,"{'A': 'nariyal pani', 'B': 'pani', 'C': 'thanda pani'}","['ASK', 'ASK', 'ADD A', 'ADD A', 'ADD A', 'ADD A']",,False
+hard,nariyal pani 1.375 litre add karo agar hai,"{'A': 'nariyal pani', 'B': 'pani', 'C': 'thanda pani'}","['ASK', 'ASK', 'ADD A', 'ADD A', 'ADD A', 'ASK']",,False
+hard,pani 0.875 litre aur ya thanda pani,"{'A': 'nariyal pani', 'B': 'pani', 'C': 'thanda pani'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,pani 1.375 litre aur ya thanda pani,"{'A': 'nariyal pani', 'B': 'pani', 'C': 'thanda pani'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,nariyal pani 0.875 litre aur ya thanda pani,"{'A': 'nariyal pani', 'B': 'pani', 'C': 'thanda pani'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,nariyal pani 1.375 litre aur ya thanda pani,"{'A': 'nariyal pani', 'B': 'pani', 'C': 'thanda pani'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,pani 0.875 litre minimum rakho,"{'A': 'nariyal pani', 'B': 'pani', 'C': 'thanda pani'}","['SET B', 'SET B', 'SET B', 'SET B', 'SET B', 'SET B']",,True
+hard,pani 1.375 litre minimum rakho,"{'A': 'nariyal pani', 'B': 'pani', 'C': 'thanda pani'}","['SET B', 'SET B', 'SET B', 'SET B', 'SET B', 'SET B']",,True
+hard,nariyal pani 0.875 litre minimum rakho,"{'A': 'nariyal pani', 'B': 'pani', 'C': 'thanda pani'}","['SET A', 'SET A', 'SET A', 'SET A', 'SET A', 'SET A']",,True
+hard,nariyal pani 1.375 litre minimum rakho,"{'A': 'nariyal pani', 'B': 'pani', 'C': 'thanda pani'}","['SET A', 'SET A', 'SET A', 'SET A', 'SET A', 'SET A']",,True
+hard,pani 0.875 litre kal add karo,"{'A': 'nariyal pani', 'B': 'pani', 'C': 'thanda pani'}","['ADD B', 'ASK', 'ADD B', 'ADD B', 'ADD B', 'ADD B']",,False
+hard,pani 1.375 litre kal add karo,"{'A': 'nariyal pani', 'B': 'pani', 'C': 'thanda pani'}","['ADD B', 'ASK', 'ADD B', 'ADD B', 'ADD B', 'ADD B']",,False
+hard,nariyal pani 0.875 litre kal add karo,"{'A': 'nariyal pani', 'B': 'pani', 'C': 'thanda pani'}","['ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A']",,True
+hard,nariyal pani 1.375 litre kal add karo,"{'A': 'nariyal pani', 'B': 'pani', 'C': 'thanda pani'}","['ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A']",,True
+hard,pani 0.875 litre kam karo?,"{'A': 'nariyal pani', 'B': 'pani', 'C': 'thanda pani'}","['SUB B', 'ASK', 'ASK', 'ASK', 'SUB B', 'SUB B']",,False
+hard,pani 1.375 litre kam karo?,"{'A': 'nariyal pani', 'B': 'pani', 'C': 'thanda pani'}","['SUB B', 'ASK', 'ASK', 'ASK', 'ASK', 'SUB B']",,False
+hard,nariyal pani 0.875 litre kam karo?,"{'A': 'nariyal pani', 'B': 'pani', 'C': 'thanda pani'}","['SUB A', 'SUB A', 'SUB A', 'SUB A', 'SUB A', 'SUB A']",,True
+hard,nariyal pani 1.375 litre kam karo?,"{'A': 'nariyal pani', 'B': 'pani', 'C': 'thanda pani'}","['SUB A', 'SUB A', 'SUB A', 'SUB A', 'SUB A', 'SUB A']",,True
+hard,pani 0.875 litre aur add karo phir undo,"{'A': 'nariyal pani', 'B': 'pani', 'C': 'thanda pani'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,pani 1.375 litre aur add karo phir undo,"{'A': 'nariyal pani', 'B': 'pani', 'C': 'thanda pani'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,nariyal pani 0.875 litre aur add karo phir undo,"{'A': 'nariyal pani', 'B': 'pani', 'C': 'thanda pani'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,nariyal pani 1.375 litre aur add karo phir undo,"{'A': 'nariyal pani', 'B': 'pani', 'C': 'thanda pani'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,pani almost 0.875 litre rakho,"{'A': 'nariyal pani', 'B': 'pani', 'C': 'thanda pani'}","['SET B', 'SET B', 'SET B', 'SET B', 'SET B', 'SET B']",,True
+hard,pani almost 1.375 litre rakho,"{'A': 'nariyal pani', 'B': 'pani', 'C': 'thanda pani'}","['SET B', 'SET B', 'SET B', 'SET B', 'SET B', 'SET B']",,True
+hard,nariyal pani almost 0.875 litre rakho,"{'A': 'nariyal pani', 'B': 'pani', 'C': 'thanda pani'}","['SET A', 'SET A', 'SET A', 'SET A', 'SET A', 'SET A']",,True
+hard,nariyal pani almost 1.375 litre rakho,"{'A': 'nariyal pani', 'B': 'pani', 'C': 'thanda pani'}","['SET A', 'SET A', 'SET A', 'SET A', 'SET A', 'SET A']",,True
+hard,fresh pani 0.875 litre badhao,"{'A': 'nariyal pani', 'B': 'pani', 'C': 'thanda pani'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,fresh pani 1.375 litre badhao,"{'A': 'nariyal pani', 'B': 'pani', 'C': 'thanda pani'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,fresh nariyal pani 0.875 litre badhao,"{'A': 'nariyal pani', 'B': 'pani', 'C': 'thanda pani'}","['ASK', 'ASK', 'ASK', 'ADD A', 'ADD A', 'ADD A']",,False
+hard,fresh nariyal pani 1.375 litre badhao,"{'A': 'nariyal pani', 'B': 'pani', 'C': 'thanda pani'}","['ASK', 'ASK', 'ASK', 'ADD A', 'ADD A', 'ADD A']",,False
+hard,pani 0.875 litre ghatao nahi,"{'A': 'nariyal pani', 'B': 'pani', 'C': 'thanda pani'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,pani 1.375 litre ghatao nahi,"{'A': 'nariyal pani', 'B': 'pani', 'C': 'thanda pani'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,nariyal pani 0.875 litre ghatao nahi,"{'A': 'nariyal pani', 'B': 'pani', 'C': 'thanda pani'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,nariyal pani 1.375 litre ghatao nahi,"{'A': 'nariyal pani', 'B': 'pani', 'C': 'thanda pani'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,pani 0.875 litre kam ya zyada,"{'A': 'nariyal pani', 'B': 'pani', 'C': 'thanda pani'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,pani 1.375 litre kam ya zyada,"{'A': 'nariyal pani', 'B': 'pani', 'C': 'thanda pani'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,nariyal pani 0.875 litre kam ya zyada,"{'A': 'nariyal pani', 'B': 'pani', 'C': 'thanda pani'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True
+hard,nariyal pani 1.375 litre kam ya zyada,"{'A': 'nariyal pani', 'B': 'pani', 'C': 'thanda pani'}","['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,True

@@ -1,0 +1,829 @@
+requests,packs,worlds,all,fixed,greedy,planned,depth,question
+"('add 1 L of tea',)","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",8,24,8,8,8,1,A
+"('add 1 L of tea',)","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",8,24,8,8,8,1,A
+"('add 1 L of tea',)","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",8,24,8,8,8,1,A
+"('add 1 L of tea',)","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",8,24,8,8,8,1,A
+"('add 1 L of tea',)","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",8,24,8,8,8,1,A
+"('add 1 L of tea',)","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",8,24,8,8,8,1,A
+"('add 1 L of tea',)","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",8,24,0,0,0,0,
+"('add 1 L of tea',)","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",8,24,0,0,0,0,
+"('add 1 L of tea',)","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",8,24,0,0,0,0,
+"('add 2 packs of tea',)","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",8,24,0,0,0,0,
+"('add 2 packs of tea',)","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",8,24,0,0,0,0,
+"('add 2 packs of tea',)","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",8,24,0,0,0,0,
+"('add 2 packs of tea',)","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",8,24,0,0,0,0,
+"('add 2 packs of tea',)","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",8,24,0,0,0,0,
+"('add 2 packs of tea',)","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",8,24,0,0,0,0,
+"('add 2 packs of tea',)","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",8,24,0,0,0,0,
+"('add 2 packs of tea',)","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",8,24,0,0,0,0,
+"('add 2 packs of tea',)","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",8,24,0,0,0,0,
+"('add 500ml of tea',)","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",8,24,8,8,8,1,A
+"('add 500ml of tea',)","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",8,24,8,8,8,1,A
+"('add 500ml of tea',)","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",8,24,8,8,8,1,A
+"('add 500ml of tea',)","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",8,24,8,8,8,1,A
+"('add 500ml of tea',)","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",8,24,8,8,8,1,A
+"('add 500ml of tea',)","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",8,24,8,8,8,1,A
+"('add 500ml of tea',)","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",8,24,0,0,0,0,
+"('add 500ml of tea',)","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",8,24,0,0,0,0,
+"('add 500ml of tea',)","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",8,24,0,0,0,0,
+"('add 1 L of iced tea',)","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",8,24,16,8,8,1,B
+"('add 1 L of iced tea',)","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",8,24,16,8,8,1,B
+"('add 1 L of iced tea',)","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",8,24,0,0,0,0,
+"('add 1 L of iced tea',)","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",8,24,16,8,8,1,B
+"('add 1 L of iced tea',)","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",8,24,16,8,8,1,B
+"('add 1 L of iced tea',)","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",8,24,0,0,0,0,
+"('add 1 L of iced tea',)","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",8,24,16,8,8,1,B
+"('add 1 L of iced tea',)","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",8,24,16,8,8,1,B
+"('add 1 L of iced tea',)","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",8,24,0,0,0,0,
+"('remove 1 L of iced tea',)","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",8,24,16,8,8,1,B
+"('remove 1 L of iced tea',)","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",8,24,16,8,8,1,B
+"('remove 1 L of iced tea',)","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",8,24,0,0,0,0,
+"('remove 1 L of iced tea',)","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",8,24,16,8,8,1,B
+"('remove 1 L of iced tea',)","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",8,24,16,8,8,1,B
+"('remove 1 L of iced tea',)","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",8,24,0,0,0,0,
+"('remove 1 L of iced tea',)","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",8,24,16,8,8,1,B
+"('remove 1 L of iced tea',)","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",8,24,16,8,8,1,B
+"('remove 1 L of iced tea',)","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",8,24,0,0,0,0,
+"('set sugar to 1 kg',)","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",8,24,24,8,8,1,C
+"('set sugar to 1 kg',)","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",8,24,24,8,8,1,C
+"('set sugar to 1 kg',)","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",8,24,24,8,8,1,C
+"('set sugar to 1 kg',)","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",8,24,24,8,8,1,C
+"('set sugar to 1 kg',)","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",8,24,24,8,8,1,C
+"('set sugar to 1 kg',)","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",8,24,24,8,8,1,C
+"('set sugar to 1 kg',)","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",8,24,24,8,8,1,C
+"('set sugar to 1 kg',)","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",8,24,24,8,8,1,C
+"('set sugar to 1 kg',)","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",8,24,24,8,8,1,C
+"('add 1 kg of tea',)","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",8,24,0,0,0,0,
+"('add 1 kg of tea',)","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",8,24,0,0,0,0,
+"('add 1 kg of tea',)","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",8,24,0,0,0,0,
+"('add 1 kg of tea',)","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",8,24,0,0,0,0,
+"('add 1 kg of tea',)","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",8,24,0,0,0,0,
+"('add 1 kg of tea',)","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",8,24,0,0,0,0,
+"('add 1 kg of tea',)","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",8,24,0,0,0,0,
+"('add 1 kg of tea',)","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",8,24,0,0,0,0,
+"('add 1 kg of tea',)","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",8,24,0,0,0,0,
+"('add 1000ml of tea',)","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",8,24,8,8,8,1,A
+"('add 1000ml of tea',)","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",8,24,8,8,8,1,A
+"('add 1000ml of tea',)","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",8,24,8,8,8,1,A
+"('add 1000ml of tea',)","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",8,24,8,8,8,1,A
+"('add 1000ml of tea',)","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",8,24,8,8,8,1,A
+"('add 1000ml of tea',)","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",8,24,8,8,8,1,A
+"('add 1000ml of tea',)","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",8,24,0,0,0,0,
+"('add 1000ml of tea',)","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",8,24,0,0,0,0,
+"('add 1000ml of tea',)","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",8,24,0,0,0,0,
+"('add 1 L of tea', 'add 2 packs of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",16,64,24,24,24,2,request
+"('add 1 L of tea', 'add 2 packs of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",16,64,24,24,24,2,request
+"('add 1 L of tea', 'add 2 packs of tea')","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",16,64,24,24,24,2,request
+"('add 1 L of tea', 'add 2 packs of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",16,64,24,24,24,2,request
+"('add 1 L of tea', 'add 2 packs of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",16,64,24,24,24,2,request
+"('add 1 L of tea', 'add 2 packs of tea')","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",16,64,24,24,24,2,request
+"('add 1 L of tea', 'add 2 packs of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",16,64,16,16,16,1,request
+"('add 1 L of tea', 'add 2 packs of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",16,64,16,16,16,1,request
+"('add 1 L of tea', 'add 2 packs of tea')","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",16,64,16,16,16,1,request
+"('add 1 L of tea', 'add 500ml of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",16,64,32,32,32,2,request
+"('add 1 L of tea', 'add 500ml of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",16,64,32,32,32,2,request
+"('add 1 L of tea', 'add 500ml of tea')","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",16,64,32,32,32,2,request
+"('add 1 L of tea', 'add 500ml of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",16,64,32,24,24,2,A
+"('add 1 L of tea', 'add 500ml of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",16,64,32,24,24,2,A
+"('add 1 L of tea', 'add 500ml of tea')","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",16,64,32,24,24,2,A
+"('add 1 L of tea', 'add 500ml of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",16,64,0,0,0,0,
+"('add 1 L of tea', 'add 500ml of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",16,64,0,0,0,0,
+"('add 1 L of tea', 'add 500ml of tea')","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",16,64,0,0,0,0,
+"('add 1 L of tea', 'add 1 L of iced tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",16,64,40,32,32,2,request
+"('add 1 L of tea', 'add 1 L of iced tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",16,64,40,32,32,2,request
+"('add 1 L of tea', 'add 1 L of iced tea')","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",16,64,24,24,24,2,request
+"('add 1 L of tea', 'add 1 L of iced tea')","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",16,64,40,32,32,2,request
+"('add 1 L of tea', 'add 1 L of iced tea')","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",16,64,40,32,32,2,request
+"('add 1 L of tea', 'add 1 L of iced tea')","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",16,64,24,24,24,2,request
+"('add 1 L of tea', 'add 1 L of iced tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",16,64,32,24,24,2,request
+"('add 1 L of tea', 'add 1 L of iced tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",16,64,32,24,24,2,request
+"('add 1 L of tea', 'add 1 L of iced tea')","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",16,64,0,0,0,0,
+"('add 1 L of tea', 'remove 1 L of iced tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",16,64,40,32,32,2,request
+"('add 1 L of tea', 'remove 1 L of iced tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",16,64,40,32,32,2,request
+"('add 1 L of tea', 'remove 1 L of iced tea')","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",16,64,24,24,24,2,request
+"('add 1 L of tea', 'remove 1 L of iced tea')","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",16,64,40,32,32,2,request
+"('add 1 L of tea', 'remove 1 L of iced tea')","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",16,64,40,32,32,2,request
+"('add 1 L of tea', 'remove 1 L of iced tea')","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",16,64,24,24,24,2,request
+"('add 1 L of tea', 'remove 1 L of iced tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",16,64,32,24,24,2,request
+"('add 1 L of tea', 'remove 1 L of iced tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",16,64,32,24,24,2,request
+"('add 1 L of tea', 'remove 1 L of iced tea')","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",16,64,0,0,0,0,
+"('add 1 L of tea', 'set sugar to 1 kg')","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",16,64,48,32,32,2,request
+"('add 1 L of tea', 'set sugar to 1 kg')","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",16,64,48,32,32,2,request
+"('add 1 L of tea', 'set sugar to 1 kg')","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",16,64,48,32,32,2,request
+"('add 1 L of tea', 'set sugar to 1 kg')","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",16,64,48,32,32,2,request
+"('add 1 L of tea', 'set sugar to 1 kg')","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",16,64,48,32,32,2,request
+"('add 1 L of tea', 'set sugar to 1 kg')","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",16,64,48,32,32,2,request
+"('add 1 L of tea', 'set sugar to 1 kg')","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",16,64,40,24,24,2,request
+"('add 1 L of tea', 'set sugar to 1 kg')","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",16,64,40,24,24,2,request
+"('add 1 L of tea', 'set sugar to 1 kg')","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",16,64,40,24,24,2,request
+"('add 1 L of tea', 'add 1 kg of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",16,64,24,24,24,2,request
+"('add 1 L of tea', 'add 1 kg of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",16,64,24,24,24,2,request
+"('add 1 L of tea', 'add 1 kg of tea')","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",16,64,24,24,24,2,request
+"('add 1 L of tea', 'add 1 kg of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",16,64,24,24,24,2,request
+"('add 1 L of tea', 'add 1 kg of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",16,64,24,24,24,2,request
+"('add 1 L of tea', 'add 1 kg of tea')","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",16,64,24,24,24,2,request
+"('add 1 L of tea', 'add 1 kg of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",16,64,0,0,0,0,
+"('add 1 L of tea', 'add 1 kg of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",16,64,0,0,0,0,
+"('add 1 L of tea', 'add 1 kg of tea')","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",16,64,0,0,0,0,
+"('add 1 L of tea', 'add 1000ml of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",16,64,32,16,16,1,A
+"('add 1 L of tea', 'add 1000ml of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",16,64,32,16,16,1,A
+"('add 1 L of tea', 'add 1000ml of tea')","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",16,64,32,16,16,1,A
+"('add 1 L of tea', 'add 1000ml of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",16,64,32,16,16,1,A
+"('add 1 L of tea', 'add 1000ml of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",16,64,32,16,16,1,A
+"('add 1 L of tea', 'add 1000ml of tea')","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",16,64,32,16,16,1,A
+"('add 1 L of tea', 'add 1000ml of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",16,64,0,0,0,0,
+"('add 1 L of tea', 'add 1000ml of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",16,64,0,0,0,0,
+"('add 1 L of tea', 'add 1000ml of tea')","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",16,64,0,0,0,0,
+"('add 2 packs of tea', 'add 500ml of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",16,64,24,24,24,2,request
+"('add 2 packs of tea', 'add 500ml of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",16,64,24,24,24,2,request
+"('add 2 packs of tea', 'add 500ml of tea')","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",16,64,24,24,24,2,request
+"('add 2 packs of tea', 'add 500ml of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",16,64,24,24,24,2,request
+"('add 2 packs of tea', 'add 500ml of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",16,64,24,24,24,2,request
+"('add 2 packs of tea', 'add 500ml of tea')","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",16,64,24,24,24,2,request
+"('add 2 packs of tea', 'add 500ml of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",16,64,16,16,16,1,request
+"('add 2 packs of tea', 'add 500ml of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",16,64,16,16,16,1,request
+"('add 2 packs of tea', 'add 500ml of tea')","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",16,64,16,16,16,1,request
+"('add 2 packs of tea', 'add 1 L of iced tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",16,64,32,24,24,2,request
+"('add 2 packs of tea', 'add 1 L of iced tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",16,64,32,24,24,2,request
+"('add 2 packs of tea', 'add 1 L of iced tea')","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",16,64,16,16,16,1,request
+"('add 2 packs of tea', 'add 1 L of iced tea')","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",16,64,32,24,24,2,request
+"('add 2 packs of tea', 'add 1 L of iced tea')","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",16,64,32,24,24,2,request
+"('add 2 packs of tea', 'add 1 L of iced tea')","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",16,64,16,16,16,1,request
+"('add 2 packs of tea', 'add 1 L of iced tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",16,64,32,24,24,2,request
+"('add 2 packs of tea', 'add 1 L of iced tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",16,64,32,24,24,2,request
+"('add 2 packs of tea', 'add 1 L of iced tea')","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",16,64,16,16,16,1,request
+"('add 2 packs of tea', 'remove 1 L of iced tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",16,64,32,24,24,2,request
+"('add 2 packs of tea', 'remove 1 L of iced tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",16,64,32,24,24,2,request
+"('add 2 packs of tea', 'remove 1 L of iced tea')","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",16,64,16,16,16,1,request
+"('add 2 packs of tea', 'remove 1 L of iced tea')","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",16,64,32,24,24,2,request
+"('add 2 packs of tea', 'remove 1 L of iced tea')","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",16,64,32,24,24,2,request
+"('add 2 packs of tea', 'remove 1 L of iced tea')","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",16,64,16,16,16,1,request
+"('add 2 packs of tea', 'remove 1 L of iced tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",16,64,32,24,24,2,request
+"('add 2 packs of tea', 'remove 1 L of iced tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",16,64,32,24,24,2,request
+"('add 2 packs of tea', 'remove 1 L of iced tea')","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",16,64,16,16,16,1,request
+"('add 2 packs of tea', 'set sugar to 1 kg')","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",16,64,40,24,24,2,request
+"('add 2 packs of tea', 'set sugar to 1 kg')","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",16,64,40,24,24,2,request
+"('add 2 packs of tea', 'set sugar to 1 kg')","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",16,64,40,24,24,2,request
+"('add 2 packs of tea', 'set sugar to 1 kg')","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",16,64,40,24,24,2,request
+"('add 2 packs of tea', 'set sugar to 1 kg')","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",16,64,40,24,24,2,request
+"('add 2 packs of tea', 'set sugar to 1 kg')","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",16,64,40,24,24,2,request
+"('add 2 packs of tea', 'set sugar to 1 kg')","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",16,64,40,24,24,2,request
+"('add 2 packs of tea', 'set sugar to 1 kg')","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",16,64,40,24,24,2,request
+"('add 2 packs of tea', 'set sugar to 1 kg')","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",16,64,40,24,24,2,request
+"('add 2 packs of tea', 'add 1 kg of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",16,64,16,16,16,1,request
+"('add 2 packs of tea', 'add 1 kg of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",16,64,16,16,16,1,request
+"('add 2 packs of tea', 'add 1 kg of tea')","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",16,64,16,16,16,1,request
+"('add 2 packs of tea', 'add 1 kg of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",16,64,16,16,16,1,request
+"('add 2 packs of tea', 'add 1 kg of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",16,64,16,16,16,1,request
+"('add 2 packs of tea', 'add 1 kg of tea')","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",16,64,16,16,16,1,request
+"('add 2 packs of tea', 'add 1 kg of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",16,64,16,16,16,1,request
+"('add 2 packs of tea', 'add 1 kg of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",16,64,16,16,16,1,request
+"('add 2 packs of tea', 'add 1 kg of tea')","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",16,64,16,16,16,1,request
+"('add 2 packs of tea', 'add 1000ml of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",16,64,24,24,24,2,request
+"('add 2 packs of tea', 'add 1000ml of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",16,64,24,24,24,2,request
+"('add 2 packs of tea', 'add 1000ml of tea')","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",16,64,24,24,24,2,request
+"('add 2 packs of tea', 'add 1000ml of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",16,64,24,24,24,2,request
+"('add 2 packs of tea', 'add 1000ml of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",16,64,24,24,24,2,request
+"('add 2 packs of tea', 'add 1000ml of tea')","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",16,64,24,24,24,2,request
+"('add 2 packs of tea', 'add 1000ml of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",16,64,16,16,16,1,request
+"('add 2 packs of tea', 'add 1000ml of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",16,64,16,16,16,1,request
+"('add 2 packs of tea', 'add 1000ml of tea')","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",16,64,16,16,16,1,request
+"('add 500ml of tea', 'add 1 L of iced tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",16,64,40,32,32,2,request
+"('add 500ml of tea', 'add 1 L of iced tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",16,64,40,32,32,2,request
+"('add 500ml of tea', 'add 1 L of iced tea')","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",16,64,24,24,24,2,request
+"('add 500ml of tea', 'add 1 L of iced tea')","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",16,64,40,32,32,2,request
+"('add 500ml of tea', 'add 1 L of iced tea')","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",16,64,40,32,32,2,request
+"('add 500ml of tea', 'add 1 L of iced tea')","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",16,64,24,24,24,2,request
+"('add 500ml of tea', 'add 1 L of iced tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",16,64,32,24,24,2,request
+"('add 500ml of tea', 'add 1 L of iced tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",16,64,32,24,24,2,request
+"('add 500ml of tea', 'add 1 L of iced tea')","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",16,64,0,0,0,0,
+"('add 500ml of tea', 'remove 1 L of iced tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",16,64,40,32,32,2,request
+"('add 500ml of tea', 'remove 1 L of iced tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",16,64,40,32,32,2,request
+"('add 500ml of tea', 'remove 1 L of iced tea')","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",16,64,24,24,24,2,request
+"('add 500ml of tea', 'remove 1 L of iced tea')","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",16,64,40,32,32,2,request
+"('add 500ml of tea', 'remove 1 L of iced tea')","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",16,64,40,32,32,2,request
+"('add 500ml of tea', 'remove 1 L of iced tea')","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",16,64,24,24,24,2,request
+"('add 500ml of tea', 'remove 1 L of iced tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",16,64,32,24,24,2,request
+"('add 500ml of tea', 'remove 1 L of iced tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",16,64,32,24,24,2,request
+"('add 500ml of tea', 'remove 1 L of iced tea')","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",16,64,0,0,0,0,
+"('add 500ml of tea', 'set sugar to 1 kg')","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",16,64,48,32,32,2,request
+"('add 500ml of tea', 'set sugar to 1 kg')","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",16,64,48,32,32,2,request
+"('add 500ml of tea', 'set sugar to 1 kg')","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",16,64,48,32,32,2,request
+"('add 500ml of tea', 'set sugar to 1 kg')","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",16,64,48,32,32,2,request
+"('add 500ml of tea', 'set sugar to 1 kg')","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",16,64,48,32,32,2,request
+"('add 500ml of tea', 'set sugar to 1 kg')","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",16,64,48,32,32,2,request
+"('add 500ml of tea', 'set sugar to 1 kg')","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",16,64,40,24,24,2,request
+"('add 500ml of tea', 'set sugar to 1 kg')","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",16,64,40,24,24,2,request
+"('add 500ml of tea', 'set sugar to 1 kg')","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",16,64,40,24,24,2,request
+"('add 500ml of tea', 'add 1 kg of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",16,64,24,24,24,2,request
+"('add 500ml of tea', 'add 1 kg of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",16,64,24,24,24,2,request
+"('add 500ml of tea', 'add 1 kg of tea')","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",16,64,24,24,24,2,request
+"('add 500ml of tea', 'add 1 kg of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",16,64,24,24,24,2,request
+"('add 500ml of tea', 'add 1 kg of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",16,64,24,24,24,2,request
+"('add 500ml of tea', 'add 1 kg of tea')","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",16,64,24,24,24,2,request
+"('add 500ml of tea', 'add 1 kg of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",16,64,0,0,0,0,
+"('add 500ml of tea', 'add 1 kg of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",16,64,0,0,0,0,
+"('add 500ml of tea', 'add 1 kg of tea')","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",16,64,0,0,0,0,
+"('add 500ml of tea', 'add 1000ml of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",16,64,32,32,32,2,request
+"('add 500ml of tea', 'add 1000ml of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",16,64,32,32,32,2,request
+"('add 500ml of tea', 'add 1000ml of tea')","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",16,64,32,32,32,2,request
+"('add 500ml of tea', 'add 1000ml of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",16,64,32,24,24,2,A
+"('add 500ml of tea', 'add 1000ml of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",16,64,32,24,24,2,A
+"('add 500ml of tea', 'add 1000ml of tea')","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",16,64,32,24,24,2,A
+"('add 500ml of tea', 'add 1000ml of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",16,64,0,0,0,0,
+"('add 500ml of tea', 'add 1000ml of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",16,64,0,0,0,0,
+"('add 500ml of tea', 'add 1000ml of tea')","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",16,64,0,0,0,0,
+"('add 1 L of iced tea', 'remove 1 L of iced tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",16,64,48,32,32,2,request
+"('add 1 L of iced tea', 'remove 1 L of iced tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",16,64,48,24,24,2,B
+"('add 1 L of iced tea', 'remove 1 L of iced tea')","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",16,64,0,0,0,0,
+"('add 1 L of iced tea', 'remove 1 L of iced tea')","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",16,64,48,32,32,2,request
+"('add 1 L of iced tea', 'remove 1 L of iced tea')","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",16,64,48,24,24,2,B
+"('add 1 L of iced tea', 'remove 1 L of iced tea')","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",16,64,0,0,0,0,
+"('add 1 L of iced tea', 'remove 1 L of iced tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",16,64,48,32,32,2,request
+"('add 1 L of iced tea', 'remove 1 L of iced tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",16,64,48,24,24,2,B
+"('add 1 L of iced tea', 'remove 1 L of iced tea')","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",16,64,0,0,0,0,
+"('add 1 L of iced tea', 'set sugar to 1 kg')","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",16,64,56,32,32,2,request
+"('add 1 L of iced tea', 'set sugar to 1 kg')","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",16,64,56,32,32,2,request
+"('add 1 L of iced tea', 'set sugar to 1 kg')","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",16,64,40,24,24,2,request
+"('add 1 L of iced tea', 'set sugar to 1 kg')","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",16,64,56,32,32,2,request
+"('add 1 L of iced tea', 'set sugar to 1 kg')","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",16,64,56,32,32,2,request
+"('add 1 L of iced tea', 'set sugar to 1 kg')","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",16,64,40,24,24,2,request
+"('add 1 L of iced tea', 'set sugar to 1 kg')","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",16,64,56,32,32,2,request
+"('add 1 L of iced tea', 'set sugar to 1 kg')","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",16,64,56,32,32,2,request
+"('add 1 L of iced tea', 'set sugar to 1 kg')","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",16,64,40,24,24,2,request
+"('add 1 L of iced tea', 'add 1 kg of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",16,64,32,24,24,2,request
+"('add 1 L of iced tea', 'add 1 kg of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",16,64,32,24,24,2,request
+"('add 1 L of iced tea', 'add 1 kg of tea')","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",16,64,0,0,0,0,
+"('add 1 L of iced tea', 'add 1 kg of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",16,64,32,24,24,2,request
+"('add 1 L of iced tea', 'add 1 kg of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",16,64,32,24,24,2,request
+"('add 1 L of iced tea', 'add 1 kg of tea')","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",16,64,0,0,0,0,
+"('add 1 L of iced tea', 'add 1 kg of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",16,64,32,24,24,2,request
+"('add 1 L of iced tea', 'add 1 kg of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",16,64,32,24,24,2,request
+"('add 1 L of iced tea', 'add 1 kg of tea')","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",16,64,0,0,0,0,
+"('add 1 L of iced tea', 'add 1000ml of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",16,64,40,32,32,2,request
+"('add 1 L of iced tea', 'add 1000ml of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",16,64,40,32,32,2,request
+"('add 1 L of iced tea', 'add 1000ml of tea')","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",16,64,24,24,24,2,request
+"('add 1 L of iced tea', 'add 1000ml of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",16,64,40,32,32,2,request
+"('add 1 L of iced tea', 'add 1000ml of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",16,64,40,32,32,2,request
+"('add 1 L of iced tea', 'add 1000ml of tea')","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",16,64,24,24,24,2,request
+"('add 1 L of iced tea', 'add 1000ml of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",16,64,32,24,24,2,request
+"('add 1 L of iced tea', 'add 1000ml of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",16,64,32,24,24,2,request
+"('add 1 L of iced tea', 'add 1000ml of tea')","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",16,64,0,0,0,0,
+"('remove 1 L of iced tea', 'set sugar to 1 kg')","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",16,64,56,32,32,2,request
+"('remove 1 L of iced tea', 'set sugar to 1 kg')","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",16,64,56,32,32,2,request
+"('remove 1 L of iced tea', 'set sugar to 1 kg')","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",16,64,40,24,24,2,request
+"('remove 1 L of iced tea', 'set sugar to 1 kg')","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",16,64,56,32,32,2,request
+"('remove 1 L of iced tea', 'set sugar to 1 kg')","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",16,64,56,32,32,2,request
+"('remove 1 L of iced tea', 'set sugar to 1 kg')","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",16,64,40,24,24,2,request
+"('remove 1 L of iced tea', 'set sugar to 1 kg')","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",16,64,56,32,32,2,request
+"('remove 1 L of iced tea', 'set sugar to 1 kg')","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",16,64,56,32,32,2,request
+"('remove 1 L of iced tea', 'set sugar to 1 kg')","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",16,64,40,24,24,2,request
+"('remove 1 L of iced tea', 'add 1 kg of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",16,64,32,24,24,2,request
+"('remove 1 L of iced tea', 'add 1 kg of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",16,64,32,24,24,2,request
+"('remove 1 L of iced tea', 'add 1 kg of tea')","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",16,64,0,0,0,0,
+"('remove 1 L of iced tea', 'add 1 kg of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",16,64,32,24,24,2,request
+"('remove 1 L of iced tea', 'add 1 kg of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",16,64,32,24,24,2,request
+"('remove 1 L of iced tea', 'add 1 kg of tea')","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",16,64,0,0,0,0,
+"('remove 1 L of iced tea', 'add 1 kg of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",16,64,32,24,24,2,request
+"('remove 1 L of iced tea', 'add 1 kg of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",16,64,32,24,24,2,request
+"('remove 1 L of iced tea', 'add 1 kg of tea')","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",16,64,0,0,0,0,
+"('remove 1 L of iced tea', 'add 1000ml of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",16,64,40,32,32,2,request
+"('remove 1 L of iced tea', 'add 1000ml of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",16,64,40,32,32,2,request
+"('remove 1 L of iced tea', 'add 1000ml of tea')","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",16,64,24,24,24,2,request
+"('remove 1 L of iced tea', 'add 1000ml of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",16,64,40,32,32,2,request
+"('remove 1 L of iced tea', 'add 1000ml of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",16,64,40,32,32,2,request
+"('remove 1 L of iced tea', 'add 1000ml of tea')","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",16,64,24,24,24,2,request
+"('remove 1 L of iced tea', 'add 1000ml of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",16,64,32,24,24,2,request
+"('remove 1 L of iced tea', 'add 1000ml of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",16,64,32,24,24,2,request
+"('remove 1 L of iced tea', 'add 1000ml of tea')","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",16,64,0,0,0,0,
+"('set sugar to 1 kg', 'add 1 kg of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",16,64,40,24,24,2,request
+"('set sugar to 1 kg', 'add 1 kg of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",16,64,40,24,24,2,request
+"('set sugar to 1 kg', 'add 1 kg of tea')","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",16,64,40,24,24,2,request
+"('set sugar to 1 kg', 'add 1 kg of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",16,64,40,24,24,2,request
+"('set sugar to 1 kg', 'add 1 kg of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",16,64,40,24,24,2,request
+"('set sugar to 1 kg', 'add 1 kg of tea')","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",16,64,40,24,24,2,request
+"('set sugar to 1 kg', 'add 1 kg of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",16,64,40,24,24,2,request
+"('set sugar to 1 kg', 'add 1 kg of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",16,64,40,24,24,2,request
+"('set sugar to 1 kg', 'add 1 kg of tea')","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",16,64,40,24,24,2,request
+"('set sugar to 1 kg', 'add 1000ml of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",16,64,48,32,32,2,request
+"('set sugar to 1 kg', 'add 1000ml of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",16,64,48,32,32,2,request
+"('set sugar to 1 kg', 'add 1000ml of tea')","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",16,64,48,32,32,2,request
+"('set sugar to 1 kg', 'add 1000ml of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",16,64,48,32,32,2,request
+"('set sugar to 1 kg', 'add 1000ml of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",16,64,48,32,32,2,request
+"('set sugar to 1 kg', 'add 1000ml of tea')","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",16,64,48,32,32,2,request
+"('set sugar to 1 kg', 'add 1000ml of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",16,64,40,24,24,2,request
+"('set sugar to 1 kg', 'add 1000ml of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",16,64,40,24,24,2,request
+"('set sugar to 1 kg', 'add 1000ml of tea')","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",16,64,40,24,24,2,request
+"('add 1 kg of tea', 'add 1000ml of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",16,64,24,24,24,2,request
+"('add 1 kg of tea', 'add 1000ml of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",16,64,24,24,24,2,request
+"('add 1 kg of tea', 'add 1000ml of tea')","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",16,64,24,24,24,2,request
+"('add 1 kg of tea', 'add 1000ml of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",16,64,24,24,24,2,request
+"('add 1 kg of tea', 'add 1000ml of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",16,64,24,24,24,2,request
+"('add 1 kg of tea', 'add 1000ml of tea')","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",16,64,24,24,24,2,request
+"('add 1 kg of tea', 'add 1000ml of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",16,64,0,0,0,0,
+"('add 1 kg of tea', 'add 1000ml of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",16,64,0,0,0,0,
+"('add 1 kg of tea', 'add 1000ml of tea')","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",16,64,0,0,0,0,
+"('add 1 L of tea', 'add 2 packs of tea', 'add 500ml of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,40,40,40,2,request
+"('add 1 L of tea', 'add 2 packs of tea', 'add 500ml of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,40,40,40,2,request
+"('add 1 L of tea', 'add 2 packs of tea', 'add 500ml of tea')","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,40,40,40,2,request
+"('add 1 L of tea', 'add 2 packs of tea', 'add 500ml of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,40,40,40,2,request
+"('add 1 L of tea', 'add 2 packs of tea', 'add 500ml of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,40,40,40,2,request
+"('add 1 L of tea', 'add 2 packs of tea', 'add 500ml of tea')","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,40,40,40,2,request
+"('add 1 L of tea', 'add 2 packs of tea', 'add 500ml of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,24,24,24,1,request
+"('add 1 L of tea', 'add 2 packs of tea', 'add 500ml of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,24,24,24,1,request
+"('add 1 L of tea', 'add 2 packs of tea', 'add 500ml of tea')","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,24,24,24,1,request
+"('add 1 L of tea', 'add 2 packs of tea', 'add 1 L of iced tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,48,40,40,2,request
+"('add 1 L of tea', 'add 2 packs of tea', 'add 1 L of iced tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,48,40,40,2,request
+"('add 1 L of tea', 'add 2 packs of tea', 'add 1 L of iced tea')","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,32,32,32,2,request
+"('add 1 L of tea', 'add 2 packs of tea', 'add 1 L of iced tea')","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,48,40,40,2,request
+"('add 1 L of tea', 'add 2 packs of tea', 'add 1 L of iced tea')","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,48,40,40,2,request
+"('add 1 L of tea', 'add 2 packs of tea', 'add 1 L of iced tea')","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,32,32,32,2,request
+"('add 1 L of tea', 'add 2 packs of tea', 'add 1 L of iced tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,40,32,32,2,request
+"('add 1 L of tea', 'add 2 packs of tea', 'add 1 L of iced tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,40,32,32,2,request
+"('add 1 L of tea', 'add 2 packs of tea', 'add 1 L of iced tea')","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,24,24,24,1,request
+"('add 1 L of tea', 'add 2 packs of tea', 'remove 1 L of iced tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,48,40,40,2,request
+"('add 1 L of tea', 'add 2 packs of tea', 'remove 1 L of iced tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,48,40,40,2,request
+"('add 1 L of tea', 'add 2 packs of tea', 'remove 1 L of iced tea')","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,32,32,32,2,request
+"('add 1 L of tea', 'add 2 packs of tea', 'remove 1 L of iced tea')","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,48,40,40,2,request
+"('add 1 L of tea', 'add 2 packs of tea', 'remove 1 L of iced tea')","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,48,40,40,2,request
+"('add 1 L of tea', 'add 2 packs of tea', 'remove 1 L of iced tea')","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,32,32,32,2,request
+"('add 1 L of tea', 'add 2 packs of tea', 'remove 1 L of iced tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,40,32,32,2,request
+"('add 1 L of tea', 'add 2 packs of tea', 'remove 1 L of iced tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,40,32,32,2,request
+"('add 1 L of tea', 'add 2 packs of tea', 'remove 1 L of iced tea')","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,24,24,24,1,request
+"('add 1 L of tea', 'add 2 packs of tea', 'set sugar to 1 kg')","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,56,40,40,2,request
+"('add 1 L of tea', 'add 2 packs of tea', 'set sugar to 1 kg')","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,56,40,40,2,request
+"('add 1 L of tea', 'add 2 packs of tea', 'set sugar to 1 kg')","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,56,40,40,2,request
+"('add 1 L of tea', 'add 2 packs of tea', 'set sugar to 1 kg')","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,56,40,40,2,request
+"('add 1 L of tea', 'add 2 packs of tea', 'set sugar to 1 kg')","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,56,40,40,2,request
+"('add 1 L of tea', 'add 2 packs of tea', 'set sugar to 1 kg')","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,56,40,40,2,request
+"('add 1 L of tea', 'add 2 packs of tea', 'set sugar to 1 kg')","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,48,32,32,2,request
+"('add 1 L of tea', 'add 2 packs of tea', 'set sugar to 1 kg')","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,48,32,32,2,request
+"('add 1 L of tea', 'add 2 packs of tea', 'set sugar to 1 kg')","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,48,32,32,2,request
+"('add 1 L of tea', 'add 2 packs of tea', 'add 1 kg of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,32,32,32,2,request
+"('add 1 L of tea', 'add 2 packs of tea', 'add 1 kg of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,32,32,32,2,request
+"('add 1 L of tea', 'add 2 packs of tea', 'add 1 kg of tea')","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,32,32,32,2,request
+"('add 1 L of tea', 'add 2 packs of tea', 'add 1 kg of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,32,32,32,2,request
+"('add 1 L of tea', 'add 2 packs of tea', 'add 1 kg of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,32,32,32,2,request
+"('add 1 L of tea', 'add 2 packs of tea', 'add 1 kg of tea')","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,32,32,32,2,request
+"('add 1 L of tea', 'add 2 packs of tea', 'add 1 kg of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,24,24,24,1,request
+"('add 1 L of tea', 'add 2 packs of tea', 'add 1 kg of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,24,24,24,1,request
+"('add 1 L of tea', 'add 2 packs of tea', 'add 1 kg of tea')","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,24,24,24,1,request
+"('add 1 L of tea', 'add 2 packs of tea', 'add 1000ml of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,40,36,36,2,A
+"('add 1 L of tea', 'add 2 packs of tea', 'add 1000ml of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,40,36,36,2,A
+"('add 1 L of tea', 'add 2 packs of tea', 'add 1000ml of tea')","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,40,36,36,2,A
+"('add 1 L of tea', 'add 2 packs of tea', 'add 1000ml of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,40,40,40,2,request
+"('add 1 L of tea', 'add 2 packs of tea', 'add 1000ml of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,40,40,40,2,request
+"('add 1 L of tea', 'add 2 packs of tea', 'add 1000ml of tea')","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,40,40,40,2,request
+"('add 1 L of tea', 'add 2 packs of tea', 'add 1000ml of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,24,24,24,1,request
+"('add 1 L of tea', 'add 2 packs of tea', 'add 1000ml of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,24,24,24,1,request
+"('add 1 L of tea', 'add 2 packs of tea', 'add 1000ml of tea')","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,24,24,24,1,request
+"('add 1 L of tea', 'add 500ml of tea', 'add 1 L of iced tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,56,48,48,2,request
+"('add 1 L of tea', 'add 500ml of tea', 'add 1 L of iced tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,56,48,48,2,request
+"('add 1 L of tea', 'add 500ml of tea', 'add 1 L of iced tea')","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,40,40,40,2,request
+"('add 1 L of tea', 'add 500ml of tea', 'add 1 L of iced tea')","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,56,48,48,2,request
+"('add 1 L of tea', 'add 500ml of tea', 'add 1 L of iced tea')","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,56,48,48,2,request
+"('add 1 L of tea', 'add 500ml of tea', 'add 1 L of iced tea')","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,40,40,36,2,A
+"('add 1 L of tea', 'add 500ml of tea', 'add 1 L of iced tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,40,32,32,2,request
+"('add 1 L of tea', 'add 500ml of tea', 'add 1 L of iced tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,40,32,32,2,request
+"('add 1 L of tea', 'add 500ml of tea', 'add 1 L of iced tea')","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,0,0,0,0,
+"('add 1 L of tea', 'add 500ml of tea', 'remove 1 L of iced tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,56,48,48,2,request
+"('add 1 L of tea', 'add 500ml of tea', 'remove 1 L of iced tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,56,48,48,2,request
+"('add 1 L of tea', 'add 500ml of tea', 'remove 1 L of iced tea')","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,40,40,40,2,request
+"('add 1 L of tea', 'add 500ml of tea', 'remove 1 L of iced tea')","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,56,48,48,2,request
+"('add 1 L of tea', 'add 500ml of tea', 'remove 1 L of iced tea')","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,56,48,48,2,request
+"('add 1 L of tea', 'add 500ml of tea', 'remove 1 L of iced tea')","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,40,40,36,2,A
+"('add 1 L of tea', 'add 500ml of tea', 'remove 1 L of iced tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,40,32,32,2,request
+"('add 1 L of tea', 'add 500ml of tea', 'remove 1 L of iced tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,40,32,32,2,request
+"('add 1 L of tea', 'add 500ml of tea', 'remove 1 L of iced tea')","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,0,0,0,0,
+"('add 1 L of tea', 'add 500ml of tea', 'set sugar to 1 kg')","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,64,48,48,2,request
+"('add 1 L of tea', 'add 500ml of tea', 'set sugar to 1 kg')","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,64,48,48,2,request
+"('add 1 L of tea', 'add 500ml of tea', 'set sugar to 1 kg')","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,64,48,48,2,request
+"('add 1 L of tea', 'add 500ml of tea', 'set sugar to 1 kg')","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,64,48,48,2,request
+"('add 1 L of tea', 'add 500ml of tea', 'set sugar to 1 kg')","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,64,48,48,2,request
+"('add 1 L of tea', 'add 500ml of tea', 'set sugar to 1 kg')","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,64,48,48,2,request
+"('add 1 L of tea', 'add 500ml of tea', 'set sugar to 1 kg')","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,48,32,32,2,request
+"('add 1 L of tea', 'add 500ml of tea', 'set sugar to 1 kg')","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,48,32,32,2,request
+"('add 1 L of tea', 'add 500ml of tea', 'set sugar to 1 kg')","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,48,32,32,2,request
+"('add 1 L of tea', 'add 500ml of tea', 'add 1 kg of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,40,40,40,2,request
+"('add 1 L of tea', 'add 500ml of tea', 'add 1 kg of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,40,40,40,2,request
+"('add 1 L of tea', 'add 500ml of tea', 'add 1 kg of tea')","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,40,40,40,2,request
+"('add 1 L of tea', 'add 500ml of tea', 'add 1 kg of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,40,40,36,2,A
+"('add 1 L of tea', 'add 500ml of tea', 'add 1 kg of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,40,40,36,2,A
+"('add 1 L of tea', 'add 500ml of tea', 'add 1 kg of tea')","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,40,40,36,2,A
+"('add 1 L of tea', 'add 500ml of tea', 'add 1 kg of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,0,0,0,0,
+"('add 1 L of tea', 'add 500ml of tea', 'add 1 kg of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,0,0,0,0,
+"('add 1 L of tea', 'add 500ml of tea', 'add 1 kg of tea')","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,0,0,0,0,
+"('add 1 L of tea', 'add 500ml of tea', 'add 1000ml of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,48,48,48,2,request
+"('add 1 L of tea', 'add 500ml of tea', 'add 1000ml of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,48,48,48,2,request
+"('add 1 L of tea', 'add 500ml of tea', 'add 1000ml of tea')","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,48,48,48,2,request
+"('add 1 L of tea', 'add 500ml of tea', 'add 1000ml of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,48,36,36,2,A
+"('add 1 L of tea', 'add 500ml of tea', 'add 1000ml of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,48,36,36,2,A
+"('add 1 L of tea', 'add 500ml of tea', 'add 1000ml of tea')","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,48,36,36,2,A
+"('add 1 L of tea', 'add 500ml of tea', 'add 1000ml of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,0,0,0,0,
+"('add 1 L of tea', 'add 500ml of tea', 'add 1000ml of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,0,0,0,0,
+"('add 1 L of tea', 'add 500ml of tea', 'add 1000ml of tea')","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,0,0,0,0,
+"('add 1 L of tea', 'add 1 L of iced tea', 'remove 1 L of iced tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,64,48,48,2,request
+"('add 1 L of tea', 'add 1 L of iced tea', 'remove 1 L of iced tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,64,48,48,2,request
+"('add 1 L of tea', 'add 1 L of iced tea', 'remove 1 L of iced tea')","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,32,32,32,2,request
+"('add 1 L of tea', 'add 1 L of iced tea', 'remove 1 L of iced tea')","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,64,48,48,2,request
+"('add 1 L of tea', 'add 1 L of iced tea', 'remove 1 L of iced tea')","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,64,48,48,2,request
+"('add 1 L of tea', 'add 1 L of iced tea', 'remove 1 L of iced tea')","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,32,32,32,2,request
+"('add 1 L of tea', 'add 1 L of iced tea', 'remove 1 L of iced tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,56,40,40,2,request
+"('add 1 L of tea', 'add 1 L of iced tea', 'remove 1 L of iced tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,56,40,36,2,B
+"('add 1 L of tea', 'add 1 L of iced tea', 'remove 1 L of iced tea')","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,0,0,0,0,
+"('add 1 L of tea', 'add 1 L of iced tea', 'set sugar to 1 kg')","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,72,48,48,2,request
+"('add 1 L of tea', 'add 1 L of iced tea', 'set sugar to 1 kg')","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,72,48,48,2,request
+"('add 1 L of tea', 'add 1 L of iced tea', 'set sugar to 1 kg')","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,56,40,40,2,request
+"('add 1 L of tea', 'add 1 L of iced tea', 'set sugar to 1 kg')","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,72,48,48,2,request
+"('add 1 L of tea', 'add 1 L of iced tea', 'set sugar to 1 kg')","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,72,48,48,2,request
+"('add 1 L of tea', 'add 1 L of iced tea', 'set sugar to 1 kg')","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,56,40,40,2,request
+"('add 1 L of tea', 'add 1 L of iced tea', 'set sugar to 1 kg')","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,64,40,40,2,request
+"('add 1 L of tea', 'add 1 L of iced tea', 'set sugar to 1 kg')","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,64,40,40,2,request
+"('add 1 L of tea', 'add 1 L of iced tea', 'set sugar to 1 kg')","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,48,32,32,2,request
+"('add 1 L of tea', 'add 1 L of iced tea', 'add 1 kg of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,48,40,40,2,request
+"('add 1 L of tea', 'add 1 L of iced tea', 'add 1 kg of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,48,40,40,2,request
+"('add 1 L of tea', 'add 1 L of iced tea', 'add 1 kg of tea')","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,32,32,32,2,request
+"('add 1 L of tea', 'add 1 L of iced tea', 'add 1 kg of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,48,40,40,2,request
+"('add 1 L of tea', 'add 1 L of iced tea', 'add 1 kg of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,48,40,40,2,request
+"('add 1 L of tea', 'add 1 L of iced tea', 'add 1 kg of tea')","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,32,32,32,2,request
+"('add 1 L of tea', 'add 1 L of iced tea', 'add 1 kg of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,40,32,32,2,request
+"('add 1 L of tea', 'add 1 L of iced tea', 'add 1 kg of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,40,32,32,2,request
+"('add 1 L of tea', 'add 1 L of iced tea', 'add 1 kg of tea')","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,0,0,0,0,
+"('add 1 L of tea', 'add 1 L of iced tea', 'add 1000ml of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,56,48,48,2,request
+"('add 1 L of tea', 'add 1 L of iced tea', 'add 1000ml of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,56,48,48,2,request
+"('add 1 L of tea', 'add 1 L of iced tea', 'add 1000ml of tea')","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,40,40,40,2,request
+"('add 1 L of tea', 'add 1 L of iced tea', 'add 1000ml of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,56,48,48,2,request
+"('add 1 L of tea', 'add 1 L of iced tea', 'add 1000ml of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,56,56,48,2,request
+"('add 1 L of tea', 'add 1 L of iced tea', 'add 1000ml of tea')","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,40,36,36,2,A
+"('add 1 L of tea', 'add 1 L of iced tea', 'add 1000ml of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,40,32,32,2,request
+"('add 1 L of tea', 'add 1 L of iced tea', 'add 1000ml of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,40,32,32,2,request
+"('add 1 L of tea', 'add 1 L of iced tea', 'add 1000ml of tea')","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,0,0,0,0,
+"('add 1 L of tea', 'remove 1 L of iced tea', 'set sugar to 1 kg')","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,72,48,48,2,request
+"('add 1 L of tea', 'remove 1 L of iced tea', 'set sugar to 1 kg')","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,72,48,48,2,request
+"('add 1 L of tea', 'remove 1 L of iced tea', 'set sugar to 1 kg')","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,56,40,40,2,request
+"('add 1 L of tea', 'remove 1 L of iced tea', 'set sugar to 1 kg')","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,72,48,48,2,request
+"('add 1 L of tea', 'remove 1 L of iced tea', 'set sugar to 1 kg')","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,72,48,48,2,request
+"('add 1 L of tea', 'remove 1 L of iced tea', 'set sugar to 1 kg')","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,56,40,40,2,request
+"('add 1 L of tea', 'remove 1 L of iced tea', 'set sugar to 1 kg')","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,64,40,40,2,request
+"('add 1 L of tea', 'remove 1 L of iced tea', 'set sugar to 1 kg')","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,64,40,40,2,request
+"('add 1 L of tea', 'remove 1 L of iced tea', 'set sugar to 1 kg')","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,48,32,32,2,request
+"('add 1 L of tea', 'remove 1 L of iced tea', 'add 1 kg of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,48,40,40,2,request
+"('add 1 L of tea', 'remove 1 L of iced tea', 'add 1 kg of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,48,40,40,2,request
+"('add 1 L of tea', 'remove 1 L of iced tea', 'add 1 kg of tea')","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,32,32,32,2,request
+"('add 1 L of tea', 'remove 1 L of iced tea', 'add 1 kg of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,48,40,40,2,request
+"('add 1 L of tea', 'remove 1 L of iced tea', 'add 1 kg of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,48,40,40,2,request
+"('add 1 L of tea', 'remove 1 L of iced tea', 'add 1 kg of tea')","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,32,32,32,2,request
+"('add 1 L of tea', 'remove 1 L of iced tea', 'add 1 kg of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,40,32,32,2,request
+"('add 1 L of tea', 'remove 1 L of iced tea', 'add 1 kg of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,40,32,32,2,request
+"('add 1 L of tea', 'remove 1 L of iced tea', 'add 1 kg of tea')","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,0,0,0,0,
+"('add 1 L of tea', 'remove 1 L of iced tea', 'add 1000ml of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,56,48,48,2,request
+"('add 1 L of tea', 'remove 1 L of iced tea', 'add 1000ml of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,56,48,48,2,request
+"('add 1 L of tea', 'remove 1 L of iced tea', 'add 1000ml of tea')","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,40,40,40,2,request
+"('add 1 L of tea', 'remove 1 L of iced tea', 'add 1000ml of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,56,48,48,2,request
+"('add 1 L of tea', 'remove 1 L of iced tea', 'add 1000ml of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,56,56,48,2,request
+"('add 1 L of tea', 'remove 1 L of iced tea', 'add 1000ml of tea')","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,40,36,36,2,A
+"('add 1 L of tea', 'remove 1 L of iced tea', 'add 1000ml of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,40,32,32,2,request
+"('add 1 L of tea', 'remove 1 L of iced tea', 'add 1000ml of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,40,32,32,2,request
+"('add 1 L of tea', 'remove 1 L of iced tea', 'add 1000ml of tea')","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,0,0,0,0,
+"('add 1 L of tea', 'set sugar to 1 kg', 'add 1 kg of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,56,40,40,2,request
+"('add 1 L of tea', 'set sugar to 1 kg', 'add 1 kg of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,56,40,40,2,request
+"('add 1 L of tea', 'set sugar to 1 kg', 'add 1 kg of tea')","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,56,40,40,2,request
+"('add 1 L of tea', 'set sugar to 1 kg', 'add 1 kg of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,56,40,40,2,request
+"('add 1 L of tea', 'set sugar to 1 kg', 'add 1 kg of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,56,40,40,2,request
+"('add 1 L of tea', 'set sugar to 1 kg', 'add 1 kg of tea')","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,56,40,40,2,request
+"('add 1 L of tea', 'set sugar to 1 kg', 'add 1 kg of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,48,32,32,2,request
+"('add 1 L of tea', 'set sugar to 1 kg', 'add 1 kg of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,48,32,32,2,request
+"('add 1 L of tea', 'set sugar to 1 kg', 'add 1 kg of tea')","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,48,32,32,2,request
+"('add 1 L of tea', 'set sugar to 1 kg', 'add 1000ml of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,64,48,48,2,request
+"('add 1 L of tea', 'set sugar to 1 kg', 'add 1000ml of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,64,48,48,2,request
+"('add 1 L of tea', 'set sugar to 1 kg', 'add 1000ml of tea')","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,64,48,48,2,request
+"('add 1 L of tea', 'set sugar to 1 kg', 'add 1000ml of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,64,48,48,2,request
+"('add 1 L of tea', 'set sugar to 1 kg', 'add 1000ml of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,64,48,48,2,request
+"('add 1 L of tea', 'set sugar to 1 kg', 'add 1000ml of tea')","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,64,48,48,2,request
+"('add 1 L of tea', 'set sugar to 1 kg', 'add 1000ml of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,48,32,32,2,request
+"('add 1 L of tea', 'set sugar to 1 kg', 'add 1000ml of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,48,32,32,2,request
+"('add 1 L of tea', 'set sugar to 1 kg', 'add 1000ml of tea')","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,48,32,32,2,request
+"('add 1 L of tea', 'add 1 kg of tea', 'add 1000ml of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,40,40,40,2,request
+"('add 1 L of tea', 'add 1 kg of tea', 'add 1000ml of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,40,40,40,2,request
+"('add 1 L of tea', 'add 1 kg of tea', 'add 1000ml of tea')","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,40,40,40,2,request
+"('add 1 L of tea', 'add 1 kg of tea', 'add 1000ml of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,40,36,36,2,A
+"('add 1 L of tea', 'add 1 kg of tea', 'add 1000ml of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,40,36,36,2,A
+"('add 1 L of tea', 'add 1 kg of tea', 'add 1000ml of tea')","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,40,36,36,2,A
+"('add 1 L of tea', 'add 1 kg of tea', 'add 1000ml of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,0,0,0,0,
+"('add 1 L of tea', 'add 1 kg of tea', 'add 1000ml of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,0,0,0,0,
+"('add 1 L of tea', 'add 1 kg of tea', 'add 1000ml of tea')","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,0,0,0,0,
+"('add 2 packs of tea', 'add 500ml of tea', 'add 1 L of iced tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,48,40,40,2,request
+"('add 2 packs of tea', 'add 500ml of tea', 'add 1 L of iced tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,48,40,40,2,request
+"('add 2 packs of tea', 'add 500ml of tea', 'add 1 L of iced tea')","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,32,32,32,2,request
+"('add 2 packs of tea', 'add 500ml of tea', 'add 1 L of iced tea')","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,48,40,40,2,request
+"('add 2 packs of tea', 'add 500ml of tea', 'add 1 L of iced tea')","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,48,40,40,2,request
+"('add 2 packs of tea', 'add 500ml of tea', 'add 1 L of iced tea')","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,32,32,32,2,request
+"('add 2 packs of tea', 'add 500ml of tea', 'add 1 L of iced tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,40,32,32,2,request
+"('add 2 packs of tea', 'add 500ml of tea', 'add 1 L of iced tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,40,32,32,2,request
+"('add 2 packs of tea', 'add 500ml of tea', 'add 1 L of iced tea')","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,24,24,24,1,request
+"('add 2 packs of tea', 'add 500ml of tea', 'remove 1 L of iced tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,48,40,40,2,request
+"('add 2 packs of tea', 'add 500ml of tea', 'remove 1 L of iced tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,48,40,40,2,request
+"('add 2 packs of tea', 'add 500ml of tea', 'remove 1 L of iced tea')","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,32,32,32,2,request
+"('add 2 packs of tea', 'add 500ml of tea', 'remove 1 L of iced tea')","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,48,40,40,2,request
+"('add 2 packs of tea', 'add 500ml of tea', 'remove 1 L of iced tea')","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,48,40,40,2,request
+"('add 2 packs of tea', 'add 500ml of tea', 'remove 1 L of iced tea')","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,32,32,32,2,request
+"('add 2 packs of tea', 'add 500ml of tea', 'remove 1 L of iced tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,40,32,32,2,request
+"('add 2 packs of tea', 'add 500ml of tea', 'remove 1 L of iced tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,40,32,32,2,request
+"('add 2 packs of tea', 'add 500ml of tea', 'remove 1 L of iced tea')","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,24,24,24,1,request
+"('add 2 packs of tea', 'add 500ml of tea', 'set sugar to 1 kg')","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,56,40,40,2,request
+"('add 2 packs of tea', 'add 500ml of tea', 'set sugar to 1 kg')","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,56,40,40,2,request
+"('add 2 packs of tea', 'add 500ml of tea', 'set sugar to 1 kg')","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,56,40,40,2,request
+"('add 2 packs of tea', 'add 500ml of tea', 'set sugar to 1 kg')","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,56,40,40,2,request
+"('add 2 packs of tea', 'add 500ml of tea', 'set sugar to 1 kg')","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,56,40,40,2,request
+"('add 2 packs of tea', 'add 500ml of tea', 'set sugar to 1 kg')","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,56,40,40,2,request
+"('add 2 packs of tea', 'add 500ml of tea', 'set sugar to 1 kg')","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,48,32,32,2,request
+"('add 2 packs of tea', 'add 500ml of tea', 'set sugar to 1 kg')","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,48,32,32,2,request
+"('add 2 packs of tea', 'add 500ml of tea', 'set sugar to 1 kg')","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,48,32,32,2,request
+"('add 2 packs of tea', 'add 500ml of tea', 'add 1 kg of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,32,32,32,2,request
+"('add 2 packs of tea', 'add 500ml of tea', 'add 1 kg of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,32,32,32,2,request
+"('add 2 packs of tea', 'add 500ml of tea', 'add 1 kg of tea')","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,32,32,32,2,request
+"('add 2 packs of tea', 'add 500ml of tea', 'add 1 kg of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,32,32,32,2,request
+"('add 2 packs of tea', 'add 500ml of tea', 'add 1 kg of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,32,32,32,2,request
+"('add 2 packs of tea', 'add 500ml of tea', 'add 1 kg of tea')","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,32,32,32,2,request
+"('add 2 packs of tea', 'add 500ml of tea', 'add 1 kg of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,24,24,24,1,request
+"('add 2 packs of tea', 'add 500ml of tea', 'add 1 kg of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,24,24,24,1,request
+"('add 2 packs of tea', 'add 500ml of tea', 'add 1 kg of tea')","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,24,24,24,1,request
+"('add 2 packs of tea', 'add 500ml of tea', 'add 1000ml of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,40,40,40,2,request
+"('add 2 packs of tea', 'add 500ml of tea', 'add 1000ml of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,40,40,40,2,request
+"('add 2 packs of tea', 'add 500ml of tea', 'add 1000ml of tea')","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,40,40,40,2,request
+"('add 2 packs of tea', 'add 500ml of tea', 'add 1000ml of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,40,40,40,2,request
+"('add 2 packs of tea', 'add 500ml of tea', 'add 1000ml of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,40,40,40,2,request
+"('add 2 packs of tea', 'add 500ml of tea', 'add 1000ml of tea')","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,40,40,40,2,request
+"('add 2 packs of tea', 'add 500ml of tea', 'add 1000ml of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,24,24,24,1,request
+"('add 2 packs of tea', 'add 500ml of tea', 'add 1000ml of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,24,24,24,1,request
+"('add 2 packs of tea', 'add 500ml of tea', 'add 1000ml of tea')","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,24,24,24,1,request
+"('add 2 packs of tea', 'add 1 L of iced tea', 'remove 1 L of iced tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,56,40,40,2,request
+"('add 2 packs of tea', 'add 1 L of iced tea', 'remove 1 L of iced tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,56,40,40,2,request
+"('add 2 packs of tea', 'add 1 L of iced tea', 'remove 1 L of iced tea')","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,24,24,24,1,request
+"('add 2 packs of tea', 'add 1 L of iced tea', 'remove 1 L of iced tea')","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,56,40,40,2,request
+"('add 2 packs of tea', 'add 1 L of iced tea', 'remove 1 L of iced tea')","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,56,40,40,2,request
+"('add 2 packs of tea', 'add 1 L of iced tea', 'remove 1 L of iced tea')","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,24,24,24,1,request
+"('add 2 packs of tea', 'add 1 L of iced tea', 'remove 1 L of iced tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,56,40,40,2,request
+"('add 2 packs of tea', 'add 1 L of iced tea', 'remove 1 L of iced tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,56,40,40,2,request
+"('add 2 packs of tea', 'add 1 L of iced tea', 'remove 1 L of iced tea')","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,24,24,24,1,request
+"('add 2 packs of tea', 'add 1 L of iced tea', 'set sugar to 1 kg')","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,64,40,40,2,request
+"('add 2 packs of tea', 'add 1 L of iced tea', 'set sugar to 1 kg')","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,64,40,40,2,request
+"('add 2 packs of tea', 'add 1 L of iced tea', 'set sugar to 1 kg')","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,48,32,32,2,request
+"('add 2 packs of tea', 'add 1 L of iced tea', 'set sugar to 1 kg')","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,64,40,40,2,request
+"('add 2 packs of tea', 'add 1 L of iced tea', 'set sugar to 1 kg')","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,64,40,40,2,request
+"('add 2 packs of tea', 'add 1 L of iced tea', 'set sugar to 1 kg')","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,48,32,32,2,request
+"('add 2 packs of tea', 'add 1 L of iced tea', 'set sugar to 1 kg')","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,64,40,40,2,request
+"('add 2 packs of tea', 'add 1 L of iced tea', 'set sugar to 1 kg')","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,64,40,40,2,request
+"('add 2 packs of tea', 'add 1 L of iced tea', 'set sugar to 1 kg')","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,48,32,32,2,request
+"('add 2 packs of tea', 'add 1 L of iced tea', 'add 1 kg of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,40,32,32,2,request
+"('add 2 packs of tea', 'add 1 L of iced tea', 'add 1 kg of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,40,32,32,2,request
+"('add 2 packs of tea', 'add 1 L of iced tea', 'add 1 kg of tea')","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,24,24,24,1,request
+"('add 2 packs of tea', 'add 1 L of iced tea', 'add 1 kg of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,40,32,32,2,request
+"('add 2 packs of tea', 'add 1 L of iced tea', 'add 1 kg of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,40,32,32,2,request
+"('add 2 packs of tea', 'add 1 L of iced tea', 'add 1 kg of tea')","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,24,24,24,1,request
+"('add 2 packs of tea', 'add 1 L of iced tea', 'add 1 kg of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,40,32,32,2,request
+"('add 2 packs of tea', 'add 1 L of iced tea', 'add 1 kg of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,40,32,32,2,request
+"('add 2 packs of tea', 'add 1 L of iced tea', 'add 1 kg of tea')","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,24,24,24,1,request
+"('add 2 packs of tea', 'add 1 L of iced tea', 'add 1000ml of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,48,40,40,2,request
+"('add 2 packs of tea', 'add 1 L of iced tea', 'add 1000ml of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,48,40,40,2,request
+"('add 2 packs of tea', 'add 1 L of iced tea', 'add 1000ml of tea')","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,32,32,32,2,request
+"('add 2 packs of tea', 'add 1 L of iced tea', 'add 1000ml of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,48,40,40,2,request
+"('add 2 packs of tea', 'add 1 L of iced tea', 'add 1000ml of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,48,40,40,2,request
+"('add 2 packs of tea', 'add 1 L of iced tea', 'add 1000ml of tea')","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,32,32,32,2,request
+"('add 2 packs of tea', 'add 1 L of iced tea', 'add 1000ml of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,40,32,32,2,request
+"('add 2 packs of tea', 'add 1 L of iced tea', 'add 1000ml of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,40,32,32,2,request
+"('add 2 packs of tea', 'add 1 L of iced tea', 'add 1000ml of tea')","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,24,24,24,1,request
+"('add 2 packs of tea', 'remove 1 L of iced tea', 'set sugar to 1 kg')","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,64,40,40,2,request
+"('add 2 packs of tea', 'remove 1 L of iced tea', 'set sugar to 1 kg')","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,64,40,40,2,request
+"('add 2 packs of tea', 'remove 1 L of iced tea', 'set sugar to 1 kg')","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,48,32,32,2,request
+"('add 2 packs of tea', 'remove 1 L of iced tea', 'set sugar to 1 kg')","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,64,40,40,2,request
+"('add 2 packs of tea', 'remove 1 L of iced tea', 'set sugar to 1 kg')","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,64,40,40,2,request
+"('add 2 packs of tea', 'remove 1 L of iced tea', 'set sugar to 1 kg')","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,48,32,32,2,request
+"('add 2 packs of tea', 'remove 1 L of iced tea', 'set sugar to 1 kg')","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,64,40,40,2,request
+"('add 2 packs of tea', 'remove 1 L of iced tea', 'set sugar to 1 kg')","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,64,40,40,2,request
+"('add 2 packs of tea', 'remove 1 L of iced tea', 'set sugar to 1 kg')","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,48,32,32,2,request
+"('add 2 packs of tea', 'remove 1 L of iced tea', 'add 1 kg of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,40,32,32,2,request
+"('add 2 packs of tea', 'remove 1 L of iced tea', 'add 1 kg of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,40,32,32,2,request
+"('add 2 packs of tea', 'remove 1 L of iced tea', 'add 1 kg of tea')","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,24,24,24,1,request
+"('add 2 packs of tea', 'remove 1 L of iced tea', 'add 1 kg of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,40,32,32,2,request
+"('add 2 packs of tea', 'remove 1 L of iced tea', 'add 1 kg of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,40,32,32,2,request
+"('add 2 packs of tea', 'remove 1 L of iced tea', 'add 1 kg of tea')","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,24,24,24,1,request
+"('add 2 packs of tea', 'remove 1 L of iced tea', 'add 1 kg of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,40,32,32,2,request
+"('add 2 packs of tea', 'remove 1 L of iced tea', 'add 1 kg of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,40,32,32,2,request
+"('add 2 packs of tea', 'remove 1 L of iced tea', 'add 1 kg of tea')","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,24,24,24,1,request
+"('add 2 packs of tea', 'remove 1 L of iced tea', 'add 1000ml of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,48,40,40,2,request
+"('add 2 packs of tea', 'remove 1 L of iced tea', 'add 1000ml of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,48,40,40,2,request
+"('add 2 packs of tea', 'remove 1 L of iced tea', 'add 1000ml of tea')","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,32,32,32,2,request
+"('add 2 packs of tea', 'remove 1 L of iced tea', 'add 1000ml of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,48,40,40,2,request
+"('add 2 packs of tea', 'remove 1 L of iced tea', 'add 1000ml of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,48,40,40,2,request
+"('add 2 packs of tea', 'remove 1 L of iced tea', 'add 1000ml of tea')","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,32,32,32,2,request
+"('add 2 packs of tea', 'remove 1 L of iced tea', 'add 1000ml of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,40,32,32,2,request
+"('add 2 packs of tea', 'remove 1 L of iced tea', 'add 1000ml of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,40,32,32,2,request
+"('add 2 packs of tea', 'remove 1 L of iced tea', 'add 1000ml of tea')","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,24,24,24,1,request
+"('add 2 packs of tea', 'set sugar to 1 kg', 'add 1 kg of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,48,32,32,2,request
+"('add 2 packs of tea', 'set sugar to 1 kg', 'add 1 kg of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,48,32,32,2,request
+"('add 2 packs of tea', 'set sugar to 1 kg', 'add 1 kg of tea')","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,48,32,32,2,request
+"('add 2 packs of tea', 'set sugar to 1 kg', 'add 1 kg of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,48,32,32,2,request
+"('add 2 packs of tea', 'set sugar to 1 kg', 'add 1 kg of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,48,32,32,2,request
+"('add 2 packs of tea', 'set sugar to 1 kg', 'add 1 kg of tea')","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,48,32,32,2,request
+"('add 2 packs of tea', 'set sugar to 1 kg', 'add 1 kg of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,48,32,32,2,request
+"('add 2 packs of tea', 'set sugar to 1 kg', 'add 1 kg of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,48,32,32,2,request
+"('add 2 packs of tea', 'set sugar to 1 kg', 'add 1 kg of tea')","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,48,32,32,2,request
+"('add 2 packs of tea', 'set sugar to 1 kg', 'add 1000ml of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,56,40,40,2,request
+"('add 2 packs of tea', 'set sugar to 1 kg', 'add 1000ml of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,56,40,40,2,request
+"('add 2 packs of tea', 'set sugar to 1 kg', 'add 1000ml of tea')","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,56,40,40,2,request
+"('add 2 packs of tea', 'set sugar to 1 kg', 'add 1000ml of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,56,40,40,2,request
+"('add 2 packs of tea', 'set sugar to 1 kg', 'add 1000ml of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,56,40,40,2,request
+"('add 2 packs of tea', 'set sugar to 1 kg', 'add 1000ml of tea')","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,56,40,40,2,request
+"('add 2 packs of tea', 'set sugar to 1 kg', 'add 1000ml of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,48,32,32,2,request
+"('add 2 packs of tea', 'set sugar to 1 kg', 'add 1000ml of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,48,32,32,2,request
+"('add 2 packs of tea', 'set sugar to 1 kg', 'add 1000ml of tea')","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,48,32,32,2,request
+"('add 2 packs of tea', 'add 1 kg of tea', 'add 1000ml of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,32,32,32,2,request
+"('add 2 packs of tea', 'add 1 kg of tea', 'add 1000ml of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,32,32,32,2,request
+"('add 2 packs of tea', 'add 1 kg of tea', 'add 1000ml of tea')","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,32,32,32,2,request
+"('add 2 packs of tea', 'add 1 kg of tea', 'add 1000ml of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,32,32,32,2,request
+"('add 2 packs of tea', 'add 1 kg of tea', 'add 1000ml of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,32,32,32,2,request
+"('add 2 packs of tea', 'add 1 kg of tea', 'add 1000ml of tea')","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,32,32,32,2,request
+"('add 2 packs of tea', 'add 1 kg of tea', 'add 1000ml of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,24,24,24,1,request
+"('add 2 packs of tea', 'add 1 kg of tea', 'add 1000ml of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,24,24,24,1,request
+"('add 2 packs of tea', 'add 1 kg of tea', 'add 1000ml of tea')","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,24,24,24,1,request
+"('add 500ml of tea', 'add 1 L of iced tea', 'remove 1 L of iced tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,64,48,48,2,request
+"('add 500ml of tea', 'add 1 L of iced tea', 'remove 1 L of iced tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,64,48,48,2,request
+"('add 500ml of tea', 'add 1 L of iced tea', 'remove 1 L of iced tea')","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,32,32,32,2,request
+"('add 500ml of tea', 'add 1 L of iced tea', 'remove 1 L of iced tea')","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,64,48,48,2,request
+"('add 500ml of tea', 'add 1 L of iced tea', 'remove 1 L of iced tea')","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,64,48,48,2,request
+"('add 500ml of tea', 'add 1 L of iced tea', 'remove 1 L of iced tea')","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,32,32,32,2,request
+"('add 500ml of tea', 'add 1 L of iced tea', 'remove 1 L of iced tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,56,40,40,2,request
+"('add 500ml of tea', 'add 1 L of iced tea', 'remove 1 L of iced tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,56,40,36,2,B
+"('add 500ml of tea', 'add 1 L of iced tea', 'remove 1 L of iced tea')","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,0,0,0,0,
+"('add 500ml of tea', 'add 1 L of iced tea', 'set sugar to 1 kg')","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,72,48,48,2,request
+"('add 500ml of tea', 'add 1 L of iced tea', 'set sugar to 1 kg')","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,72,48,48,2,request
+"('add 500ml of tea', 'add 1 L of iced tea', 'set sugar to 1 kg')","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,56,40,40,2,request
+"('add 500ml of tea', 'add 1 L of iced tea', 'set sugar to 1 kg')","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,72,48,48,2,request
+"('add 500ml of tea', 'add 1 L of iced tea', 'set sugar to 1 kg')","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,72,48,48,2,request
+"('add 500ml of tea', 'add 1 L of iced tea', 'set sugar to 1 kg')","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,56,40,40,2,request
+"('add 500ml of tea', 'add 1 L of iced tea', 'set sugar to 1 kg')","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,64,40,40,2,request
+"('add 500ml of tea', 'add 1 L of iced tea', 'set sugar to 1 kg')","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,64,40,40,2,request
+"('add 500ml of tea', 'add 1 L of iced tea', 'set sugar to 1 kg')","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,48,32,32,2,request
+"('add 500ml of tea', 'add 1 L of iced tea', 'add 1 kg of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,48,40,40,2,request
+"('add 500ml of tea', 'add 1 L of iced tea', 'add 1 kg of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,48,40,40,2,request
+"('add 500ml of tea', 'add 1 L of iced tea', 'add 1 kg of tea')","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,32,32,32,2,request
+"('add 500ml of tea', 'add 1 L of iced tea', 'add 1 kg of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,48,40,40,2,request
+"('add 500ml of tea', 'add 1 L of iced tea', 'add 1 kg of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,48,40,40,2,request
+"('add 500ml of tea', 'add 1 L of iced tea', 'add 1 kg of tea')","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,32,32,32,2,request
+"('add 500ml of tea', 'add 1 L of iced tea', 'add 1 kg of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,40,32,32,2,request
+"('add 500ml of tea', 'add 1 L of iced tea', 'add 1 kg of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,40,32,32,2,request
+"('add 500ml of tea', 'add 1 L of iced tea', 'add 1 kg of tea')","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,0,0,0,0,
+"('add 500ml of tea', 'add 1 L of iced tea', 'add 1000ml of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,56,48,48,2,request
+"('add 500ml of tea', 'add 1 L of iced tea', 'add 1000ml of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,56,48,48,2,request
+"('add 500ml of tea', 'add 1 L of iced tea', 'add 1000ml of tea')","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,40,40,40,2,request
+"('add 500ml of tea', 'add 1 L of iced tea', 'add 1000ml of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,56,48,48,2,request
+"('add 500ml of tea', 'add 1 L of iced tea', 'add 1000ml of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,56,48,48,2,request
+"('add 500ml of tea', 'add 1 L of iced tea', 'add 1000ml of tea')","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,40,40,36,2,A
+"('add 500ml of tea', 'add 1 L of iced tea', 'add 1000ml of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,40,32,32,2,request
+"('add 500ml of tea', 'add 1 L of iced tea', 'add 1000ml of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,40,32,32,2,request
+"('add 500ml of tea', 'add 1 L of iced tea', 'add 1000ml of tea')","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,0,0,0,0,
+"('add 500ml of tea', 'remove 1 L of iced tea', 'set sugar to 1 kg')","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,72,48,48,2,request
+"('add 500ml of tea', 'remove 1 L of iced tea', 'set sugar to 1 kg')","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,72,48,48,2,request
+"('add 500ml of tea', 'remove 1 L of iced tea', 'set sugar to 1 kg')","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,56,40,40,2,request
+"('add 500ml of tea', 'remove 1 L of iced tea', 'set sugar to 1 kg')","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,72,48,48,2,request
+"('add 500ml of tea', 'remove 1 L of iced tea', 'set sugar to 1 kg')","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,72,48,48,2,request
+"('add 500ml of tea', 'remove 1 L of iced tea', 'set sugar to 1 kg')","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,56,40,40,2,request
+"('add 500ml of tea', 'remove 1 L of iced tea', 'set sugar to 1 kg')","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,64,40,40,2,request
+"('add 500ml of tea', 'remove 1 L of iced tea', 'set sugar to 1 kg')","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,64,40,40,2,request
+"('add 500ml of tea', 'remove 1 L of iced tea', 'set sugar to 1 kg')","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,48,32,32,2,request
+"('add 500ml of tea', 'remove 1 L of iced tea', 'add 1 kg of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,48,40,40,2,request
+"('add 500ml of tea', 'remove 1 L of iced tea', 'add 1 kg of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,48,40,40,2,request
+"('add 500ml of tea', 'remove 1 L of iced tea', 'add 1 kg of tea')","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,32,32,32,2,request
+"('add 500ml of tea', 'remove 1 L of iced tea', 'add 1 kg of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,48,40,40,2,request
+"('add 500ml of tea', 'remove 1 L of iced tea', 'add 1 kg of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,48,40,40,2,request
+"('add 500ml of tea', 'remove 1 L of iced tea', 'add 1 kg of tea')","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,32,32,32,2,request
+"('add 500ml of tea', 'remove 1 L of iced tea', 'add 1 kg of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,40,32,32,2,request
+"('add 500ml of tea', 'remove 1 L of iced tea', 'add 1 kg of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,40,32,32,2,request
+"('add 500ml of tea', 'remove 1 L of iced tea', 'add 1 kg of tea')","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,0,0,0,0,
+"('add 500ml of tea', 'remove 1 L of iced tea', 'add 1000ml of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,56,48,48,2,request
+"('add 500ml of tea', 'remove 1 L of iced tea', 'add 1000ml of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,56,48,48,2,request
+"('add 500ml of tea', 'remove 1 L of iced tea', 'add 1000ml of tea')","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,40,40,40,2,request
+"('add 500ml of tea', 'remove 1 L of iced tea', 'add 1000ml of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,56,48,48,2,request
+"('add 500ml of tea', 'remove 1 L of iced tea', 'add 1000ml of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,56,48,48,2,request
+"('add 500ml of tea', 'remove 1 L of iced tea', 'add 1000ml of tea')","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,40,40,36,2,A
+"('add 500ml of tea', 'remove 1 L of iced tea', 'add 1000ml of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,40,32,32,2,request
+"('add 500ml of tea', 'remove 1 L of iced tea', 'add 1000ml of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,40,32,32,2,request
+"('add 500ml of tea', 'remove 1 L of iced tea', 'add 1000ml of tea')","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,0,0,0,0,
+"('add 500ml of tea', 'set sugar to 1 kg', 'add 1 kg of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,56,40,40,2,request
+"('add 500ml of tea', 'set sugar to 1 kg', 'add 1 kg of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,56,40,40,2,request
+"('add 500ml of tea', 'set sugar to 1 kg', 'add 1 kg of tea')","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,56,40,40,2,request
+"('add 500ml of tea', 'set sugar to 1 kg', 'add 1 kg of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,56,40,40,2,request
+"('add 500ml of tea', 'set sugar to 1 kg', 'add 1 kg of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,56,40,40,2,request
+"('add 500ml of tea', 'set sugar to 1 kg', 'add 1 kg of tea')","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,56,40,40,2,request
+"('add 500ml of tea', 'set sugar to 1 kg', 'add 1 kg of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,48,32,32,2,request
+"('add 500ml of tea', 'set sugar to 1 kg', 'add 1 kg of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,48,32,32,2,request
+"('add 500ml of tea', 'set sugar to 1 kg', 'add 1 kg of tea')","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,48,32,32,2,request
+"('add 500ml of tea', 'set sugar to 1 kg', 'add 1000ml of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,64,48,48,2,request
+"('add 500ml of tea', 'set sugar to 1 kg', 'add 1000ml of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,64,48,48,2,request
+"('add 500ml of tea', 'set sugar to 1 kg', 'add 1000ml of tea')","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,64,48,48,2,request
+"('add 500ml of tea', 'set sugar to 1 kg', 'add 1000ml of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,64,48,48,2,request
+"('add 500ml of tea', 'set sugar to 1 kg', 'add 1000ml of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,64,48,48,2,request
+"('add 500ml of tea', 'set sugar to 1 kg', 'add 1000ml of tea')","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,64,48,48,2,request
+"('add 500ml of tea', 'set sugar to 1 kg', 'add 1000ml of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,48,32,32,2,request
+"('add 500ml of tea', 'set sugar to 1 kg', 'add 1000ml of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,48,32,32,2,request
+"('add 500ml of tea', 'set sugar to 1 kg', 'add 1000ml of tea')","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,48,32,32,2,request
+"('add 500ml of tea', 'add 1 kg of tea', 'add 1000ml of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,40,40,40,2,request
+"('add 500ml of tea', 'add 1 kg of tea', 'add 1000ml of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,40,40,40,2,request
+"('add 500ml of tea', 'add 1 kg of tea', 'add 1000ml of tea')","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,40,40,40,2,request
+"('add 500ml of tea', 'add 1 kg of tea', 'add 1000ml of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,40,40,36,2,A
+"('add 500ml of tea', 'add 1 kg of tea', 'add 1000ml of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,40,40,36,2,A
+"('add 500ml of tea', 'add 1 kg of tea', 'add 1000ml of tea')","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,40,40,36,2,A
+"('add 500ml of tea', 'add 1 kg of tea', 'add 1000ml of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,0,0,0,0,
+"('add 500ml of tea', 'add 1 kg of tea', 'add 1000ml of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,0,0,0,0,
+"('add 500ml of tea', 'add 1 kg of tea', 'add 1000ml of tea')","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,0,0,0,0,
+"('add 1 L of iced tea', 'remove 1 L of iced tea', 'set sugar to 1 kg')","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,80,48,48,2,request
+"('add 1 L of iced tea', 'remove 1 L of iced tea', 'set sugar to 1 kg')","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,80,48,48,2,request
+"('add 1 L of iced tea', 'remove 1 L of iced tea', 'set sugar to 1 kg')","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,48,32,32,2,request
+"('add 1 L of iced tea', 'remove 1 L of iced tea', 'set sugar to 1 kg')","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,80,48,48,2,request
+"('add 1 L of iced tea', 'remove 1 L of iced tea', 'set sugar to 1 kg')","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,80,48,48,2,request
+"('add 1 L of iced tea', 'remove 1 L of iced tea', 'set sugar to 1 kg')","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,48,32,32,2,request
+"('add 1 L of iced tea', 'remove 1 L of iced tea', 'set sugar to 1 kg')","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,80,48,48,2,request
+"('add 1 L of iced tea', 'remove 1 L of iced tea', 'set sugar to 1 kg')","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,80,48,48,2,request
+"('add 1 L of iced tea', 'remove 1 L of iced tea', 'set sugar to 1 kg')","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,48,32,32,2,request
+"('add 1 L of iced tea', 'remove 1 L of iced tea', 'add 1 kg of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,56,40,40,2,request
+"('add 1 L of iced tea', 'remove 1 L of iced tea', 'add 1 kg of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,56,40,36,2,B
+"('add 1 L of iced tea', 'remove 1 L of iced tea', 'add 1 kg of tea')","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,0,0,0,0,
+"('add 1 L of iced tea', 'remove 1 L of iced tea', 'add 1 kg of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,56,40,40,2,request
+"('add 1 L of iced tea', 'remove 1 L of iced tea', 'add 1 kg of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,56,40,36,2,B
+"('add 1 L of iced tea', 'remove 1 L of iced tea', 'add 1 kg of tea')","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,0,0,0,0,
+"('add 1 L of iced tea', 'remove 1 L of iced tea', 'add 1 kg of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,56,40,40,2,request
+"('add 1 L of iced tea', 'remove 1 L of iced tea', 'add 1 kg of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,56,40,36,2,B
+"('add 1 L of iced tea', 'remove 1 L of iced tea', 'add 1 kg of tea')","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,0,0,0,0,
+"('add 1 L of iced tea', 'remove 1 L of iced tea', 'add 1000ml of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,64,48,48,2,request
+"('add 1 L of iced tea', 'remove 1 L of iced tea', 'add 1000ml of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,64,48,48,2,request
+"('add 1 L of iced tea', 'remove 1 L of iced tea', 'add 1000ml of tea')","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,32,32,32,2,request
+"('add 1 L of iced tea', 'remove 1 L of iced tea', 'add 1000ml of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,64,48,48,2,request
+"('add 1 L of iced tea', 'remove 1 L of iced tea', 'add 1000ml of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,64,48,48,2,request
+"('add 1 L of iced tea', 'remove 1 L of iced tea', 'add 1000ml of tea')","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,32,32,32,2,request
+"('add 1 L of iced tea', 'remove 1 L of iced tea', 'add 1000ml of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,56,40,40,2,request
+"('add 1 L of iced tea', 'remove 1 L of iced tea', 'add 1000ml of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,56,40,36,2,B
+"('add 1 L of iced tea', 'remove 1 L of iced tea', 'add 1000ml of tea')","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,0,0,0,0,
+"('add 1 L of iced tea', 'set sugar to 1 kg', 'add 1 kg of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,64,40,40,2,request
+"('add 1 L of iced tea', 'set sugar to 1 kg', 'add 1 kg of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,64,40,40,2,request
+"('add 1 L of iced tea', 'set sugar to 1 kg', 'add 1 kg of tea')","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,48,32,32,2,request
+"('add 1 L of iced tea', 'set sugar to 1 kg', 'add 1 kg of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,64,40,40,2,request
+"('add 1 L of iced tea', 'set sugar to 1 kg', 'add 1 kg of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,64,40,40,2,request
+"('add 1 L of iced tea', 'set sugar to 1 kg', 'add 1 kg of tea')","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,48,32,32,2,request
+"('add 1 L of iced tea', 'set sugar to 1 kg', 'add 1 kg of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,64,40,40,2,request
+"('add 1 L of iced tea', 'set sugar to 1 kg', 'add 1 kg of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,64,40,40,2,request
+"('add 1 L of iced tea', 'set sugar to 1 kg', 'add 1 kg of tea')","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,48,32,32,2,request
+"('add 1 L of iced tea', 'set sugar to 1 kg', 'add 1000ml of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,72,48,48,2,request
+"('add 1 L of iced tea', 'set sugar to 1 kg', 'add 1000ml of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,72,48,48,2,request
+"('add 1 L of iced tea', 'set sugar to 1 kg', 'add 1000ml of tea')","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,56,40,40,2,request
+"('add 1 L of iced tea', 'set sugar to 1 kg', 'add 1000ml of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,72,48,48,2,request
+"('add 1 L of iced tea', 'set sugar to 1 kg', 'add 1000ml of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,72,48,48,2,request
+"('add 1 L of iced tea', 'set sugar to 1 kg', 'add 1000ml of tea')","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,56,40,40,2,request
+"('add 1 L of iced tea', 'set sugar to 1 kg', 'add 1000ml of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,64,40,40,2,request
+"('add 1 L of iced tea', 'set sugar to 1 kg', 'add 1000ml of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,64,40,40,2,request
+"('add 1 L of iced tea', 'set sugar to 1 kg', 'add 1000ml of tea')","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,48,32,32,2,request
+"('add 1 L of iced tea', 'add 1 kg of tea', 'add 1000ml of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,48,40,40,2,request
+"('add 1 L of iced tea', 'add 1 kg of tea', 'add 1000ml of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,48,40,40,2,request
+"('add 1 L of iced tea', 'add 1 kg of tea', 'add 1000ml of tea')","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,32,32,32,2,request
+"('add 1 L of iced tea', 'add 1 kg of tea', 'add 1000ml of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,48,40,40,2,request
+"('add 1 L of iced tea', 'add 1 kg of tea', 'add 1000ml of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,48,40,40,2,request
+"('add 1 L of iced tea', 'add 1 kg of tea', 'add 1000ml of tea')","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,32,32,32,2,request
+"('add 1 L of iced tea', 'add 1 kg of tea', 'add 1000ml of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,40,32,32,2,request
+"('add 1 L of iced tea', 'add 1 kg of tea', 'add 1000ml of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,40,32,32,2,request
+"('add 1 L of iced tea', 'add 1 kg of tea', 'add 1000ml of tea')","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,0,0,0,0,
+"('remove 1 L of iced tea', 'set sugar to 1 kg', 'add 1 kg of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,64,40,40,2,request
+"('remove 1 L of iced tea', 'set sugar to 1 kg', 'add 1 kg of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,64,40,40,2,request
+"('remove 1 L of iced tea', 'set sugar to 1 kg', 'add 1 kg of tea')","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,48,32,32,2,request
+"('remove 1 L of iced tea', 'set sugar to 1 kg', 'add 1 kg of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,64,40,40,2,request
+"('remove 1 L of iced tea', 'set sugar to 1 kg', 'add 1 kg of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,64,40,40,2,request
+"('remove 1 L of iced tea', 'set sugar to 1 kg', 'add 1 kg of tea')","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,48,32,32,2,request
+"('remove 1 L of iced tea', 'set sugar to 1 kg', 'add 1 kg of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,64,40,40,2,request
+"('remove 1 L of iced tea', 'set sugar to 1 kg', 'add 1 kg of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,64,40,40,2,request
+"('remove 1 L of iced tea', 'set sugar to 1 kg', 'add 1 kg of tea')","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,48,32,32,2,request
+"('remove 1 L of iced tea', 'set sugar to 1 kg', 'add 1000ml of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,72,48,48,2,request
+"('remove 1 L of iced tea', 'set sugar to 1 kg', 'add 1000ml of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,72,48,48,2,request
+"('remove 1 L of iced tea', 'set sugar to 1 kg', 'add 1000ml of tea')","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,56,40,40,2,request
+"('remove 1 L of iced tea', 'set sugar to 1 kg', 'add 1000ml of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,72,48,48,2,request
+"('remove 1 L of iced tea', 'set sugar to 1 kg', 'add 1000ml of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,72,48,48,2,request
+"('remove 1 L of iced tea', 'set sugar to 1 kg', 'add 1000ml of tea')","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,56,40,40,2,request
+"('remove 1 L of iced tea', 'set sugar to 1 kg', 'add 1000ml of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,64,40,40,2,request
+"('remove 1 L of iced tea', 'set sugar to 1 kg', 'add 1000ml of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,64,40,40,2,request
+"('remove 1 L of iced tea', 'set sugar to 1 kg', 'add 1000ml of tea')","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,48,32,32,2,request
+"('remove 1 L of iced tea', 'add 1 kg of tea', 'add 1000ml of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,48,40,40,2,request
+"('remove 1 L of iced tea', 'add 1 kg of tea', 'add 1000ml of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,48,40,40,2,request
+"('remove 1 L of iced tea', 'add 1 kg of tea', 'add 1000ml of tea')","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,32,32,32,2,request
+"('remove 1 L of iced tea', 'add 1 kg of tea', 'add 1000ml of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,48,40,40,2,request
+"('remove 1 L of iced tea', 'add 1 kg of tea', 'add 1000ml of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,48,40,40,2,request
+"('remove 1 L of iced tea', 'add 1 kg of tea', 'add 1000ml of tea')","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,32,32,32,2,request
+"('remove 1 L of iced tea', 'add 1 kg of tea', 'add 1000ml of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,40,32,32,2,request
+"('remove 1 L of iced tea', 'add 1 kg of tea', 'add 1000ml of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,40,32,32,2,request
+"('remove 1 L of iced tea', 'add 1 kg of tea', 'add 1000ml of tea')","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,0,0,0,0,
+"('set sugar to 1 kg', 'add 1 kg of tea', 'add 1000ml of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,56,40,40,2,request
+"('set sugar to 1 kg', 'add 1 kg of tea', 'add 1000ml of tea')","{'A': ['250ml', '500ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,56,40,40,2,request
+"('set sugar to 1 kg', 'add 1 kg of tea', 'add 1000ml of tea')","{'A': ['250ml', '500ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,56,40,40,2,request
+"('set sugar to 1 kg', 'add 1 kg of tea', 'add 1000ml of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,56,40,40,2,request
+"('set sugar to 1 kg', 'add 1 kg of tea', 'add 1000ml of tea')","{'A': ['250ml', '?'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,56,40,40,2,request
+"('set sugar to 1 kg', 'add 1 kg of tea', 'add 1000ml of tea')","{'A': ['250ml', '?'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,56,40,40,2,request
+"('set sugar to 1 kg', 'add 1 kg of tea', 'add 1000ml of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '500ml'], 'C': ['200g', '250g']}",24,96,48,32,32,2,request
+"('set sugar to 1 kg', 'add 1 kg of tea', 'add 1000ml of tea')","{'A': ['300ml', '400ml'], 'B': ['250ml', '?'], 'C': ['200g', '250g']}",24,96,48,32,32,2,request
+"('set sugar to 1 kg', 'add 1 kg of tea', 'add 1000ml of tea')","{'A': ['300ml', '400ml'], 'B': ['300ml', '400ml'], 'C': ['200g', '250g']}",24,96,48,32,32,2,request

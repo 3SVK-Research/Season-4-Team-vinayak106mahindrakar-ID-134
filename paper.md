@@ -4,7 +4,7 @@
 
 ## Abstract
 
-Two language models can agree that adding 900 mL means adding 900 bottles. We test whether agreement reliably protects against wrong quantities by changing only the pack metadata behind a request. Across 960 synthetic cases, 78 of 161 agreed previews were wrong. A new Adaption-trained 2B adapter improved strict execution from 411 to 566 cases against the previous 2B adapter, but solved only five of 48 paired changes requiring different valid counts. Exact arithmetic with explicit abstention served 468 of 528 actionable requests without an observed wrong preview on the authored grammar. Separate boundary tests reveal how brittle that grammar remains. A follow-up operation classifier with a fixed calculator reached 927/960 and resolved 236 of 256 actionable transfer requests. On unfamiliar wording our final preview system still withheld 169 of 328 valid edits.
+Two language models can agree that adding 900 mL means adding 900 bottles. We test whether agreement reliably protects against wrong quantities by changing only the pack metadata behind a request. Across 960 synthetic cases, 78 of 161 agreed previews were wrong. A new Adaption-trained 2B adapter improved strict execution from 411 to 566 cases against the previous 2B adapter, but solved only five of 48 paired changes requiring different valid counts. Exact arithmetic with explicit abstention served 468 of 528 actionable requests without an observed wrong preview on the authored grammar. Separate boundary tests reveal how brittle that grammar remains. A follow-up operation classifier with a fixed calculator reached 927/960 and resolved 236 of 256 actionable transfer requests. On unfamiliar wording the first cascade withheld 169 of 328 valid edits. A subsequent parser revision recovered them on replay. An exact question planner reduced simulated follow-ups by 23.5% against a fixed order.
 
 ## Research question
 
@@ -155,11 +155,23 @@ The direct retrain reached 604/960 with 208 wrong previews. On transfer it gave 
 
 The revised grammar already solves both known suites. We therefore added **Field**, 72 new written templates across four language settings, each crossed with six product contexts and two package worlds. Of 864 rows, 328 have an actionable reference. The remaining 536 require clarification. The last column counts any incorrect preview across all 864 rows. An always-hold policy gets 536 correct without serving anyone.
 
-On Field the unguarded lexical classifier misread “less” as an increase and misinterpreted an upper bound as an exact quantity. We added an explicit direction check and rejected repeated modifiers. The final cascade accepts the grammar first, then a confirmed lexical edit, then a confirmed model suggestion. On Field the lexical route served 136 cases and Intent 2B added 23. The total was **695/864** with zero observed wrong previews. A total of 160 actionable requests had unsupported wording and nine lacked direction confirmation. The independent [written-fraction probe](assets/spoken.csv) exercises a separate input normalizer.
+On Field the unguarded lexical classifier misread “less” as an increase and misinterpreted an upper bound as an exact quantity. We added an explicit direction check and rejected repeated modifiers. The first cascade accepts the grammar first, then a confirmed lexical edit, then a confirmed model suggestion. On Field the lexical route served 136 cases and Intent 2B added 23. The total was **695/864** with zero observed wrong previews. A total of 160 actionable requests had unsupported wording and nine lacked direction confirmation. The independent [written-fraction probe](assets/spoken.csv) exercises a separate input normalizer.
 
 Field was frozen before scoring, but the author knew the templates and selected safeguards after error analysis. These are exploratory development measurements. Correlated permutations, synthetic labels and template reuse limit generalization. The next evaluation needs separately authored customer requests and an independent multilingual review. No claim of zero real-world risk follows from these tests.
 
 [Methods and inference](assets/intent-method.md) · [Interactive inspector](assets/route-view.html) · [Scored rows](assets/routes.csv) · [Language breakdown](assets/intent.json)
+
+## What changes the order?
+
+A second follow-up addresses two separate sources of unnecessary holds. An unfamiliar expression can have a definite meaning. An uncertain catalogue can still imply a single action. We compiled complete, product-masked phrases into grounded commands, distinguished targets from deltas and verified reversible transitions. That recovered all 169 Field misses without needing neural inference. Field was inspected and is a regression test. Further tests and all study-specific assumptions are in the [Decision Lab supplement](assets/decision-lab.md).
+
+On 1,344 new synthetic cases the initial revision served 140 of 144 feasible requests and withheld every control. The prior lightweight cascade served 92. We then examined all six permutations of product IDs using Intent 2B. Across 912 distinct request and catalogue pairs the model changed its normalized prediction on 144. In three actionable contexts a wrong semantic decision survived every permutation. We therefore required both invariance and an independent direction and quantity check for four remaining Romanized requests. All four were recovered on replay. The [audit](assets/votes.csv) includes failures as well as successes.
+
+In a later [60-request exercise](assets/freeform.csv), the interpreter served 18 of 20 valid edits and withheld all 40 controls. On a separate empty-cart intake task derived from [Taskmaster-1](https://aclanthology.org/D19-1459/), it served 23 of 27 eligible requests across 200 roleplay turns and withheld the remaining 173 controls. These reference decisions were assigned for the study. External dialogue checks English intake only. The small numbers of actionable requests and lack of independent raters limit these estimates.
+
+![A two-question path](assets/decision.svg)
+
+For each supplied reading and catalogue combination, the interpreter returns a command or a hold. We stop when all outcomes agree. Otherwise a depth-limited dynamic program searches for a minimum worst-case question tree, breaking ties by total path length. Across [828 simulations](assets/planner.csv), fixed order with early stopping took 30,888 questions, greedy entropy selection took 23,708, and our planner took 23,628. Most gains over a fixed order were also achieved by the greedy baseline. The result depends on explicit, finite alternatives and does not establish any benefit on live customer traffic.
 
 ## Reproduction and references
 

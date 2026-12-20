@@ -1,0 +1,56 @@
+"""Local-only reversible preview lab. No persistence, payment or checkout."""
+from http.server import BaseHTTPRequestHandler,HTTPServer
+from pathlib import Path
+import json,argparse
+from worlds import plan
+from proof import rollback
+from permutation import audit
+from witness import archived
+
+def lookup(text,labels):
+    try:return audit(text,labels,archived())
+    except KeyError:return None
+
+def run(d):
+    if not isinstance(d,dict):raise ValueError('Expected an object')
+    if d.get('undo'):return {'restored':rollback(d['cart'],d['undo'])}
+    args={k:d[k] for k in ['readings','labels','sizes','cart','answers']}
+    result=plan(**args,model=lookup)
+    result['audit']=[]
+    for t in d['readings']:
+        votes=lookup(t,d['labels'])
+        result['audit'].append(votes)
+    return result
+
+class Handler(BaseHTTPRequestHandler):
+    def reply(self,status,b,mime='application/json'):
+        self.send_response(status)
+        self.send_header('Content-Type',mime+'; charset=utf-8')
+        self.send_header('Cache-Control','no-store')
+        self.send_header('X-Content-Type-Options','nosniff')
+        self.send_header('Content-Security-Policy',"default-src 'self'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; frame-ancestors 'none'; base-uri 'none'")
+        self.send_header('Content-Length',str(len(b)))
+        self.end_headers()
+        self.wfile.write(b)
+    def do_GET(self):
+        if self.path!='/':return self.reply(404,b'{}')
+        self.reply(200,Path('studio.html').read_bytes(),'text/html')
+    def do_POST(self):
+        if self.path!='/preview' or self.headers.get_content_type()!='application/json':
+            return self.reply(400,b'{}')
+        if self.headers.get('Origin') not in (None,'http://127.0.0.1:'+str(self.server.server_port)):
+            return self.reply(403,b'{}')
+        try:
+            size=int(self.headers['Content-Length'])
+            if not 0<size<=16000:raise ValueError('Request too large')
+            data=run(json.loads(self.rfile.read(size)))
+        except (ValueError,TypeError,KeyError,AssertionError,IndexError,AttributeError,RecursionError):
+            return self.reply(400,b'{"error":"Check the catalogue, request and basket."}')
+        self.reply(200,json.dumps(data,ensure_ascii=False).encode())
+    def log_message(self,*args):pass
+if __name__=='__main__':
+    p=argparse.ArgumentParser()
+    p.add_argument('--port',type=int,default=8134)
+    server=HTTPServer(('127.0.0.1',p.parse_args().port),Handler)
+    print('http://127.0.0.1:'+str(server.server_port),flush=True)
+    server.serve_forever()

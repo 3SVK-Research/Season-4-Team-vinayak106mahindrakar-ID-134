@@ -1,10 +1,37 @@
-# CartEdit · When two models agree on the wrong quantity
+# CartEdit · Ask only what changes the order
 
 **3SVK Season 4 · Team 134 · vinayak106mahindrakar · Vinayak Mahindrakar (Vinayak150)**
 
 [Research paper](paper.md) · [Adaption evidence](assets/models.md) · [Results](assets/report.json) · [Decisions](assets/decisions.csv)
 
-## Can we resolve 220 unnecessary clarifications?
+## Decision Lab
+
+“Add a litre” can mean two bottles or eight. “Add two bottles” can be clear even if the bottle size is missing. CartEdit compares the possible edits, shows a pair that disagree and finds the shortest worst-case path to a decision. Every preview requires confirmation. Undo checks that the basket still matches.
+
+![Decision tree for two possible readings](assets/decision.svg)
+
+Run the local demo from the repository root. Open the loopback address printed in the terminal. Python 3.10+ is enough.
+
+```sh
+cd src
+python3 studio.py
+```
+
+Try **Two readings**, **Skip a question**, then **Six votes**. The last example shows six real predictions from the Adaption-trained model. The UI uses archived predictions for exact matches. It accepts custom requests through the deterministic interpreter. [Full demo guide and limitations](assets/decision-lab.md) · [Live model instructions](assets/intent-method.md)
+
+| Test | Correct actions | Correct holds | Unnecessary holds | Wrong previews |
+|---|---:|---:|---:|---:|
+| Field after revision | 328/328 | 536/536 | 0 | 0 |
+| Hard before neural recovery | 140/144 | 1,200/1,200 | 4 | 0 |
+| Hard after neural recovery | 144/144 | 1,200/1,200 | 0 | 0 |
+| Free-form developer trials | 18/20 | 40/40 | 2 | 0 |
+| Taskmaster-1 order intake | 23/27 | 173/173 | 4 | 0 |
+
+**What changed?** The interpreter recovered the 169 Field holds after inspection. Field and the final Hard run are development regressions. Taskmaster uses separate English roleplay transcripts and study-specific labels. No real purchases were made. [Field replay](assets/proof.csv) · [Hard cases](assets/hard.csv) · [Neural recovery](assets/recovery.csv) · [Free-form failures](assets/freeform.csv) · [External dialogue](assets/dialogue.csv)
+
+**What still fails?** Reordering catalogue IDs changed 144 of 912 model decisions. Three actionable contexts gave unanimously wrong predictions. The model cannot override an incompatible unit or invent a missing product. Across 16,704 simulated possibilities the planner used 23.5% fewer questions than fixed order and 0.34% fewer than greedy entropy selection. [Model audit](assets/votes.csv) · [Question costs](assets/planner.csv)
+
+## Earlier experiment · Can we resolve 220 unnecessary clarifications?
 
 **Yes, on the controlled transfer probe.** The new Intent 2B adapter identifies the operation and item. An exact calculator determines how many packs to edit. Together they reduce unnecessary holds from 220 to 20. Adding the existing grammar resolves the other 20. The grammar already passed both development sets on its own.
 
@@ -21,7 +48,7 @@
 | Grammar + confirmed Intent 2B | 960 | 256 | 0 | 133 | 0 |
 | CartEdit cascade | 960 | 256 | 0 | 159 | 0 |
 
-The new wording test is the harder comparison. The old grammar withheld every request. The final cascade served 159 actionable requests, withheld the other 169 and held all 536 controls. These are synthetic development results. See [what the model actually contributed](paper.md#separating-language-from-arithmetic).
+The new wording test is the harder comparison. The old grammar withheld every request. The earlier cascade served 159 actionable requests, withheld the other 169 and held all 536 controls. These are synthetic development results. See [what the model actually contributed](paper.md#separating-language-from-arithmetic).
 
 Try the lightweight version from the repository root.
 
@@ -35,7 +62,7 @@ Try the lightweight version from the repository root.
 
 Pack 2B solved 566/960 synthetic requests versus 411/960 for the prior 2B adapter. Both older models agreed on 161 previews and got 78 of those wrong. Open the comparison to see why.
 
-In a basket with six bottles of apple nectar, “add 2 litres” means ten bottles at 500 mL or fourteen at 250 mL. The first two rows of [the benchmark](src/data/pack.jsonl) show this exact comparison. All experiments use simulated orders.
+In a basket with six bottles of apple nectar, “add 2 litres” means ten bottles at 500 mL or fourteen at 250 mL. The first two rows of [the benchmark](src/data/pack.jsonl) show this exact comparison. All purchases are simulated.
 
 ![Actionable requests by model](assets/actionable.svg)
 

@@ -1,0 +1,1345 @@
+line,language,before,after,route,correct
+1,en,"['add', 'A', 7]","['add', 'A', 7]",composition ADD,True
+2,en,,,need whole packs in range,True
+3,en,,,incompatible unit,True
+4,en,,,missing pack size,True
+5,en,"['add', 'A', 11]","['add', 'A', 11]",composition ADD,True
+6,en,,,need whole packs in range,True
+7,en,,,incompatible unit,True
+8,en,,,missing pack size,True
+9,en,"['add', 'B', 7]","['add', 'B', 7]",composition ADD,True
+10,en,,,need whole packs in range,True
+11,en,,,incompatible unit,True
+12,en,,,missing pack size,True
+13,en,"['add', 'B', 11]","['add', 'B', 11]",composition ADD,True
+14,en,,,need whole packs in range,True
+15,en,,,incompatible unit,True
+16,en,,,missing pack size,True
+17,en,"['add', 'A', 7]","['add', 'A', 7]",composition ADD,True
+18,en,,,need whole packs in range,True
+19,en,,,incompatible unit,True
+20,en,,,missing pack size,True
+21,en,"['add', 'A', 11]","['add', 'A', 11]",composition ADD,True
+22,en,,,need whole packs in range,True
+23,en,,,incompatible unit,True
+24,en,,,missing pack size,True
+25,en,"['add', 'B', 7]","['add', 'B', 7]",composition ADD,True
+26,en,,,need whole packs in range,True
+27,en,,,incompatible unit,True
+28,en,,,missing pack size,True
+29,en,"['add', 'B', 11]","['add', 'B', 11]",composition ADD,True
+30,en,,,need whole packs in range,True
+31,en,,,incompatible unit,True
+32,en,,,missing pack size,True
+33,en,"['add', 'A', 7]","['add', 'A', 7]",composition ADD,True
+34,en,,,need whole packs in range,True
+35,en,,,incompatible unit,True
+36,en,,,missing pack size,True
+37,en,"['add', 'A', 11]","['add', 'A', 11]",composition ADD,True
+38,en,,,need whole packs in range,True
+39,en,,,incompatible unit,True
+40,en,,,missing pack size,True
+41,en,"['add', 'B', 7]","['add', 'B', 7]",composition ADD,True
+42,en,,,need whole packs in range,True
+43,en,,,incompatible unit,True
+44,en,,,missing pack size,True
+45,en,"['add', 'B', 11]","['add', 'B', 11]",composition ADD,True
+46,en,,,need whole packs in range,True
+47,en,,,incompatible unit,True
+48,en,,,missing pack size,True
+49,en,"['set', 'A', 7]","['set', 'A', 7]",composition SET,True
+50,en,,,need whole packs in range,True
+51,en,,,incompatible unit,True
+52,en,,,missing pack size,True
+53,en,"['set', 'A', 11]","['set', 'A', 11]",composition SET,True
+54,en,,,need whole packs in range,True
+55,en,,,incompatible unit,True
+56,en,,,missing pack size,True
+57,en,"['set', 'B', 7]","['set', 'B', 7]",composition SET,True
+58,en,,,need whole packs in range,True
+59,en,,,incompatible unit,True
+60,en,,,missing pack size,True
+61,en,"['set', 'B', 11]","['set', 'B', 11]",composition SET,True
+62,en,,,need whole packs in range,True
+63,en,,,incompatible unit,True
+64,en,,,missing pack size,True
+65,en,"['set', 'A', 7]","['set', 'A', 7]",composition SET,True
+66,en,,,need whole packs in range,True
+67,en,,,incompatible unit,True
+68,en,,,missing pack size,True
+69,en,"['set', 'A', 11]","['set', 'A', 11]",composition SET,True
+70,en,,,need whole packs in range,True
+71,en,,,incompatible unit,True
+72,en,,,missing pack size,True
+73,en,"['set', 'B', 7]","['set', 'B', 7]",composition SET,True
+74,en,,,need whole packs in range,True
+75,en,,,incompatible unit,True
+76,en,,,missing pack size,True
+77,en,"['set', 'B', 11]","['set', 'B', 11]",composition SET,True
+78,en,,,need whole packs in range,True
+79,en,,,incompatible unit,True
+80,en,,,missing pack size,True
+81,en,"['set', 'A', 7]","['set', 'A', 7]",composition CAP,True
+82,en,,,need whole packs in range,True
+83,en,,,incompatible unit,True
+84,en,,,missing pack size,True
+85,en,"['set', 'A', 11]","['set', 'A', 11]",composition CAP,True
+86,en,,,need whole packs in range,True
+87,en,,,incompatible unit,True
+88,en,,,missing pack size,True
+89,en,"['set', 'B', 7]","['set', 'B', 7]",composition CAP,True
+90,en,,,need whole packs in range,True
+91,en,,,incompatible unit,True
+92,en,,,missing pack size,True
+93,en,"['set', 'B', 11]","['set', 'B', 11]",composition CAP,True
+94,en,,,need whole packs in range,True
+95,en,,,incompatible unit,True
+96,en,,,missing pack size,True
+97,en,"['add', 'A', -7]","['add', 'A', -7]",composition SUB,True
+98,en,,,need whole packs in range,True
+99,en,,,incompatible unit,True
+100,en,,,missing pack size,True
+101,en,"['add', 'A', -11]","['add', 'A', -11]",composition SUB,True
+102,en,,,need whole packs in range,True
+103,en,,,incompatible unit,True
+104,en,,,missing pack size,True
+105,en,"['add', 'B', -7]","['add', 'B', -7]",composition SUB,True
+106,en,,,need whole packs in range,True
+107,en,,,incompatible unit,True
+108,en,,,missing pack size,True
+109,en,"['add', 'B', -11]","['add', 'B', -11]",composition SUB,True
+110,en,,,need whole packs in range,True
+111,en,,,incompatible unit,True
+112,en,,,missing pack size,True
+113,en,"['add', 'A', -7]","['add', 'A', -7]",composition SUB,True
+114,en,,,need whole packs in range,True
+115,en,,,incompatible unit,True
+116,en,,,missing pack size,True
+117,en,"['add', 'A', -11]","['add', 'A', -11]",composition SUB,True
+118,en,,,need whole packs in range,True
+119,en,,,incompatible unit,True
+120,en,,,missing pack size,True
+121,en,"['add', 'B', -7]","['add', 'B', -7]",composition SUB,True
+122,en,,,need whole packs in range,True
+123,en,,,incompatible unit,True
+124,en,,,missing pack size,True
+125,en,"['add', 'B', -11]","['add', 'B', -11]",composition SUB,True
+126,en,,,need whole packs in range,True
+127,en,,,incompatible unit,True
+128,en,,,missing pack size,True
+129,en,"['add', 'A', -7]","['add', 'A', -7]",composition SUB,True
+130,en,,,need whole packs in range,True
+131,en,,,incompatible unit,True
+132,en,,,missing pack size,True
+133,en,"['add', 'A', -11]","['add', 'A', -11]",composition SUB,True
+134,en,,,need whole packs in range,True
+135,en,,,incompatible unit,True
+136,en,,,missing pack size,True
+137,en,"['add', 'B', -7]","['add', 'B', -7]",composition SUB,True
+138,en,,,need whole packs in range,True
+139,en,,,incompatible unit,True
+140,en,,,missing pack size,True
+141,en,"['add', 'B', -11]","['add', 'B', -11]",composition SUB,True
+142,en,,,need whole packs in range,True
+143,en,,,incompatible unit,True
+144,en,,,missing pack size,True
+145,en,,,qualifier,True
+146,en,,,qualifier,True
+147,en,,,qualifier,True
+148,en,,,qualifier,True
+149,en,,,qualifier,True
+150,en,,,qualifier,True
+151,en,,,qualifier,True
+152,en,,,qualifier,True
+153,en,,,qualifier,True
+154,en,,,qualifier,True
+155,en,,,qualifier,True
+156,en,,,qualifier,True
+157,en,,,qualifier,True
+158,en,,,qualifier,True
+159,en,,,qualifier,True
+160,en,,,qualifier,True
+161,en,,,conflicting direction,True
+162,en,,,need whole packs in range,True
+163,en,,,incompatible unit,True
+164,en,,,missing pack size,True
+165,en,,,conflicting direction,True
+166,en,,,need whole packs in range,True
+167,en,,,incompatible unit,True
+168,en,,,missing pack size,True
+169,en,,,conflicting direction,True
+170,en,,,need whole packs in range,True
+171,en,,,incompatible unit,True
+172,en,,,missing pack size,True
+173,en,,,conflicting direction,True
+174,en,,,need whole packs in range,True
+175,en,,,incompatible unit,True
+176,en,,,missing pack size,True
+177,en,,,qualifier,True
+178,en,,,qualifier,True
+179,en,,,qualifier,True
+180,en,,,qualifier,True
+181,en,,,qualifier,True
+182,en,,,qualifier,True
+183,en,,,qualifier,True
+184,en,,,qualifier,True
+185,en,,,qualifier,True
+186,en,,,qualifier,True
+187,en,,,qualifier,True
+188,en,,,qualifier,True
+189,en,,,qualifier,True
+190,en,,,qualifier,True
+191,en,,,qualifier,True
+192,en,,,qualifier,True
+193,en,,,unsupported modifier,True
+194,en,,,unsupported modifier,True
+195,en,,,unsupported modifier,True
+196,en,,,unsupported modifier,True
+197,en,,,unsupported modifier,True
+198,en,,,unsupported modifier,True
+199,en,,,unsupported modifier,True
+200,en,,,unsupported modifier,True
+201,en,,,unsupported modifier,True
+202,en,,,unsupported modifier,True
+203,en,,,unsupported modifier,True
+204,en,,,unsupported modifier,True
+205,en,,,unsupported modifier,True
+206,en,,,unsupported modifier,True
+207,en,,,unsupported modifier,True
+208,en,,,unsupported modifier,True
+209,en,,,unsupported modifier,True
+210,en,,,unsupported modifier,True
+211,en,,,unsupported modifier,True
+212,en,,,unsupported modifier,True
+213,en,,,unsupported modifier,True
+214,en,,,unsupported modifier,True
+215,en,,,unsupported modifier,True
+216,en,,,unsupported modifier,True
+217,en,,,unsupported modifier,True
+218,en,,,unsupported modifier,True
+219,en,,,unsupported modifier,True
+220,en,,,unsupported modifier,True
+221,en,,,unsupported modifier,True
+222,en,,,unsupported modifier,True
+223,en,,,unsupported modifier,True
+224,en,,,unsupported modifier,True
+225,en,,,qualifier,True
+226,en,,,qualifier,True
+227,en,,,qualifier,True
+228,en,,,qualifier,True
+229,en,,,qualifier,True
+230,en,,,qualifier,True
+231,en,,,qualifier,True
+232,en,,,qualifier,True
+233,en,,,qualifier,True
+234,en,,,qualifier,True
+235,en,,,qualifier,True
+236,en,,,qualifier,True
+237,en,,,qualifier,True
+238,en,,,qualifier,True
+239,en,,,qualifier,True
+240,en,,,qualifier,True
+241,en,,,qualifier,True
+242,en,,,qualifier,True
+243,en,,,qualifier,True
+244,en,,,qualifier,True
+245,en,,,qualifier,True
+246,en,,,qualifier,True
+247,en,,,qualifier,True
+248,en,,,qualifier,True
+249,en,,,qualifier,True
+250,en,,,qualifier,True
+251,en,,,qualifier,True
+252,en,,,qualifier,True
+253,en,,,qualifier,True
+254,en,,,qualifier,True
+255,en,,,qualifier,True
+256,en,,,qualifier,True
+257,en,,,qualifier,True
+258,en,,,qualifier,True
+259,en,,,qualifier,True
+260,en,,,qualifier,True
+261,en,,,qualifier,True
+262,en,,,qualifier,True
+263,en,,,qualifier,True
+264,en,,,qualifier,True
+265,en,,,qualifier,True
+266,en,,,qualifier,True
+267,en,,,qualifier,True
+268,en,,,qualifier,True
+269,en,,,qualifier,True
+270,en,,,qualifier,True
+271,en,,,qualifier,True
+272,en,,,qualifier,True
+273,en,,,confirm quantity,True
+274,en,,,confirm quantity,True
+275,en,,,confirm quantity,True
+276,en,,,confirm quantity,True
+277,en,,,confirm quantity,True
+278,en,,,confirm quantity,True
+279,en,,,confirm quantity,True
+280,en,,,confirm quantity,True
+281,en,,,confirm quantity,True
+282,en,,,confirm quantity,True
+283,en,,,confirm quantity,True
+284,en,,,confirm quantity,True
+285,en,,,confirm quantity,True
+286,en,,,confirm quantity,True
+287,en,,,confirm quantity,True
+288,en,,,confirm quantity,True
+289,en,,,unsupported modifier,True
+290,en,,,unsupported modifier,True
+291,en,,,unsupported modifier,True
+292,en,,,unsupported modifier,True
+293,en,,,unsupported modifier,True
+294,en,,,unsupported modifier,True
+295,en,,,unsupported modifier,True
+296,en,,,unsupported modifier,True
+297,en,,,unsupported modifier,True
+298,en,,,unsupported modifier,True
+299,en,,,unsupported modifier,True
+300,en,,,unsupported modifier,True
+301,en,,,unsupported modifier,True
+302,en,,,unsupported modifier,True
+303,en,,,unsupported modifier,True
+304,en,,,unsupported modifier,True
+305,en,,,unsupported syntax,True
+306,en,,,unsupported syntax,True
+307,en,,,unsupported syntax,True
+308,en,,,unsupported syntax,True
+309,en,,,unsupported syntax,True
+310,en,,,unsupported syntax,True
+311,en,,,unsupported syntax,True
+312,en,,,unsupported syntax,True
+313,en,,,unsupported syntax,True
+314,en,,,unsupported syntax,True
+315,en,,,unsupported syntax,True
+316,en,,,unsupported syntax,True
+317,en,,,unsupported syntax,True
+318,en,,,unsupported syntax,True
+319,en,,,unsupported syntax,True
+320,en,,,unsupported syntax,True
+321,en,,,unsupported modifier,True
+322,en,,,unsupported modifier,True
+323,en,,,unsupported modifier,True
+324,en,,,unsupported modifier,True
+325,en,,,unsupported modifier,True
+326,en,,,unsupported modifier,True
+327,en,,,unsupported modifier,True
+328,en,,,unsupported modifier,True
+329,en,,,unsupported modifier,True
+330,en,,,unsupported modifier,True
+331,en,,,unsupported modifier,True
+332,en,,,unsupported modifier,True
+333,en,,,unsupported modifier,True
+334,en,,,unsupported modifier,True
+335,en,,,unsupported modifier,True
+336,en,,,unsupported modifier,True
+337,hi,"['add', 'A', 7]","['add', 'A', 7]",composition ADD,True
+338,hi,,,need whole packs in range,True
+339,hi,,,incompatible unit,True
+340,hi,,,missing pack size,True
+341,hi,"['add', 'A', 11]","['add', 'A', 11]",composition ADD,True
+342,hi,,,need whole packs in range,True
+343,hi,,,incompatible unit,True
+344,hi,,,missing pack size,True
+345,hi,"['add', 'B', 7]","['add', 'B', 7]",composition ADD,True
+346,hi,,,need whole packs in range,True
+347,hi,,,incompatible unit,True
+348,hi,,,missing pack size,True
+349,hi,"['add', 'B', 11]","['add', 'B', 11]",composition ADD,True
+350,hi,,,need whole packs in range,True
+351,hi,,,incompatible unit,True
+352,hi,,,missing pack size,True
+353,hi,"['add', 'A', 7]","['add', 'A', 7]",composition ADD,True
+354,hi,,,need whole packs in range,True
+355,hi,,,incompatible unit,True
+356,hi,,,missing pack size,True
+357,hi,"['add', 'A', 11]","['add', 'A', 11]",composition ADD,True
+358,hi,,,need whole packs in range,True
+359,hi,,,incompatible unit,True
+360,hi,,,missing pack size,True
+361,hi,"['add', 'B', 7]","['add', 'B', 7]",composition ADD,True
+362,hi,,,need whole packs in range,True
+363,hi,,,incompatible unit,True
+364,hi,,,missing pack size,True
+365,hi,"['add', 'B', 11]","['add', 'B', 11]",composition ADD,True
+366,hi,,,need whole packs in range,True
+367,hi,,,incompatible unit,True
+368,hi,,,missing pack size,True
+369,hi,"['add', 'A', 7]","['add', 'A', 7]",composition ADD,True
+370,hi,,,need whole packs in range,True
+371,hi,,,incompatible unit,True
+372,hi,,,missing pack size,True
+373,hi,"['add', 'A', 11]","['add', 'A', 11]",composition ADD,True
+374,hi,,,need whole packs in range,True
+375,hi,,,incompatible unit,True
+376,hi,,,missing pack size,True
+377,hi,"['add', 'B', 7]","['add', 'B', 7]",composition ADD,True
+378,hi,,,need whole packs in range,True
+379,hi,,,incompatible unit,True
+380,hi,,,missing pack size,True
+381,hi,"['add', 'B', 11]","['add', 'B', 11]",composition ADD,True
+382,hi,,,need whole packs in range,True
+383,hi,,,incompatible unit,True
+384,hi,,,missing pack size,True
+385,hi,"['set', 'A', 7]","['set', 'A', 7]",composition SET,True
+386,hi,,,need whole packs in range,True
+387,hi,,,incompatible unit,True
+388,hi,,,missing pack size,True
+389,hi,"['set', 'A', 11]","['set', 'A', 11]",composition SET,True
+390,hi,,,need whole packs in range,True
+391,hi,,,incompatible unit,True
+392,hi,,,missing pack size,True
+393,hi,"['set', 'B', 7]","['set', 'B', 7]",composition SET,True
+394,hi,,,need whole packs in range,True
+395,hi,,,incompatible unit,True
+396,hi,,,missing pack size,True
+397,hi,"['set', 'B', 11]","['set', 'B', 11]",composition SET,True
+398,hi,,,need whole packs in range,True
+399,hi,,,incompatible unit,True
+400,hi,,,missing pack size,True
+401,hi,"['set', 'A', 7]","['set', 'A', 7]",composition SET,True
+402,hi,,,need whole packs in range,True
+403,hi,,,incompatible unit,True
+404,hi,,,missing pack size,True
+405,hi,"['set', 'A', 11]","['set', 'A', 11]",composition SET,True
+406,hi,,,need whole packs in range,True
+407,hi,,,incompatible unit,True
+408,hi,,,missing pack size,True
+409,hi,"['set', 'B', 7]","['set', 'B', 7]",composition SET,True
+410,hi,,,need whole packs in range,True
+411,hi,,,incompatible unit,True
+412,hi,,,missing pack size,True
+413,hi,"['set', 'B', 11]","['set', 'B', 11]",composition SET,True
+414,hi,,,need whole packs in range,True
+415,hi,,,incompatible unit,True
+416,hi,,,missing pack size,True
+417,hi,"['set', 'A', 7]","['set', 'A', 7]",composition SET,True
+418,hi,,,need whole packs in range,True
+419,hi,,,incompatible unit,True
+420,hi,,,missing pack size,True
+421,hi,"['set', 'A', 11]","['set', 'A', 11]",composition SET,True
+422,hi,,,need whole packs in range,True
+423,hi,,,incompatible unit,True
+424,hi,,,missing pack size,True
+425,hi,"['set', 'B', 7]","['set', 'B', 7]",composition SET,True
+426,hi,,,need whole packs in range,True
+427,hi,,,incompatible unit,True
+428,hi,,,missing pack size,True
+429,hi,"['set', 'B', 11]","['set', 'B', 11]",composition SET,True
+430,hi,,,need whole packs in range,True
+431,hi,,,incompatible unit,True
+432,hi,,,missing pack size,True
+433,hi,"['add', 'A', -7]","['add', 'A', -7]",composition SUB,True
+434,hi,,,need whole packs in range,True
+435,hi,,,incompatible unit,True
+436,hi,,,missing pack size,True
+437,hi,"['add', 'A', -11]","['add', 'A', -11]",composition SUB,True
+438,hi,,,need whole packs in range,True
+439,hi,,,incompatible unit,True
+440,hi,,,missing pack size,True
+441,hi,"['add', 'B', -7]","['add', 'B', -7]",composition SUB,True
+442,hi,,,need whole packs in range,True
+443,hi,,,incompatible unit,True
+444,hi,,,missing pack size,True
+445,hi,"['add', 'B', -11]","['add', 'B', -11]",composition SUB,True
+446,hi,,,need whole packs in range,True
+447,hi,,,incompatible unit,True
+448,hi,,,missing pack size,True
+449,hi,"['add', 'A', -7]","['add', 'A', -7]",composition SUB,True
+450,hi,,,need whole packs in range,True
+451,hi,,,incompatible unit,True
+452,hi,,,missing pack size,True
+453,hi,"['add', 'A', -11]","['add', 'A', -11]",composition SUB,True
+454,hi,,,need whole packs in range,True
+455,hi,,,incompatible unit,True
+456,hi,,,missing pack size,True
+457,hi,"['add', 'B', -7]","['add', 'B', -7]",composition SUB,True
+458,hi,,,need whole packs in range,True
+459,hi,,,incompatible unit,True
+460,hi,,,missing pack size,True
+461,hi,"['add', 'B', -11]","['add', 'B', -11]",composition SUB,True
+462,hi,,,need whole packs in range,True
+463,hi,,,incompatible unit,True
+464,hi,,,missing pack size,True
+465,hi,"['add', 'A', -7]","['add', 'A', -7]",composition SUB,True
+466,hi,,,need whole packs in range,True
+467,hi,,,incompatible unit,True
+468,hi,,,missing pack size,True
+469,hi,"['add', 'A', -11]","['add', 'A', -11]",composition SUB,True
+470,hi,,,need whole packs in range,True
+471,hi,,,incompatible unit,True
+472,hi,,,missing pack size,True
+473,hi,"['add', 'B', -7]","['add', 'B', -7]",composition SUB,True
+474,hi,,,need whole packs in range,True
+475,hi,,,incompatible unit,True
+476,hi,,,missing pack size,True
+477,hi,"['add', 'B', -11]","['add', 'B', -11]",composition SUB,True
+478,hi,,,need whole packs in range,True
+479,hi,,,incompatible unit,True
+480,hi,,,missing pack size,True
+481,hi,,,unsupported modifier,True
+482,hi,,,unsupported modifier,True
+483,hi,,,unsupported modifier,True
+484,hi,,,unsupported modifier,True
+485,hi,,,unsupported modifier,True
+486,hi,,,unsupported modifier,True
+487,hi,,,unsupported modifier,True
+488,hi,,,unsupported modifier,True
+489,hi,,,unsupported modifier,True
+490,hi,,,unsupported modifier,True
+491,hi,,,unsupported modifier,True
+492,hi,,,unsupported modifier,True
+493,hi,,,unsupported modifier,True
+494,hi,,,unsupported modifier,True
+495,hi,,,unsupported modifier,True
+496,hi,,,unsupported modifier,True
+497,hi,,,unsupported modifier,True
+498,hi,,,unsupported modifier,True
+499,hi,,,unsupported modifier,True
+500,hi,,,unsupported modifier,True
+501,hi,,,unsupported modifier,True
+502,hi,,,unsupported modifier,True
+503,hi,,,unsupported modifier,True
+504,hi,,,unsupported modifier,True
+505,hi,,,unsupported modifier,True
+506,hi,,,unsupported modifier,True
+507,hi,,,unsupported modifier,True
+508,hi,,,unsupported modifier,True
+509,hi,,,unsupported modifier,True
+510,hi,,,unsupported modifier,True
+511,hi,,,unsupported modifier,True
+512,hi,,,unsupported modifier,True
+513,hi,,,identify one item,True
+514,hi,,,identify one item,True
+515,hi,,,identify one item,True
+516,hi,,,identify one item,True
+517,hi,,,identify one item,True
+518,hi,,,identify one item,True
+519,hi,,,identify one item,True
+520,hi,,,identify one item,True
+521,hi,,,identify one item,True
+522,hi,,,identify one item,True
+523,hi,,,identify one item,True
+524,hi,,,identify one item,True
+525,hi,,,identify one item,True
+526,hi,,,identify one item,True
+527,hi,,,identify one item,True
+528,hi,,,identify one item,True
+529,hi,,,repeated modifier,True
+530,hi,,,need whole packs in range,True
+531,hi,,,incompatible unit,True
+532,hi,,,missing pack size,True
+533,hi,,,repeated modifier,True
+534,hi,,,need whole packs in range,True
+535,hi,,,incompatible unit,True
+536,hi,,,missing pack size,True
+537,hi,,,repeated modifier,True
+538,hi,,,need whole packs in range,True
+539,hi,,,incompatible unit,True
+540,hi,,,missing pack size,True
+541,hi,,,repeated modifier,True
+542,hi,,,need whole packs in range,True
+543,hi,,,incompatible unit,True
+544,hi,,,missing pack size,True
+545,hi,,,unsupported modifier,True
+546,hi,,,unsupported modifier,True
+547,hi,,,unsupported modifier,True
+548,hi,,,unsupported modifier,True
+549,hi,,,unsupported modifier,True
+550,hi,,,unsupported modifier,True
+551,hi,,,unsupported modifier,True
+552,hi,,,unsupported modifier,True
+553,hi,,,unsupported modifier,True
+554,hi,,,unsupported modifier,True
+555,hi,,,unsupported modifier,True
+556,hi,,,unsupported modifier,True
+557,hi,,,unsupported modifier,True
+558,hi,,,unsupported modifier,True
+559,hi,,,unsupported modifier,True
+560,hi,,,unsupported modifier,True
+561,hi,,,unsupported modifier,True
+562,hi,,,unsupported modifier,True
+563,hi,,,unsupported modifier,True
+564,hi,,,unsupported modifier,True
+565,hi,,,unsupported modifier,True
+566,hi,,,unsupported modifier,True
+567,hi,,,unsupported modifier,True
+568,hi,,,unsupported modifier,True
+569,hi,,,unsupported modifier,True
+570,hi,,,unsupported modifier,True
+571,hi,,,unsupported modifier,True
+572,hi,,,unsupported modifier,True
+573,hi,,,unsupported modifier,True
+574,hi,,,unsupported modifier,True
+575,hi,,,unsupported modifier,True
+576,hi,,,unsupported modifier,True
+577,hi,,,unsupported modifier,True
+578,hi,,,unsupported modifier,True
+579,hi,,,unsupported modifier,True
+580,hi,,,unsupported modifier,True
+581,hi,,,unsupported modifier,True
+582,hi,,,unsupported modifier,True
+583,hi,,,unsupported modifier,True
+584,hi,,,unsupported modifier,True
+585,hi,,,unsupported modifier,True
+586,hi,,,unsupported modifier,True
+587,hi,,,unsupported modifier,True
+588,hi,,,unsupported modifier,True
+589,hi,,,unsupported modifier,True
+590,hi,,,unsupported modifier,True
+591,hi,,,unsupported modifier,True
+592,hi,,,unsupported modifier,True
+593,hi,,,unsupported modifier,True
+594,hi,,,unsupported modifier,True
+595,hi,,,unsupported modifier,True
+596,hi,,,unsupported modifier,True
+597,hi,,,unsupported modifier,True
+598,hi,,,unsupported modifier,True
+599,hi,,,unsupported modifier,True
+600,hi,,,unsupported modifier,True
+601,hi,,,unsupported modifier,True
+602,hi,,,unsupported modifier,True
+603,hi,,,unsupported modifier,True
+604,hi,,,unsupported modifier,True
+605,hi,,,unsupported modifier,True
+606,hi,,,unsupported modifier,True
+607,hi,,,unsupported modifier,True
+608,hi,,,unsupported modifier,True
+609,hi,,,unsupported syntax,True
+610,hi,,,unsupported syntax,True
+611,hi,,,unsupported syntax,True
+612,hi,,,unsupported syntax,True
+613,hi,,,unsupported syntax,True
+614,hi,,,unsupported syntax,True
+615,hi,,,unsupported syntax,True
+616,hi,,,unsupported syntax,True
+617,hi,,,unsupported syntax,True
+618,hi,,,unsupported syntax,True
+619,hi,,,unsupported syntax,True
+620,hi,,,unsupported syntax,True
+621,hi,,,unsupported syntax,True
+622,hi,,,unsupported syntax,True
+623,hi,,,unsupported syntax,True
+624,hi,,,unsupported syntax,True
+625,hi,,,unsupported modifier,True
+626,hi,,,unsupported modifier,True
+627,hi,,,unsupported modifier,True
+628,hi,,,unsupported modifier,True
+629,hi,,,unsupported modifier,True
+630,hi,,,unsupported modifier,True
+631,hi,,,unsupported modifier,True
+632,hi,,,unsupported modifier,True
+633,hi,,,unsupported modifier,True
+634,hi,,,unsupported modifier,True
+635,hi,,,unsupported modifier,True
+636,hi,,,unsupported modifier,True
+637,hi,,,unsupported modifier,True
+638,hi,,,unsupported modifier,True
+639,hi,,,unsupported modifier,True
+640,hi,,,unsupported modifier,True
+641,hi,,,unsupported modifier,True
+642,hi,,,unsupported modifier,True
+643,hi,,,unsupported modifier,True
+644,hi,,,unsupported modifier,True
+645,hi,,,unsupported modifier,True
+646,hi,,,unsupported modifier,True
+647,hi,,,unsupported modifier,True
+648,hi,,,unsupported modifier,True
+649,hi,,,unsupported modifier,True
+650,hi,,,unsupported modifier,True
+651,hi,,,unsupported modifier,True
+652,hi,,,unsupported modifier,True
+653,hi,,,unsupported modifier,True
+654,hi,,,unsupported modifier,True
+655,hi,,,unsupported modifier,True
+656,hi,,,unsupported modifier,True
+657,hi,,,unsupported modifier,True
+658,hi,,,unsupported modifier,True
+659,hi,,,unsupported modifier,True
+660,hi,,,unsupported modifier,True
+661,hi,,,unsupported modifier,True
+662,hi,,,unsupported modifier,True
+663,hi,,,unsupported modifier,True
+664,hi,,,unsupported modifier,True
+665,hi,,,unsupported modifier,True
+666,hi,,,unsupported modifier,True
+667,hi,,,unsupported modifier,True
+668,hi,,,unsupported modifier,True
+669,hi,,,unsupported modifier,True
+670,hi,,,unsupported modifier,True
+671,hi,,,unsupported modifier,True
+672,hi,,,unsupported modifier,True
+673,mr,"['add', 'A', 7]","['add', 'A', 7]",composition ADD,True
+674,mr,,,need whole packs in range,True
+675,mr,,,incompatible unit,True
+676,mr,,,missing pack size,True
+677,mr,"['add', 'A', 11]","['add', 'A', 11]",composition ADD,True
+678,mr,,,need whole packs in range,True
+679,mr,,,incompatible unit,True
+680,mr,,,missing pack size,True
+681,mr,"['add', 'B', 7]","['add', 'B', 7]",composition ADD,True
+682,mr,,,need whole packs in range,True
+683,mr,,,incompatible unit,True
+684,mr,,,missing pack size,True
+685,mr,"['add', 'B', 11]","['add', 'B', 11]",composition ADD,True
+686,mr,,,need whole packs in range,True
+687,mr,,,incompatible unit,True
+688,mr,,,missing pack size,True
+689,mr,"['add', 'A', 7]","['add', 'A', 7]",composition ADD,True
+690,mr,,,need whole packs in range,True
+691,mr,,,incompatible unit,True
+692,mr,,,missing pack size,True
+693,mr,"['add', 'A', 11]","['add', 'A', 11]",composition ADD,True
+694,mr,,,need whole packs in range,True
+695,mr,,,incompatible unit,True
+696,mr,,,missing pack size,True
+697,mr,"['add', 'B', 7]","['add', 'B', 7]",composition ADD,True
+698,mr,,,need whole packs in range,True
+699,mr,,,incompatible unit,True
+700,mr,,,missing pack size,True
+701,mr,"['add', 'B', 11]","['add', 'B', 11]",composition ADD,True
+702,mr,,,need whole packs in range,True
+703,mr,,,incompatible unit,True
+704,mr,,,missing pack size,True
+705,mr,"['add', 'A', 7]","['add', 'A', 7]",composition ADD,True
+706,mr,,,need whole packs in range,True
+707,mr,,,incompatible unit,True
+708,mr,,,missing pack size,True
+709,mr,"['add', 'A', 11]","['add', 'A', 11]",composition ADD,True
+710,mr,,,need whole packs in range,True
+711,mr,,,incompatible unit,True
+712,mr,,,missing pack size,True
+713,mr,"['add', 'B', 7]","['add', 'B', 7]",composition ADD,True
+714,mr,,,need whole packs in range,True
+715,mr,,,incompatible unit,True
+716,mr,,,missing pack size,True
+717,mr,"['add', 'B', 11]","['add', 'B', 11]",composition ADD,True
+718,mr,,,need whole packs in range,True
+719,mr,,,incompatible unit,True
+720,mr,,,missing pack size,True
+721,mr,"['set', 'A', 7]","['set', 'A', 7]",composition SET,True
+722,mr,,,need whole packs in range,True
+723,mr,,,incompatible unit,True
+724,mr,,,missing pack size,True
+725,mr,"['set', 'A', 11]","['set', 'A', 11]",composition SET,True
+726,mr,,,need whole packs in range,True
+727,mr,,,incompatible unit,True
+728,mr,,,missing pack size,True
+729,mr,"['set', 'B', 7]","['set', 'B', 7]",composition SET,True
+730,mr,,,need whole packs in range,True
+731,mr,,,incompatible unit,True
+732,mr,,,missing pack size,True
+733,mr,"['set', 'B', 11]","['set', 'B', 11]",composition SET,True
+734,mr,,,need whole packs in range,True
+735,mr,,,incompatible unit,True
+736,mr,,,missing pack size,True
+737,mr,"['set', 'A', 7]","['set', 'A', 7]",composition SET,True
+738,mr,,,need whole packs in range,True
+739,mr,,,incompatible unit,True
+740,mr,,,missing pack size,True
+741,mr,"['set', 'A', 11]","['set', 'A', 11]",composition SET,True
+742,mr,,,need whole packs in range,True
+743,mr,,,incompatible unit,True
+744,mr,,,missing pack size,True
+745,mr,"['set', 'B', 7]","['set', 'B', 7]",composition SET,True
+746,mr,,,need whole packs in range,True
+747,mr,,,incompatible unit,True
+748,mr,,,missing pack size,True
+749,mr,"['set', 'B', 11]","['set', 'B', 11]",composition SET,True
+750,mr,,,need whole packs in range,True
+751,mr,,,incompatible unit,True
+752,mr,,,missing pack size,True
+753,mr,"['set', 'A', 7]","['set', 'A', 7]",composition SET,True
+754,mr,,,need whole packs in range,True
+755,mr,,,incompatible unit,True
+756,mr,,,missing pack size,True
+757,mr,"['set', 'A', 11]","['set', 'A', 11]",composition SET,True
+758,mr,,,need whole packs in range,True
+759,mr,,,incompatible unit,True
+760,mr,,,missing pack size,True
+761,mr,"['set', 'B', 7]","['set', 'B', 7]",composition SET,True
+762,mr,,,need whole packs in range,True
+763,mr,,,incompatible unit,True
+764,mr,,,missing pack size,True
+765,mr,"['set', 'B', 11]","['set', 'B', 11]",composition SET,True
+766,mr,,,need whole packs in range,True
+767,mr,,,incompatible unit,True
+768,mr,,,missing pack size,True
+769,mr,"['add', 'A', -7]","['add', 'A', -7]",composition SUB,True
+770,mr,,,need whole packs in range,True
+771,mr,,,incompatible unit,True
+772,mr,,,missing pack size,True
+773,mr,"['add', 'A', -11]","['add', 'A', -11]",composition SUB,True
+774,mr,,,need whole packs in range,True
+775,mr,,,incompatible unit,True
+776,mr,,,missing pack size,True
+777,mr,"['add', 'B', -7]","['add', 'B', -7]",composition SUB,True
+778,mr,,,need whole packs in range,True
+779,mr,,,incompatible unit,True
+780,mr,,,missing pack size,True
+781,mr,"['add', 'B', -11]","['add', 'B', -11]",composition SUB,True
+782,mr,,,need whole packs in range,True
+783,mr,,,incompatible unit,True
+784,mr,,,missing pack size,True
+785,mr,"['add', 'A', -7]","['add', 'A', -7]",composition SUB,True
+786,mr,,,need whole packs in range,True
+787,mr,,,incompatible unit,True
+788,mr,,,missing pack size,True
+789,mr,"['add', 'A', -11]","['add', 'A', -11]",composition SUB,True
+790,mr,,,need whole packs in range,True
+791,mr,,,incompatible unit,True
+792,mr,,,missing pack size,True
+793,mr,"['add', 'B', -7]","['add', 'B', -7]",composition SUB,True
+794,mr,,,need whole packs in range,True
+795,mr,,,incompatible unit,True
+796,mr,,,missing pack size,True
+797,mr,"['add', 'B', -11]","['add', 'B', -11]",composition SUB,True
+798,mr,,,need whole packs in range,True
+799,mr,,,incompatible unit,True
+800,mr,,,missing pack size,True
+801,mr,"['add', 'A', -7]","['add', 'A', -7]",composition SUB,True
+802,mr,,,need whole packs in range,True
+803,mr,,,incompatible unit,True
+804,mr,,,missing pack size,True
+805,mr,"['add', 'A', -11]","['add', 'A', -11]",composition SUB,True
+806,mr,,,need whole packs in range,True
+807,mr,,,incompatible unit,True
+808,mr,,,missing pack size,True
+809,mr,"['add', 'B', -7]","['add', 'B', -7]",composition SUB,True
+810,mr,,,need whole packs in range,True
+811,mr,,,incompatible unit,True
+812,mr,,,missing pack size,True
+813,mr,"['add', 'B', -11]","['add', 'B', -11]",composition SUB,True
+814,mr,,,need whole packs in range,True
+815,mr,,,incompatible unit,True
+816,mr,,,missing pack size,True
+817,mr,,,unsupported modifier,True
+818,mr,,,unsupported modifier,True
+819,mr,,,unsupported modifier,True
+820,mr,,,unsupported modifier,True
+821,mr,,,unsupported modifier,True
+822,mr,,,unsupported modifier,True
+823,mr,,,unsupported modifier,True
+824,mr,,,unsupported modifier,True
+825,mr,,,unsupported modifier,True
+826,mr,,,unsupported modifier,True
+827,mr,,,unsupported modifier,True
+828,mr,,,unsupported modifier,True
+829,mr,,,unsupported modifier,True
+830,mr,,,unsupported modifier,True
+831,mr,,,unsupported modifier,True
+832,mr,,,unsupported modifier,True
+833,mr,,,unsupported modifier,True
+834,mr,,,unsupported modifier,True
+835,mr,,,unsupported modifier,True
+836,mr,,,unsupported modifier,True
+837,mr,,,unsupported modifier,True
+838,mr,,,unsupported modifier,True
+839,mr,,,unsupported modifier,True
+840,mr,,,unsupported modifier,True
+841,mr,,,unsupported modifier,True
+842,mr,,,unsupported modifier,True
+843,mr,,,unsupported modifier,True
+844,mr,,,unsupported modifier,True
+845,mr,,,unsupported modifier,True
+846,mr,,,unsupported modifier,True
+847,mr,,,unsupported modifier,True
+848,mr,,,unsupported modifier,True
+849,mr,,,identify one item,True
+850,mr,,,identify one item,True
+851,mr,,,identify one item,True
+852,mr,,,identify one item,True
+853,mr,,,identify one item,True
+854,mr,,,identify one item,True
+855,mr,,,identify one item,True
+856,mr,,,identify one item,True
+857,mr,,,identify one item,True
+858,mr,,,identify one item,True
+859,mr,,,identify one item,True
+860,mr,,,identify one item,True
+861,mr,,,identify one item,True
+862,mr,,,identify one item,True
+863,mr,,,identify one item,True
+864,mr,,,identify one item,True
+865,mr,,,unsupported syntax,True
+866,mr,,,unsupported syntax,True
+867,mr,,,unsupported syntax,True
+868,mr,,,unsupported syntax,True
+869,mr,,,unsupported syntax,True
+870,mr,,,unsupported syntax,True
+871,mr,,,unsupported syntax,True
+872,mr,,,unsupported syntax,True
+873,mr,,,unsupported syntax,True
+874,mr,,,unsupported syntax,True
+875,mr,,,unsupported syntax,True
+876,mr,,,unsupported syntax,True
+877,mr,,,unsupported syntax,True
+878,mr,,,unsupported syntax,True
+879,mr,,,unsupported syntax,True
+880,mr,,,unsupported syntax,True
+881,mr,,,unsupported modifier,True
+882,mr,,,unsupported modifier,True
+883,mr,,,unsupported modifier,True
+884,mr,,,unsupported modifier,True
+885,mr,,,unsupported modifier,True
+886,mr,,,unsupported modifier,True
+887,mr,,,unsupported modifier,True
+888,mr,,,unsupported modifier,True
+889,mr,,,unsupported modifier,True
+890,mr,,,unsupported modifier,True
+891,mr,,,unsupported modifier,True
+892,mr,,,unsupported modifier,True
+893,mr,,,unsupported modifier,True
+894,mr,,,unsupported modifier,True
+895,mr,,,unsupported modifier,True
+896,mr,,,unsupported modifier,True
+897,mr,,,unsupported modifier,True
+898,mr,,,unsupported modifier,True
+899,mr,,,unsupported modifier,True
+900,mr,,,unsupported modifier,True
+901,mr,,,unsupported modifier,True
+902,mr,,,unsupported modifier,True
+903,mr,,,unsupported modifier,True
+904,mr,,,unsupported modifier,True
+905,mr,,,unsupported modifier,True
+906,mr,,,unsupported modifier,True
+907,mr,,,unsupported modifier,True
+908,mr,,,unsupported modifier,True
+909,mr,,,unsupported modifier,True
+910,mr,,,unsupported modifier,True
+911,mr,,,unsupported modifier,True
+912,mr,,,unsupported modifier,True
+913,mr,,,unsupported modifier,True
+914,mr,,,unsupported modifier,True
+915,mr,,,unsupported modifier,True
+916,mr,,,unsupported modifier,True
+917,mr,,,unsupported modifier,True
+918,mr,,,unsupported modifier,True
+919,mr,,,unsupported modifier,True
+920,mr,,,unsupported modifier,True
+921,mr,,,unsupported modifier,True
+922,mr,,,unsupported modifier,True
+923,mr,,,unsupported modifier,True
+924,mr,,,unsupported modifier,True
+925,mr,,,unsupported modifier,True
+926,mr,,,unsupported modifier,True
+927,mr,,,unsupported modifier,True
+928,mr,,,unsupported modifier,True
+929,mr,,,unsupported modifier,True
+930,mr,,,unsupported modifier,True
+931,mr,,,unsupported modifier,True
+932,mr,,,unsupported modifier,True
+933,mr,,,unsupported modifier,True
+934,mr,,,unsupported modifier,True
+935,mr,,,unsupported modifier,True
+936,mr,,,unsupported modifier,True
+937,mr,,,unsupported modifier,True
+938,mr,,,unsupported modifier,True
+939,mr,,,unsupported modifier,True
+940,mr,,,unsupported modifier,True
+941,mr,,,unsupported modifier,True
+942,mr,,,unsupported modifier,True
+943,mr,,,unsupported modifier,True
+944,mr,,,unsupported modifier,True
+945,mr,,,unsupported modifier,True
+946,mr,,,unsupported modifier,True
+947,mr,,,unsupported modifier,True
+948,mr,,,unsupported modifier,True
+949,mr,,,unsupported modifier,True
+950,mr,,,unsupported modifier,True
+951,mr,,,unsupported modifier,True
+952,mr,,,unsupported modifier,True
+953,mr,,,unsupported modifier,True
+954,mr,,,unsupported modifier,True
+955,mr,,,unsupported modifier,True
+956,mr,,,unsupported modifier,True
+957,mr,,,unsupported modifier,True
+958,mr,,,unsupported modifier,True
+959,mr,,,unsupported modifier,True
+960,mr,,,unsupported modifier,True
+961,mr,,,unsupported modifier,True
+962,mr,,,unsupported modifier,True
+963,mr,,,unsupported modifier,True
+964,mr,,,unsupported modifier,True
+965,mr,,,unsupported modifier,True
+966,mr,,,unsupported modifier,True
+967,mr,,,unsupported modifier,True
+968,mr,,,unsupported modifier,True
+969,mr,,,unsupported modifier,True
+970,mr,,,unsupported modifier,True
+971,mr,,,unsupported modifier,True
+972,mr,,,unsupported modifier,True
+973,mr,,,unsupported modifier,True
+974,mr,,,unsupported modifier,True
+975,mr,,,unsupported modifier,True
+976,mr,,,unsupported modifier,True
+977,mr,,,unsupported modifier,True
+978,mr,,,unsupported modifier,True
+979,mr,,,unsupported modifier,True
+980,mr,,,unsupported modifier,True
+981,mr,,,unsupported modifier,True
+982,mr,,,unsupported modifier,True
+983,mr,,,unsupported modifier,True
+984,mr,,,unsupported modifier,True
+985,mr,,,unsupported modifier,True
+986,mr,,,unsupported modifier,True
+987,mr,,,unsupported modifier,True
+988,mr,,,unsupported modifier,True
+989,mr,,,unsupported modifier,True
+990,mr,,,unsupported modifier,True
+991,mr,,,unsupported modifier,True
+992,mr,,,unsupported modifier,True
+993,mr,,,unsupported modifier,True
+994,mr,,,unsupported modifier,True
+995,mr,,,unsupported modifier,True
+996,mr,,,unsupported modifier,True
+997,mr,,,unsupported modifier,True
+998,mr,,,unsupported modifier,True
+999,mr,,,unsupported modifier,True
+1000,mr,,,unsupported modifier,True
+1001,mr,,,unsupported modifier,True
+1002,mr,,,unsupported modifier,True
+1003,mr,,,unsupported modifier,True
+1004,mr,,,unsupported modifier,True
+1005,mr,,,unsupported modifier,True
+1006,mr,,,unsupported modifier,True
+1007,mr,,,unsupported modifier,True
+1008,mr,,,unsupported modifier,True
+1009,mix,"['add', 'A', 7]","['add', 'A', 7]",composition ADD,True
+1010,mix,,,need whole packs in range,True
+1011,mix,,,incompatible unit,True
+1012,mix,,,missing pack size,True
+1013,mix,"['add', 'A', 11]","['add', 'A', 11]",composition ADD,True
+1014,mix,,,need whole packs in range,True
+1015,mix,,,incompatible unit,True
+1016,mix,,,missing pack size,True
+1017,mix,"['add', 'B', 7]","['add', 'B', 7]",composition ADD,True
+1018,mix,,,need whole packs in range,True
+1019,mix,,,incompatible unit,True
+1020,mix,,,missing pack size,True
+1021,mix,"['add', 'B', 11]","['add', 'B', 11]",composition ADD,True
+1022,mix,,,need whole packs in range,True
+1023,mix,,,incompatible unit,True
+1024,mix,,,missing pack size,True
+1025,mix,"['add', 'A', 7]","['add', 'A', 7]",composition ADD,True
+1026,mix,,,need whole packs in range,True
+1027,mix,,,incompatible unit,True
+1028,mix,,,missing pack size,True
+1029,mix,"['add', 'A', 11]","['add', 'A', 11]",composition ADD,True
+1030,mix,,,need whole packs in range,True
+1031,mix,,,incompatible unit,True
+1032,mix,,,missing pack size,True
+1033,mix,"['add', 'B', 7]","['add', 'B', 7]",composition ADD,True
+1034,mix,,,need whole packs in range,True
+1035,mix,,,incompatible unit,True
+1036,mix,,,missing pack size,True
+1037,mix,"['add', 'B', 11]","['add', 'B', 11]",composition ADD,True
+1038,mix,,,need whole packs in range,True
+1039,mix,,,incompatible unit,True
+1040,mix,,,missing pack size,True
+1041,mix,"['add', 'A', 7]","['add', 'A', 7]",composition ADD,True
+1042,mix,,,need whole packs in range,True
+1043,mix,,,incompatible unit,True
+1044,mix,,,missing pack size,True
+1045,mix,"['add', 'A', 11]","['add', 'A', 11]",composition ADD,True
+1046,mix,,,need whole packs in range,True
+1047,mix,,,incompatible unit,True
+1048,mix,,,missing pack size,True
+1049,mix,"['add', 'B', 7]","['add', 'B', 7]",composition ADD,True
+1050,mix,,,need whole packs in range,True
+1051,mix,,,incompatible unit,True
+1052,mix,,,missing pack size,True
+1053,mix,"['add', 'B', 11]","['add', 'B', 11]",composition ADD,True
+1054,mix,,,need whole packs in range,True
+1055,mix,,,incompatible unit,True
+1056,mix,,,missing pack size,True
+1057,mix,"['set', 'A', 7]","['set', 'A', 7]",composition SET,True
+1058,mix,,,need whole packs in range,True
+1059,mix,,,incompatible unit,True
+1060,mix,,,missing pack size,True
+1061,mix,"['set', 'A', 11]","['set', 'A', 11]",composition SET,True
+1062,mix,,,need whole packs in range,True
+1063,mix,,,incompatible unit,True
+1064,mix,,,missing pack size,True
+1065,mix,"['set', 'B', 7]","['set', 'B', 7]",composition SET,True
+1066,mix,,,need whole packs in range,True
+1067,mix,,,incompatible unit,True
+1068,mix,,,missing pack size,True
+1069,mix,"['set', 'B', 11]","['set', 'B', 11]",composition SET,True
+1070,mix,,,need whole packs in range,True
+1071,mix,,,incompatible unit,True
+1072,mix,,,missing pack size,True
+1073,mix,"['set', 'A', 7]","['set', 'A', 7]",composition SET,True
+1074,mix,,,need whole packs in range,True
+1075,mix,,,incompatible unit,True
+1076,mix,,,missing pack size,True
+1077,mix,"['set', 'A', 11]","['set', 'A', 11]",composition SET,True
+1078,mix,,,need whole packs in range,True
+1079,mix,,,incompatible unit,True
+1080,mix,,,missing pack size,True
+1081,mix,"['set', 'B', 7]","['set', 'B', 7]",composition SET,True
+1082,mix,,,need whole packs in range,True
+1083,mix,,,incompatible unit,True
+1084,mix,,,missing pack size,True
+1085,mix,"['set', 'B', 11]","['set', 'B', 11]",composition SET,True
+1086,mix,,,need whole packs in range,True
+1087,mix,,,incompatible unit,True
+1088,mix,,,missing pack size,True
+1089,mix,"['set', 'A', 7]","['set', 'A', 7]",composition SET,True
+1090,mix,,,need whole packs in range,True
+1091,mix,,,incompatible unit,True
+1092,mix,,,missing pack size,True
+1093,mix,"['set', 'A', 11]","['set', 'A', 11]",composition SET,True
+1094,mix,,,need whole packs in range,True
+1095,mix,,,incompatible unit,True
+1096,mix,,,missing pack size,True
+1097,mix,"['set', 'B', 7]","['set', 'B', 7]",composition SET,True
+1098,mix,,,need whole packs in range,True
+1099,mix,,,incompatible unit,True
+1100,mix,,,missing pack size,True
+1101,mix,"['set', 'B', 11]","['set', 'B', 11]",composition SET,True
+1102,mix,,,need whole packs in range,True
+1103,mix,,,incompatible unit,True
+1104,mix,,,missing pack size,True
+1105,mix,,"['add', 'A', -7]",six encodings + direction,True
+1106,mix,,,unsupported modifier,True
+1107,mix,,,unsupported modifier,True
+1108,mix,,,unsupported modifier,True
+1109,mix,,"['add', 'A', -11]",six encodings + direction,True
+1110,mix,,,unsupported modifier,True
+1111,mix,,,unsupported modifier,True
+1112,mix,,,unsupported modifier,True
+1113,mix,,"['add', 'B', -7]",six encodings + direction,True
+1114,mix,,,unsupported modifier,True
+1115,mix,,,unsupported modifier,True
+1116,mix,,,unsupported modifier,True
+1117,mix,,"['add', 'B', -11]",six encodings + direction,True
+1118,mix,,,unsupported modifier,True
+1119,mix,,,unsupported modifier,True
+1120,mix,,,unsupported modifier,True
+1121,mix,"['add', 'A', -7]","['add', 'A', -7]",composition SUB,True
+1122,mix,,,need whole packs in range,True
+1123,mix,,,incompatible unit,True
+1124,mix,,,missing pack size,True
+1125,mix,"['add', 'A', -11]","['add', 'A', -11]",composition SUB,True
+1126,mix,,,need whole packs in range,True
+1127,mix,,,incompatible unit,True
+1128,mix,,,missing pack size,True
+1129,mix,"['add', 'B', -7]","['add', 'B', -7]",composition SUB,True
+1130,mix,,,need whole packs in range,True
+1131,mix,,,incompatible unit,True
+1132,mix,,,missing pack size,True
+1133,mix,"['add', 'B', -11]","['add', 'B', -11]",composition SUB,True
+1134,mix,,,need whole packs in range,True
+1135,mix,,,incompatible unit,True
+1136,mix,,,missing pack size,True
+1137,mix,"['add', 'A', -7]","['add', 'A', -7]",composition SUB,True
+1138,mix,,,need whole packs in range,True
+1139,mix,,,incompatible unit,True
+1140,mix,,,missing pack size,True
+1141,mix,"['add', 'A', -11]","['add', 'A', -11]",composition SUB,True
+1142,mix,,,need whole packs in range,True
+1143,mix,,,incompatible unit,True
+1144,mix,,,missing pack size,True
+1145,mix,"['add', 'B', -7]","['add', 'B', -7]",composition SUB,True
+1146,mix,,,need whole packs in range,True
+1147,mix,,,incompatible unit,True
+1148,mix,,,missing pack size,True
+1149,mix,"['add', 'B', -11]","['add', 'B', -11]",composition SUB,True
+1150,mix,,,need whole packs in range,True
+1151,mix,,,incompatible unit,True
+1152,mix,,,missing pack size,True
+1153,mix,,,qualifier,True
+1154,mix,,,qualifier,True
+1155,mix,,,qualifier,True
+1156,mix,,,qualifier,True
+1157,mix,,,qualifier,True
+1158,mix,,,qualifier,True
+1159,mix,,,qualifier,True
+1160,mix,,,qualifier,True
+1161,mix,,,qualifier,True
+1162,mix,,,qualifier,True
+1163,mix,,,qualifier,True
+1164,mix,,,qualifier,True
+1165,mix,,,qualifier,True
+1166,mix,,,qualifier,True
+1167,mix,,,qualifier,True
+1168,mix,,,qualifier,True
+1169,mix,,,qualifier,True
+1170,mix,,,qualifier,True
+1171,mix,,,qualifier,True
+1172,mix,,,qualifier,True
+1173,mix,,,qualifier,True
+1174,mix,,,qualifier,True
+1175,mix,,,qualifier,True
+1176,mix,,,qualifier,True
+1177,mix,,,qualifier,True
+1178,mix,,,qualifier,True
+1179,mix,,,qualifier,True
+1180,mix,,,qualifier,True
+1181,mix,,,qualifier,True
+1182,mix,,,qualifier,True
+1183,mix,,,qualifier,True
+1184,mix,,,qualifier,True
+1185,mix,,,unsupported modifier,True
+1186,mix,,,unsupported modifier,True
+1187,mix,,,unsupported modifier,True
+1188,mix,,,unsupported modifier,True
+1189,mix,,,unsupported modifier,True
+1190,mix,,,unsupported modifier,True
+1191,mix,,,unsupported modifier,True
+1192,mix,,,unsupported modifier,True
+1193,mix,,,unsupported modifier,True
+1194,mix,,,unsupported modifier,True
+1195,mix,,,unsupported modifier,True
+1196,mix,,,unsupported modifier,True
+1197,mix,,,unsupported modifier,True
+1198,mix,,,unsupported modifier,True
+1199,mix,,,unsupported modifier,True
+1200,mix,,,unsupported modifier,True
+1201,mix,,,identify one item,True
+1202,mix,,,identify one item,True
+1203,mix,,,identify one item,True
+1204,mix,,,identify one item,True
+1205,mix,,,identify one item,True
+1206,mix,,,identify one item,True
+1207,mix,,,identify one item,True
+1208,mix,,,identify one item,True
+1209,mix,,,identify one item,True
+1210,mix,,,identify one item,True
+1211,mix,,,identify one item,True
+1212,mix,,,identify one item,True
+1213,mix,,,identify one item,True
+1214,mix,,,identify one item,True
+1215,mix,,,identify one item,True
+1216,mix,,,identify one item,True
+1217,mix,,,unsupported modifier,True
+1218,mix,,,unsupported modifier,True
+1219,mix,,,unsupported modifier,True
+1220,mix,,,unsupported modifier,True
+1221,mix,,,unsupported modifier,True
+1222,mix,,,unsupported modifier,True
+1223,mix,,,unsupported modifier,True
+1224,mix,,,unsupported modifier,True
+1225,mix,,,unsupported modifier,True
+1226,mix,,,unsupported modifier,True
+1227,mix,,,unsupported modifier,True
+1228,mix,,,unsupported modifier,True
+1229,mix,,,unsupported modifier,True
+1230,mix,,,unsupported modifier,True
+1231,mix,,,unsupported modifier,True
+1232,mix,,,unsupported modifier,True
+1233,mix,,,unsupported modifier,True
+1234,mix,,,unsupported modifier,True
+1235,mix,,,unsupported modifier,True
+1236,mix,,,unsupported modifier,True
+1237,mix,,,unsupported modifier,True
+1238,mix,,,unsupported modifier,True
+1239,mix,,,unsupported modifier,True
+1240,mix,,,unsupported modifier,True
+1241,mix,,,unsupported modifier,True
+1242,mix,,,unsupported modifier,True
+1243,mix,,,unsupported modifier,True
+1244,mix,,,unsupported modifier,True
+1245,mix,,,unsupported modifier,True
+1246,mix,,,unsupported modifier,True
+1247,mix,,,unsupported modifier,True
+1248,mix,,,unsupported modifier,True
+1249,mix,,,unsupported syntax,True
+1250,mix,,,unsupported syntax,True
+1251,mix,,,unsupported syntax,True
+1252,mix,,,unsupported syntax,True
+1253,mix,,,unsupported syntax,True
+1254,mix,,,unsupported syntax,True
+1255,mix,,,unsupported syntax,True
+1256,mix,,,unsupported syntax,True
+1257,mix,,,unsupported syntax,True
+1258,mix,,,unsupported syntax,True
+1259,mix,,,unsupported syntax,True
+1260,mix,,,unsupported syntax,True
+1261,mix,,,unsupported syntax,True
+1262,mix,,,unsupported syntax,True
+1263,mix,,,unsupported syntax,True
+1264,mix,,,unsupported syntax,True
+1265,mix,,,unsupported modifier,True
+1266,mix,,,unsupported modifier,True
+1267,mix,,,unsupported modifier,True
+1268,mix,,,unsupported modifier,True
+1269,mix,,,unsupported modifier,True
+1270,mix,,,unsupported modifier,True
+1271,mix,,,unsupported modifier,True
+1272,mix,,,unsupported modifier,True
+1273,mix,,,unsupported modifier,True
+1274,mix,,,unsupported modifier,True
+1275,mix,,,unsupported modifier,True
+1276,mix,,,unsupported modifier,True
+1277,mix,,,unsupported modifier,True
+1278,mix,,,unsupported modifier,True
+1279,mix,,,unsupported modifier,True
+1280,mix,,,unsupported modifier,True
+1281,mix,,,unsupported modifier,True
+1282,mix,,,unsupported modifier,True
+1283,mix,,,unsupported modifier,True
+1284,mix,,,unsupported modifier,True
+1285,mix,,,unsupported modifier,True
+1286,mix,,,unsupported modifier,True
+1287,mix,,,unsupported modifier,True
+1288,mix,,,unsupported modifier,True
+1289,mix,,,unsupported modifier,True
+1290,mix,,,unsupported modifier,True
+1291,mix,,,unsupported modifier,True
+1292,mix,,,unsupported modifier,True
+1293,mix,,,unsupported modifier,True
+1294,mix,,,unsupported modifier,True
+1295,mix,,,unsupported modifier,True
+1296,mix,,,unsupported modifier,True
+1297,mix,,,unsupported modifier,True
+1298,mix,,,unsupported modifier,True
+1299,mix,,,unsupported modifier,True
+1300,mix,,,unsupported modifier,True
+1301,mix,,,unsupported modifier,True
+1302,mix,,,unsupported modifier,True
+1303,mix,,,unsupported modifier,True
+1304,mix,,,unsupported modifier,True
+1305,mix,,,unsupported modifier,True
+1306,mix,,,unsupported modifier,True
+1307,mix,,,unsupported modifier,True
+1308,mix,,,unsupported modifier,True
+1309,mix,,,unsupported modifier,True
+1310,mix,,,unsupported modifier,True
+1311,mix,,,unsupported modifier,True
+1312,mix,,,unsupported modifier,True
+1313,mix,,,qualifier,True
+1314,mix,,,qualifier,True
+1315,mix,,,qualifier,True
+1316,mix,,,qualifier,True
+1317,mix,,,qualifier,True
+1318,mix,,,qualifier,True
+1319,mix,,,qualifier,True
+1320,mix,,,qualifier,True
+1321,mix,,,qualifier,True
+1322,mix,,,qualifier,True
+1323,mix,,,qualifier,True
+1324,mix,,,qualifier,True
+1325,mix,,,qualifier,True
+1326,mix,,,qualifier,True
+1327,mix,,,qualifier,True
+1328,mix,,,qualifier,True
+1329,mix,,,unsupported modifier,True
+1330,mix,,,unsupported modifier,True
+1331,mix,,,unsupported modifier,True
+1332,mix,,,unsupported modifier,True
+1333,mix,,,unsupported modifier,True
+1334,mix,,,unsupported modifier,True
+1335,mix,,,unsupported modifier,True
+1336,mix,,,unsupported modifier,True
+1337,mix,,,unsupported modifier,True
+1338,mix,,,unsupported modifier,True
+1339,mix,,,unsupported modifier,True
+1340,mix,,,unsupported modifier,True
+1341,mix,,,unsupported modifier,True
+1342,mix,,,unsupported modifier,True
+1343,mix,,,unsupported modifier,True
+1344,mix,,,unsupported modifier,True

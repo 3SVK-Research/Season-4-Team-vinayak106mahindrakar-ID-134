@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 394" role="img" aria-labelledby="title desc">
+<title id="title">Two questions resolve sixteen possible orders</title>
+<desc id="desc">Two readings and three uncertain package sizes. Identify the product, then ask about its size. Sugar cannot affect either edit.</desc>
+<rect width="1120" height="394" rx="22" fill="#103a39"/>
+<g font-family="system-ui,sans-serif" fill="white">
+<text x="40" y="47" font-size="15" letter-spacing="2.5" fill="#9bd8c2">CARTEDIT  /  DECISION LAB</text>
+<text x="40" y="91" font-size="33" font-weight="600">16 possibilities. Two questions.</text>
+<text x="40" y="121" font-size="18" fill="#cae4de">The basket has tea, iced tea and sugar. Each comes in two sizes.</text>
+<g stroke="#94c7bb" stroke-width="2.5" fill="none">
+<path d="M292 241H340V182H395M340 241V300H395M631 182H684V153H740M684 182V211H740M631 300H684V271H740M684 300V329H740"/>
+</g>
+<g fill="#205651" stroke="#70ad9d">
+<rect x="40" y="197" width="252" height="88" rx="13"/>
+<rect x="395" y="145" width="236" height="74" rx="13"/>
+<rect x="395" y="263" width="236" height="74" rx="13"/>
+</g>
+<g fill="#c6f6d9">
+<rect x="740" y="129" width="340" height="48" rx="10"/><rect x="740" y="187" width="340" height="48" rx="10"/>
+<rect x="740" y="247" width="340" height="48" rx="10"/><rect x="740" y="305" width="340" height="48" rx="10"/>
+</g>
+<g text-anchor="middle" font-size="20">
+<text x="166" y="232">Add one litre</text><text x="166" y="259">of which item?</text>
+<text x="513" y="177">Tea</text><text x="513" y="201" font-size="16">Which bottle size?</text>
+<text x="513" y="295">Iced tea</text><text x="513" y="319" font-size="16">Which bottle size?</text>
+<g fill="#123a35" font-weight="600">
+<text x="910" y="160">250 mL  →  add 4 bottles</text><text x="910" y="218">500 mL  →  add 2 bottles</text>
+<text x="910" y="278">125 mL  →  add 8 bottles</text><text x="910" y="336">250 mL  →  add 4 bottles</text>
+</g></g>
+<text x="40" y="370" font-size="17" fill="#cae4de">No question about sugar. Its size never changes the result.</text>
+</g></svg>

@@ -14,7 +14,7 @@ def files(base):
     return {str(p.relative_to(base)):digest(p) for p in base.rglob('*') if p.is_file() and p.suffix not in ['.pyc'] and '.git' not in p.parts and '__pycache__' not in p.parts and 'checkpoints' not in p.parts}
 src=root/'src'
 assets=root/'assets'
-for name in ['benchmark','sample','transfer','field','programs']:
+for name in ['benchmark','sample','transfer','field','programs','extension']:
     checks(src,assets/(name+'.sha256'))
 checks(assets/'pack2',assets/'pack2/SHA256SUMS')
 meta=json.loads((assets/'autoscientist-pack2.json').read_text())
@@ -26,10 +26,11 @@ for model in ['intent','arithmetic']:
     assert run['status']=='succeeded'
     assert run['adapter_sha256']==digest(assets/model/'adapter_model.safetensors')
     assert run['training_csv_sha256']==digest(src/'data'/(model+'.csv'))
-for p in [root/'README.md',root/'paper.md',assets/'models.md',assets/'intent-method.md']:
+for p in [root/'README.md',root/'paper.md',assets/'models.md',assets/'intent-method.md',assets/'decision-lab.md']:
     for href in re.findall(r'\]\(([^)]+)\)',p.read_text()):
         if not href.startswith('https://'):assert (p.parent/href.split('#')[0]).exists(),href
 ElementTree.parse(assets/'actionable.svg')
+ElementTree.parse(assets/'decision.svg')
 with tempfile.TemporaryDirectory() as folder:
     dest=Path(folder)/'study'
     shutil.copytree(root,dest,ignore=shutil.ignore_patterns('.git','checkpoints','__pycache__','.venv','.env*'))
@@ -38,7 +39,9 @@ with tempfile.TemporaryDirectory() as folder:
                   'test_pack.py','verify.py','study.py','sensitivity.py','boundary.py','regress.py','followup.py sample134 new2',
                   'followup.py pack new2','transfer134.py score','figures.py','explorer134.py',
                   'intent_data.py','arithmetic_data.py','field_data.py','test_resolver.py',
-                  'speech_probe.py','cascade_test.py','intent_study.py','route_view.py']:
+                  'speech_probe.py','cascade_test.py','intent_study.py','route_view.py',
+                  'target_test.py','stress_proof.py','test_worlds.py','vote_study.py','witness_test.py',
+                  'planner_study.py','unseen.py','verify_extension.py']:
         r=subprocess.run([sys.executable,'-B',*entry.split()],cwd=dest/'src',capture_output=True,text=True)
         if r.returncode:raise RuntimeError(entry+'\n'+r.stdout[-500:]+'\n'+r.stderr[-900:])
         print('OK',entry, len(r.stdout.splitlines()) if entry=='verify.py' else '')

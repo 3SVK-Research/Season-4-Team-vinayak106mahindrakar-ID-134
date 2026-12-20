@@ -75,11 +75,25 @@ def compile_edit(text,labels,packs,cart,program=None,order_mode=False):
         if cmd:return cmd,'explicit count'
     t=spoken(text,labels)
     surface=norm(t).rstrip('.!।')
-    if re.search(r'(?:\d[,.]\s+\d|\b(?:not|never|unless|mat|nahi|if|or|approximately|about|roughly|instead)\b)',surface):
+    if re.search(r'(?:\d[,.]\s+\d|\b(?:not|never|unless|mat|na|nahi|if|or|approximately|about|roughly|instead)\b)',surface):
         return None,'qualifier'
     parsed=slots(surface,labels)
     if parsed:
         key,m,frame=parsed
+        # "Reduce to" specifies a target. Do not silently reinterpret it as a delta.
+        target=re.fullmatch(r'(increase|raise|reduce|decrease|lower|cut) x (?:down |up )?to q',frame)
+        if target:
+            found,why=ground('add '+m[0]+' of '+labels[key],labels,packs,cart)
+            if not found or found[0]!=key:return None,why
+            n=found[1]
+            up=target[1] in ('increase','raise')
+            if (n<cart[key] if up else n>cart[key]):return None,'target contradicts direction'
+            return ['set',key,n],'directional target'
+        terms=set(frame.split())
+        if 'to q' in frame and terms.intersection({'increase','reduce','remove','add','lower','subtract','decrease','more','less'}):
+            return None,'target or delta'
+        if 'by' in terms and terms.intersection({'set','keep','total','only'}):
+            return None,'target or delta'
         ops=[op for op,rx in PATTERNS.items() if rx.fullmatch(frame)]
         if len(ops)==1:
             op=ops[0]
@@ -94,7 +108,10 @@ def compile_edit(text,labels,packs,cart,program=None,order_mode=False):
     return cascade(t,labels,packs,cart,program)
 
 def explain(text,labels,packs,cart,program=None):
-    cmd,route=compile_edit(text,labels,packs,cart,program)
+    if isinstance(program,list):
+        from witness import recover
+        cmd,route=recover((text,labels,packs,cart),program)
+    else:cmd,route=compile_edit(text,labels,packs,cart,program)
     if not cmd:return dict(command=None,route=route,after=None)
     op,k,n=cmd
     after=replay(cart,[[cmd]])[1]

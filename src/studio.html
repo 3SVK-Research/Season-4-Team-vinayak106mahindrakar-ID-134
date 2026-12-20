@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CartEdit • Decision lab</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;background:#f7f6f1;color:#192e31;font:15px/1.5 system-ui,sans-serif;max-width:1220px;padding:20px 4vw 48px}
+header,nav,.rail,.buttons{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}header{padding:8px 0 18px;border-bottom:1px solid #cdd4d2}header strong{font-size:21px;letter-spacing:-1px}
+i{display:inline-block;background:#177660;color:white;font-style:normal;padding:1px 9px;border-radius:9px;margin-right:8px}
+small,label,.tag,th{font:600 11px/1.6 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.07em;color:#526663}
+h1{font:normal clamp(32px,4vw,52px)/1.1 Georgia;margin:.75em 0 .25em;letter-spacing:-1.5px}
+p{margin:6px 0 18px}nav{justify-content:start;margin:16px 0 22px}
+button,input,textarea{font:inherit;border:1px solid #cbd5d1;color:inherit;background:#fff;border-radius:9px;padding:9px 12px}
+button{cursor:pointer;font-weight:550;font-size:14px}button:hover,button.on{background:#dcf2eb;color:#0b5c4e;border-color:#68ac9c}
+button:disabled{opacity:.5;cursor:default}input,textarea{width:100%;min-width:0}textarea{resize:vertical;font-size:17px}
+main{display:grid;grid-template-columns:1fr 1fr;gap:16px}section,article{min-width:0;border:1px solid #d7ded9;border-radius:18px;padding:clamp(16px,2vw,26px);background:white}
+article{background:#103a39;color:white;display:flex;flex-direction:column}article small,article .tag{color:#afe1d2}
+h2{font:normal 28px/1.15 Georgia;margin:16px 0}h3{margin:18px 0 6px;font-size:16px}
+.grid{display:grid;grid-template-columns:1.2fr .57fr 1.4fr;gap:7px;margin-top:7px;align-items:center}
+.grid input{padding:8px}.hint{font-size:13px;color:#50686a;margin:9px 0}
+.rail{gap:6px;margin-top:18px;padding-top:16px;border-top:1px solid #d8e8e3}article .rail{border-color:#47706d;margin-top:auto}
+.metric strong{font:normal 28px Georgia;display:block}.buttons{justify-content:start;margin-bottom:20px}
+article button{color:#163c37;background:#c0f2d1;border:none;text-align:left}.primary{color:white;background:#146552;width:100%;margin-top:14px}
+#count{font:normal 48px Georgia;color:#c7f6d5}#reason{color:#dcf0eb;overflow-wrap:anywhere}
+#trail{color:#fff;overflow-wrap:anywhere;margin-bottom:12px}details{margin-top:16px;padding:16px;background:white;border-radius:14px;border:1px solid #d7ded9}summary{cursor:pointer;font-weight:600}
+table{width:100%;border-collapse:collapse;text-align:left;font-size:14px}th,td{padding:10px 5px;border-bottom:1px solid #dee6e3;overflow-wrap:anywhere}
+.scroll{max-height:310px;overflow:auto}#votes{font:14px/1.8 monospace;overflow-wrap:anywhere}
+footer{margin-top:22px;color:#526663;font-size:13px}
+@media(max-width:790px){main{grid-template-columns:1fr}header small{font-size:10px}.grid{grid-template-columns:1fr 65px 1.2fr}nav{gap:5px}nav button{font-size:13px;padding:7px}}
+</style>
+<header><strong><i>±</i> CartEdit</strong><small>Decision lab &nbsp; / &nbsp; Local simulation</small></header>
+<h1>What would change the order?</h1>
+<p>Compare possible readings and pack sizes. Ask only when the answer changes the edit.</p>
+<nav id="examples" aria-label="Examples"></nav>
+<main><section>
+<label for="requests">Customer request · one possible reading per line</label>
+<textarea id="requests" rows="3" maxlength="1200"></textarea>
+<h3>Basket</h3>
+<div class="grid"><small>Item</small><small>Count</small><small>Pack sizes</small></div>
+<div id="basket"></div>
+<p class="hint">Separate possible sizes with commas. Use g, ml or ? for unknown. Each combination gets checked.</p>
+<button class="primary" id="run">Compare outcomes →</button>
+</section>
+<article aria-live="polite"><small id="mode">Decision</small><h2 id="title">Checking possibilities…</h2>
+<div id="count"></div><p id="reason"></p><div id="trail"></div><div class="buttons" id="options"></div>
+<div class="rail" id="stats"></div></article></main>
+<details open><summary>Evidence for the decision</summary><div class="scroll"><table><thead><tr><th>Reading</th><th>Sizes A / B / C</th><th>Result</th><th>Route</th></tr></thead><tbody id="rows"></tbody></table></div></details>
+<details><summary>Intent 2B · product order audit</summary><p class="hint">Saved Adaption predictions for six rearrangements of the same catalogue, mapped back to the original item IDs. For unfamiliar phrasing, unanimous votes can support a preview only with matching item, direction and exact physical checks.</p><div id="votes"></div></details>
+<footer>All changes stay in this page. A preview needs your confirmation. Undo checks that the simulated basket still matches the preview. No purchase or external request.</footer>
+<script>
+const el=id=>document.getElementById(id),keys=['A','B','C']
+const make=(tag,text)=>{let e=document.createElement(tag);e.textContent=text;return e}
+const samples=[
+ ['Two readings',['add 1 L of tea','add 1 L of iced tea'],['tea','iced tea','sugar'],[3,4,2],['250ml,500ml','125ml,250ml','100g,200g']],
+ ['Skip a question',['add 2 packs of iced tea'],['tea','iced tea','sugar'],[3,4,2],['250ml,500ml','?,125ml,250ml','100g,200g']],
+ ['Fractional packs',['add 900ml of syrup'],['nectar','syrup','apple nectar'],[5,2,7],['250ml','300ml,400ml','500ml']],
+ ['Model audit',['I want 1.2 litres less of kefir'],['vanilla kefir','mango kefir','kefir'],[22,29,19],['350ml','250ml','150ml']],
+ ['हिन्दी',['दूध डेढ़ लीटर और डालो'],['दूध','चाय','तेल'],[6,4,2],['250ml,500ml','100g','500ml']],
+ ['मराठी',['ताक दीड लिटर कमी करा'],['ताक','तेल','पोहे'],[9,1,2],['250ml','500ml','250g']],
+ ['Six votes',['pani se 0.875 litre hata do'],['pani','nariyal pani','thanda pani'],[15,17,21],['125ml','250ml','250ml']]
+]
+let answers={},version=0,last=null
+function button(name,fn){const b=make('button',name);b.onclick=fn;return b}
+function map(f){return Object.fromEntries(keys.map(k=>[k,f(k)]))}
+function reset(){
+ version++;answers={};last=null
+ for(const id of ['options','stats','rows','votes','trail','reason','count'])el(id).replaceChildren()
+ el('mode').textContent='Input changed';el('title').textContent='Compare to refresh the preview'
+}
+for(const k of keys){
+ const row=make('div','');row.className='grid'
+ for(const [id,title] of [['item','Item'],['qty','Count'],['size','Sizes']]){
+  const box=make('input','');box.id=id+k;box.setAttribute('aria-label',title+' '+k)
+  if(id==='qty'){box.type='number';box.min=0;box.max=999}
+  box.oninput=reset;row.append(box)
+ }
+ el('basket').append(row)
+}
+function load(i){
+ reset()
+ const [name,text,labels,cart,sizes]=samples[i]
+ el('requests').value=text.join('\n')
+ keys.forEach((k,j)=>{el('item'+k).value=labels[j];el('qty'+k).value=cart[j];el('size'+k).value=sizes[j]})
+ Array.from(el('examples').children).forEach((e,j)=>e.className=i===j?'on':'')
+ return refresh()
+}
+samples.forEach(([name],i)=>el('examples').append(button(name,()=>load(i))))
+function data(){return {readings:el('requests').value.split('\n').map(t=>t.trim()).filter(Boolean),labels:map(k=>el('item'+k).value.trim()),cart:map(k=>el('qty'+k).value===''?null:Number(el('qty'+k).value)),sizes:map(k=>el('size'+k).value.split(',').map(x=>x.trim())),answers}}
+async function post(d){const res=await fetch('/preview',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)});if(!res.ok)throw Error('Check the request, sizes and counts.');return res.json()}
+function metric(n,label){const x=make('div','');x.className='metric';x.append(make('strong',n),make('small',label));return x}
+function setCart(cart){for(const k of keys)el('qty'+k).value=cart[k]}
+async function refresh(){
+ const my=++version,d=data()
+ for(const id of ['options','stats','rows','votes','reason','count','trail'])el(id).replaceChildren()
+ try{
+ const r=await post(d);if(my!==version)return
+ el('stats').append(metric(r.count,'Possibilities'),metric(r.alternatives,'Decisions'),metric(r.depth,'Questions left¹'))
+ el('trail').textContent=Object.entries(answers).map(([k,v])=>(d.labels[k]||'Reading')+' · '+v).join(' / ')
+ const opts=el('options')
+ if(r.question){
+  const q=r.question;el('mode').textContent='One answer changes the result';el('title').textContent=q.title
+  el('reason').textContent='The highlighted possibilities disagree. Choose an answer to rule out incompatible edits.'
+  for(const v of q.choices)opts.append(button(v,()=>{answers[q.key]=v;return refresh()}))
+ }else if(r.receipt){
+  const a=r.receipt,k=a.command[1];el('mode').textContent='Ready for confirmation';el('title').textContent=d.labels[k]
+  el('count').textContent=a.before[k]+' → '+a.after[k]
+  el('reason').textContent='All remaining possibilities give the same edit. Other products stay unchanged.'
+  opts.append(button('Apply to demo basket',()=>{
+   setCart(a.after);last=a;el('mode').textContent='Applied locally';opts.replaceChildren(button('Undo edit',async()=>{
+    const id=version
+    try{const u=await post({cart:data().cart,undo:last});if(id!==version)return;setCart(u.restored);await refresh()}catch{if(id===version)el('title').textContent='Basket changed. Undo blocked.'}
+   }))
+  }))
+ }else{
+  el('mode').textContent='Hold · no change';el('title').textContent='Check the request'
+  el('reason').textContent=Array.from(new Set(r.worlds.map(x=>x.route))).join(' · ')
+ }
+ if(Object.keys(answers).length)opts.append(button('Reset answers',()=>{answers={};return refresh()}))
+ r.worlds.forEach((w,i)=>{
+  const tr=make('tr',''),c=w.command
+  if(r.witness.includes(i))tr.style.background='#fff1ce'
+  const result=c?d.labels[c[1]]+' → '+w.after[c[1]]:'Hold'
+  for(const value of [w.inputs.request,keys.map(k=>w.inputs[k]).join(' / '),result,w.route])tr.append(make('td',value))
+  el('rows').append(tr)
+ })
+ r.audit.forEach((v,i)=>el('votes').append(make('div','Reading '+(i+1)+' · '+(v?v.join('  /  '):'No archived prediction for this input'))))
+ }catch(e){if(my===version){el('mode').textContent='Unavailable';el('title').textContent=e.message}}
+}
+el('requests').oninput=reset
+el('run').onclick=()=>{answers={};return refresh()}
+load(0)
+</script>
+<p class="hint">¹ Worst case among the choices supplied. If all paths hold, no listed answer can rescue the edit.</p>
+</html>

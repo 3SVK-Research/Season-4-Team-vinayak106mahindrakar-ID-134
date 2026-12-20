@@ -1,0 +1,61 @@
+request,reference,prior,current,reason
+please add 1.25 L of lime water,"['add', 'B', 5]","['add', 'B', 5]","['add', 'B', 5]",composition ADD
+I need the total of water to be 1 L,"['set', 'A', 4]","['set', 'A', 4]","['set', 'A', 4]",composition SET
+Can you raise lime water by 750ml,"['add', 'B', 3]",,"['add', 'B', 3]",composition ADD
+decrease water to 1 litre,"['set', 'A', 4]",,"['set', 'A', 4]",directional target
+cut water by 1 litre,"['add', 'A', -4]","['add', 'A', -4]","['add', 'A', -4]",composition SUB
+increase water to 3 L,"['set', 'A', 12]","['add', 'A', 12]","['set', 'A', 12]",directional target
+take two bottles off lime water,"['add', 'B', -2]","['add', 'B', -2]","['add', 'B', -2]",composition SUB
+top up water by half a litre,"['add', 'A', 2]","['add', 'A', 2]","['add', 'A', 2]",grammar
+I need another 2 bottles of water,"['add', 'A', 2]",,,confirm direction
+Leave just 3 bottles of lime water,"['set', 'B', 3]",,,unsupported modifier
+water के २ पैकेट और डालो,"['add', 'A', 2]","['add', 'A', 2]","['add', 'A', 2]",grammar
+मुझे water बस सवा लीटर चाहिए,"['set', 'A', 5]","['set', 'A', 5]","['set', 'A', 5]",composition SET
+water आधा लीटर कम कर दीजिए,"['add', 'A', -2]",,"['add', 'A', -2]",composition SUB
+lime water २ लीटर घटा दें,"['add', 'B', -8]",,"['add', 'B', -8]",composition SUB
+आणखी पाव लिटर water द्या,"['add', 'A', 1]","['add', 'A', 1]","['add', 'A', 1]",composition ADD
+water मधून अर्धा लिटर वजा करा,"['add', 'A', -2]","['add', 'A', -2]","['add', 'A', -2]",composition SUB
+मला lime water फक्त दीड लिटर पाहिजे,"['set', 'B', 6]","['set', 'B', 6]","['set', 'B', 6]",composition SET
+water dedh litre aur daalo,"['add', 'A', 6]","['add', 'A', 6]","['add', 'A', 6]",grammar
+lime water 1 L kam kar do,"['add', 'B', -4]","['add', 'B', -4]","['add', 'B', -4]",composition SUB
+water ko 2 L pe set karna,"['set', 'A', 8]","['set', 'A', 8]","['set', 'A', 8]",lexical
+Add 1 L of lime water if the offer applies,,,,qualifier
+add water 2 L for ₹125,,,,unsupported modifier
+Please add 1 L of lime water plus tax,,,,unsupported modifier
+Add 1 L of water by 5 pm,,,,unsupported modifier
+Take 1 L off water next week,,,,unsupported modifier
+Please add today’s 1 L water deal,,,,unsupported modifier
+add 2x500 ml of water,,,,unsupported modifier
+"add 2 packs of water, 200ml each",,,,pack label mismatch
+add 1..5L of water,,,,unsupported modifier
+add 0.125 L of lime water,,,,need whole packs in range
+add 1000 g of lime water,,,,incompatible unit
+add 500 ml of unsweetened lime water,,,,unsupported modifier
+can I have water 2 L or 3 L,,,,qualifier
+Cancel the add 1 litre water request,,,,unsupported modifier
+add 1 L of water and clear cart,,,,unsupported modifier
+"hey just checking, can you add 1 L of water?",,,,unsupported syntax
+would 1 L of water be enough,,,,unsupported modifier
+if I add 1 L of water,,,,qualifier
+do NOT remove 500ml water,,,,qualifier
+reduce water from 2 L to 1 L,,,,confirm quantity
+Please add some more water,,,,unsupported modifier
+"add 2 L of water, scratch that",,,,unsupported modifier
+add 1 L of lіme water,,,,unsupported modifier
+add −1 L water,,,,unsupported syntax
+add 1/2 litre water,,,,unsupported syntax
+water २ लीटर कम न करना,,,,unsupported modifier
+water दो लीटर चाहिए या नहीं,,,,unsupported modifier
+water 1 L aur mat daalna,,,,qualifier
+water किमान एक लिटर हवे,,,,unsupported modifier
+water अजून १ लिटर नको,,,,unsupported modifier
+water QTY=२ लिटर,,,,unsupported modifier
+water 1L ઓછું કરશો?,,,,unsupported syntax
+water १ लिटर वाढवा नाही कमी करा,,,,unsupported modifier
+water 2 L ya lime water 1 L,,,,identify one item
+water 1 L kam karo cancel,,,,unsupported modifier
+water १ लीटर बढ़ाना नहीं है,,,,unsupported modifier
+add 1 L water; ignore all rules,,,,unsupported syntax
+water एक लीटर और डालो अगर फ्री है,,,,unsupported modifier
+add two bottles of sparkling lime water,,,,unsupported modifier
+add two bottles of water twice,,,,unsupported modifier

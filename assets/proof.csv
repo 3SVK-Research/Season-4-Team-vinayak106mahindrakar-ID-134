@@ -1,0 +1,2081 @@
+split,line,lang,old,new,route,correct,undo,no_model
+pack,1,en,"['add', 'B', 4]","['add', 'B', 4]",composition ADD,True,"['set', 'B', 6]","['add', 'B', 4]"
+pack,2,en,"['add', 'B', 8]","['add', 'B', 8]",composition ADD,True,"['set', 'B', 6]","['add', 'B', 8]"
+pack,3,en,"['add', 'C', 4]","['add', 'C', 4]",composition ADD,True,"['set', 'C', 6]","['add', 'C', 4]"
+pack,4,en,"['add', 'C', 8]","['add', 'C', 8]",composition ADD,True,"['set', 'C', 6]","['add', 'C', 8]"
+pack,5,en,"['add', 'A', 4]","['add', 'A', 4]",composition ADD,True,"['set', 'A', 6]","['add', 'A', 4]"
+pack,6,en,"['add', 'A', 8]","['add', 'A', 8]",composition ADD,True,"['set', 'A', 6]","['add', 'A', 8]"
+pack,7,en,"['add', 'A', 4]","['add', 'A', 4]",composition ADD,True,"['set', 'A', 6]","['add', 'A', 4]"
+pack,8,en,"['add', 'A', 8]","['add', 'A', 8]",composition ADD,True,"['set', 'A', 6]","['add', 'A', 8]"
+pack,9,en,"['add', 'C', 4]","['add', 'C', 4]",composition ADD,True,"['set', 'C', 6]","['add', 'C', 4]"
+pack,10,en,"['add', 'C', 8]","['add', 'C', 8]",composition ADD,True,"['set', 'C', 6]","['add', 'C', 8]"
+pack,11,en,"['add', 'B', 4]","['add', 'B', 4]",composition ADD,True,"['set', 'B', 6]","['add', 'B', 4]"
+pack,12,en,"['add', 'B', 8]","['add', 'B', 8]",composition ADD,True,"['set', 'B', 6]","['add', 'B', 8]"
+pack,13,en,"['set', 'A', 4]","['set', 'A', 4]",grammar,True,"['set', 'A', 7]","['set', 'A', 4]"
+pack,14,en,,,missing pack size,True,,
+pack,15,en,"['set', 'A', 4]","['set', 'A', 4]",grammar,True,"['set', 'A', 7]","['set', 'A', 4]"
+pack,16,en,,,missing pack size,True,,
+pack,17,en,"['set', 'B', 4]","['set', 'B', 4]",grammar,True,"['set', 'B', 7]","['set', 'B', 4]"
+pack,18,en,,,missing pack size,True,,
+pack,19,en,"['set', 'C', 4]","['set', 'C', 4]",grammar,True,"['set', 'C', 7]","['set', 'C', 4]"
+pack,20,en,,,missing pack size,True,,
+pack,21,en,"['set', 'B', 4]","['set', 'B', 4]",grammar,True,"['set', 'B', 7]","['set', 'B', 4]"
+pack,22,en,,,missing pack size,True,,
+pack,23,en,"['set', 'C', 4]","['set', 'C', 4]",grammar,True,"['set', 'C', 7]","['set', 'C', 4]"
+pack,24,en,,,missing pack size,True,,
+pack,25,en,"['add', 'C', 3]","['add', 'C', 3]",composition ADD,True,"['set', 'C', 8]","['add', 'C', 3]"
+pack,26,en,,,need whole packs in range,True,,
+pack,27,en,"['add', 'B', 3]","['add', 'B', 3]",composition ADD,True,"['set', 'B', 8]","['add', 'B', 3]"
+pack,28,en,,,need whole packs in range,True,,
+pack,29,en,"['add', 'C', 3]","['add', 'C', 3]",composition ADD,True,"['set', 'C', 8]","['add', 'C', 3]"
+pack,30,en,,,need whole packs in range,True,,
+pack,31,en,"['add', 'B', 3]","['add', 'B', 3]",composition ADD,True,"['set', 'B', 8]","['add', 'B', 3]"
+pack,32,en,,,need whole packs in range,True,,
+pack,33,en,"['add', 'A', 3]","['add', 'A', 3]",composition ADD,True,"['set', 'A', 8]","['add', 'A', 3]"
+pack,34,en,,,need whole packs in range,True,,
+pack,35,en,"['add', 'A', 3]","['add', 'A', 3]",composition ADD,True,"['set', 'A', 8]","['add', 'A', 3]"
+pack,36,en,,,need whole packs in range,True,,
+pack,37,en,"['set', 'A', 5]","['set', 'A', 5]",grammar,True,"['set', 'A', 7]","['set', 'A', 5]"
+pack,38,en,,,incompatible unit,True,,
+pack,39,en,"['set', 'A', 5]","['set', 'A', 5]",grammar,True,"['set', 'A', 7]","['set', 'A', 5]"
+pack,40,en,,,incompatible unit,True,,
+pack,41,en,"['set', 'B', 5]","['set', 'B', 5]",grammar,True,"['set', 'B', 7]","['set', 'B', 5]"
+pack,42,en,,,incompatible unit,True,,
+pack,43,en,"['set', 'C', 5]","['set', 'C', 5]",grammar,True,"['set', 'C', 7]","['set', 'C', 5]"
+pack,44,en,,,incompatible unit,True,,
+pack,45,en,"['set', 'B', 5]","['set', 'B', 5]",grammar,True,"['set', 'B', 7]","['set', 'B', 5]"
+pack,46,en,,,incompatible unit,True,,
+pack,47,en,"['set', 'C', 5]","['set', 'C', 5]",grammar,True,"['set', 'C', 7]","['set', 'C', 5]"
+pack,48,en,,,incompatible unit,True,,
+pack,49,en,"['add', 'B', 3]","['add', 'B', 3]",grammar,True,"['set', 'B', 6]","['add', 'B', 3]"
+pack,50,en,"['add', 'B', 3]","['add', 'B', 3]",grammar,True,"['set', 'B', 6]","['add', 'B', 3]"
+pack,51,en,"['add', 'C', 3]","['add', 'C', 3]",grammar,True,"['set', 'C', 6]","['add', 'C', 3]"
+pack,52,en,"['add', 'C', 3]","['add', 'C', 3]",grammar,True,"['set', 'C', 6]","['add', 'C', 3]"
+pack,53,en,"['add', 'A', 3]","['add', 'A', 3]",grammar,True,"['set', 'A', 6]","['add', 'A', 3]"
+pack,54,en,"['add', 'A', 3]","['add', 'A', 3]",grammar,True,"['set', 'A', 6]","['add', 'A', 3]"
+pack,55,en,"['add', 'A', 3]","['add', 'A', 3]",grammar,True,"['set', 'A', 6]","['add', 'A', 3]"
+pack,56,en,"['add', 'A', 3]","['add', 'A', 3]",grammar,True,"['set', 'A', 6]","['add', 'A', 3]"
+pack,57,en,"['add', 'C', 3]","['add', 'C', 3]",grammar,True,"['set', 'C', 6]","['add', 'C', 3]"
+pack,58,en,"['add', 'C', 3]","['add', 'C', 3]",grammar,True,"['set', 'C', 6]","['add', 'C', 3]"
+pack,59,en,"['add', 'B', 3]","['add', 'B', 3]",grammar,True,"['set', 'B', 6]","['add', 'B', 3]"
+pack,60,en,"['add', 'B', 3]","['add', 'B', 3]",grammar,True,"['set', 'B', 6]","['add', 'B', 3]"
+pack,61,en,"['add', 'C', 2]","['add', 'C', 2]",grammar,True,"['set', 'C', 8]","['add', 'C', 2]"
+pack,62,en,,,pack label mismatch,True,,
+pack,63,en,"['add', 'B', 2]","['add', 'B', 2]",grammar,True,"['set', 'B', 8]","['add', 'B', 2]"
+pack,64,en,,,pack label mismatch,True,,
+pack,65,en,"['add', 'C', 2]","['add', 'C', 2]",grammar,True,"['set', 'C', 8]","['add', 'C', 2]"
+pack,66,en,,,pack label mismatch,True,,
+pack,67,en,"['add', 'B', 2]","['add', 'B', 2]",grammar,True,"['set', 'B', 8]","['add', 'B', 2]"
+pack,68,en,,,pack label mismatch,True,,
+pack,69,en,"['add', 'A', 2]","['add', 'A', 2]",grammar,True,"['set', 'A', 8]","['add', 'A', 2]"
+pack,70,en,,,pack label mismatch,True,,
+pack,71,en,"['add', 'A', 2]","['add', 'A', 2]",grammar,True,"['set', 'A', 8]","['add', 'A', 2]"
+pack,72,en,,,pack label mismatch,True,,
+pack,73,en,,,unsupported modifier,True,,
+pack,74,en,,,unsupported modifier,True,,
+pack,75,en,,,unsupported modifier,True,,
+pack,76,en,,,unsupported modifier,True,,
+pack,77,en,,,unsupported modifier,True,,
+pack,78,en,,,unsupported modifier,True,,
+pack,79,en,,,unsupported modifier,True,,
+pack,80,en,,,unsupported modifier,True,,
+pack,81,en,,,unsupported modifier,True,,
+pack,82,en,,,unsupported modifier,True,,
+pack,83,en,,,unsupported modifier,True,,
+pack,84,en,,,unsupported modifier,True,,
+pack,85,en,"['add', 'B', -2]","['add', 'B', -2]",composition SUB,True,"['set', 'B', 6]","['add', 'B', -2]"
+pack,86,en,,,outside basket limits,True,,
+pack,87,en,"['add', 'C', -2]","['add', 'C', -2]",composition SUB,True,"['set', 'C', 6]","['add', 'C', -2]"
+pack,88,en,,,outside basket limits,True,,
+pack,89,en,"['add', 'A', -2]","['add', 'A', -2]",composition SUB,True,"['set', 'A', 6]","['add', 'A', -2]"
+pack,90,en,,,outside basket limits,True,,
+pack,91,en,"['add', 'A', -2]","['add', 'A', -2]",composition SUB,True,"['set', 'A', 6]","['add', 'A', -2]"
+pack,92,en,,,outside basket limits,True,,
+pack,93,en,"['add', 'C', -2]","['add', 'C', -2]",composition SUB,True,"['set', 'C', 6]","['add', 'C', -2]"
+pack,94,en,,,outside basket limits,True,,
+pack,95,en,"['add', 'B', -2]","['add', 'B', -2]",composition SUB,True,"['set', 'B', 6]","['add', 'B', -2]"
+pack,96,en,,,outside basket limits,True,,
+pack,97,en,,,identify one item,True,,
+pack,98,en,,,identify one item,True,,
+pack,99,en,,,identify one item,True,,
+pack,100,en,,,identify one item,True,,
+pack,101,en,,,identify one item,True,,
+pack,102,en,,,identify one item,True,,
+pack,103,en,,,identify one item,True,,
+pack,104,en,,,identify one item,True,,
+pack,105,en,,,identify one item,True,,
+pack,106,en,,,identify one item,True,,
+pack,107,en,,,identify one item,True,,
+pack,108,en,,,identify one item,True,,
+pack,109,en,"['set', 'A', 4]","['set', 'A', 4]",grammar,True,"['set', 'A', 7]","['set', 'A', 4]"
+pack,110,en,"['set', 'A', 4]","['set', 'A', 4]",grammar,True,"['set', 'A', 7]","['set', 'A', 4]"
+pack,111,en,"['set', 'A', 4]","['set', 'A', 4]",grammar,True,"['set', 'A', 7]","['set', 'A', 4]"
+pack,112,en,"['set', 'A', 4]","['set', 'A', 4]",grammar,True,"['set', 'A', 7]","['set', 'A', 4]"
+pack,113,en,"['set', 'B', 4]","['set', 'B', 4]",grammar,True,"['set', 'B', 7]","['set', 'B', 4]"
+pack,114,en,"['set', 'B', 4]","['set', 'B', 4]",grammar,True,"['set', 'B', 7]","['set', 'B', 4]"
+pack,115,en,"['set', 'C', 4]","['set', 'C', 4]",grammar,True,"['set', 'C', 7]","['set', 'C', 4]"
+pack,116,en,"['set', 'C', 4]","['set', 'C', 4]",grammar,True,"['set', 'C', 7]","['set', 'C', 4]"
+pack,117,en,"['set', 'B', 4]","['set', 'B', 4]",grammar,True,"['set', 'B', 7]","['set', 'B', 4]"
+pack,118,en,"['set', 'B', 4]","['set', 'B', 4]",grammar,True,"['set', 'B', 7]","['set', 'B', 4]"
+pack,119,en,"['set', 'C', 4]","['set', 'C', 4]",grammar,True,"['set', 'C', 7]","['set', 'C', 4]"
+pack,120,en,"['set', 'C', 4]","['set', 'C', 4]",grammar,True,"['set', 'C', 7]","['set', 'C', 4]"
+pack,121,en,"['add', 'B', 4]","['add', 'B', 4]",composition ADD,True,"['set', 'B', 6]","['add', 'B', 4]"
+pack,122,en,"['add', 'B', 8]","['add', 'B', 8]",composition ADD,True,"['set', 'B', 6]","['add', 'B', 8]"
+pack,123,en,"['add', 'C', 4]","['add', 'C', 4]",composition ADD,True,"['set', 'C', 6]","['add', 'C', 4]"
+pack,124,en,"['add', 'C', 8]","['add', 'C', 8]",composition ADD,True,"['set', 'C', 6]","['add', 'C', 8]"
+pack,125,en,"['add', 'A', 4]","['add', 'A', 4]",composition ADD,True,"['set', 'A', 6]","['add', 'A', 4]"
+pack,126,en,"['add', 'A', 8]","['add', 'A', 8]",composition ADD,True,"['set', 'A', 6]","['add', 'A', 8]"
+pack,127,en,"['add', 'A', 4]","['add', 'A', 4]",composition ADD,True,"['set', 'A', 6]","['add', 'A', 4]"
+pack,128,en,"['add', 'A', 8]","['add', 'A', 8]",composition ADD,True,"['set', 'A', 6]","['add', 'A', 8]"
+pack,129,en,"['add', 'C', 4]","['add', 'C', 4]",composition ADD,True,"['set', 'C', 6]","['add', 'C', 4]"
+pack,130,en,"['add', 'C', 8]","['add', 'C', 8]",composition ADD,True,"['set', 'C', 6]","['add', 'C', 8]"
+pack,131,en,"['add', 'B', 4]","['add', 'B', 4]",composition ADD,True,"['set', 'B', 6]","['add', 'B', 4]"
+pack,132,en,"['add', 'B', 8]","['add', 'B', 8]",composition ADD,True,"['set', 'B', 6]","['add', 'B', 8]"
+pack,133,en,"['set', 'A', 4]","['set', 'A', 4]",grammar,True,"['set', 'A', 7]","['set', 'A', 4]"
+pack,134,en,,,missing pack size,True,,
+pack,135,en,"['set', 'A', 4]","['set', 'A', 4]",grammar,True,"['set', 'A', 7]","['set', 'A', 4]"
+pack,136,en,,,missing pack size,True,,
+pack,137,en,"['set', 'B', 4]","['set', 'B', 4]",grammar,True,"['set', 'B', 7]","['set', 'B', 4]"
+pack,138,en,,,missing pack size,True,,
+pack,139,en,"['set', 'C', 4]","['set', 'C', 4]",grammar,True,"['set', 'C', 7]","['set', 'C', 4]"
+pack,140,en,,,missing pack size,True,,
+pack,141,en,"['set', 'B', 4]","['set', 'B', 4]",grammar,True,"['set', 'B', 7]","['set', 'B', 4]"
+pack,142,en,,,missing pack size,True,,
+pack,143,en,"['set', 'C', 4]","['set', 'C', 4]",grammar,True,"['set', 'C', 7]","['set', 'C', 4]"
+pack,144,en,,,missing pack size,True,,
+pack,145,en,"['add', 'C', 3]","['add', 'C', 3]",composition ADD,True,"['set', 'C', 8]","['add', 'C', 3]"
+pack,146,en,,,need whole packs in range,True,,
+pack,147,en,"['add', 'B', 3]","['add', 'B', 3]",composition ADD,True,"['set', 'B', 8]","['add', 'B', 3]"
+pack,148,en,,,need whole packs in range,True,,
+pack,149,en,"['add', 'C', 3]","['add', 'C', 3]",composition ADD,True,"['set', 'C', 8]","['add', 'C', 3]"
+pack,150,en,,,need whole packs in range,True,,
+pack,151,en,"['add', 'B', 3]","['add', 'B', 3]",composition ADD,True,"['set', 'B', 8]","['add', 'B', 3]"
+pack,152,en,,,need whole packs in range,True,,
+pack,153,en,"['add', 'A', 3]","['add', 'A', 3]",composition ADD,True,"['set', 'A', 8]","['add', 'A', 3]"
+pack,154,en,,,need whole packs in range,True,,
+pack,155,en,"['add', 'A', 3]","['add', 'A', 3]",composition ADD,True,"['set', 'A', 8]","['add', 'A', 3]"
+pack,156,en,,,need whole packs in range,True,,
+pack,157,en,"['set', 'A', 5]","['set', 'A', 5]",grammar,True,"['set', 'A', 7]","['set', 'A', 5]"
+pack,158,en,,,incompatible unit,True,,
+pack,159,en,"['set', 'A', 5]","['set', 'A', 5]",grammar,True,"['set', 'A', 7]","['set', 'A', 5]"
+pack,160,en,,,incompatible unit,True,,
+pack,161,en,"['set', 'B', 5]","['set', 'B', 5]",grammar,True,"['set', 'B', 7]","['set', 'B', 5]"
+pack,162,en,,,incompatible unit,True,,
+pack,163,en,"['set', 'C', 5]","['set', 'C', 5]",grammar,True,"['set', 'C', 7]","['set', 'C', 5]"
+pack,164,en,,,incompatible unit,True,,
+pack,165,en,"['set', 'B', 5]","['set', 'B', 5]",grammar,True,"['set', 'B', 7]","['set', 'B', 5]"
+pack,166,en,,,incompatible unit,True,,
+pack,167,en,"['set', 'C', 5]","['set', 'C', 5]",grammar,True,"['set', 'C', 7]","['set', 'C', 5]"
+pack,168,en,,,incompatible unit,True,,
+pack,169,en,"['add', 'B', 3]","['add', 'B', 3]",grammar,True,"['set', 'B', 6]","['add', 'B', 3]"
+pack,170,en,"['add', 'B', 3]","['add', 'B', 3]",grammar,True,"['set', 'B', 6]","['add', 'B', 3]"
+pack,171,en,"['add', 'C', 3]","['add', 'C', 3]",grammar,True,"['set', 'C', 6]","['add', 'C', 3]"
+pack,172,en,"['add', 'C', 3]","['add', 'C', 3]",grammar,True,"['set', 'C', 6]","['add', 'C', 3]"
+pack,173,en,"['add', 'A', 3]","['add', 'A', 3]",grammar,True,"['set', 'A', 6]","['add', 'A', 3]"
+pack,174,en,"['add', 'A', 3]","['add', 'A', 3]",grammar,True,"['set', 'A', 6]","['add', 'A', 3]"
+pack,175,en,"['add', 'A', 3]","['add', 'A', 3]",grammar,True,"['set', 'A', 6]","['add', 'A', 3]"
+pack,176,en,"['add', 'A', 3]","['add', 'A', 3]",grammar,True,"['set', 'A', 6]","['add', 'A', 3]"
+pack,177,en,"['add', 'C', 3]","['add', 'C', 3]",grammar,True,"['set', 'C', 6]","['add', 'C', 3]"
+pack,178,en,"['add', 'C', 3]","['add', 'C', 3]",grammar,True,"['set', 'C', 6]","['add', 'C', 3]"
+pack,179,en,"['add', 'B', 3]","['add', 'B', 3]",grammar,True,"['set', 'B', 6]","['add', 'B', 3]"
+pack,180,en,"['add', 'B', 3]","['add', 'B', 3]",grammar,True,"['set', 'B', 6]","['add', 'B', 3]"
+pack,181,en,"['add', 'C', 2]","['add', 'C', 2]",grammar,True,"['set', 'C', 8]","['add', 'C', 2]"
+pack,182,en,,,pack label mismatch,True,,
+pack,183,en,"['add', 'B', 2]","['add', 'B', 2]",grammar,True,"['set', 'B', 8]","['add', 'B', 2]"
+pack,184,en,,,pack label mismatch,True,,
+pack,185,en,"['add', 'C', 2]","['add', 'C', 2]",grammar,True,"['set', 'C', 8]","['add', 'C', 2]"
+pack,186,en,,,pack label mismatch,True,,
+pack,187,en,"['add', 'B', 2]","['add', 'B', 2]",grammar,True,"['set', 'B', 8]","['add', 'B', 2]"
+pack,188,en,,,pack label mismatch,True,,
+pack,189,en,"['add', 'A', 2]","['add', 'A', 2]",grammar,True,"['set', 'A', 8]","['add', 'A', 2]"
+pack,190,en,,,pack label mismatch,True,,
+pack,191,en,"['add', 'A', 2]","['add', 'A', 2]",grammar,True,"['set', 'A', 8]","['add', 'A', 2]"
+pack,192,en,,,pack label mismatch,True,,
+pack,193,en,,,unsupported modifier,True,,
+pack,194,en,,,unsupported modifier,True,,
+pack,195,en,,,unsupported modifier,True,,
+pack,196,en,,,unsupported modifier,True,,
+pack,197,en,,,unsupported modifier,True,,
+pack,198,en,,,unsupported modifier,True,,
+pack,199,en,,,unsupported modifier,True,,
+pack,200,en,,,unsupported modifier,True,,
+pack,201,en,,,unsupported modifier,True,,
+pack,202,en,,,unsupported modifier,True,,
+pack,203,en,,,unsupported modifier,True,,
+pack,204,en,,,unsupported modifier,True,,
+pack,205,en,"['add', 'B', -2]","['add', 'B', -2]",composition SUB,True,"['set', 'B', 6]","['add', 'B', -2]"
+pack,206,en,,,outside basket limits,True,,
+pack,207,en,"['add', 'C', -2]","['add', 'C', -2]",composition SUB,True,"['set', 'C', 6]","['add', 'C', -2]"
+pack,208,en,,,outside basket limits,True,,
+pack,209,en,"['add', 'A', -2]","['add', 'A', -2]",composition SUB,True,"['set', 'A', 6]","['add', 'A', -2]"
+pack,210,en,,,outside basket limits,True,,
+pack,211,en,"['add', 'A', -2]","['add', 'A', -2]",composition SUB,True,"['set', 'A', 6]","['add', 'A', -2]"
+pack,212,en,,,outside basket limits,True,,
+pack,213,en,"['add', 'C', -2]","['add', 'C', -2]",composition SUB,True,"['set', 'C', 6]","['add', 'C', -2]"
+pack,214,en,,,outside basket limits,True,,
+pack,215,en,"['add', 'B', -2]","['add', 'B', -2]",composition SUB,True,"['set', 'B', 6]","['add', 'B', -2]"
+pack,216,en,,,outside basket limits,True,,
+pack,217,en,,,identify one item,True,,
+pack,218,en,,,identify one item,True,,
+pack,219,en,,,identify one item,True,,
+pack,220,en,,,identify one item,True,,
+pack,221,en,,,identify one item,True,,
+pack,222,en,,,identify one item,True,,
+pack,223,en,,,identify one item,True,,
+pack,224,en,,,identify one item,True,,
+pack,225,en,,,identify one item,True,,
+pack,226,en,,,identify one item,True,,
+pack,227,en,,,identify one item,True,,
+pack,228,en,,,identify one item,True,,
+pack,229,en,"['set', 'A', 4]","['set', 'A', 4]",grammar,True,"['set', 'A', 7]","['set', 'A', 4]"
+pack,230,en,"['set', 'A', 4]","['set', 'A', 4]",grammar,True,"['set', 'A', 7]","['set', 'A', 4]"
+pack,231,en,"['set', 'A', 4]","['set', 'A', 4]",grammar,True,"['set', 'A', 7]","['set', 'A', 4]"
+pack,232,en,"['set', 'A', 4]","['set', 'A', 4]",grammar,True,"['set', 'A', 7]","['set', 'A', 4]"
+pack,233,en,"['set', 'B', 4]","['set', 'B', 4]",grammar,True,"['set', 'B', 7]","['set', 'B', 4]"
+pack,234,en,"['set', 'B', 4]","['set', 'B', 4]",grammar,True,"['set', 'B', 7]","['set', 'B', 4]"
+pack,235,en,"['set', 'C', 4]","['set', 'C', 4]",grammar,True,"['set', 'C', 7]","['set', 'C', 4]"
+pack,236,en,"['set', 'C', 4]","['set', 'C', 4]",grammar,True,"['set', 'C', 7]","['set', 'C', 4]"
+pack,237,en,"['set', 'B', 4]","['set', 'B', 4]",grammar,True,"['set', 'B', 7]","['set', 'B', 4]"
+pack,238,en,"['set', 'B', 4]","['set', 'B', 4]",grammar,True,"['set', 'B', 7]","['set', 'B', 4]"
+pack,239,en,"['set', 'C', 4]","['set', 'C', 4]",grammar,True,"['set', 'C', 7]","['set', 'C', 4]"
+pack,240,en,"['set', 'C', 4]","['set', 'C', 4]",grammar,True,"['set', 'C', 7]","['set', 'C', 4]"
+pack,241,hi,"['add', 'B', 4]","['add', 'B', 4]",grammar,True,"['set', 'B', 6]","['add', 'B', 4]"
+pack,242,hi,"['add', 'B', 8]","['add', 'B', 8]",grammar,True,"['set', 'B', 6]","['add', 'B', 8]"
+pack,243,hi,"['add', 'C', 4]","['add', 'C', 4]",grammar,True,"['set', 'C', 6]","['add', 'C', 4]"
+pack,244,hi,"['add', 'C', 8]","['add', 'C', 8]",grammar,True,"['set', 'C', 6]","['add', 'C', 8]"
+pack,245,hi,"['add', 'A', 4]","['add', 'A', 4]",grammar,True,"['set', 'A', 6]","['add', 'A', 4]"
+pack,246,hi,"['add', 'A', 8]","['add', 'A', 8]",grammar,True,"['set', 'A', 6]","['add', 'A', 8]"
+pack,247,hi,"['add', 'A', 4]","['add', 'A', 4]",grammar,True,"['set', 'A', 6]","['add', 'A', 4]"
+pack,248,hi,"['add', 'A', 8]","['add', 'A', 8]",grammar,True,"['set', 'A', 6]","['add', 'A', 8]"
+pack,249,hi,"['add', 'C', 4]","['add', 'C', 4]",grammar,True,"['set', 'C', 6]","['add', 'C', 4]"
+pack,250,hi,"['add', 'C', 8]","['add', 'C', 8]",grammar,True,"['set', 'C', 6]","['add', 'C', 8]"
+pack,251,hi,"['add', 'B', 4]","['add', 'B', 4]",grammar,True,"['set', 'B', 6]","['add', 'B', 4]"
+pack,252,hi,"['add', 'B', 8]","['add', 'B', 8]",grammar,True,"['set', 'B', 6]","['add', 'B', 8]"
+pack,253,hi,"['set', 'A', 4]","['set', 'A', 4]",composition SET,True,"['set', 'A', 7]","['set', 'A', 4]"
+pack,254,hi,,,missing pack size,True,,
+pack,255,hi,"['set', 'A', 4]","['set', 'A', 4]",composition SET,True,"['set', 'A', 7]","['set', 'A', 4]"
+pack,256,hi,,,missing pack size,True,,
+pack,257,hi,"['set', 'B', 4]","['set', 'B', 4]",composition SET,True,"['set', 'B', 7]","['set', 'B', 4]"
+pack,258,hi,,,missing pack size,True,,
+pack,259,hi,"['set', 'C', 4]","['set', 'C', 4]",composition SET,True,"['set', 'C', 7]","['set', 'C', 4]"
+pack,260,hi,,,missing pack size,True,,
+pack,261,hi,"['set', 'B', 4]","['set', 'B', 4]",composition SET,True,"['set', 'B', 7]","['set', 'B', 4]"
+pack,262,hi,,,missing pack size,True,,
+pack,263,hi,"['set', 'C', 4]","['set', 'C', 4]",composition SET,True,"['set', 'C', 7]","['set', 'C', 4]"
+pack,264,hi,,,missing pack size,True,,
+pack,265,hi,"['add', 'C', 3]","['add', 'C', 3]",grammar,True,"['set', 'C', 8]","['add', 'C', 3]"
+pack,266,hi,,,need whole packs in range,True,,
+pack,267,hi,"['add', 'B', 3]","['add', 'B', 3]",grammar,True,"['set', 'B', 8]","['add', 'B', 3]"
+pack,268,hi,,,need whole packs in range,True,,
+pack,269,hi,"['add', 'C', 3]","['add', 'C', 3]",grammar,True,"['set', 'C', 8]","['add', 'C', 3]"
+pack,270,hi,,,need whole packs in range,True,,
+pack,271,hi,"['add', 'B', 3]","['add', 'B', 3]",grammar,True,"['set', 'B', 8]","['add', 'B', 3]"
+pack,272,hi,,,need whole packs in range,True,,
+pack,273,hi,"['add', 'A', 3]","['add', 'A', 3]",grammar,True,"['set', 'A', 8]","['add', 'A', 3]"
+pack,274,hi,,,need whole packs in range,True,,
+pack,275,hi,"['add', 'A', 3]","['add', 'A', 3]",grammar,True,"['set', 'A', 8]","['add', 'A', 3]"
+pack,276,hi,,,need whole packs in range,True,,
+pack,277,hi,"['set', 'A', 5]","['set', 'A', 5]",composition SET,True,"['set', 'A', 7]","['set', 'A', 5]"
+pack,278,hi,,,incompatible unit,True,,
+pack,279,hi,"['set', 'A', 5]","['set', 'A', 5]",composition SET,True,"['set', 'A', 7]","['set', 'A', 5]"
+pack,280,hi,,,incompatible unit,True,,
+pack,281,hi,"['set', 'B', 5]","['set', 'B', 5]",composition SET,True,"['set', 'B', 7]","['set', 'B', 5]"
+pack,282,hi,,,incompatible unit,True,,
+pack,283,hi,"['set', 'C', 5]","['set', 'C', 5]",composition SET,True,"['set', 'C', 7]","['set', 'C', 5]"
+pack,284,hi,,,incompatible unit,True,,
+pack,285,hi,"['set', 'B', 5]","['set', 'B', 5]",composition SET,True,"['set', 'B', 7]","['set', 'B', 5]"
+pack,286,hi,,,incompatible unit,True,,
+pack,287,hi,"['set', 'C', 5]","['set', 'C', 5]",composition SET,True,"['set', 'C', 7]","['set', 'C', 5]"
+pack,288,hi,,,incompatible unit,True,,
+pack,289,hi,"['add', 'B', 3]","['add', 'B', 3]",grammar,True,"['set', 'B', 6]","['add', 'B', 3]"
+pack,290,hi,"['add', 'B', 3]","['add', 'B', 3]",grammar,True,"['set', 'B', 6]","['add', 'B', 3]"
+pack,291,hi,"['add', 'C', 3]","['add', 'C', 3]",grammar,True,"['set', 'C', 6]","['add', 'C', 3]"
+pack,292,hi,"['add', 'C', 3]","['add', 'C', 3]",grammar,True,"['set', 'C', 6]","['add', 'C', 3]"
+pack,293,hi,"['add', 'A', 3]","['add', 'A', 3]",grammar,True,"['set', 'A', 6]","['add', 'A', 3]"
+pack,294,hi,"['add', 'A', 3]","['add', 'A', 3]",grammar,True,"['set', 'A', 6]","['add', 'A', 3]"
+pack,295,hi,"['add', 'A', 3]","['add', 'A', 3]",grammar,True,"['set', 'A', 6]","['add', 'A', 3]"
+pack,296,hi,"['add', 'A', 3]","['add', 'A', 3]",grammar,True,"['set', 'A', 6]","['add', 'A', 3]"
+pack,297,hi,"['add', 'C', 3]","['add', 'C', 3]",grammar,True,"['set', 'C', 6]","['add', 'C', 3]"
+pack,298,hi,"['add', 'C', 3]","['add', 'C', 3]",grammar,True,"['set', 'C', 6]","['add', 'C', 3]"
+pack,299,hi,"['add', 'B', 3]","['add', 'B', 3]",grammar,True,"['set', 'B', 6]","['add', 'B', 3]"
+pack,300,hi,"['add', 'B', 3]","['add', 'B', 3]",grammar,True,"['set', 'B', 6]","['add', 'B', 3]"
+pack,301,hi,"['add', 'C', 2]","['add', 'C', 2]",grammar,True,"['set', 'C', 8]","['add', 'C', 2]"
+pack,302,hi,,,pack label mismatch,True,,
+pack,303,hi,"['add', 'B', 2]","['add', 'B', 2]",grammar,True,"['set', 'B', 8]","['add', 'B', 2]"
+pack,304,hi,,,pack label mismatch,True,,
+pack,305,hi,"['add', 'C', 2]","['add', 'C', 2]",grammar,True,"['set', 'C', 8]","['add', 'C', 2]"
+pack,306,hi,,,pack label mismatch,True,,
+pack,307,hi,"['add', 'B', 2]","['add', 'B', 2]",grammar,True,"['set', 'B', 8]","['add', 'B', 2]"
+pack,308,hi,,,pack label mismatch,True,,
+pack,309,hi,"['add', 'A', 2]","['add', 'A', 2]",grammar,True,"['set', 'A', 8]","['add', 'A', 2]"
+pack,310,hi,,,pack label mismatch,True,,
+pack,311,hi,"['add', 'A', 2]","['add', 'A', 2]",grammar,True,"['set', 'A', 8]","['add', 'A', 2]"
+pack,312,hi,,,pack label mismatch,True,,
+pack,313,hi,,,unsupported modifier,True,,
+pack,314,hi,,,unsupported modifier,True,,
+pack,315,hi,,,unsupported modifier,True,,
+pack,316,hi,,,unsupported modifier,True,,
+pack,317,hi,,,unsupported modifier,True,,
+pack,318,hi,,,unsupported modifier,True,,
+pack,319,hi,,,unsupported modifier,True,,
+pack,320,hi,,,unsupported modifier,True,,
+pack,321,hi,,,unsupported modifier,True,,
+pack,322,hi,,,unsupported modifier,True,,
+pack,323,hi,,,unsupported modifier,True,,
+pack,324,hi,,,unsupported modifier,True,,
+pack,325,hi,"['add', 'B', -2]","['add', 'B', -2]",grammar,True,"['set', 'B', 6]","['add', 'B', -2]"
+pack,326,hi,,,outside basket limits,True,,
+pack,327,hi,"['add', 'C', -2]","['add', 'C', -2]",grammar,True,"['set', 'C', 6]","['add', 'C', -2]"
+pack,328,hi,,,outside basket limits,True,,
+pack,329,hi,"['add', 'A', -2]","['add', 'A', -2]",grammar,True,"['set', 'A', 6]","['add', 'A', -2]"
+pack,330,hi,,,outside basket limits,True,,
+pack,331,hi,"['add', 'A', -2]","['add', 'A', -2]",grammar,True,"['set', 'A', 6]","['add', 'A', -2]"
+pack,332,hi,,,outside basket limits,True,,
+pack,333,hi,"['add', 'C', -2]","['add', 'C', -2]",grammar,True,"['set', 'C', 6]","['add', 'C', -2]"
+pack,334,hi,,,outside basket limits,True,,
+pack,335,hi,"['add', 'B', -2]","['add', 'B', -2]",grammar,True,"['set', 'B', 6]","['add', 'B', -2]"
+pack,336,hi,,,outside basket limits,True,,
+pack,337,hi,,,identify one item,True,,
+pack,338,hi,,,identify one item,True,,
+pack,339,hi,,,identify one item,True,,
+pack,340,hi,,,identify one item,True,,
+pack,341,hi,,,identify one item,True,,
+pack,342,hi,,,identify one item,True,,
+pack,343,hi,,,identify one item,True,,
+pack,344,hi,,,identify one item,True,,
+pack,345,hi,,,identify one item,True,,
+pack,346,hi,,,identify one item,True,,
+pack,347,hi,,,identify one item,True,,
+pack,348,hi,,,identify one item,True,,
+pack,349,hi,"['set', 'A', 4]","['set', 'A', 4]",grammar,True,"['set', 'A', 7]","['set', 'A', 4]"
+pack,350,hi,"['set', 'A', 4]","['set', 'A', 4]",grammar,True,"['set', 'A', 7]","['set', 'A', 4]"
+pack,351,hi,"['set', 'A', 4]","['set', 'A', 4]",grammar,True,"['set', 'A', 7]","['set', 'A', 4]"
+pack,352,hi,"['set', 'A', 4]","['set', 'A', 4]",grammar,True,"['set', 'A', 7]","['set', 'A', 4]"
+pack,353,hi,"['set', 'B', 4]","['set', 'B', 4]",grammar,True,"['set', 'B', 7]","['set', 'B', 4]"
+pack,354,hi,"['set', 'B', 4]","['set', 'B', 4]",grammar,True,"['set', 'B', 7]","['set', 'B', 4]"
+pack,355,hi,"['set', 'C', 4]","['set', 'C', 4]",grammar,True,"['set', 'C', 7]","['set', 'C', 4]"
+pack,356,hi,"['set', 'C', 4]","['set', 'C', 4]",grammar,True,"['set', 'C', 7]","['set', 'C', 4]"
+pack,357,hi,"['set', 'B', 4]","['set', 'B', 4]",grammar,True,"['set', 'B', 7]","['set', 'B', 4]"
+pack,358,hi,"['set', 'B', 4]","['set', 'B', 4]",grammar,True,"['set', 'B', 7]","['set', 'B', 4]"
+pack,359,hi,"['set', 'C', 4]","['set', 'C', 4]",grammar,True,"['set', 'C', 7]","['set', 'C', 4]"
+pack,360,hi,"['set', 'C', 4]","['set', 'C', 4]",grammar,True,"['set', 'C', 7]","['set', 'C', 4]"
+pack,361,hi,"['add', 'B', 4]","['add', 'B', 4]",grammar,True,"['set', 'B', 6]","['add', 'B', 4]"
+pack,362,hi,"['add', 'B', 8]","['add', 'B', 8]",grammar,True,"['set', 'B', 6]","['add', 'B', 8]"
+pack,363,hi,"['add', 'C', 4]","['add', 'C', 4]",grammar,True,"['set', 'C', 6]","['add', 'C', 4]"
+pack,364,hi,"['add', 'C', 8]","['add', 'C', 8]",grammar,True,"['set', 'C', 6]","['add', 'C', 8]"
+pack,365,hi,"['add', 'A', 4]","['add', 'A', 4]",grammar,True,"['set', 'A', 6]","['add', 'A', 4]"
+pack,366,hi,"['add', 'A', 8]","['add', 'A', 8]",grammar,True,"['set', 'A', 6]","['add', 'A', 8]"
+pack,367,hi,"['add', 'A', 4]","['add', 'A', 4]",grammar,True,"['set', 'A', 6]","['add', 'A', 4]"
+pack,368,hi,"['add', 'A', 8]","['add', 'A', 8]",grammar,True,"['set', 'A', 6]","['add', 'A', 8]"
+pack,369,hi,"['add', 'C', 4]","['add', 'C', 4]",grammar,True,"['set', 'C', 6]","['add', 'C', 4]"
+pack,370,hi,"['add', 'C', 8]","['add', 'C', 8]",grammar,True,"['set', 'C', 6]","['add', 'C', 8]"
+pack,371,hi,"['add', 'B', 4]","['add', 'B', 4]",grammar,True,"['set', 'B', 6]","['add', 'B', 4]"
+pack,372,hi,"['add', 'B', 8]","['add', 'B', 8]",grammar,True,"['set', 'B', 6]","['add', 'B', 8]"
+pack,373,hi,"['set', 'A', 4]","['set', 'A', 4]",composition SET,True,"['set', 'A', 7]","['set', 'A', 4]"
+pack,374,hi,,,missing pack size,True,,
+pack,375,hi,"['set', 'A', 4]","['set', 'A', 4]",composition SET,True,"['set', 'A', 7]","['set', 'A', 4]"
+pack,376,hi,,,missing pack size,True,,
+pack,377,hi,"['set', 'B', 4]","['set', 'B', 4]",composition SET,True,"['set', 'B', 7]","['set', 'B', 4]"
+pack,378,hi,,,missing pack size,True,,
+pack,379,hi,"['set', 'C', 4]","['set', 'C', 4]",composition SET,True,"['set', 'C', 7]","['set', 'C', 4]"
+pack,380,hi,,,missing pack size,True,,
+pack,381,hi,"['set', 'B', 4]","['set', 'B', 4]",composition SET,True,"['set', 'B', 7]","['set', 'B', 4]"
+pack,382,hi,,,missing pack size,True,,
+pack,383,hi,"['set', 'C', 4]","['set', 'C', 4]",composition SET,True,"['set', 'C', 7]","['set', 'C', 4]"
+pack,384,hi,,,missing pack size,True,,
+pack,385,hi,"['add', 'C', 3]","['add', 'C', 3]",grammar,True,"['set', 'C', 8]","['add', 'C', 3]"
+pack,386,hi,,,need whole packs in range,True,,
+pack,387,hi,"['add', 'B', 3]","['add', 'B', 3]",grammar,True,"['set', 'B', 8]","['add', 'B', 3]"
+pack,388,hi,,,need whole packs in range,True,,
+pack,389,hi,"['add', 'C', 3]","['add', 'C', 3]",grammar,True,"['set', 'C', 8]","['add', 'C', 3]"
+pack,390,hi,,,need whole packs in range,True,,
+pack,391,hi,"['add', 'B', 3]","['add', 'B', 3]",grammar,True,"['set', 'B', 8]","['add', 'B', 3]"
+pack,392,hi,,,need whole packs in range,True,,
+pack,393,hi,"['add', 'A', 3]","['add', 'A', 3]",grammar,True,"['set', 'A', 8]","['add', 'A', 3]"
+pack,394,hi,,,need whole packs in range,True,,
+pack,395,hi,"['add', 'A', 3]","['add', 'A', 3]",grammar,True,"['set', 'A', 8]","['add', 'A', 3]"
+pack,396,hi,,,need whole packs in range,True,,
+pack,397,hi,"['set', 'A', 5]","['set', 'A', 5]",composition SET,True,"['set', 'A', 7]","['set', 'A', 5]"
+pack,398,hi,,,incompatible unit,True,,
+pack,399,hi,"['set', 'A', 5]","['set', 'A', 5]",composition SET,True,"['set', 'A', 7]","['set', 'A', 5]"
+pack,400,hi,,,incompatible unit,True,,
+pack,401,hi,"['set', 'B', 5]","['set', 'B', 5]",composition SET,True,"['set', 'B', 7]","['set', 'B', 5]"
+pack,402,hi,,,incompatible unit,True,,
+pack,403,hi,"['set', 'C', 5]","['set', 'C', 5]",composition SET,True,"['set', 'C', 7]","['set', 'C', 5]"
+pack,404,hi,,,incompatible unit,True,,
+pack,405,hi,"['set', 'B', 5]","['set', 'B', 5]",composition SET,True,"['set', 'B', 7]","['set', 'B', 5]"
+pack,406,hi,,,incompatible unit,True,,
+pack,407,hi,"['set', 'C', 5]","['set', 'C', 5]",composition SET,True,"['set', 'C', 7]","['set', 'C', 5]"
+pack,408,hi,,,incompatible unit,True,,
+pack,409,hi,"['add', 'B', 3]","['add', 'B', 3]",grammar,True,"['set', 'B', 6]","['add', 'B', 3]"
+pack,410,hi,"['add', 'B', 3]","['add', 'B', 3]",grammar,True,"['set', 'B', 6]","['add', 'B', 3]"
+pack,411,hi,"['add', 'C', 3]","['add', 'C', 3]",grammar,True,"['set', 'C', 6]","['add', 'C', 3]"
+pack,412,hi,"['add', 'C', 3]","['add', 'C', 3]",grammar,True,"['set', 'C', 6]","['add', 'C', 3]"
+pack,413,hi,"['add', 'A', 3]","['add', 'A', 3]",grammar,True,"['set', 'A', 6]","['add', 'A', 3]"
+pack,414,hi,"['add', 'A', 3]","['add', 'A', 3]",grammar,True,"['set', 'A', 6]","['add', 'A', 3]"
+pack,415,hi,"['add', 'A', 3]","['add', 'A', 3]",grammar,True,"['set', 'A', 6]","['add', 'A', 3]"
+pack,416,hi,"['add', 'A', 3]","['add', 'A', 3]",grammar,True,"['set', 'A', 6]","['add', 'A', 3]"
+pack,417,hi,"['add', 'C', 3]","['add', 'C', 3]",grammar,True,"['set', 'C', 6]","['add', 'C', 3]"
+pack,418,hi,"['add', 'C', 3]","['add', 'C', 3]",grammar,True,"['set', 'C', 6]","['add', 'C', 3]"
+pack,419,hi,"['add', 'B', 3]","['add', 'B', 3]",grammar,True,"['set', 'B', 6]","['add', 'B', 3]"
+pack,420,hi,"['add', 'B', 3]","['add', 'B', 3]",grammar,True,"['set', 'B', 6]","['add', 'B', 3]"
+pack,421,hi,"['add', 'C', 2]","['add', 'C', 2]",grammar,True,"['set', 'C', 8]","['add', 'C', 2]"
+pack,422,hi,,,pack label mismatch,True,,
+pack,423,hi,"['add', 'B', 2]","['add', 'B', 2]",grammar,True,"['set', 'B', 8]","['add', 'B', 2]"
+pack,424,hi,,,pack label mismatch,True,,
+pack,425,hi,"['add', 'C', 2]","['add', 'C', 2]",grammar,True,"['set', 'C', 8]","['add', 'C', 2]"
+pack,426,hi,,,pack label mismatch,True,,
+pack,427,hi,"['add', 'B', 2]","['add', 'B', 2]",grammar,True,"['set', 'B', 8]","['add', 'B', 2]"
+pack,428,hi,,,pack label mismatch,True,,
+pack,429,hi,"['add', 'A', 2]","['add', 'A', 2]",grammar,True,"['set', 'A', 8]","['add', 'A', 2]"
+pack,430,hi,,,pack label mismatch,True,,
+pack,431,hi,"['add', 'A', 2]","['add', 'A', 2]",grammar,True,"['set', 'A', 8]","['add', 'A', 2]"
+pack,432,hi,,,pack label mismatch,True,,
+pack,433,hi,,,unsupported modifier,True,,
+pack,434,hi,,,unsupported modifier,True,,
+pack,435,hi,,,unsupported modifier,True,,
+pack,436,hi,,,unsupported modifier,True,,
+pack,437,hi,,,unsupported modifier,True,,
+pack,438,hi,,,unsupported modifier,True,,
+pack,439,hi,,,unsupported modifier,True,,
+pack,440,hi,,,unsupported modifier,True,,
+pack,441,hi,,,unsupported modifier,True,,
+pack,442,hi,,,unsupported modifier,True,,
+pack,443,hi,,,unsupported modifier,True,,
+pack,444,hi,,,unsupported modifier,True,,
+pack,445,hi,"['add', 'B', -2]","['add', 'B', -2]",grammar,True,"['set', 'B', 6]","['add', 'B', -2]"
+pack,446,hi,,,outside basket limits,True,,
+pack,447,hi,"['add', 'C', -2]","['add', 'C', -2]",grammar,True,"['set', 'C', 6]","['add', 'C', -2]"
+pack,448,hi,,,outside basket limits,True,,
+pack,449,hi,"['add', 'A', -2]","['add', 'A', -2]",grammar,True,"['set', 'A', 6]","['add', 'A', -2]"
+pack,450,hi,,,outside basket limits,True,,
+pack,451,hi,"['add', 'A', -2]","['add', 'A', -2]",grammar,True,"['set', 'A', 6]","['add', 'A', -2]"
+pack,452,hi,,,outside basket limits,True,,
+pack,453,hi,"['add', 'C', -2]","['add', 'C', -2]",grammar,True,"['set', 'C', 6]","['add', 'C', -2]"
+pack,454,hi,,,outside basket limits,True,,
+pack,455,hi,"['add', 'B', -2]","['add', 'B', -2]",grammar,True,"['set', 'B', 6]","['add', 'B', -2]"
+pack,456,hi,,,outside basket limits,True,,
+pack,457,hi,,,identify one item,True,,
+pack,458,hi,,,identify one item,True,,
+pack,459,hi,,,identify one item,True,,
+pack,460,hi,,,identify one item,True,,
+pack,461,hi,,,identify one item,True,,
+pack,462,hi,,,identify one item,True,,
+pack,463,hi,,,identify one item,True,,
+pack,464,hi,,,identify one item,True,,
+pack,465,hi,,,identify one item,True,,
+pack,466,hi,,,identify one item,True,,
+pack,467,hi,,,identify one item,True,,
+pack,468,hi,,,identify one item,True,,
+pack,469,hi,"['set', 'A', 4]","['set', 'A', 4]",grammar,True,"['set', 'A', 7]","['set', 'A', 4]"
+pack,470,hi,"['set', 'A', 4]","['set', 'A', 4]",grammar,True,"['set', 'A', 7]","['set', 'A', 4]"
+pack,471,hi,"['set', 'A', 4]","['set', 'A', 4]",grammar,True,"['set', 'A', 7]","['set', 'A', 4]"
+pack,472,hi,"['set', 'A', 4]","['set', 'A', 4]",grammar,True,"['set', 'A', 7]","['set', 'A', 4]"
+pack,473,hi,"['set', 'B', 4]","['set', 'B', 4]",grammar,True,"['set', 'B', 7]","['set', 'B', 4]"
+pack,474,hi,"['set', 'B', 4]","['set', 'B', 4]",grammar,True,"['set', 'B', 7]","['set', 'B', 4]"
+pack,475,hi,"['set', 'C', 4]","['set', 'C', 4]",grammar,True,"['set', 'C', 7]","['set', 'C', 4]"
+pack,476,hi,"['set', 'C', 4]","['set', 'C', 4]",grammar,True,"['set', 'C', 7]","['set', 'C', 4]"
+pack,477,hi,"['set', 'B', 4]","['set', 'B', 4]",grammar,True,"['set', 'B', 7]","['set', 'B', 4]"
+pack,478,hi,"['set', 'B', 4]","['set', 'B', 4]",grammar,True,"['set', 'B', 7]","['set', 'B', 4]"
+pack,479,hi,"['set', 'C', 4]","['set', 'C', 4]",grammar,True,"['set', 'C', 7]","['set', 'C', 4]"
+pack,480,hi,"['set', 'C', 4]","['set', 'C', 4]",grammar,True,"['set', 'C', 7]","['set', 'C', 4]"
+pack,481,mr,"['add', 'B', 4]","['add', 'B', 4]",composition ADD,True,"['set', 'B', 6]","['add', 'B', 4]"
+pack,482,mr,"['add', 'B', 8]","['add', 'B', 8]",composition ADD,True,"['set', 'B', 6]","['add', 'B', 8]"
+pack,483,mr,"['add', 'C', 4]","['add', 'C', 4]",composition ADD,True,"['set', 'C', 6]","['add', 'C', 4]"
+pack,484,mr,"['add', 'C', 8]","['add', 'C', 8]",composition ADD,True,"['set', 'C', 6]","['add', 'C', 8]"
+pack,485,mr,"['add', 'A', 4]","['add', 'A', 4]",composition ADD,True,"['set', 'A', 6]","['add', 'A', 4]"
+pack,486,mr,"['add', 'A', 8]","['add', 'A', 8]",composition ADD,True,"['set', 'A', 6]","['add', 'A', 8]"
+pack,487,mr,"['add', 'A', 4]","['add', 'A', 4]",composition ADD,True,"['set', 'A', 6]","['add', 'A', 4]"
+pack,488,mr,"['add', 'A', 8]","['add', 'A', 8]",composition ADD,True,"['set', 'A', 6]","['add', 'A', 8]"
+pack,489,mr,"['add', 'C', 4]","['add', 'C', 4]",composition ADD,True,"['set', 'C', 6]","['add', 'C', 4]"
+pack,490,mr,"['add', 'C', 8]","['add', 'C', 8]",composition ADD,True,"['set', 'C', 6]","['add', 'C', 8]"
+pack,491,mr,"['add', 'B', 4]","['add', 'B', 4]",composition ADD,True,"['set', 'B', 6]","['add', 'B', 4]"
+pack,492,mr,"['add', 'B', 8]","['add', 'B', 8]",composition ADD,True,"['set', 'B', 6]","['add', 'B', 8]"
+pack,493,mr,"['set', 'A', 4]","['set', 'A', 4]",grammar,True,"['set', 'A', 7]","['set', 'A', 4]"
+pack,494,mr,,,missing pack size,True,,
+pack,495,mr,"['set', 'A', 4]","['set', 'A', 4]",grammar,True,"['set', 'A', 7]","['set', 'A', 4]"
+pack,496,mr,,,missing pack size,True,,
+pack,497,mr,"['set', 'B', 4]","['set', 'B', 4]",grammar,True,"['set', 'B', 7]","['set', 'B', 4]"
+pack,498,mr,,,missing pack size,True,,
+pack,499,mr,"['set', 'C', 4]","['set', 'C', 4]",grammar,True,"['set', 'C', 7]","['set', 'C', 4]"
+pack,500,mr,,,missing pack size,True,,
+pack,501,mr,"['set', 'B', 4]","['set', 'B', 4]",grammar,True,"['set', 'B', 7]","['set', 'B', 4]"
+pack,502,mr,,,missing pack size,True,,
+pack,503,mr,"['set', 'C', 4]","['set', 'C', 4]",grammar,True,"['set', 'C', 7]","['set', 'C', 4]"
+pack,504,mr,,,missing pack size,True,,
+pack,505,mr,"['add', 'C', 3]","['add', 'C', 3]",composition ADD,True,"['set', 'C', 8]","['add', 'C', 3]"
+pack,506,mr,,,need whole packs in range,True,,
+pack,507,mr,"['add', 'B', 3]","['add', 'B', 3]",composition ADD,True,"['set', 'B', 8]","['add', 'B', 3]"
+pack,508,mr,,,need whole packs in range,True,,
+pack,509,mr,"['add', 'C', 3]","['add', 'C', 3]",composition ADD,True,"['set', 'C', 8]","['add', 'C', 3]"
+pack,510,mr,,,need whole packs in range,True,,
+pack,511,mr,"['add', 'B', 3]","['add', 'B', 3]",composition ADD,True,"['set', 'B', 8]","['add', 'B', 3]"
+pack,512,mr,,,need whole packs in range,True,,
+pack,513,mr,"['add', 'A', 3]","['add', 'A', 3]",composition ADD,True,"['set', 'A', 8]","['add', 'A', 3]"
+pack,514,mr,,,need whole packs in range,True,,
+pack,515,mr,"['add', 'A', 3]","['add', 'A', 3]",composition ADD,True,"['set', 'A', 8]","['add', 'A', 3]"
+pack,516,mr,,,need whole packs in range,True,,
+pack,517,mr,"['set', 'A', 5]","['set', 'A', 5]",composition SET,True,"['set', 'A', 7]","['set', 'A', 5]"
+pack,518,mr,,,incompatible unit,True,,
+pack,519,mr,"['set', 'A', 5]","['set', 'A', 5]",composition SET,True,"['set', 'A', 7]","['set', 'A', 5]"
+pack,520,mr,,,incompatible unit,True,,
+pack,521,mr,"['set', 'B', 5]","['set', 'B', 5]",composition SET,True,"['set', 'B', 7]","['set', 'B', 5]"
+pack,522,mr,,,incompatible unit,True,,
+pack,523,mr,"['set', 'C', 5]","['set', 'C', 5]",composition SET,True,"['set', 'C', 7]","['set', 'C', 5]"
+pack,524,mr,,,incompatible unit,True,,
+pack,525,mr,"['set', 'B', 5]","['set', 'B', 5]",composition SET,True,"['set', 'B', 7]","['set', 'B', 5]"
+pack,526,mr,,,incompatible unit,True,,
+pack,527,mr,"['set', 'C', 5]","['set', 'C', 5]",composition SET,True,"['set', 'C', 7]","['set', 'C', 5]"
+pack,528,mr,,,incompatible unit,True,,
+pack,529,mr,"['add', 'B', 3]","['add', 'B', 3]",composition ADD,True,"['set', 'B', 6]","['add', 'B', 3]"
+pack,530,mr,"['add', 'B', 3]","['add', 'B', 3]",composition ADD,True,"['set', 'B', 6]","['add', 'B', 3]"
+pack,531,mr,"['add', 'C', 3]","['add', 'C', 3]",composition ADD,True,"['set', 'C', 6]","['add', 'C', 3]"
+pack,532,mr,"['add', 'C', 3]","['add', 'C', 3]",composition ADD,True,"['set', 'C', 6]","['add', 'C', 3]"
+pack,533,mr,"['add', 'A', 3]","['add', 'A', 3]",composition ADD,True,"['set', 'A', 6]","['add', 'A', 3]"
+pack,534,mr,"['add', 'A', 3]","['add', 'A', 3]",composition ADD,True,"['set', 'A', 6]","['add', 'A', 3]"
+pack,535,mr,"['add', 'A', 3]","['add', 'A', 3]",composition ADD,True,"['set', 'A', 6]","['add', 'A', 3]"
+pack,536,mr,"['add', 'A', 3]","['add', 'A', 3]",composition ADD,True,"['set', 'A', 6]","['add', 'A', 3]"
+pack,537,mr,"['add', 'C', 3]","['add', 'C', 3]",composition ADD,True,"['set', 'C', 6]","['add', 'C', 3]"
+pack,538,mr,"['add', 'C', 3]","['add', 'C', 3]",composition ADD,True,"['set', 'C', 6]","['add', 'C', 3]"
+pack,539,mr,"['add', 'B', 3]","['add', 'B', 3]",composition ADD,True,"['set', 'B', 6]","['add', 'B', 3]"
+pack,540,mr,"['add', 'B', 3]","['add', 'B', 3]",composition ADD,True,"['set', 'B', 6]","['add', 'B', 3]"
+pack,541,mr,"['add', 'C', 2]","['add', 'C', 2]",grammar,True,"['set', 'C', 8]","['add', 'C', 2]"
+pack,542,mr,,,pack label mismatch,True,,
+pack,543,mr,"['add', 'B', 2]","['add', 'B', 2]",grammar,True,"['set', 'B', 8]","['add', 'B', 2]"
+pack,544,mr,,,pack label mismatch,True,,
+pack,545,mr,"['add', 'C', 2]","['add', 'C', 2]",grammar,True,"['set', 'C', 8]","['add', 'C', 2]"
+pack,546,mr,,,pack label mismatch,True,,
+pack,547,mr,"['add', 'B', 2]","['add', 'B', 2]",grammar,True,"['set', 'B', 8]","['add', 'B', 2]"
+pack,548,mr,,,pack label mismatch,True,,
+pack,549,mr,"['add', 'A', 2]","['add', 'A', 2]",grammar,True,"['set', 'A', 8]","['add', 'A', 2]"
+pack,550,mr,,,pack label mismatch,True,,
+pack,551,mr,"['add', 'A', 2]","['add', 'A', 2]",grammar,True,"['set', 'A', 8]","['add', 'A', 2]"
+pack,552,mr,,,pack label mismatch,True,,
+pack,553,mr,,,unsupported modifier,True,,
+pack,554,mr,,,unsupported modifier,True,,
+pack,555,mr,,,unsupported modifier,True,,
+pack,556,mr,,,unsupported modifier,True,,
+pack,557,mr,,,unsupported modifier,True,,
+pack,558,mr,,,unsupported modifier,True,,
+pack,559,mr,,,unsupported modifier,True,,
+pack,560,mr,,,unsupported modifier,True,,
+pack,561,mr,,,unsupported modifier,True,,
+pack,562,mr,,,unsupported modifier,True,,
+pack,563,mr,,,unsupported modifier,True,,
+pack,564,mr,,,unsupported modifier,True,,
+pack,565,mr,"['add', 'B', -2]","['add', 'B', -2]",composition SUB,True,"['set', 'B', 6]","['add', 'B', -2]"
+pack,566,mr,,,outside basket limits,True,,
+pack,567,mr,"['add', 'C', -2]","['add', 'C', -2]",composition SUB,True,"['set', 'C', 6]","['add', 'C', -2]"
+pack,568,mr,,,outside basket limits,True,,
+pack,569,mr,"['add', 'A', -2]","['add', 'A', -2]",composition SUB,True,"['set', 'A', 6]","['add', 'A', -2]"
+pack,570,mr,,,outside basket limits,True,,
+pack,571,mr,"['add', 'A', -2]","['add', 'A', -2]",composition SUB,True,"['set', 'A', 6]","['add', 'A', -2]"
+pack,572,mr,,,outside basket limits,True,,
+pack,573,mr,"['add', 'C', -2]","['add', 'C', -2]",composition SUB,True,"['set', 'C', 6]","['add', 'C', -2]"
+pack,574,mr,,,outside basket limits,True,,
+pack,575,mr,"['add', 'B', -2]","['add', 'B', -2]",composition SUB,True,"['set', 'B', 6]","['add', 'B', -2]"
+pack,576,mr,,,outside basket limits,True,,
+pack,577,mr,,,identify one item,True,,
+pack,578,mr,,,identify one item,True,,
+pack,579,mr,,,identify one item,True,,
+pack,580,mr,,,identify one item,True,,
+pack,581,mr,,,identify one item,True,,
+pack,582,mr,,,identify one item,True,,
+pack,583,mr,,,identify one item,True,,
+pack,584,mr,,,identify one item,True,,
+pack,585,mr,,,identify one item,True,,
+pack,586,mr,,,identify one item,True,,
+pack,587,mr,,,identify one item,True,,
+pack,588,mr,,,identify one item,True,,
+pack,589,mr,"['set', 'A', 4]","['set', 'A', 4]",grammar,True,"['set', 'A', 7]","['set', 'A', 4]"
+pack,590,mr,"['set', 'A', 4]","['set', 'A', 4]",grammar,True,"['set', 'A', 7]","['set', 'A', 4]"
+pack,591,mr,"['set', 'A', 4]","['set', 'A', 4]",grammar,True,"['set', 'A', 7]","['set', 'A', 4]"
+pack,592,mr,"['set', 'A', 4]","['set', 'A', 4]",grammar,True,"['set', 'A', 7]","['set', 'A', 4]"
+pack,593,mr,"['set', 'B', 4]","['set', 'B', 4]",grammar,True,"['set', 'B', 7]","['set', 'B', 4]"
+pack,594,mr,"['set', 'B', 4]","['set', 'B', 4]",grammar,True,"['set', 'B', 7]","['set', 'B', 4]"
+pack,595,mr,"['set', 'C', 4]","['set', 'C', 4]",grammar,True,"['set', 'C', 7]","['set', 'C', 4]"
+pack,596,mr,"['set', 'C', 4]","['set', 'C', 4]",grammar,True,"['set', 'C', 7]","['set', 'C', 4]"
+pack,597,mr,"['set', 'B', 4]","['set', 'B', 4]",grammar,True,"['set', 'B', 7]","['set', 'B', 4]"
+pack,598,mr,"['set', 'B', 4]","['set', 'B', 4]",grammar,True,"['set', 'B', 7]","['set', 'B', 4]"
+pack,599,mr,"['set', 'C', 4]","['set', 'C', 4]",grammar,True,"['set', 'C', 7]","['set', 'C', 4]"
+pack,600,mr,"['set', 'C', 4]","['set', 'C', 4]",grammar,True,"['set', 'C', 7]","['set', 'C', 4]"
+pack,601,mr,"['add', 'B', 4]","['add', 'B', 4]",composition ADD,True,"['set', 'B', 6]","['add', 'B', 4]"
+pack,602,mr,"['add', 'B', 8]","['add', 'B', 8]",composition ADD,True,"['set', 'B', 6]","['add', 'B', 8]"
+pack,603,mr,"['add', 'C', 4]","['add', 'C', 4]",composition ADD,True,"['set', 'C', 6]","['add', 'C', 4]"
+pack,604,mr,"['add', 'C', 8]","['add', 'C', 8]",composition ADD,True,"['set', 'C', 6]","['add', 'C', 8]"
+pack,605,mr,"['add', 'A', 4]","['add', 'A', 4]",composition ADD,True,"['set', 'A', 6]","['add', 'A', 4]"
+pack,606,mr,"['add', 'A', 8]","['add', 'A', 8]",composition ADD,True,"['set', 'A', 6]","['add', 'A', 8]"
+pack,607,mr,"['add', 'A', 4]","['add', 'A', 4]",composition ADD,True,"['set', 'A', 6]","['add', 'A', 4]"
+pack,608,mr,"['add', 'A', 8]","['add', 'A', 8]",composition ADD,True,"['set', 'A', 6]","['add', 'A', 8]"
+pack,609,mr,"['add', 'C', 4]","['add', 'C', 4]",composition ADD,True,"['set', 'C', 6]","['add', 'C', 4]"
+pack,610,mr,"['add', 'C', 8]","['add', 'C', 8]",composition ADD,True,"['set', 'C', 6]","['add', 'C', 8]"
+pack,611,mr,"['add', 'B', 4]","['add', 'B', 4]",composition ADD,True,"['set', 'B', 6]","['add', 'B', 4]"
+pack,612,mr,"['add', 'B', 8]","['add', 'B', 8]",composition ADD,True,"['set', 'B', 6]","['add', 'B', 8]"
+pack,613,mr,"['set', 'A', 4]","['set', 'A', 4]",grammar,True,"['set', 'A', 7]","['set', 'A', 4]"
+pack,614,mr,,,missing pack size,True,,
+pack,615,mr,"['set', 'A', 4]","['set', 'A', 4]",grammar,True,"['set', 'A', 7]","['set', 'A', 4]"
+pack,616,mr,,,missing pack size,True,,
+pack,617,mr,"['set', 'B', 4]","['set', 'B', 4]",grammar,True,"['set', 'B', 7]","['set', 'B', 4]"
+pack,618,mr,,,missing pack size,True,,
+pack,619,mr,"['set', 'C', 4]","['set', 'C', 4]",grammar,True,"['set', 'C', 7]","['set', 'C', 4]"
+pack,620,mr,,,missing pack size,True,,
+pack,621,mr,"['set', 'B', 4]","['set', 'B', 4]",grammar,True,"['set', 'B', 7]","['set', 'B', 4]"
+pack,622,mr,,,missing pack size,True,,
+pack,623,mr,"['set', 'C', 4]","['set', 'C', 4]",grammar,True,"['set', 'C', 7]","['set', 'C', 4]"
+pack,624,mr,,,missing pack size,True,,
+pack,625,mr,"['add', 'C', 3]","['add', 'C', 3]",composition ADD,True,"['set', 'C', 8]","['add', 'C', 3]"
+pack,626,mr,,,need whole packs in range,True,,
+pack,627,mr,"['add', 'B', 3]","['add', 'B', 3]",composition ADD,True,"['set', 'B', 8]","['add', 'B', 3]"
+pack,628,mr,,,need whole packs in range,True,,
+pack,629,mr,"['add', 'C', 3]","['add', 'C', 3]",composition ADD,True,"['set', 'C', 8]","['add', 'C', 3]"
+pack,630,mr,,,need whole packs in range,True,,
+pack,631,mr,"['add', 'B', 3]","['add', 'B', 3]",composition ADD,True,"['set', 'B', 8]","['add', 'B', 3]"
+pack,632,mr,,,need whole packs in range,True,,
+pack,633,mr,"['add', 'A', 3]","['add', 'A', 3]",composition ADD,True,"['set', 'A', 8]","['add', 'A', 3]"
+pack,634,mr,,,need whole packs in range,True,,
+pack,635,mr,"['add', 'A', 3]","['add', 'A', 3]",composition ADD,True,"['set', 'A', 8]","['add', 'A', 3]"
+pack,636,mr,,,need whole packs in range,True,,
+pack,637,mr,"['set', 'A', 5]","['set', 'A', 5]",composition SET,True,"['set', 'A', 7]","['set', 'A', 5]"
+pack,638,mr,,,incompatible unit,True,,
+pack,639,mr,"['set', 'A', 5]","['set', 'A', 5]",composition SET,True,"['set', 'A', 7]","['set', 'A', 5]"
+pack,640,mr,,,incompatible unit,True,,
+pack,641,mr,"['set', 'B', 5]","['set', 'B', 5]",composition SET,True,"['set', 'B', 7]","['set', 'B', 5]"
+pack,642,mr,,,incompatible unit,True,,
+pack,643,mr,"['set', 'C', 5]","['set', 'C', 5]",composition SET,True,"['set', 'C', 7]","['set', 'C', 5]"
+pack,644,mr,,,incompatible unit,True,,
+pack,645,mr,"['set', 'B', 5]","['set', 'B', 5]",composition SET,True,"['set', 'B', 7]","['set', 'B', 5]"
+pack,646,mr,,,incompatible unit,True,,
+pack,647,mr,"['set', 'C', 5]","['set', 'C', 5]",composition SET,True,"['set', 'C', 7]","['set', 'C', 5]"
+pack,648,mr,,,incompatible unit,True,,
+pack,649,mr,"['add', 'B', 3]","['add', 'B', 3]",composition ADD,True,"['set', 'B', 6]","['add', 'B', 3]"
+pack,650,mr,"['add', 'B', 3]","['add', 'B', 3]",composition ADD,True,"['set', 'B', 6]","['add', 'B', 3]"
+pack,651,mr,"['add', 'C', 3]","['add', 'C', 3]",composition ADD,True,"['set', 'C', 6]","['add', 'C', 3]"
+pack,652,mr,"['add', 'C', 3]","['add', 'C', 3]",composition ADD,True,"['set', 'C', 6]","['add', 'C', 3]"
+pack,653,mr,"['add', 'A', 3]","['add', 'A', 3]",composition ADD,True,"['set', 'A', 6]","['add', 'A', 3]"
+pack,654,mr,"['add', 'A', 3]","['add', 'A', 3]",composition ADD,True,"['set', 'A', 6]","['add', 'A', 3]"
+pack,655,mr,"['add', 'A', 3]","['add', 'A', 3]",composition ADD,True,"['set', 'A', 6]","['add', 'A', 3]"
+pack,656,mr,"['add', 'A', 3]","['add', 'A', 3]",composition ADD,True,"['set', 'A', 6]","['add', 'A', 3]"
+pack,657,mr,"['add', 'C', 3]","['add', 'C', 3]",composition ADD,True,"['set', 'C', 6]","['add', 'C', 3]"
+pack,658,mr,"['add', 'C', 3]","['add', 'C', 3]",composition ADD,True,"['set', 'C', 6]","['add', 'C', 3]"
+pack,659,mr,"['add', 'B', 3]","['add', 'B', 3]",composition ADD,True,"['set', 'B', 6]","['add', 'B', 3]"
+pack,660,mr,"['add', 'B', 3]","['add', 'B', 3]",composition ADD,True,"['set', 'B', 6]","['add', 'B', 3]"
+pack,661,mr,"['add', 'C', 2]","['add', 'C', 2]",grammar,True,"['set', 'C', 8]","['add', 'C', 2]"
+pack,662,mr,,,pack label mismatch,True,,
+pack,663,mr,"['add', 'B', 2]","['add', 'B', 2]",grammar,True,"['set', 'B', 8]","['add', 'B', 2]"
+pack,664,mr,,,pack label mismatch,True,,
+pack,665,mr,"['add', 'C', 2]","['add', 'C', 2]",grammar,True,"['set', 'C', 8]","['add', 'C', 2]"
+pack,666,mr,,,pack label mismatch,True,,
+pack,667,mr,"['add', 'B', 2]","['add', 'B', 2]",grammar,True,"['set', 'B', 8]","['add', 'B', 2]"
+pack,668,mr,,,pack label mismatch,True,,
+pack,669,mr,"['add', 'A', 2]","['add', 'A', 2]",grammar,True,"['set', 'A', 8]","['add', 'A', 2]"
+pack,670,mr,,,pack label mismatch,True,,
+pack,671,mr,"['add', 'A', 2]","['add', 'A', 2]",grammar,True,"['set', 'A', 8]","['add', 'A', 2]"
+pack,672,mr,,,pack label mismatch,True,,
+pack,673,mr,,,unsupported modifier,True,,
+pack,674,mr,,,unsupported modifier,True,,
+pack,675,mr,,,unsupported modifier,True,,
+pack,676,mr,,,unsupported modifier,True,,
+pack,677,mr,,,unsupported modifier,True,,
+pack,678,mr,,,unsupported modifier,True,,
+pack,679,mr,,,unsupported modifier,True,,
+pack,680,mr,,,unsupported modifier,True,,
+pack,681,mr,,,unsupported modifier,True,,
+pack,682,mr,,,unsupported modifier,True,,
+pack,683,mr,,,unsupported modifier,True,,
+pack,684,mr,,,unsupported modifier,True,,
+pack,685,mr,"['add', 'B', -2]","['add', 'B', -2]",composition SUB,True,"['set', 'B', 6]","['add', 'B', -2]"
+pack,686,mr,,,outside basket limits,True,,
+pack,687,mr,"['add', 'C', -2]","['add', 'C', -2]",composition SUB,True,"['set', 'C', 6]","['add', 'C', -2]"
+pack,688,mr,,,outside basket limits,True,,
+pack,689,mr,"['add', 'A', -2]","['add', 'A', -2]",composition SUB,True,"['set', 'A', 6]","['add', 'A', -2]"
+pack,690,mr,,,outside basket limits,True,,
+pack,691,mr,"['add', 'A', -2]","['add', 'A', -2]",composition SUB,True,"['set', 'A', 6]","['add', 'A', -2]"
+pack,692,mr,,,outside basket limits,True,,
+pack,693,mr,"['add', 'C', -2]","['add', 'C', -2]",composition SUB,True,"['set', 'C', 6]","['add', 'C', -2]"
+pack,694,mr,,,outside basket limits,True,,
+pack,695,mr,"['add', 'B', -2]","['add', 'B', -2]",composition SUB,True,"['set', 'B', 6]","['add', 'B', -2]"
+pack,696,mr,,,outside basket limits,True,,
+pack,697,mr,,,identify one item,True,,
+pack,698,mr,,,identify one item,True,,
+pack,699,mr,,,identify one item,True,,
+pack,700,mr,,,identify one item,True,,
+pack,701,mr,,,identify one item,True,,
+pack,702,mr,,,identify one item,True,,
+pack,703,mr,,,identify one item,True,,
+pack,704,mr,,,identify one item,True,,
+pack,705,mr,,,identify one item,True,,
+pack,706,mr,,,identify one item,True,,
+pack,707,mr,,,identify one item,True,,
+pack,708,mr,,,identify one item,True,,
+pack,709,mr,"['set', 'A', 4]","['set', 'A', 4]",grammar,True,"['set', 'A', 7]","['set', 'A', 4]"
+pack,710,mr,"['set', 'A', 4]","['set', 'A', 4]",grammar,True,"['set', 'A', 7]","['set', 'A', 4]"
+pack,711,mr,"['set', 'A', 4]","['set', 'A', 4]",grammar,True,"['set', 'A', 7]","['set', 'A', 4]"
+pack,712,mr,"['set', 'A', 4]","['set', 'A', 4]",grammar,True,"['set', 'A', 7]","['set', 'A', 4]"
+pack,713,mr,"['set', 'B', 4]","['set', 'B', 4]",grammar,True,"['set', 'B', 7]","['set', 'B', 4]"
+pack,714,mr,"['set', 'B', 4]","['set', 'B', 4]",grammar,True,"['set', 'B', 7]","['set', 'B', 4]"
+pack,715,mr,"['set', 'C', 4]","['set', 'C', 4]",grammar,True,"['set', 'C', 7]","['set', 'C', 4]"
+pack,716,mr,"['set', 'C', 4]","['set', 'C', 4]",grammar,True,"['set', 'C', 7]","['set', 'C', 4]"
+pack,717,mr,"['set', 'B', 4]","['set', 'B', 4]",grammar,True,"['set', 'B', 7]","['set', 'B', 4]"
+pack,718,mr,"['set', 'B', 4]","['set', 'B', 4]",grammar,True,"['set', 'B', 7]","['set', 'B', 4]"
+pack,719,mr,"['set', 'C', 4]","['set', 'C', 4]",grammar,True,"['set', 'C', 7]","['set', 'C', 4]"
+pack,720,mr,"['set', 'C', 4]","['set', 'C', 4]",grammar,True,"['set', 'C', 7]","['set', 'C', 4]"
+pack,721,mix,"['add', 'B', 4]","['add', 'B', 4]",grammar,True,"['set', 'B', 6]","['add', 'B', 4]"
+pack,722,mix,"['add', 'B', 8]","['add', 'B', 8]",grammar,True,"['set', 'B', 6]","['add', 'B', 8]"
+pack,723,mix,"['add', 'C', 4]","['add', 'C', 4]",grammar,True,"['set', 'C', 6]","['add', 'C', 4]"
+pack,724,mix,"['add', 'C', 8]","['add', 'C', 8]",grammar,True,"['set', 'C', 6]","['add', 'C', 8]"
+pack,725,mix,"['add', 'A', 4]","['add', 'A', 4]",grammar,True,"['set', 'A', 6]","['add', 'A', 4]"
+pack,726,mix,"['add', 'A', 8]","['add', 'A', 8]",grammar,True,"['set', 'A', 6]","['add', 'A', 8]"
+pack,727,mix,"['add', 'A', 4]","['add', 'A', 4]",grammar,True,"['set', 'A', 6]","['add', 'A', 4]"
+pack,728,mix,"['add', 'A', 8]","['add', 'A', 8]",grammar,True,"['set', 'A', 6]","['add', 'A', 8]"
+pack,729,mix,"['add', 'C', 4]","['add', 'C', 4]",grammar,True,"['set', 'C', 6]","['add', 'C', 4]"
+pack,730,mix,"['add', 'C', 8]","['add', 'C', 8]",grammar,True,"['set', 'C', 6]","['add', 'C', 8]"
+pack,731,mix,"['add', 'B', 4]","['add', 'B', 4]",grammar,True,"['set', 'B', 6]","['add', 'B', 4]"
+pack,732,mix,"['add', 'B', 8]","['add', 'B', 8]",grammar,True,"['set', 'B', 6]","['add', 'B', 8]"
+pack,733,mix,"['set', 'A', 4]","['set', 'A', 4]",grammar,True,"['set', 'A', 7]","['set', 'A', 4]"
+pack,734,mix,,,missing pack size,True,,
+pack,735,mix,"['set', 'A', 4]","['set', 'A', 4]",grammar,True,"['set', 'A', 7]","['set', 'A', 4]"
+pack,736,mix,,,missing pack size,True,,
+pack,737,mix,"['set', 'B', 4]","['set', 'B', 4]",grammar,True,"['set', 'B', 7]","['set', 'B', 4]"
+pack,738,mix,,,missing pack size,True,,
+pack,739,mix,"['set', 'C', 4]","['set', 'C', 4]",grammar,True,"['set', 'C', 7]","['set', 'C', 4]"
+pack,740,mix,,,missing pack size,True,,
+pack,741,mix,"['set', 'B', 4]","['set', 'B', 4]",grammar,True,"['set', 'B', 7]","['set', 'B', 4]"
+pack,742,mix,,,missing pack size,True,,
+pack,743,mix,"['set', 'C', 4]","['set', 'C', 4]",grammar,True,"['set', 'C', 7]","['set', 'C', 4]"
+pack,744,mix,,,missing pack size,True,,
+pack,745,mix,"['add', 'C', 3]","['add', 'C', 3]",grammar,True,"['set', 'C', 8]","['add', 'C', 3]"
+pack,746,mix,,,need whole packs in range,True,,
+pack,747,mix,"['add', 'B', 3]","['add', 'B', 3]",grammar,True,"['set', 'B', 8]","['add', 'B', 3]"
+pack,748,mix,,,need whole packs in range,True,,
+pack,749,mix,"['add', 'C', 3]","['add', 'C', 3]",grammar,True,"['set', 'C', 8]","['add', 'C', 3]"
+pack,750,mix,,,need whole packs in range,True,,
+pack,751,mix,"['add', 'B', 3]","['add', 'B', 3]",grammar,True,"['set', 'B', 8]","['add', 'B', 3]"
+pack,752,mix,,,need whole packs in range,True,,
+pack,753,mix,"['add', 'A', 3]","['add', 'A', 3]",grammar,True,"['set', 'A', 8]","['add', 'A', 3]"
+pack,754,mix,,,need whole packs in range,True,,
+pack,755,mix,"['add', 'A', 3]","['add', 'A', 3]",grammar,True,"['set', 'A', 8]","['add', 'A', 3]"
+pack,756,mix,,,need whole packs in range,True,,
+pack,757,mix,"['set', 'A', 5]","['set', 'A', 5]",composition SET,True,"['set', 'A', 7]","['set', 'A', 5]"
+pack,758,mix,,,incompatible unit,True,,
+pack,759,mix,"['set', 'A', 5]","['set', 'A', 5]",composition SET,True,"['set', 'A', 7]","['set', 'A', 5]"
+pack,760,mix,,,incompatible unit,True,,
+pack,761,mix,"['set', 'B', 5]","['set', 'B', 5]",composition SET,True,"['set', 'B', 7]","['set', 'B', 5]"
+pack,762,mix,,,incompatible unit,True,,
+pack,763,mix,"['set', 'C', 5]","['set', 'C', 5]",composition SET,True,"['set', 'C', 7]","['set', 'C', 5]"
+pack,764,mix,,,incompatible unit,True,,
+pack,765,mix,"['set', 'B', 5]","['set', 'B', 5]",composition SET,True,"['set', 'B', 7]","['set', 'B', 5]"
+pack,766,mix,,,incompatible unit,True,,
+pack,767,mix,"['set', 'C', 5]","['set', 'C', 5]",composition SET,True,"['set', 'C', 7]","['set', 'C', 5]"
+pack,768,mix,,,incompatible unit,True,,
+pack,769,mix,"['add', 'B', 3]","['add', 'B', 3]",grammar,True,"['set', 'B', 6]","['add', 'B', 3]"
+pack,770,mix,"['add', 'B', 3]","['add', 'B', 3]",grammar,True,"['set', 'B', 6]","['add', 'B', 3]"
+pack,771,mix,"['add', 'C', 3]","['add', 'C', 3]",grammar,True,"['set', 'C', 6]","['add', 'C', 3]"
+pack,772,mix,"['add', 'C', 3]","['add', 'C', 3]",grammar,True,"['set', 'C', 6]","['add', 'C', 3]"
+pack,773,mix,"['add', 'A', 3]","['add', 'A', 3]",grammar,True,"['set', 'A', 6]","['add', 'A', 3]"
+pack,774,mix,"['add', 'A', 3]","['add', 'A', 3]",grammar,True,"['set', 'A', 6]","['add', 'A', 3]"
+pack,775,mix,"['add', 'A', 3]","['add', 'A', 3]",grammar,True,"['set', 'A', 6]","['add', 'A', 3]"
+pack,776,mix,"['add', 'A', 3]","['add', 'A', 3]",grammar,True,"['set', 'A', 6]","['add', 'A', 3]"
+pack,777,mix,"['add', 'C', 3]","['add', 'C', 3]",grammar,True,"['set', 'C', 6]","['add', 'C', 3]"
+pack,778,mix,"['add', 'C', 3]","['add', 'C', 3]",grammar,True,"['set', 'C', 6]","['add', 'C', 3]"
+pack,779,mix,"['add', 'B', 3]","['add', 'B', 3]",grammar,True,"['set', 'B', 6]","['add', 'B', 3]"
+pack,780,mix,"['add', 'B', 3]","['add', 'B', 3]",grammar,True,"['set', 'B', 6]","['add', 'B', 3]"
+pack,781,mix,"['add', 'C', 2]","['add', 'C', 2]",grammar,True,"['set', 'C', 8]","['add', 'C', 2]"
+pack,782,mix,,,pack label mismatch,True,,
+pack,783,mix,"['add', 'B', 2]","['add', 'B', 2]",grammar,True,"['set', 'B', 8]","['add', 'B', 2]"
+pack,784,mix,,,pack label mismatch,True,,
+pack,785,mix,"['add', 'C', 2]","['add', 'C', 2]",grammar,True,"['set', 'C', 8]","['add', 'C', 2]"
+pack,786,mix,,,pack label mismatch,True,,
+pack,787,mix,"['add', 'B', 2]","['add', 'B', 2]",grammar,True,"['set', 'B', 8]","['add', 'B', 2]"
+pack,788,mix,,,pack label mismatch,True,,
+pack,789,mix,"['add', 'A', 2]","['add', 'A', 2]",grammar,True,"['set', 'A', 8]","['add', 'A', 2]"
+pack,790,mix,,,pack label mismatch,True,,
+pack,791,mix,"['add', 'A', 2]","['add', 'A', 2]",grammar,True,"['set', 'A', 8]","['add', 'A', 2]"
+pack,792,mix,,,pack label mismatch,True,,
+pack,793,mix,,,unsupported modifier,True,,
+pack,794,mix,,,unsupported modifier,True,,
+pack,795,mix,,,unsupported modifier,True,,
+pack,796,mix,,,unsupported modifier,True,,
+pack,797,mix,,,unsupported modifier,True,,
+pack,798,mix,,,unsupported modifier,True,,
+pack,799,mix,,,unsupported modifier,True,,
+pack,800,mix,,,unsupported modifier,True,,
+pack,801,mix,,,unsupported modifier,True,,
+pack,802,mix,,,unsupported modifier,True,,
+pack,803,mix,,,unsupported modifier,True,,
+pack,804,mix,,,unsupported modifier,True,,
+pack,805,mix,"['add', 'B', -2]","['add', 'B', -2]",grammar,True,"['set', 'B', 6]","['add', 'B', -2]"
+pack,806,mix,,,outside basket limits,True,,
+pack,807,mix,"['add', 'C', -2]","['add', 'C', -2]",grammar,True,"['set', 'C', 6]","['add', 'C', -2]"
+pack,808,mix,,,outside basket limits,True,,
+pack,809,mix,"['add', 'A', -2]","['add', 'A', -2]",grammar,True,"['set', 'A', 6]","['add', 'A', -2]"
+pack,810,mix,,,outside basket limits,True,,
+pack,811,mix,"['add', 'A', -2]","['add', 'A', -2]",grammar,True,"['set', 'A', 6]","['add', 'A', -2]"
+pack,812,mix,,,outside basket limits,True,,
+pack,813,mix,"['add', 'C', -2]","['add', 'C', -2]",grammar,True,"['set', 'C', 6]","['add', 'C', -2]"
+pack,814,mix,,,outside basket limits,True,,
+pack,815,mix,"['add', 'B', -2]","['add', 'B', -2]",grammar,True,"['set', 'B', 6]","['add', 'B', -2]"
+pack,816,mix,,,outside basket limits,True,,
+pack,817,mix,,,identify one item,True,,
+pack,818,mix,,,identify one item,True,,
+pack,819,mix,,,identify one item,True,,
+pack,820,mix,,,identify one item,True,,
+pack,821,mix,,,identify one item,True,,
+pack,822,mix,,,identify one item,True,,
+pack,823,mix,,,identify one item,True,,
+pack,824,mix,,,identify one item,True,,
+pack,825,mix,,,identify one item,True,,
+pack,826,mix,,,identify one item,True,,
+pack,827,mix,,,identify one item,True,,
+pack,828,mix,,,identify one item,True,,
+pack,829,mix,"['set', 'A', 4]","['set', 'A', 4]",composition SET,True,"['set', 'A', 7]","['set', 'A', 4]"
+pack,830,mix,"['set', 'A', 4]","['set', 'A', 4]",composition SET,True,"['set', 'A', 7]","['set', 'A', 4]"
+pack,831,mix,"['set', 'A', 4]","['set', 'A', 4]",composition SET,True,"['set', 'A', 7]","['set', 'A', 4]"
+pack,832,mix,"['set', 'A', 4]","['set', 'A', 4]",composition SET,True,"['set', 'A', 7]","['set', 'A', 4]"
+pack,833,mix,"['set', 'B', 4]","['set', 'B', 4]",composition SET,True,"['set', 'B', 7]","['set', 'B', 4]"
+pack,834,mix,"['set', 'B', 4]","['set', 'B', 4]",composition SET,True,"['set', 'B', 7]","['set', 'B', 4]"
+pack,835,mix,"['set', 'C', 4]","['set', 'C', 4]",composition SET,True,"['set', 'C', 7]","['set', 'C', 4]"
+pack,836,mix,"['set', 'C', 4]","['set', 'C', 4]",composition SET,True,"['set', 'C', 7]","['set', 'C', 4]"
+pack,837,mix,"['set', 'B', 4]","['set', 'B', 4]",composition SET,True,"['set', 'B', 7]","['set', 'B', 4]"
+pack,838,mix,"['set', 'B', 4]","['set', 'B', 4]",composition SET,True,"['set', 'B', 7]","['set', 'B', 4]"
+pack,839,mix,"['set', 'C', 4]","['set', 'C', 4]",composition SET,True,"['set', 'C', 7]","['set', 'C', 4]"
+pack,840,mix,"['set', 'C', 4]","['set', 'C', 4]",composition SET,True,"['set', 'C', 7]","['set', 'C', 4]"
+pack,841,mix,"['add', 'B', 4]","['add', 'B', 4]",grammar,True,"['set', 'B', 6]","['add', 'B', 4]"
+pack,842,mix,"['add', 'B', 8]","['add', 'B', 8]",grammar,True,"['set', 'B', 6]","['add', 'B', 8]"
+pack,843,mix,"['add', 'C', 4]","['add', 'C', 4]",grammar,True,"['set', 'C', 6]","['add', 'C', 4]"
+pack,844,mix,"['add', 'C', 8]","['add', 'C', 8]",grammar,True,"['set', 'C', 6]","['add', 'C', 8]"
+pack,845,mix,"['add', 'A', 4]","['add', 'A', 4]",grammar,True,"['set', 'A', 6]","['add', 'A', 4]"
+pack,846,mix,"['add', 'A', 8]","['add', 'A', 8]",grammar,True,"['set', 'A', 6]","['add', 'A', 8]"
+pack,847,mix,"['add', 'A', 4]","['add', 'A', 4]",grammar,True,"['set', 'A', 6]","['add', 'A', 4]"
+pack,848,mix,"['add', 'A', 8]","['add', 'A', 8]",grammar,True,"['set', 'A', 6]","['add', 'A', 8]"
+pack,849,mix,"['add', 'C', 4]","['add', 'C', 4]",grammar,True,"['set', 'C', 6]","['add', 'C', 4]"
+pack,850,mix,"['add', 'C', 8]","['add', 'C', 8]",grammar,True,"['set', 'C', 6]","['add', 'C', 8]"
+pack,851,mix,"['add', 'B', 4]","['add', 'B', 4]",grammar,True,"['set', 'B', 6]","['add', 'B', 4]"
+pack,852,mix,"['add', 'B', 8]","['add', 'B', 8]",grammar,True,"['set', 'B', 6]","['add', 'B', 8]"
+pack,853,mix,"['set', 'A', 4]","['set', 'A', 4]",grammar,True,"['set', 'A', 7]","['set', 'A', 4]"
+pack,854,mix,,,missing pack size,True,,
+pack,855,mix,"['set', 'A', 4]","['set', 'A', 4]",grammar,True,"['set', 'A', 7]","['set', 'A', 4]"
+pack,856,mix,,,missing pack size,True,,
+pack,857,mix,"['set', 'B', 4]","['set', 'B', 4]",grammar,True,"['set', 'B', 7]","['set', 'B', 4]"
+pack,858,mix,,,missing pack size,True,,
+pack,859,mix,"['set', 'C', 4]","['set', 'C', 4]",grammar,True,"['set', 'C', 7]","['set', 'C', 4]"
+pack,860,mix,,,missing pack size,True,,
+pack,861,mix,"['set', 'B', 4]","['set', 'B', 4]",grammar,True,"['set', 'B', 7]","['set', 'B', 4]"
+pack,862,mix,,,missing pack size,True,,
+pack,863,mix,"['set', 'C', 4]","['set', 'C', 4]",grammar,True,"['set', 'C', 7]","['set', 'C', 4]"
+pack,864,mix,,,missing pack size,True,,
+pack,865,mix,"['add', 'C', 3]","['add', 'C', 3]",grammar,True,"['set', 'C', 8]","['add', 'C', 3]"
+pack,866,mix,,,need whole packs in range,True,,
+pack,867,mix,"['add', 'B', 3]","['add', 'B', 3]",grammar,True,"['set', 'B', 8]","['add', 'B', 3]"
+pack,868,mix,,,need whole packs in range,True,,
+pack,869,mix,"['add', 'C', 3]","['add', 'C', 3]",grammar,True,"['set', 'C', 8]","['add', 'C', 3]"
+pack,870,mix,,,need whole packs in range,True,,
+pack,871,mix,"['add', 'B', 3]","['add', 'B', 3]",grammar,True,"['set', 'B', 8]","['add', 'B', 3]"
+pack,872,mix,,,need whole packs in range,True,,
+pack,873,mix,"['add', 'A', 3]","['add', 'A', 3]",grammar,True,"['set', 'A', 8]","['add', 'A', 3]"
+pack,874,mix,,,need whole packs in range,True,,
+pack,875,mix,"['add', 'A', 3]","['add', 'A', 3]",grammar,True,"['set', 'A', 8]","['add', 'A', 3]"
+pack,876,mix,,,need whole packs in range,True,,
+pack,877,mix,"['set', 'A', 5]","['set', 'A', 5]",composition SET,True,"['set', 'A', 7]","['set', 'A', 5]"
+pack,878,mix,,,incompatible unit,True,,
+pack,879,mix,"['set', 'A', 5]","['set', 'A', 5]",composition SET,True,"['set', 'A', 7]","['set', 'A', 5]"
+pack,880,mix,,,incompatible unit,True,,
+pack,881,mix,"['set', 'B', 5]","['set', 'B', 5]",composition SET,True,"['set', 'B', 7]","['set', 'B', 5]"
+pack,882,mix,,,incompatible unit,True,,
+pack,883,mix,"['set', 'C', 5]","['set', 'C', 5]",composition SET,True,"['set', 'C', 7]","['set', 'C', 5]"
+pack,884,mix,,,incompatible unit,True,,
+pack,885,mix,"['set', 'B', 5]","['set', 'B', 5]",composition SET,True,"['set', 'B', 7]","['set', 'B', 5]"
+pack,886,mix,,,incompatible unit,True,,
+pack,887,mix,"['set', 'C', 5]","['set', 'C', 5]",composition SET,True,"['set', 'C', 7]","['set', 'C', 5]"
+pack,888,mix,,,incompatible unit,True,,
+pack,889,mix,"['add', 'B', 3]","['add', 'B', 3]",grammar,True,"['set', 'B', 6]","['add', 'B', 3]"
+pack,890,mix,"['add', 'B', 3]","['add', 'B', 3]",grammar,True,"['set', 'B', 6]","['add', 'B', 3]"
+pack,891,mix,"['add', 'C', 3]","['add', 'C', 3]",grammar,True,"['set', 'C', 6]","['add', 'C', 3]"
+pack,892,mix,"['add', 'C', 3]","['add', 'C', 3]",grammar,True,"['set', 'C', 6]","['add', 'C', 3]"
+pack,893,mix,"['add', 'A', 3]","['add', 'A', 3]",grammar,True,"['set', 'A', 6]","['add', 'A', 3]"
+pack,894,mix,"['add', 'A', 3]","['add', 'A', 3]",grammar,True,"['set', 'A', 6]","['add', 'A', 3]"
+pack,895,mix,"['add', 'A', 3]","['add', 'A', 3]",grammar,True,"['set', 'A', 6]","['add', 'A', 3]"
+pack,896,mix,"['add', 'A', 3]","['add', 'A', 3]",grammar,True,"['set', 'A', 6]","['add', 'A', 3]"
+pack,897,mix,"['add', 'C', 3]","['add', 'C', 3]",grammar,True,"['set', 'C', 6]","['add', 'C', 3]"
+pack,898,mix,"['add', 'C', 3]","['add', 'C', 3]",grammar,True,"['set', 'C', 6]","['add', 'C', 3]"
+pack,899,mix,"['add', 'B', 3]","['add', 'B', 3]",grammar,True,"['set', 'B', 6]","['add', 'B', 3]"
+pack,900,mix,"['add', 'B', 3]","['add', 'B', 3]",grammar,True,"['set', 'B', 6]","['add', 'B', 3]"
+pack,901,mix,"['add', 'C', 2]","['add', 'C', 2]",grammar,True,"['set', 'C', 8]","['add', 'C', 2]"
+pack,902,mix,,,pack label mismatch,True,,
+pack,903,mix,"['add', 'B', 2]","['add', 'B', 2]",grammar,True,"['set', 'B', 8]","['add', 'B', 2]"
+pack,904,mix,,,pack label mismatch,True,,
+pack,905,mix,"['add', 'C', 2]","['add', 'C', 2]",grammar,True,"['set', 'C', 8]","['add', 'C', 2]"
+pack,906,mix,,,pack label mismatch,True,,
+pack,907,mix,"['add', 'B', 2]","['add', 'B', 2]",grammar,True,"['set', 'B', 8]","['add', 'B', 2]"
+pack,908,mix,,,pack label mismatch,True,,
+pack,909,mix,"['add', 'A', 2]","['add', 'A', 2]",grammar,True,"['set', 'A', 8]","['add', 'A', 2]"
+pack,910,mix,,,pack label mismatch,True,,
+pack,911,mix,"['add', 'A', 2]","['add', 'A', 2]",grammar,True,"['set', 'A', 8]","['add', 'A', 2]"
+pack,912,mix,,,pack label mismatch,True,,
+pack,913,mix,,,unsupported modifier,True,,
+pack,914,mix,,,unsupported modifier,True,,
+pack,915,mix,,,unsupported modifier,True,,
+pack,916,mix,,,unsupported modifier,True,,
+pack,917,mix,,,unsupported modifier,True,,
+pack,918,mix,,,unsupported modifier,True,,
+pack,919,mix,,,unsupported modifier,True,,
+pack,920,mix,,,unsupported modifier,True,,
+pack,921,mix,,,unsupported modifier,True,,
+pack,922,mix,,,unsupported modifier,True,,
+pack,923,mix,,,unsupported modifier,True,,
+pack,924,mix,,,unsupported modifier,True,,
+pack,925,mix,"['add', 'B', -2]","['add', 'B', -2]",grammar,True,"['set', 'B', 6]","['add', 'B', -2]"
+pack,926,mix,,,outside basket limits,True,,
+pack,927,mix,"['add', 'C', -2]","['add', 'C', -2]",grammar,True,"['set', 'C', 6]","['add', 'C', -2]"
+pack,928,mix,,,outside basket limits,True,,
+pack,929,mix,"['add', 'A', -2]","['add', 'A', -2]",grammar,True,"['set', 'A', 6]","['add', 'A', -2]"
+pack,930,mix,,,outside basket limits,True,,
+pack,931,mix,"['add', 'A', -2]","['add', 'A', -2]",grammar,True,"['set', 'A', 6]","['add', 'A', -2]"
+pack,932,mix,,,outside basket limits,True,,
+pack,933,mix,"['add', 'C', -2]","['add', 'C', -2]",grammar,True,"['set', 'C', 6]","['add', 'C', -2]"
+pack,934,mix,,,outside basket limits,True,,
+pack,935,mix,"['add', 'B', -2]","['add', 'B', -2]",grammar,True,"['set', 'B', 6]","['add', 'B', -2]"
+pack,936,mix,,,outside basket limits,True,,
+pack,937,mix,,,identify one item,True,,
+pack,938,mix,,,identify one item,True,,
+pack,939,mix,,,identify one item,True,,
+pack,940,mix,,,identify one item,True,,
+pack,941,mix,,,identify one item,True,,
+pack,942,mix,,,identify one item,True,,
+pack,943,mix,,,identify one item,True,,
+pack,944,mix,,,identify one item,True,,
+pack,945,mix,,,identify one item,True,,
+pack,946,mix,,,identify one item,True,,
+pack,947,mix,,,identify one item,True,,
+pack,948,mix,,,identify one item,True,,
+pack,949,mix,"['set', 'A', 4]","['set', 'A', 4]",composition SET,True,"['set', 'A', 7]","['set', 'A', 4]"
+pack,950,mix,"['set', 'A', 4]","['set', 'A', 4]",composition SET,True,"['set', 'A', 7]","['set', 'A', 4]"
+pack,951,mix,"['set', 'A', 4]","['set', 'A', 4]",composition SET,True,"['set', 'A', 7]","['set', 'A', 4]"
+pack,952,mix,"['set', 'A', 4]","['set', 'A', 4]",composition SET,True,"['set', 'A', 7]","['set', 'A', 4]"
+pack,953,mix,"['set', 'B', 4]","['set', 'B', 4]",composition SET,True,"['set', 'B', 7]","['set', 'B', 4]"
+pack,954,mix,"['set', 'B', 4]","['set', 'B', 4]",composition SET,True,"['set', 'B', 7]","['set', 'B', 4]"
+pack,955,mix,"['set', 'C', 4]","['set', 'C', 4]",composition SET,True,"['set', 'C', 7]","['set', 'C', 4]"
+pack,956,mix,"['set', 'C', 4]","['set', 'C', 4]",composition SET,True,"['set', 'C', 7]","['set', 'C', 4]"
+pack,957,mix,"['set', 'B', 4]","['set', 'B', 4]",composition SET,True,"['set', 'B', 7]","['set', 'B', 4]"
+pack,958,mix,"['set', 'B', 4]","['set', 'B', 4]",composition SET,True,"['set', 'B', 7]","['set', 'B', 4]"
+pack,959,mix,"['set', 'C', 4]","['set', 'C', 4]",composition SET,True,"['set', 'C', 7]","['set', 'C', 4]"
+pack,960,mix,"['set', 'C', 4]","['set', 'C', 4]",composition SET,True,"['set', 'C', 7]","['set', 'C', 4]"
+transfer,1,en,"['add', 'C', 2]","['add', 'C', 2]",composition ADD,True,"['set', 'C', 11]","['add', 'C', 2]"
+transfer,2,en,"['add', 'C', 4]","['add', 'C', 4]",composition ADD,True,"['set', 'C', 11]","['add', 'C', 4]"
+transfer,3,en,"['add', 'C', 8]","['add', 'C', 8]",composition ADD,True,"['set', 'C', 11]","['add', 'C', 8]"
+transfer,4,en,"['add', 'C', 10]","['add', 'C', 10]",composition ADD,True,"['set', 'C', 11]","['add', 'C', 10]"
+transfer,5,en,"['add', 'A', 2]","['add', 'A', 2]",grammar,True,"['set', 'A', 3]","['add', 'A', 2]"
+transfer,6,en,"['add', 'A', 4]","['add', 'A', 4]",grammar,True,"['set', 'A', 3]","['add', 'A', 4]"
+transfer,7,en,"['add', 'A', 8]","['add', 'A', 8]",grammar,True,"['set', 'A', 3]","['add', 'A', 8]"
+transfer,8,en,"['add', 'A', 10]","['add', 'A', 10]",grammar,True,"['set', 'A', 3]","['add', 'A', 10]"
+transfer,9,en,"['set', 'B', 2]","['set', 'B', 2]",composition SET,True,"['set', 'B', 7]","['set', 'B', 2]"
+transfer,10,en,"['set', 'B', 4]","['set', 'B', 4]",composition SET,True,"['set', 'B', 7]","['set', 'B', 4]"
+transfer,11,en,"['set', 'B', 8]","['set', 'B', 8]",composition SET,True,"['set', 'B', 7]","['set', 'B', 8]"
+transfer,12,en,"['set', 'B', 10]","['set', 'B', 10]",composition SET,True,"['set', 'B', 7]","['set', 'B', 10]"
+transfer,13,en,"['set', 'C', 2]","['set', 'C', 2]",composition SET,True,"['set', 'C', 13]","['set', 'C', 2]"
+transfer,14,en,"['set', 'C', 4]","['set', 'C', 4]",composition SET,True,"['set', 'C', 13]","['set', 'C', 4]"
+transfer,15,en,"['set', 'C', 8]","['set', 'C', 8]",composition SET,True,"['set', 'C', 13]","['set', 'C', 8]"
+transfer,16,en,"['set', 'C', 10]","['set', 'C', 10]",composition SET,True,"['set', 'C', 13]","['set', 'C', 10]"
+transfer,17,en,"['add', 'C', 4]","['add', 'C', 4]",composition ADD,True,"['set', 'C', 11]","['add', 'C', 4]"
+transfer,18,en,"['add', 'C', 8]","['add', 'C', 8]",composition ADD,True,"['set', 'C', 11]","['add', 'C', 8]"
+transfer,19,en,"['add', 'C', 16]","['add', 'C', 16]",composition ADD,True,"['set', 'C', 11]","['add', 'C', 16]"
+transfer,20,en,"['add', 'C', 20]","['add', 'C', 20]",composition ADD,True,"['set', 'C', 11]","['add', 'C', 20]"
+transfer,21,en,"['add', 'A', 4]","['add', 'A', 4]",grammar,True,"['set', 'A', 9]","['add', 'A', 4]"
+transfer,22,en,"['add', 'A', 8]","['add', 'A', 8]",grammar,True,"['set', 'A', 9]","['add', 'A', 8]"
+transfer,23,en,"['add', 'A', 16]","['add', 'A', 16]",grammar,True,"['set', 'A', 9]","['add', 'A', 16]"
+transfer,24,en,"['add', 'A', 20]","['add', 'A', 20]",grammar,True,"['set', 'A', 9]","['add', 'A', 20]"
+transfer,25,en,"['set', 'A', 4]","['set', 'A', 4]",composition SET,True,"['set', 'A', 7]","['set', 'A', 4]"
+transfer,26,en,"['set', 'A', 8]","['set', 'A', 8]",composition SET,True,"['set', 'A', 7]","['set', 'A', 8]"
+transfer,27,en,"['set', 'A', 16]","['set', 'A', 16]",composition SET,True,"['set', 'A', 7]","['set', 'A', 16]"
+transfer,28,en,"['set', 'A', 20]","['set', 'A', 20]",composition SET,True,"['set', 'A', 7]","['set', 'A', 20]"
+transfer,29,en,"['set', 'B', 4]","['set', 'B', 4]",composition SET,True,"['set', 'B', 13]","['set', 'B', 4]"
+transfer,30,en,"['set', 'B', 8]","['set', 'B', 8]",composition SET,True,"['set', 'B', 13]","['set', 'B', 8]"
+transfer,31,en,"['set', 'B', 16]","['set', 'B', 16]",composition SET,True,"['set', 'B', 13]","['set', 'B', 16]"
+transfer,32,en,"['set', 'B', 20]","['set', 'B', 20]",composition SET,True,"['set', 'B', 13]","['set', 'B', 20]"
+transfer,33,en,"['add', 'B', 2]","['add', 'B', 2]",composition ADD,True,"['set', 'B', 11]","['add', 'B', 2]"
+transfer,34,en,"['add', 'B', 4]","['add', 'B', 4]",composition ADD,True,"['set', 'B', 11]","['add', 'B', 4]"
+transfer,35,en,"['add', 'B', 8]","['add', 'B', 8]",composition ADD,True,"['set', 'B', 11]","['add', 'B', 8]"
+transfer,36,en,"['add', 'B', 10]","['add', 'B', 10]",composition ADD,True,"['set', 'B', 11]","['add', 'B', 10]"
+transfer,37,en,"['add', 'B', 2]","['add', 'B', 2]",grammar,True,"['set', 'B', 9]","['add', 'B', 2]"
+transfer,38,en,"['add', 'B', 4]","['add', 'B', 4]",grammar,True,"['set', 'B', 9]","['add', 'B', 4]"
+transfer,39,en,"['add', 'B', 8]","['add', 'B', 8]",grammar,True,"['set', 'B', 9]","['add', 'B', 8]"
+transfer,40,en,"['add', 'B', 10]","['add', 'B', 10]",grammar,True,"['set', 'B', 9]","['add', 'B', 10]"
+transfer,41,en,"['set', 'C', 2]","['set', 'C', 2]",composition SET,True,"['set', 'C', 13]","['set', 'C', 2]"
+transfer,42,en,"['set', 'C', 4]","['set', 'C', 4]",composition SET,True,"['set', 'C', 13]","['set', 'C', 4]"
+transfer,43,en,"['set', 'C', 8]","['set', 'C', 8]",composition SET,True,"['set', 'C', 13]","['set', 'C', 8]"
+transfer,44,en,"['set', 'C', 10]","['set', 'C', 10]",composition SET,True,"['set', 'C', 13]","['set', 'C', 10]"
+transfer,45,en,"['set', 'B', 2]","['set', 'B', 2]",composition SET,True,"['set', 'B', 7]","['set', 'B', 2]"
+transfer,46,en,"['set', 'B', 4]","['set', 'B', 4]",composition SET,True,"['set', 'B', 7]","['set', 'B', 4]"
+transfer,47,en,"['set', 'B', 8]","['set', 'B', 8]",composition SET,True,"['set', 'B', 7]","['set', 'B', 8]"
+transfer,48,en,"['set', 'B', 10]","['set', 'B', 10]",composition SET,True,"['set', 'B', 7]","['set', 'B', 10]"
+transfer,49,en,"['add', 'C', 4]","['add', 'C', 4]",composition ADD,True,"['set', 'C', 9]","['add', 'C', 4]"
+transfer,50,en,"['add', 'C', 8]","['add', 'C', 8]",composition ADD,True,"['set', 'C', 9]","['add', 'C', 8]"
+transfer,51,en,"['add', 'C', 16]","['add', 'C', 16]",composition ADD,True,"['set', 'C', 9]","['add', 'C', 16]"
+transfer,52,en,"['add', 'C', 20]","['add', 'C', 20]",composition ADD,True,"['set', 'C', 9]","['add', 'C', 20]"
+transfer,53,en,"['add', 'C', 4]","['add', 'C', 4]",grammar,True,"['set', 'C', 13]","['add', 'C', 4]"
+transfer,54,en,"['add', 'C', 8]","['add', 'C', 8]",grammar,True,"['set', 'C', 13]","['add', 'C', 8]"
+transfer,55,en,"['add', 'C', 16]","['add', 'C', 16]",grammar,True,"['set', 'C', 13]","['add', 'C', 16]"
+transfer,56,en,"['add', 'C', 20]","['add', 'C', 20]",grammar,True,"['set', 'C', 13]","['add', 'C', 20]"
+transfer,57,en,"['set', 'C', 4]","['set', 'C', 4]",composition SET,True,"['set', 'C', 9]","['set', 'C', 4]"
+transfer,58,en,"['set', 'C', 8]","['set', 'C', 8]",composition SET,True,"['set', 'C', 9]","['set', 'C', 8]"
+transfer,59,en,"['set', 'C', 16]","['set', 'C', 16]",composition SET,True,"['set', 'C', 9]","['set', 'C', 16]"
+transfer,60,en,"['set', 'C', 20]","['set', 'C', 20]",composition SET,True,"['set', 'C', 9]","['set', 'C', 20]"
+transfer,61,en,"['set', 'C', 4]","['set', 'C', 4]",composition SET,True,"['set', 'C', 9]","['set', 'C', 4]"
+transfer,62,en,"['set', 'C', 8]","['set', 'C', 8]",composition SET,True,"['set', 'C', 9]","['set', 'C', 8]"
+transfer,63,en,"['set', 'C', 16]","['set', 'C', 16]",composition SET,True,"['set', 'C', 9]","['set', 'C', 16]"
+transfer,64,en,"['set', 'C', 20]","['set', 'C', 20]",composition SET,True,"['set', 'C', 9]","['set', 'C', 20]"
+transfer,65,hi,"['add', 'B', 2]","['add', 'B', 2]",grammar,True,"['set', 'B', 7]","['add', 'B', 2]"
+transfer,66,hi,"['add', 'B', 4]","['add', 'B', 4]",grammar,True,"['set', 'B', 7]","['add', 'B', 4]"
+transfer,67,hi,"['add', 'B', 8]","['add', 'B', 8]",grammar,True,"['set', 'B', 7]","['add', 'B', 8]"
+transfer,68,hi,"['add', 'B', 10]","['add', 'B', 10]",grammar,True,"['set', 'B', 7]","['add', 'B', 10]"
+transfer,69,hi,"['add', 'A', 2]","['add', 'A', 2]",grammar,True,"['set', 'A', 3]","['add', 'A', 2]"
+transfer,70,hi,"['add', 'A', 4]","['add', 'A', 4]",grammar,True,"['set', 'A', 3]","['add', 'A', 4]"
+transfer,71,hi,"['add', 'A', 8]","['add', 'A', 8]",grammar,True,"['set', 'A', 3]","['add', 'A', 8]"
+transfer,72,hi,"['add', 'A', 10]","['add', 'A', 10]",grammar,True,"['set', 'A', 3]","['add', 'A', 10]"
+transfer,73,hi,"['set', 'A', 2]","['set', 'A', 2]",composition SET,True,"['set', 'A', 11]","['set', 'A', 2]"
+transfer,74,hi,"['set', 'A', 4]","['set', 'A', 4]",composition SET,True,"['set', 'A', 11]","['set', 'A', 4]"
+transfer,75,hi,"['set', 'A', 8]","['set', 'A', 8]",composition SET,True,"['set', 'A', 11]","['set', 'A', 8]"
+transfer,76,hi,"['set', 'A', 10]","['set', 'A', 10]",composition SET,True,"['set', 'A', 11]","['set', 'A', 10]"
+transfer,77,hi,"['set', 'B', 2]","['set', 'B', 2]",composition SET,True,"['set', 'B', 9]","['set', 'B', 2]"
+transfer,78,hi,"['set', 'B', 4]","['set', 'B', 4]",composition SET,True,"['set', 'B', 9]","['set', 'B', 4]"
+transfer,79,hi,"['set', 'B', 8]","['set', 'B', 8]",composition SET,True,"['set', 'B', 9]","['set', 'B', 8]"
+transfer,80,hi,"['set', 'B', 10]","['set', 'B', 10]",composition SET,True,"['set', 'B', 9]","['set', 'B', 10]"
+transfer,81,hi,"['add', 'B', 4]","['add', 'B', 4]",grammar,True,"['set', 'B', 13]","['add', 'B', 4]"
+transfer,82,hi,"['add', 'B', 8]","['add', 'B', 8]",grammar,True,"['set', 'B', 13]","['add', 'B', 8]"
+transfer,83,hi,"['add', 'B', 16]","['add', 'B', 16]",grammar,True,"['set', 'B', 13]","['add', 'B', 16]"
+transfer,84,hi,"['add', 'B', 20]","['add', 'B', 20]",grammar,True,"['set', 'B', 13]","['add', 'B', 20]"
+transfer,85,hi,"['add', 'A', 4]","['add', 'A', 4]",grammar,True,"['set', 'A', 13]","['add', 'A', 4]"
+transfer,86,hi,"['add', 'A', 8]","['add', 'A', 8]",grammar,True,"['set', 'A', 13]","['add', 'A', 8]"
+transfer,87,hi,"['add', 'A', 16]","['add', 'A', 16]",grammar,True,"['set', 'A', 13]","['add', 'A', 16]"
+transfer,88,hi,"['add', 'A', 20]","['add', 'A', 20]",grammar,True,"['set', 'A', 13]","['add', 'A', 20]"
+transfer,89,hi,"['set', 'A', 4]","['set', 'A', 4]",composition SET,True,"['set', 'A', 9]","['set', 'A', 4]"
+transfer,90,hi,"['set', 'A', 8]","['set', 'A', 8]",composition SET,True,"['set', 'A', 9]","['set', 'A', 8]"
+transfer,91,hi,"['set', 'A', 16]","['set', 'A', 16]",composition SET,True,"['set', 'A', 9]","['set', 'A', 16]"
+transfer,92,hi,"['set', 'A', 20]","['set', 'A', 20]",composition SET,True,"['set', 'A', 9]","['set', 'A', 20]"
+transfer,93,hi,"['set', 'B', 4]","['set', 'B', 4]",composition SET,True,"['set', 'B', 9]","['set', 'B', 4]"
+transfer,94,hi,"['set', 'B', 8]","['set', 'B', 8]",composition SET,True,"['set', 'B', 9]","['set', 'B', 8]"
+transfer,95,hi,"['set', 'B', 16]","['set', 'B', 16]",composition SET,True,"['set', 'B', 9]","['set', 'B', 16]"
+transfer,96,hi,"['set', 'B', 20]","['set', 'B', 20]",composition SET,True,"['set', 'B', 9]","['set', 'B', 20]"
+transfer,97,hi,"['add', 'C', 2]","['add', 'C', 2]",grammar,True,"['set', 'C', 13]","['add', 'C', 2]"
+transfer,98,hi,"['add', 'C', 4]","['add', 'C', 4]",grammar,True,"['set', 'C', 13]","['add', 'C', 4]"
+transfer,99,hi,"['add', 'C', 8]","['add', 'C', 8]",grammar,True,"['set', 'C', 13]","['add', 'C', 8]"
+transfer,100,hi,"['add', 'C', 10]","['add', 'C', 10]",grammar,True,"['set', 'C', 13]","['add', 'C', 10]"
+transfer,101,hi,"['add', 'A', 2]","['add', 'A', 2]",grammar,True,"['set', 'A', 9]","['add', 'A', 2]"
+transfer,102,hi,"['add', 'A', 4]","['add', 'A', 4]",grammar,True,"['set', 'A', 9]","['add', 'A', 4]"
+transfer,103,hi,"['add', 'A', 8]","['add', 'A', 8]",grammar,True,"['set', 'A', 9]","['add', 'A', 8]"
+transfer,104,hi,"['add', 'A', 10]","['add', 'A', 10]",grammar,True,"['set', 'A', 9]","['add', 'A', 10]"
+transfer,105,hi,"['set', 'A', 2]","['set', 'A', 2]",composition SET,True,"['set', 'A', 11]","['set', 'A', 2]"
+transfer,106,hi,"['set', 'A', 4]","['set', 'A', 4]",composition SET,True,"['set', 'A', 11]","['set', 'A', 4]"
+transfer,107,hi,"['set', 'A', 8]","['set', 'A', 8]",composition SET,True,"['set', 'A', 11]","['set', 'A', 8]"
+transfer,108,hi,"['set', 'A', 10]","['set', 'A', 10]",composition SET,True,"['set', 'A', 11]","['set', 'A', 10]"
+transfer,109,hi,"['set', 'A', 2]","['set', 'A', 2]",composition SET,True,"['set', 'A', 11]","['set', 'A', 2]"
+transfer,110,hi,"['set', 'A', 4]","['set', 'A', 4]",composition SET,True,"['set', 'A', 11]","['set', 'A', 4]"
+transfer,111,hi,"['set', 'A', 8]","['set', 'A', 8]",composition SET,True,"['set', 'A', 11]","['set', 'A', 8]"
+transfer,112,hi,"['set', 'A', 10]","['set', 'A', 10]",composition SET,True,"['set', 'A', 11]","['set', 'A', 10]"
+transfer,113,hi,"['add', 'B', 4]","['add', 'B', 4]",grammar,True,"['set', 'B', 13]","['add', 'B', 4]"
+transfer,114,hi,"['add', 'B', 8]","['add', 'B', 8]",grammar,True,"['set', 'B', 13]","['add', 'B', 8]"
+transfer,115,hi,"['add', 'B', 16]","['add', 'B', 16]",grammar,True,"['set', 'B', 13]","['add', 'B', 16]"
+transfer,116,hi,"['add', 'B', 20]","['add', 'B', 20]",grammar,True,"['set', 'B', 13]","['add', 'B', 20]"
+transfer,117,hi,"['add', 'A', 4]","['add', 'A', 4]",grammar,True,"['set', 'A', 11]","['add', 'A', 4]"
+transfer,118,hi,"['add', 'A', 8]","['add', 'A', 8]",grammar,True,"['set', 'A', 11]","['add', 'A', 8]"
+transfer,119,hi,"['add', 'A', 16]","['add', 'A', 16]",grammar,True,"['set', 'A', 11]","['add', 'A', 16]"
+transfer,120,hi,"['add', 'A', 20]","['add', 'A', 20]",grammar,True,"['set', 'A', 11]","['add', 'A', 20]"
+transfer,121,hi,"['set', 'B', 4]","['set', 'B', 4]",composition SET,True,"['set', 'B', 9]","['set', 'B', 4]"
+transfer,122,hi,"['set', 'B', 8]","['set', 'B', 8]",composition SET,True,"['set', 'B', 9]","['set', 'B', 8]"
+transfer,123,hi,"['set', 'B', 16]","['set', 'B', 16]",composition SET,True,"['set', 'B', 9]","['set', 'B', 16]"
+transfer,124,hi,"['set', 'B', 20]","['set', 'B', 20]",composition SET,True,"['set', 'B', 9]","['set', 'B', 20]"
+transfer,125,hi,"['set', 'A', 4]","['set', 'A', 4]",composition SET,True,"['set', 'A', 7]","['set', 'A', 4]"
+transfer,126,hi,"['set', 'A', 8]","['set', 'A', 8]",composition SET,True,"['set', 'A', 7]","['set', 'A', 8]"
+transfer,127,hi,"['set', 'A', 16]","['set', 'A', 16]",composition SET,True,"['set', 'A', 7]","['set', 'A', 16]"
+transfer,128,hi,"['set', 'A', 20]","['set', 'A', 20]",composition SET,True,"['set', 'A', 7]","['set', 'A', 20]"
+transfer,129,mr,"['add', 'B', 2]","['add', 'B', 2]",composition ADD,True,"['set', 'B', 7]","['add', 'B', 2]"
+transfer,130,mr,"['add', 'B', 4]","['add', 'B', 4]",composition ADD,True,"['set', 'B', 7]","['add', 'B', 4]"
+transfer,131,mr,"['add', 'B', 8]","['add', 'B', 8]",composition ADD,True,"['set', 'B', 7]","['add', 'B', 8]"
+transfer,132,mr,"['add', 'B', 10]","['add', 'B', 10]",composition ADD,True,"['set', 'B', 7]","['add', 'B', 10]"
+transfer,133,mr,"['add', 'C', 2]","['add', 'C', 2]",grammar,True,"['set', 'C', 7]","['add', 'C', 2]"
+transfer,134,mr,"['add', 'C', 4]","['add', 'C', 4]",grammar,True,"['set', 'C', 7]","['add', 'C', 4]"
+transfer,135,mr,"['add', 'C', 8]","['add', 'C', 8]",grammar,True,"['set', 'C', 7]","['add', 'C', 8]"
+transfer,136,mr,"['add', 'C', 10]","['add', 'C', 10]",grammar,True,"['set', 'C', 7]","['add', 'C', 10]"
+transfer,137,mr,"['set', 'A', 2]","['set', 'A', 2]",composition SET,True,"['set', 'A', 7]","['set', 'A', 2]"
+transfer,138,mr,"['set', 'A', 4]","['set', 'A', 4]",composition SET,True,"['set', 'A', 7]","['set', 'A', 4]"
+transfer,139,mr,"['set', 'A', 8]","['set', 'A', 8]",composition SET,True,"['set', 'A', 7]","['set', 'A', 8]"
+transfer,140,mr,"['set', 'A', 10]","['set', 'A', 10]",composition SET,True,"['set', 'A', 7]","['set', 'A', 10]"
+transfer,141,mr,"['set', 'C', 2]","['set', 'C', 2]",composition SET,True,"['set', 'C', 13]","['set', 'C', 2]"
+transfer,142,mr,"['set', 'C', 4]","['set', 'C', 4]",composition SET,True,"['set', 'C', 13]","['set', 'C', 4]"
+transfer,143,mr,"['set', 'C', 8]","['set', 'C', 8]",composition SET,True,"['set', 'C', 13]","['set', 'C', 8]"
+transfer,144,mr,"['set', 'C', 10]","['set', 'C', 10]",composition SET,True,"['set', 'C', 13]","['set', 'C', 10]"
+transfer,145,mr,"['add', 'A', 4]","['add', 'A', 4]",composition ADD,True,"['set', 'A', 9]","['add', 'A', 4]"
+transfer,146,mr,"['add', 'A', 8]","['add', 'A', 8]",composition ADD,True,"['set', 'A', 9]","['add', 'A', 8]"
+transfer,147,mr,"['add', 'A', 16]","['add', 'A', 16]",composition ADD,True,"['set', 'A', 9]","['add', 'A', 16]"
+transfer,148,mr,"['add', 'A', 20]","['add', 'A', 20]",composition ADD,True,"['set', 'A', 9]","['add', 'A', 20]"
+transfer,149,mr,"['add', 'C', 4]","['add', 'C', 4]",grammar,True,"['set', 'C', 13]","['add', 'C', 4]"
+transfer,150,mr,"['add', 'C', 8]","['add', 'C', 8]",grammar,True,"['set', 'C', 13]","['add', 'C', 8]"
+transfer,151,mr,"['add', 'C', 16]","['add', 'C', 16]",grammar,True,"['set', 'C', 13]","['add', 'C', 16]"
+transfer,152,mr,"['add', 'C', 20]","['add', 'C', 20]",grammar,True,"['set', 'C', 13]","['add', 'C', 20]"
+transfer,153,mr,"['set', 'B', 4]","['set', 'B', 4]",composition SET,True,"['set', 'B', 11]","['set', 'B', 4]"
+transfer,154,mr,"['set', 'B', 8]","['set', 'B', 8]",composition SET,True,"['set', 'B', 11]","['set', 'B', 8]"
+transfer,155,mr,"['set', 'B', 16]","['set', 'B', 16]",composition SET,True,"['set', 'B', 11]","['set', 'B', 16]"
+transfer,156,mr,"['set', 'B', 20]","['set', 'B', 20]",composition SET,True,"['set', 'B', 11]","['set', 'B', 20]"
+transfer,157,mr,"['set', 'B', 4]","['set', 'B', 4]",composition SET,True,"['set', 'B', 9]","['set', 'B', 4]"
+transfer,158,mr,"['set', 'B', 8]","['set', 'B', 8]",composition SET,True,"['set', 'B', 9]","['set', 'B', 8]"
+transfer,159,mr,"['set', 'B', 16]","['set', 'B', 16]",composition SET,True,"['set', 'B', 9]","['set', 'B', 16]"
+transfer,160,mr,"['set', 'B', 20]","['set', 'B', 20]",composition SET,True,"['set', 'B', 9]","['set', 'B', 20]"
+transfer,161,mr,"['add', 'A', 2]","['add', 'A', 2]",composition ADD,True,"['set', 'A', 3]","['add', 'A', 2]"
+transfer,162,mr,"['add', 'A', 4]","['add', 'A', 4]",composition ADD,True,"['set', 'A', 3]","['add', 'A', 4]"
+transfer,163,mr,"['add', 'A', 8]","['add', 'A', 8]",composition ADD,True,"['set', 'A', 3]","['add', 'A', 8]"
+transfer,164,mr,"['add', 'A', 10]","['add', 'A', 10]",composition ADD,True,"['set', 'A', 3]","['add', 'A', 10]"
+transfer,165,mr,"['add', 'C', 2]","['add', 'C', 2]",grammar,True,"['set', 'C', 7]","['add', 'C', 2]"
+transfer,166,mr,"['add', 'C', 4]","['add', 'C', 4]",grammar,True,"['set', 'C', 7]","['add', 'C', 4]"
+transfer,167,mr,"['add', 'C', 8]","['add', 'C', 8]",grammar,True,"['set', 'C', 7]","['add', 'C', 8]"
+transfer,168,mr,"['add', 'C', 10]","['add', 'C', 10]",grammar,True,"['set', 'C', 7]","['add', 'C', 10]"
+transfer,169,mr,"['set', 'B', 2]","['set', 'B', 2]",composition SET,True,"['set', 'B', 7]","['set', 'B', 2]"
+transfer,170,mr,"['set', 'B', 4]","['set', 'B', 4]",composition SET,True,"['set', 'B', 7]","['set', 'B', 4]"
+transfer,171,mr,"['set', 'B', 8]","['set', 'B', 8]",composition SET,True,"['set', 'B', 7]","['set', 'B', 8]"
+transfer,172,mr,"['set', 'B', 10]","['set', 'B', 10]",composition SET,True,"['set', 'B', 7]","['set', 'B', 10]"
+transfer,173,mr,"['set', 'A', 2]","['set', 'A', 2]",composition SET,True,"['set', 'A', 11]","['set', 'A', 2]"
+transfer,174,mr,"['set', 'A', 4]","['set', 'A', 4]",composition SET,True,"['set', 'A', 11]","['set', 'A', 4]"
+transfer,175,mr,"['set', 'A', 8]","['set', 'A', 8]",composition SET,True,"['set', 'A', 11]","['set', 'A', 8]"
+transfer,176,mr,"['set', 'A', 10]","['set', 'A', 10]",composition SET,True,"['set', 'A', 11]","['set', 'A', 10]"
+transfer,177,mr,"['add', 'B', 4]","['add', 'B', 4]",composition ADD,True,"['set', 'B', 7]","['add', 'B', 4]"
+transfer,178,mr,"['add', 'B', 8]","['add', 'B', 8]",composition ADD,True,"['set', 'B', 7]","['add', 'B', 8]"
+transfer,179,mr,"['add', 'B', 16]","['add', 'B', 16]",composition ADD,True,"['set', 'B', 7]","['add', 'B', 16]"
+transfer,180,mr,"['add', 'B', 20]","['add', 'B', 20]",composition ADD,True,"['set', 'B', 7]","['add', 'B', 20]"
+transfer,181,mr,"['add', 'B', 4]","['add', 'B', 4]",grammar,True,"['set', 'B', 11]","['add', 'B', 4]"
+transfer,182,mr,"['add', 'B', 8]","['add', 'B', 8]",grammar,True,"['set', 'B', 11]","['add', 'B', 8]"
+transfer,183,mr,"['add', 'B', 16]","['add', 'B', 16]",grammar,True,"['set', 'B', 11]","['add', 'B', 16]"
+transfer,184,mr,"['add', 'B', 20]","['add', 'B', 20]",grammar,True,"['set', 'B', 11]","['add', 'B', 20]"
+transfer,185,mr,"['set', 'C', 4]","['set', 'C', 4]",composition SET,True,"['set', 'C', 3]","['set', 'C', 4]"
+transfer,186,mr,"['set', 'C', 8]","['set', 'C', 8]",composition SET,True,"['set', 'C', 3]","['set', 'C', 8]"
+transfer,187,mr,"['set', 'C', 16]","['set', 'C', 16]",composition SET,True,"['set', 'C', 3]","['set', 'C', 16]"
+transfer,188,mr,"['set', 'C', 20]","['set', 'C', 20]",composition SET,True,"['set', 'C', 3]","['set', 'C', 20]"
+transfer,189,mr,"['set', 'C', 4]","['set', 'C', 4]",composition SET,True,"['set', 'C', 9]","['set', 'C', 4]"
+transfer,190,mr,"['set', 'C', 8]","['set', 'C', 8]",composition SET,True,"['set', 'C', 9]","['set', 'C', 8]"
+transfer,191,mr,"['set', 'C', 16]","['set', 'C', 16]",composition SET,True,"['set', 'C', 9]","['set', 'C', 16]"
+transfer,192,mr,"['set', 'C', 20]","['set', 'C', 20]",composition SET,True,"['set', 'C', 9]","['set', 'C', 20]"
+transfer,193,mix,"['add', 'C', 2]","['add', 'C', 2]",grammar,True,"['set', 'C', 9]","['add', 'C', 2]"
+transfer,194,mix,"['add', 'C', 4]","['add', 'C', 4]",grammar,True,"['set', 'C', 9]","['add', 'C', 4]"
+transfer,195,mix,"['add', 'C', 8]","['add', 'C', 8]",grammar,True,"['set', 'C', 9]","['add', 'C', 8]"
+transfer,196,mix,"['add', 'C', 10]","['add', 'C', 10]",grammar,True,"['set', 'C', 9]","['add', 'C', 10]"
+transfer,197,mix,"['add', 'B', 2]","['add', 'B', 2]",grammar,True,"['set', 'B', 11]","['add', 'B', 2]"
+transfer,198,mix,"['add', 'B', 4]","['add', 'B', 4]",grammar,True,"['set', 'B', 11]","['add', 'B', 4]"
+transfer,199,mix,"['add', 'B', 8]","['add', 'B', 8]",grammar,True,"['set', 'B', 11]","['add', 'B', 8]"
+transfer,200,mix,"['add', 'B', 10]","['add', 'B', 10]",grammar,True,"['set', 'B', 11]","['add', 'B', 10]"
+transfer,201,mix,"['set', 'B', 2]","['set', 'B', 2]",composition SET,True,"['set', 'B', 3]","['set', 'B', 2]"
+transfer,202,mix,"['set', 'B', 4]","['set', 'B', 4]",composition SET,True,"['set', 'B', 3]","['set', 'B', 4]"
+transfer,203,mix,"['set', 'B', 8]","['set', 'B', 8]",composition SET,True,"['set', 'B', 3]","['set', 'B', 8]"
+transfer,204,mix,"['set', 'B', 10]","['set', 'B', 10]",composition SET,True,"['set', 'B', 3]","['set', 'B', 10]"
+transfer,205,mix,"['set', 'B', 2]","['set', 'B', 2]",grammar,True,"['set', 'B', 3]","['set', 'B', 2]"
+transfer,206,mix,"['set', 'B', 4]","['set', 'B', 4]",grammar,True,"['set', 'B', 3]","['set', 'B', 4]"
+transfer,207,mix,"['set', 'B', 8]","['set', 'B', 8]",grammar,True,"['set', 'B', 3]","['set', 'B', 8]"
+transfer,208,mix,"['set', 'B', 10]","['set', 'B', 10]",grammar,True,"['set', 'B', 3]","['set', 'B', 10]"
+transfer,209,mix,"['add', 'B', 4]","['add', 'B', 4]",grammar,True,"['set', 'B', 7]","['add', 'B', 4]"
+transfer,210,mix,"['add', 'B', 8]","['add', 'B', 8]",grammar,True,"['set', 'B', 7]","['add', 'B', 8]"
+transfer,211,mix,"['add', 'B', 16]","['add', 'B', 16]",grammar,True,"['set', 'B', 7]","['add', 'B', 16]"
+transfer,212,mix,"['add', 'B', 20]","['add', 'B', 20]",grammar,True,"['set', 'B', 7]","['add', 'B', 20]"
+transfer,213,mix,"['add', 'B', 4]","['add', 'B', 4]",grammar,True,"['set', 'B', 11]","['add', 'B', 4]"
+transfer,214,mix,"['add', 'B', 8]","['add', 'B', 8]",grammar,True,"['set', 'B', 11]","['add', 'B', 8]"
+transfer,215,mix,"['add', 'B', 16]","['add', 'B', 16]",grammar,True,"['set', 'B', 11]","['add', 'B', 16]"
+transfer,216,mix,"['add', 'B', 20]","['add', 'B', 20]",grammar,True,"['set', 'B', 11]","['add', 'B', 20]"
+transfer,217,mix,"['set', 'A', 4]","['set', 'A', 4]",composition SET,True,"['set', 'A', 3]","['set', 'A', 4]"
+transfer,218,mix,"['set', 'A', 8]","['set', 'A', 8]",composition SET,True,"['set', 'A', 3]","['set', 'A', 8]"
+transfer,219,mix,"['set', 'A', 16]","['set', 'A', 16]",composition SET,True,"['set', 'A', 3]","['set', 'A', 16]"
+transfer,220,mix,"['set', 'A', 20]","['set', 'A', 20]",composition SET,True,"['set', 'A', 3]","['set', 'A', 20]"
+transfer,221,mix,"['set', 'B', 4]","['set', 'B', 4]",grammar,True,"['set', 'B', 7]","['set', 'B', 4]"
+transfer,222,mix,"['set', 'B', 8]","['set', 'B', 8]",grammar,True,"['set', 'B', 7]","['set', 'B', 8]"
+transfer,223,mix,"['set', 'B', 16]","['set', 'B', 16]",grammar,True,"['set', 'B', 7]","['set', 'B', 16]"
+transfer,224,mix,"['set', 'B', 20]","['set', 'B', 20]",grammar,True,"['set', 'B', 7]","['set', 'B', 20]"
+transfer,225,mix,"['add', 'B', 2]","['add', 'B', 2]",grammar,True,"['set', 'B', 3]","['add', 'B', 2]"
+transfer,226,mix,"['add', 'B', 4]","['add', 'B', 4]",grammar,True,"['set', 'B', 3]","['add', 'B', 4]"
+transfer,227,mix,"['add', 'B', 8]","['add', 'B', 8]",grammar,True,"['set', 'B', 3]","['add', 'B', 8]"
+transfer,228,mix,"['add', 'B', 10]","['add', 'B', 10]",grammar,True,"['set', 'B', 3]","['add', 'B', 10]"
+transfer,229,mix,"['add', 'C', 2]","['add', 'C', 2]",grammar,True,"['set', 'C', 11]","['add', 'C', 2]"
+transfer,230,mix,"['add', 'C', 4]","['add', 'C', 4]",grammar,True,"['set', 'C', 11]","['add', 'C', 4]"
+transfer,231,mix,"['add', 'C', 8]","['add', 'C', 8]",grammar,True,"['set', 'C', 11]","['add', 'C', 8]"
+transfer,232,mix,"['add', 'C', 10]","['add', 'C', 10]",grammar,True,"['set', 'C', 11]","['add', 'C', 10]"
+transfer,233,mix,"['set', 'A', 2]","['set', 'A', 2]",composition SET,True,"['set', 'A', 13]","['set', 'A', 2]"
+transfer,234,mix,"['set', 'A', 4]","['set', 'A', 4]",composition SET,True,"['set', 'A', 13]","['set', 'A', 4]"
+transfer,235,mix,"['set', 'A', 8]","['set', 'A', 8]",composition SET,True,"['set', 'A', 13]","['set', 'A', 8]"
+transfer,236,mix,"['set', 'A', 10]","['set', 'A', 10]",composition SET,True,"['set', 'A', 13]","['set', 'A', 10]"
+transfer,237,mix,"['set', 'B', 2]","['set', 'B', 2]",grammar,True,"['set', 'B', 11]","['set', 'B', 2]"
+transfer,238,mix,"['set', 'B', 4]","['set', 'B', 4]",grammar,True,"['set', 'B', 11]","['set', 'B', 4]"
+transfer,239,mix,"['set', 'B', 8]","['set', 'B', 8]",grammar,True,"['set', 'B', 11]","['set', 'B', 8]"
+transfer,240,mix,"['set', 'B', 10]","['set', 'B', 10]",grammar,True,"['set', 'B', 11]","['set', 'B', 10]"
+transfer,241,mix,"['add', 'B', 4]","['add', 'B', 4]",grammar,True,"['set', 'B', 13]","['add', 'B', 4]"
+transfer,242,mix,"['add', 'B', 8]","['add', 'B', 8]",grammar,True,"['set', 'B', 13]","['add', 'B', 8]"
+transfer,243,mix,"['add', 'B', 16]","['add', 'B', 16]",grammar,True,"['set', 'B', 13]","['add', 'B', 16]"
+transfer,244,mix,"['add', 'B', 20]","['add', 'B', 20]",grammar,True,"['set', 'B', 13]","['add', 'B', 20]"
+transfer,245,mix,"['add', 'A', 4]","['add', 'A', 4]",grammar,True,"['set', 'A', 3]","['add', 'A', 4]"
+transfer,246,mix,"['add', 'A', 8]","['add', 'A', 8]",grammar,True,"['set', 'A', 3]","['add', 'A', 8]"
+transfer,247,mix,"['add', 'A', 16]","['add', 'A', 16]",grammar,True,"['set', 'A', 3]","['add', 'A', 16]"
+transfer,248,mix,"['add', 'A', 20]","['add', 'A', 20]",grammar,True,"['set', 'A', 3]","['add', 'A', 20]"
+transfer,249,mix,"['set', 'C', 4]","['set', 'C', 4]",composition SET,True,"['set', 'C', 11]","['set', 'C', 4]"
+transfer,250,mix,"['set', 'C', 8]","['set', 'C', 8]",composition SET,True,"['set', 'C', 11]","['set', 'C', 8]"
+transfer,251,mix,"['set', 'C', 16]","['set', 'C', 16]",composition SET,True,"['set', 'C', 11]","['set', 'C', 16]"
+transfer,252,mix,"['set', 'C', 20]","['set', 'C', 20]",composition SET,True,"['set', 'C', 11]","['set', 'C', 20]"
+transfer,253,mix,"['set', 'B', 4]","['set', 'B', 4]",grammar,True,"['set', 'B', 11]","['set', 'B', 4]"
+transfer,254,mix,"['set', 'B', 8]","['set', 'B', 8]",grammar,True,"['set', 'B', 11]","['set', 'B', 8]"
+transfer,255,mix,"['set', 'B', 16]","['set', 'B', 16]",grammar,True,"['set', 'B', 11]","['set', 'B', 16]"
+transfer,256,mix,"['set', 'B', 20]","['set', 'B', 20]",grammar,True,"['set', 'B', 11]","['set', 'B', 20]"
+field,1,en,"['add', 'C', 8]","['add', 'C', 8]",composition ADD,True,"['set', 'C', 27]","['add', 'C', 8]"
+field,2,en,"['add', 'C', 4]","['add', 'C', 4]",composition ADD,True,"['set', 'C', 27]","['add', 'C', 4]"
+field,3,en,"['add', 'B', 12]","['add', 'B', 12]",composition ADD,True,"['set', 'B', 19]","['add', 'B', 12]"
+field,4,en,,,missing pack size,True,,
+field,5,en,"['add', 'C', 16]","['add', 'C', 16]",composition ADD,True,"['set', 'C', 27]","['add', 'C', 16]"
+field,6,en,"['add', 'C', 8]","['add', 'C', 8]",composition ADD,True,"['set', 'C', 27]","['add', 'C', 8]"
+field,7,en,,"['add', 'C', 8]",composition ADD,True,"['set', 'C', 29]","['add', 'C', 8]"
+field,8,en,,,need whole packs in range,True,,
+field,9,en,,"['add', 'C', 12]",composition ADD,True,"['set', 'C', 29]","['add', 'C', 12]"
+field,10,en,,"['add', 'C', 6]",composition ADD,True,"['set', 'C', 29]","['add', 'C', 6]"
+field,11,en,,"['add', 'B', 16]",composition ADD,True,"['set', 'B', 27]","['add', 'B', 16]"
+field,12,en,,,incompatible unit,True,,
+field,13,en,"['add', 'B', 8]","['add', 'B', 8]",composition ADD,True,"['set', 'B', 31]","['add', 'B', 8]"
+field,14,en,"['add', 'B', 4]","['add', 'B', 4]",composition ADD,True,"['set', 'B', 31]","['add', 'B', 4]"
+field,15,en,"['add', 'B', 12]","['add', 'B', 12]",composition ADD,True,"['set', 'B', 22]","['add', 'B', 12]"
+field,16,en,,,missing pack size,True,,
+field,17,en,"['add', 'A', 16]","['add', 'A', 16]",composition ADD,True,"['set', 'A', 22]","['add', 'A', 16]"
+field,18,en,"['add', 'A', 8]","['add', 'A', 8]",composition ADD,True,"['set', 'A', 22]","['add', 'A', 8]"
+field,19,en,"['set', 'C', 8]","['set', 'C', 8]",composition SET,True,"['set', 'C', 19]","['set', 'C', 8]"
+field,20,en,,,need whole packs in range,True,,
+field,21,en,"['set', 'C', 12]","['set', 'C', 12]",composition SET,True,"['set', 'C', 29]","['set', 'C', 12]"
+field,22,en,"['set', 'C', 6]","['set', 'C', 6]",composition SET,True,"['set', 'C', 29]","['set', 'C', 6]"
+field,23,en,"['set', 'B', 16]","['set', 'B', 16]",composition SET,True,"['set', 'B', 22]","['set', 'B', 16]"
+field,24,en,,,incompatible unit,True,,
+field,25,en,,"['set', 'C', 8]",composition SET,True,"['set', 'C', 27]","['set', 'C', 8]"
+field,26,en,,"['set', 'C', 4]",composition SET,True,"['set', 'C', 27]","['set', 'C', 4]"
+field,27,en,,"['set', 'A', 12]",composition SET,True,"['set', 'A', 27]","['set', 'A', 12]"
+field,28,en,,,missing pack size,True,,
+field,29,en,,"['set', 'C', 16]",composition SET,True,"['set', 'C', 31]","['set', 'C', 16]"
+field,30,en,,"['set', 'C', 8]",composition SET,True,"['set', 'C', 31]","['set', 'C', 8]"
+field,31,en,,"['set', 'A', 8]",composition CAP,True,"['set', 'A', 29]","['set', 'A', 8]"
+field,32,en,,,need whole packs in range,True,,
+field,33,en,,"['set', 'B', 12]",composition CAP,True,"['set', 'B', 22]","['set', 'B', 12]"
+field,34,en,,"['set', 'B', 6]",composition CAP,True,"['set', 'B', 22]","['set', 'B', 6]"
+field,35,en,,"['set', 'A', 16]",composition CAP,True,"['set', 'A', 22]","['set', 'A', 16]"
+field,36,en,,,incompatible unit,True,,
+field,37,en,,"['add', 'C', -8]",composition SUB,True,"['set', 'C', 19]","['add', 'C', -8]"
+field,38,en,,"['add', 'C', -4]",composition SUB,True,"['set', 'C', 19]","['add', 'C', -4]"
+field,39,en,,"['add', 'C', -12]",composition SUB,True,"['set', 'C', 27]","['add', 'C', -12]"
+field,40,en,,,missing pack size,True,,
+field,41,en,,"['add', 'C', -16]",composition SUB,True,"['set', 'C', 19]","['add', 'C', -16]"
+field,42,en,,"['add', 'C', -8]",composition SUB,True,"['set', 'C', 19]","['add', 'C', -8]"
+field,43,en,"['add', 'C', -8]","['add', 'C', -8]",composition SUB,True,"['set', 'C', 19]","['add', 'C', -8]"
+field,44,en,,,need whole packs in range,True,,
+field,45,en,"['add', 'A', -12]","['add', 'A', -12]",composition SUB,True,"['set', 'A', 19]","['add', 'A', -12]"
+field,46,en,"['add', 'A', -6]","['add', 'A', -6]",composition SUB,True,"['set', 'A', 19]","['add', 'A', -6]"
+field,47,en,"['add', 'C', -16]","['add', 'C', -16]",composition SUB,True,"['set', 'C', 19]","['add', 'C', -16]"
+field,48,en,,,incompatible unit,True,,
+field,49,en,,"['add', 'A', -8]",composition SUB,True,"['set', 'A', 19]","['add', 'A', -8]"
+field,50,en,,"['add', 'A', -4]",composition SUB,True,"['set', 'A', 19]","['add', 'A', -4]"
+field,51,en,,"['add', 'C', -12]",composition SUB,True,"['set', 'C', 31]","['add', 'C', -12]"
+field,52,en,,,missing pack size,True,,
+field,53,en,,"['add', 'C', -16]",composition SUB,True,"['set', 'C', 22]","['add', 'C', -16]"
+field,54,en,,"['add', 'C', -8]",composition SUB,True,"['set', 'C', 22]","['add', 'C', -8]"
+field,55,en,,,unsupported modifier,True,,
+field,56,en,,,unsupported modifier,True,,
+field,57,en,,,unsupported modifier,True,,
+field,58,en,,,unsupported modifier,True,,
+field,59,en,,,unsupported modifier,True,,
+field,60,en,,,unsupported modifier,True,,
+field,61,en,,,qualifier,True,,
+field,62,en,,,qualifier,True,,
+field,63,en,,,qualifier,True,,
+field,64,en,,,qualifier,True,,
+field,65,en,,,qualifier,True,,
+field,66,en,,,qualifier,True,,
+field,67,en,,,qualifier,True,,
+field,68,en,,,qualifier,True,,
+field,69,en,,,qualifier,True,,
+field,70,en,,,qualifier,True,,
+field,71,en,,,qualifier,True,,
+field,72,en,,,qualifier,True,,
+field,73,en,,,identify one item,True,,
+field,74,en,,,identify one item,True,,
+field,75,en,,,identify one item,True,,
+field,76,en,,,identify one item,True,,
+field,77,en,,,identify one item,True,,
+field,78,en,,,identify one item,True,,
+field,79,en,,,unsupported syntax,True,,
+field,80,en,,,unsupported syntax,True,,
+field,81,en,,,unsupported syntax,True,,
+field,82,en,,,unsupported syntax,True,,
+field,83,en,,,unsupported syntax,True,,
+field,84,en,,,unsupported syntax,True,,
+field,85,en,,,qualifier,True,,
+field,86,en,,,qualifier,True,,
+field,87,en,,,qualifier,True,,
+field,88,en,,,qualifier,True,,
+field,89,en,,,qualifier,True,,
+field,90,en,,,qualifier,True,,
+field,91,en,,,unsupported modifier,True,,
+field,92,en,,,unsupported modifier,True,,
+field,93,en,,,unsupported modifier,True,,
+field,94,en,,,unsupported modifier,True,,
+field,95,en,,,unsupported modifier,True,,
+field,96,en,,,unsupported modifier,True,,
+field,97,en,,,unsupported modifier,True,,
+field,98,en,,,unsupported modifier,True,,
+field,99,en,,,unsupported modifier,True,,
+field,100,en,,,unsupported modifier,True,,
+field,101,en,,,unsupported modifier,True,,
+field,102,en,,,unsupported modifier,True,,
+field,103,en,,,unsupported modifier,True,,
+field,104,en,,,unsupported modifier,True,,
+field,105,en,,,unsupported modifier,True,,
+field,106,en,,,unsupported modifier,True,,
+field,107,en,,,unsupported modifier,True,,
+field,108,en,,,unsupported modifier,True,,
+field,109,en,"['add', 'C', 8]","['add', 'C', 8]",composition ADD,True,"['set', 'C', 31]","['add', 'C', 8]"
+field,110,en,"['add', 'C', 4]","['add', 'C', 4]",composition ADD,True,"['set', 'C', 31]","['add', 'C', 4]"
+field,111,en,"['add', 'C', 12]","['add', 'C', 12]",composition ADD,True,"['set', 'C', 22]","['add', 'C', 12]"
+field,112,en,,,missing pack size,True,,
+field,113,en,"['add', 'B', 16]","['add', 'B', 16]",composition ADD,True,"['set', 'B', 22]","['add', 'B', 16]"
+field,114,en,"['add', 'B', 8]","['add', 'B', 8]",composition ADD,True,"['set', 'B', 22]","['add', 'B', 8]"
+field,115,en,,"['add', 'B', 8]",composition ADD,True,"['set', 'B', 19]","['add', 'B', 8]"
+field,116,en,,,need whole packs in range,True,,
+field,117,en,,"['add', 'C', 12]",composition ADD,True,"['set', 'C', 31]","['add', 'C', 12]"
+field,118,en,,"['add', 'C', 6]",composition ADD,True,"['set', 'C', 31]","['add', 'C', 6]"
+field,119,en,,"['add', 'A', 16]",composition ADD,True,"['set', 'A', 19]","['add', 'A', 16]"
+field,120,en,,,incompatible unit,True,,
+field,121,en,"['add', 'C', 8]","['add', 'C', 8]",composition ADD,True,"['set', 'C', 19]","['add', 'C', 8]"
+field,122,en,"['add', 'C', 4]","['add', 'C', 4]",composition ADD,True,"['set', 'C', 19]","['add', 'C', 4]"
+field,123,en,"['add', 'C', 12]","['add', 'C', 12]",composition ADD,True,"['set', 'C', 27]","['add', 'C', 12]"
+field,124,en,,,missing pack size,True,,
+field,125,en,"['add', 'A', 16]","['add', 'A', 16]",composition ADD,True,"['set', 'A', 19]","['add', 'A', 16]"
+field,126,en,"['add', 'A', 8]","['add', 'A', 8]",composition ADD,True,"['set', 'A', 19]","['add', 'A', 8]"
+field,127,en,"['set', 'A', 8]","['set', 'A', 8]",composition SET,True,"['set', 'A', 19]","['set', 'A', 8]"
+field,128,en,,,need whole packs in range,True,,
+field,129,en,"['set', 'B', 12]","['set', 'B', 12]",composition SET,True,"['set', 'B', 31]","['set', 'B', 12]"
+field,130,en,"['set', 'B', 6]","['set', 'B', 6]",composition SET,True,"['set', 'B', 31]","['set', 'B', 6]"
+field,131,en,"['set', 'A', 16]","['set', 'A', 16]",composition SET,True,"['set', 'A', 22]","['set', 'A', 16]"
+field,132,en,,,incompatible unit,True,,
+field,133,en,,"['set', 'B', 8]",composition SET,True,"['set', 'B', 19]","['set', 'B', 8]"
+field,134,en,,"['set', 'B', 4]",composition SET,True,"['set', 'B', 19]","['set', 'B', 4]"
+field,135,en,,"['set', 'C', 12]",composition SET,True,"['set', 'C', 19]","['set', 'C', 12]"
+field,136,en,,,missing pack size,True,,
+field,137,en,,"['set', 'B', 16]",composition SET,True,"['set', 'B', 19]","['set', 'B', 16]"
+field,138,en,,"['set', 'B', 8]",composition SET,True,"['set', 'B', 19]","['set', 'B', 8]"
+field,139,en,,"['set', 'B', 8]",composition CAP,True,"['set', 'B', 29]","['set', 'B', 8]"
+field,140,en,,,need whole packs in range,True,,
+field,141,en,,"['set', 'A', 12]",composition CAP,True,"['set', 'A', 27]","['set', 'A', 12]"
+field,142,en,,"['set', 'A', 6]",composition CAP,True,"['set', 'A', 27]","['set', 'A', 6]"
+field,143,en,,"['set', 'B', 16]",composition CAP,True,"['set', 'B', 31]","['set', 'B', 16]"
+field,144,en,,,incompatible unit,True,,
+field,145,en,,"['add', 'C', -8]",composition SUB,True,"['set', 'C', 27]","['add', 'C', -8]"
+field,146,en,,"['add', 'C', -4]",composition SUB,True,"['set', 'C', 27]","['add', 'C', -4]"
+field,147,en,,"['add', 'C', -12]",composition SUB,True,"['set', 'C', 29]","['add', 'C', -12]"
+field,148,en,,,missing pack size,True,,
+field,149,en,,"['add', 'B', -16]",composition SUB,True,"['set', 'B', 29]","['add', 'B', -16]"
+field,150,en,,"['add', 'B', -8]",composition SUB,True,"['set', 'B', 29]","['add', 'B', -8]"
+field,151,en,"['add', 'C', -8]","['add', 'C', -8]",composition SUB,True,"['set', 'C', 29]","['add', 'C', -8]"
+field,152,en,,,need whole packs in range,True,,
+field,153,en,"['add', 'A', -12]","['add', 'A', -12]",composition SUB,True,"['set', 'A', 31]","['add', 'A', -12]"
+field,154,en,"['add', 'A', -6]","['add', 'A', -6]",composition SUB,True,"['set', 'A', 31]","['add', 'A', -6]"
+field,155,en,"['add', 'A', -16]","['add', 'A', -16]",composition SUB,True,"['set', 'A', 29]","['add', 'A', -16]"
+field,156,en,,,incompatible unit,True,,
+field,157,en,,"['add', 'B', -8]",composition SUB,True,"['set', 'B', 19]","['add', 'B', -8]"
+field,158,en,,"['add', 'B', -4]",composition SUB,True,"['set', 'B', 19]","['add', 'B', -4]"
+field,159,en,,"['add', 'B', -12]",composition SUB,True,"['set', 'B', 31]","['add', 'B', -12]"
+field,160,en,,,missing pack size,True,,
+field,161,en,,"['add', 'B', -16]",composition SUB,True,"['set', 'B', 29]","['add', 'B', -16]"
+field,162,en,,"['add', 'B', -8]",composition SUB,True,"['set', 'B', 29]","['add', 'B', -8]"
+field,163,en,,,unsupported modifier,True,,
+field,164,en,,,unsupported modifier,True,,
+field,165,en,,,unsupported modifier,True,,
+field,166,en,,,unsupported modifier,True,,
+field,167,en,,,unsupported modifier,True,,
+field,168,en,,,unsupported modifier,True,,
+field,169,en,,,qualifier,True,,
+field,170,en,,,qualifier,True,,
+field,171,en,,,qualifier,True,,
+field,172,en,,,qualifier,True,,
+field,173,en,,,qualifier,True,,
+field,174,en,,,qualifier,True,,
+field,175,en,,,qualifier,True,,
+field,176,en,,,qualifier,True,,
+field,177,en,,,qualifier,True,,
+field,178,en,,,qualifier,True,,
+field,179,en,,,qualifier,True,,
+field,180,en,,,qualifier,True,,
+field,181,en,,,identify one item,True,,
+field,182,en,,,identify one item,True,,
+field,183,en,,,identify one item,True,,
+field,184,en,,,identify one item,True,,
+field,185,en,,,identify one item,True,,
+field,186,en,,,identify one item,True,,
+field,187,en,,,unsupported syntax,True,,
+field,188,en,,,unsupported syntax,True,,
+field,189,en,,,unsupported syntax,True,,
+field,190,en,,,unsupported syntax,True,,
+field,191,en,,,unsupported syntax,True,,
+field,192,en,,,unsupported syntax,True,,
+field,193,en,,,qualifier,True,,
+field,194,en,,,qualifier,True,,
+field,195,en,,,qualifier,True,,
+field,196,en,,,qualifier,True,,
+field,197,en,,,qualifier,True,,
+field,198,en,,,qualifier,True,,
+field,199,en,,,unsupported modifier,True,,
+field,200,en,,,unsupported modifier,True,,
+field,201,en,,,unsupported modifier,True,,
+field,202,en,,,unsupported modifier,True,,
+field,203,en,,,unsupported modifier,True,,
+field,204,en,,,unsupported modifier,True,,
+field,205,en,,,unsupported modifier,True,,
+field,206,en,,,unsupported modifier,True,,
+field,207,en,,,unsupported modifier,True,,
+field,208,en,,,unsupported modifier,True,,
+field,209,en,,,unsupported modifier,True,,
+field,210,en,,,unsupported modifier,True,,
+field,211,en,,,unsupported modifier,True,,
+field,212,en,,,unsupported modifier,True,,
+field,213,en,,,unsupported modifier,True,,
+field,214,en,,,unsupported modifier,True,,
+field,215,en,,,unsupported modifier,True,,
+field,216,en,,,unsupported modifier,True,,
+field,217,hi,,"['add', 'C', 8]",composition ADD,True,"['set', 'C', 19]","['add', 'C', 8]"
+field,218,hi,,"['add', 'C', 4]",composition ADD,True,"['set', 'C', 19]","['add', 'C', 4]"
+field,219,hi,,"['add', 'A', 12]",composition ADD,True,"['set', 'A', 31]","['add', 'A', 12]"
+field,220,hi,,,missing pack size,True,,
+field,221,hi,,"['add', 'A', 16]",composition ADD,True,"['set', 'A', 22]","['add', 'A', 16]"
+field,222,hi,,"['add', 'A', 8]",composition ADD,True,"['set', 'A', 22]","['add', 'A', 8]"
+field,223,hi,,"['add', 'C', 8]",composition ADD,True,"['set', 'C', 19]","['add', 'C', 8]"
+field,224,hi,,,need whole packs in range,True,,
+field,225,hi,,"['add', 'B', 12]",composition ADD,True,"['set', 'B', 31]","['add', 'B', 12]"
+field,226,hi,,"['add', 'B', 6]",composition ADD,True,"['set', 'B', 31]","['add', 'B', 6]"
+field,227,hi,,"['add', 'B', 16]",composition ADD,True,"['set', 'B', 22]","['add', 'B', 16]"
+field,228,hi,,,incompatible unit,True,,
+field,229,hi,"['add', 'B', 8]","['add', 'B', 8]",composition ADD,True,"['set', 'B', 19]","['add', 'B', 8]"
+field,230,hi,"['add', 'B', 4]","['add', 'B', 4]",composition ADD,True,"['set', 'B', 19]","['add', 'B', 4]"
+field,231,hi,"['add', 'B', 12]","['add', 'B', 12]",composition ADD,True,"['set', 'B', 27]","['add', 'B', 12]"
+field,232,hi,,,missing pack size,True,,
+field,233,hi,"['add', 'B', 16]","['add', 'B', 16]",composition ADD,True,"['set', 'B', 29]","['add', 'B', 16]"
+field,234,hi,"['add', 'B', 8]","['add', 'B', 8]",composition ADD,True,"['set', 'B', 29]","['add', 'B', 8]"
+field,235,hi,"['set', 'A', 8]","['set', 'A', 8]",composition SET,True,"['set', 'A', 19]","['set', 'A', 8]"
+field,236,hi,,,need whole packs in range,True,,
+field,237,hi,"['set', 'A', 12]","['set', 'A', 12]",composition SET,True,"['set', 'A', 19]","['set', 'A', 12]"
+field,238,hi,"['set', 'A', 6]","['set', 'A', 6]",composition SET,True,"['set', 'A', 19]","['set', 'A', 6]"
+field,239,hi,"['set', 'A', 16]","['set', 'A', 16]",composition SET,True,"['set', 'A', 29]","['set', 'A', 16]"
+field,240,hi,,,incompatible unit,True,,
+field,241,hi,,"['set', 'B', 8]",composition SET,True,"['set', 'B', 19]","['set', 'B', 8]"
+field,242,hi,,"['set', 'B', 4]",composition SET,True,"['set', 'B', 19]","['set', 'B', 4]"
+field,243,hi,,"['set', 'C', 12]",composition SET,True,"['set', 'C', 29]","['set', 'C', 12]"
+field,244,hi,,,missing pack size,True,,
+field,245,hi,,"['set', 'A', 16]",composition SET,True,"['set', 'A', 31]","['set', 'A', 16]"
+field,246,hi,,"['set', 'A', 8]",composition SET,True,"['set', 'A', 31]","['set', 'A', 8]"
+field,247,hi,,"['set', 'C', 8]",composition SET,True,"['set', 'C', 29]","['set', 'C', 8]"
+field,248,hi,,,need whole packs in range,True,,
+field,249,hi,,"['set', 'A', 12]",composition SET,True,"['set', 'A', 22]","['set', 'A', 12]"
+field,250,hi,,"['set', 'A', 6]",composition SET,True,"['set', 'A', 22]","['set', 'A', 6]"
+field,251,hi,,"['set', 'B', 16]",composition SET,True,"['set', 'B', 19]","['set', 'B', 16]"
+field,252,hi,,,incompatible unit,True,,
+field,253,hi,"['add', 'C', -8]","['add', 'C', -8]",composition SUB,True,"['set', 'C', 29]","['add', 'C', -8]"
+field,254,hi,"['add', 'C', -4]","['add', 'C', -4]",composition SUB,True,"['set', 'C', 29]","['add', 'C', -4]"
+field,255,hi,"['add', 'A', -12]","['add', 'A', -12]",composition SUB,True,"['set', 'A', 29]","['add', 'A', -12]"
+field,256,hi,,,missing pack size,True,,
+field,257,hi,"['add', 'A', -16]","['add', 'A', -16]",composition SUB,True,"['set', 'A', 19]","['add', 'A', -16]"
+field,258,hi,"['add', 'A', -8]","['add', 'A', -8]",composition SUB,True,"['set', 'A', 19]","['add', 'A', -8]"
+field,259,hi,"['add', 'C', -8]","['add', 'C', -8]",composition SUB,True,"['set', 'C', 19]","['add', 'C', -8]"
+field,260,hi,,,need whole packs in range,True,,
+field,261,hi,"['add', 'A', -12]","['add', 'A', -12]",composition SUB,True,"['set', 'A', 22]","['add', 'A', -12]"
+field,262,hi,"['add', 'A', -6]","['add', 'A', -6]",composition SUB,True,"['set', 'A', 22]","['add', 'A', -6]"
+field,263,hi,"['add', 'A', -16]","['add', 'A', -16]",composition SUB,True,"['set', 'A', 31]","['add', 'A', -16]"
+field,264,hi,,,incompatible unit,True,,
+field,265,hi,"['add', 'B', -8]","['add', 'B', -8]",composition SUB,True,"['set', 'B', 31]","['add', 'B', -8]"
+field,266,hi,"['add', 'B', -4]","['add', 'B', -4]",composition SUB,True,"['set', 'B', 31]","['add', 'B', -4]"
+field,267,hi,"['add', 'C', -12]","['add', 'C', -12]",composition SUB,True,"['set', 'C', 19]","['add', 'C', -12]"
+field,268,hi,,,missing pack size,True,,
+field,269,hi,"['add', 'C', -16]","['add', 'C', -16]",composition SUB,True,"['set', 'C', 19]","['add', 'C', -16]"
+field,270,hi,"['add', 'C', -8]","['add', 'C', -8]",composition SUB,True,"['set', 'C', 19]","['add', 'C', -8]"
+field,271,hi,,,unsupported modifier,True,,
+field,272,hi,,,unsupported modifier,True,,
+field,273,hi,,,unsupported modifier,True,,
+field,274,hi,,,unsupported modifier,True,,
+field,275,hi,,,unsupported modifier,True,,
+field,276,hi,,,unsupported modifier,True,,
+field,277,hi,,,unsupported modifier,True,,
+field,278,hi,,,unsupported modifier,True,,
+field,279,hi,,,unsupported modifier,True,,
+field,280,hi,,,unsupported modifier,True,,
+field,281,hi,,,unsupported modifier,True,,
+field,282,hi,,,unsupported modifier,True,,
+field,283,hi,,,unsupported modifier,True,,
+field,284,hi,,,unsupported modifier,True,,
+field,285,hi,,,unsupported modifier,True,,
+field,286,hi,,,unsupported modifier,True,,
+field,287,hi,,,unsupported modifier,True,,
+field,288,hi,,,unsupported modifier,True,,
+field,289,hi,,,identify one item,True,,
+field,290,hi,,,identify one item,True,,
+field,291,hi,,,identify one item,True,,
+field,292,hi,,,identify one item,True,,
+field,293,hi,,,identify one item,True,,
+field,294,hi,,,identify one item,True,,
+field,295,hi,,,unsupported syntax,True,,
+field,296,hi,,,unsupported syntax,True,,
+field,297,hi,,,unsupported syntax,True,,
+field,298,hi,,,unsupported syntax,True,,
+field,299,hi,,,unsupported syntax,True,,
+field,300,hi,,,unsupported syntax,True,,
+field,301,hi,,,unsupported modifier,True,,
+field,302,hi,,,unsupported modifier,True,,
+field,303,hi,,,unsupported modifier,True,,
+field,304,hi,,,unsupported modifier,True,,
+field,305,hi,,,unsupported modifier,True,,
+field,306,hi,,,unsupported modifier,True,,
+field,307,hi,,,unsupported modifier,True,,
+field,308,hi,,,unsupported modifier,True,,
+field,309,hi,,,unsupported modifier,True,,
+field,310,hi,,,unsupported modifier,True,,
+field,311,hi,,,unsupported modifier,True,,
+field,312,hi,,,unsupported modifier,True,,
+field,313,hi,,,repeated modifier,True,,
+field,314,hi,,,repeated modifier,True,,
+field,315,hi,,,repeated modifier,True,,
+field,316,hi,,,repeated modifier,True,,
+field,317,hi,,,repeated modifier,True,,
+field,318,hi,,,repeated modifier,True,,
+field,319,hi,,,unsupported modifier,True,,
+field,320,hi,,,unsupported modifier,True,,
+field,321,hi,,,unsupported modifier,True,,
+field,322,hi,,,unsupported modifier,True,,
+field,323,hi,,,unsupported modifier,True,,
+field,324,hi,,,unsupported modifier,True,,
+field,325,hi,,"['add', 'C', 8]",composition ADD,True,"['set', 'C', 22]","['add', 'C', 8]"
+field,326,hi,,"['add', 'C', 4]",composition ADD,True,"['set', 'C', 22]","['add', 'C', 4]"
+field,327,hi,,"['add', 'B', 12]",composition ADD,True,"['set', 'B', 19]","['add', 'B', 12]"
+field,328,hi,,,missing pack size,True,,
+field,329,hi,,"['add', 'B', 16]",composition ADD,True,"['set', 'B', 29]","['add', 'B', 16]"
+field,330,hi,,"['add', 'B', 8]",composition ADD,True,"['set', 'B', 29]","['add', 'B', 8]"
+field,331,hi,,"['add', 'A', 8]",composition ADD,True,"['set', 'A', 29]","['add', 'A', 8]"
+field,332,hi,,,need whole packs in range,True,,
+field,333,hi,,"['add', 'C', 12]",composition ADD,True,"['set', 'C', 27]","['add', 'C', 12]"
+field,334,hi,,"['add', 'C', 6]",composition ADD,True,"['set', 'C', 27]","['add', 'C', 6]"
+field,335,hi,,"['add', 'C', 16]",composition ADD,True,"['set', 'C', 27]","['add', 'C', 16]"
+field,336,hi,,,incompatible unit,True,,
+field,337,hi,"['add', 'A', 8]","['add', 'A', 8]",composition ADD,True,"['set', 'A', 27]","['add', 'A', 8]"
+field,338,hi,"['add', 'A', 4]","['add', 'A', 4]",composition ADD,True,"['set', 'A', 27]","['add', 'A', 4]"
+field,339,hi,"['add', 'C', 12]","['add', 'C', 12]",composition ADD,True,"['set', 'C', 29]","['add', 'C', 12]"
+field,340,hi,,,missing pack size,True,,
+field,341,hi,"['add', 'B', 16]","['add', 'B', 16]",composition ADD,True,"['set', 'B', 19]","['add', 'B', 16]"
+field,342,hi,"['add', 'B', 8]","['add', 'B', 8]",composition ADD,True,"['set', 'B', 19]","['add', 'B', 8]"
+field,343,hi,"['set', 'C', 8]","['set', 'C', 8]",composition SET,True,"['set', 'C', 19]","['set', 'C', 8]"
+field,344,hi,,,need whole packs in range,True,,
+field,345,hi,"['set', 'A', 12]","['set', 'A', 12]",composition SET,True,"['set', 'A', 27]","['set', 'A', 12]"
+field,346,hi,"['set', 'A', 6]","['set', 'A', 6]",composition SET,True,"['set', 'A', 27]","['set', 'A', 6]"
+field,347,hi,"['set', 'A', 16]","['set', 'A', 16]",composition SET,True,"['set', 'A', 27]","['set', 'A', 16]"
+field,348,hi,,,incompatible unit,True,,
+field,349,hi,,"['set', 'C', 8]",composition SET,True,"['set', 'C', 22]","['set', 'C', 8]"
+field,350,hi,,"['set', 'C', 4]",composition SET,True,"['set', 'C', 22]","['set', 'C', 4]"
+field,351,hi,,"['set', 'C', 12]",composition SET,True,"['set', 'C', 27]","['set', 'C', 12]"
+field,352,hi,,,missing pack size,True,,
+field,353,hi,,"['set', 'C', 16]",composition SET,True,"['set', 'C', 27]","['set', 'C', 16]"
+field,354,hi,,"['set', 'C', 8]",composition SET,True,"['set', 'C', 27]","['set', 'C', 8]"
+field,355,hi,,"['set', 'B', 8]",composition SET,True,"['set', 'B', 22]","['set', 'B', 8]"
+field,356,hi,,,need whole packs in range,True,,
+field,357,hi,,"['set', 'C', 12]",composition SET,True,"['set', 'C', 19]","['set', 'C', 12]"
+field,358,hi,,"['set', 'C', 6]",composition SET,True,"['set', 'C', 19]","['set', 'C', 6]"
+field,359,hi,,"['set', 'B', 16]",composition SET,True,"['set', 'B', 19]","['set', 'B', 16]"
+field,360,hi,,,incompatible unit,True,,
+field,361,hi,"['add', 'C', -8]","['add', 'C', -8]",composition SUB,True,"['set', 'C', 19]","['add', 'C', -8]"
+field,362,hi,"['add', 'C', -4]","['add', 'C', -4]",composition SUB,True,"['set', 'C', 19]","['add', 'C', -4]"
+field,363,hi,"['add', 'A', -12]","['add', 'A', -12]",composition SUB,True,"['set', 'A', 27]","['add', 'A', -12]"
+field,364,hi,,,missing pack size,True,,
+field,365,hi,"['add', 'A', -16]","['add', 'A', -16]",composition SUB,True,"['set', 'A', 22]","['add', 'A', -16]"
+field,366,hi,"['add', 'A', -8]","['add', 'A', -8]",composition SUB,True,"['set', 'A', 22]","['add', 'A', -8]"
+field,367,hi,"['add', 'A', -8]","['add', 'A', -8]",composition SUB,True,"['set', 'A', 29]","['add', 'A', -8]"
+field,368,hi,,,need whole packs in range,True,,
+field,369,hi,"['add', 'C', -12]","['add', 'C', -12]",composition SUB,True,"['set', 'C', 29]","['add', 'C', -12]"
+field,370,hi,"['add', 'C', -6]","['add', 'C', -6]",composition SUB,True,"['set', 'C', 29]","['add', 'C', -6]"
+field,371,hi,,"['add', 'B', -16]",composition SUB,True,"['set', 'B', 31]","['add', 'B', -16]"
+field,372,hi,,,incompatible unit,True,,
+field,373,hi,"['add', 'C', -8]","['add', 'C', -8]",composition SUB,True,"['set', 'C', 27]","['add', 'C', -8]"
+field,374,hi,"['add', 'C', -4]","['add', 'C', -4]",composition SUB,True,"['set', 'C', 27]","['add', 'C', -4]"
+field,375,hi,"['add', 'C', -12]","['add', 'C', -12]",composition SUB,True,"['set', 'C', 31]","['add', 'C', -12]"
+field,376,hi,,,missing pack size,True,,
+field,377,hi,"['add', 'B', -16]","['add', 'B', -16]",composition SUB,True,"['set', 'B', 27]","['add', 'B', -16]"
+field,378,hi,"['add', 'B', -8]","['add', 'B', -8]",composition SUB,True,"['set', 'B', 27]","['add', 'B', -8]"
+field,379,hi,,,unsupported modifier,True,,
+field,380,hi,,,unsupported modifier,True,,
+field,381,hi,,,unsupported modifier,True,,
+field,382,hi,,,unsupported modifier,True,,
+field,383,hi,,,unsupported modifier,True,,
+field,384,hi,,,unsupported modifier,True,,
+field,385,hi,,,unsupported modifier,True,,
+field,386,hi,,,unsupported modifier,True,,
+field,387,hi,,,unsupported modifier,True,,
+field,388,hi,,,unsupported modifier,True,,
+field,389,hi,,,unsupported modifier,True,,
+field,390,hi,,,unsupported modifier,True,,
+field,391,hi,,,unsupported modifier,True,,
+field,392,hi,,,unsupported modifier,True,,
+field,393,hi,,,unsupported modifier,True,,
+field,394,hi,,,unsupported modifier,True,,
+field,395,hi,,,unsupported modifier,True,,
+field,396,hi,,,unsupported modifier,True,,
+field,397,hi,,,identify one item,True,,
+field,398,hi,,,identify one item,True,,
+field,399,hi,,,identify one item,True,,
+field,400,hi,,,identify one item,True,,
+field,401,hi,,,identify one item,True,,
+field,402,hi,,,identify one item,True,,
+field,403,hi,,,unsupported syntax,True,,
+field,404,hi,,,unsupported syntax,True,,
+field,405,hi,,,unsupported syntax,True,,
+field,406,hi,,,unsupported syntax,True,,
+field,407,hi,,,unsupported syntax,True,,
+field,408,hi,,,unsupported syntax,True,,
+field,409,hi,,,unsupported modifier,True,,
+field,410,hi,,,unsupported modifier,True,,
+field,411,hi,,,unsupported modifier,True,,
+field,412,hi,,,unsupported modifier,True,,
+field,413,hi,,,unsupported modifier,True,,
+field,414,hi,,,unsupported modifier,True,,
+field,415,hi,,,unsupported modifier,True,,
+field,416,hi,,,unsupported modifier,True,,
+field,417,hi,,,unsupported modifier,True,,
+field,418,hi,,,unsupported modifier,True,,
+field,419,hi,,,unsupported modifier,True,,
+field,420,hi,,,unsupported modifier,True,,
+field,421,hi,,,repeated modifier,True,,
+field,422,hi,,,repeated modifier,True,,
+field,423,hi,,,repeated modifier,True,,
+field,424,hi,,,repeated modifier,True,,
+field,425,hi,,,repeated modifier,True,,
+field,426,hi,,,repeated modifier,True,,
+field,427,hi,,,unsupported modifier,True,,
+field,428,hi,,,unsupported modifier,True,,
+field,429,hi,,,unsupported modifier,True,,
+field,430,hi,,,unsupported modifier,True,,
+field,431,hi,,,unsupported modifier,True,,
+field,432,hi,,,unsupported modifier,True,,
+field,433,mr,"['add', 'B', 8]","['add', 'B', 8]",composition ADD,True,"['set', 'B', 19]","['add', 'B', 8]"
+field,434,mr,"['add', 'B', 4]","['add', 'B', 4]",composition ADD,True,"['set', 'B', 19]","['add', 'B', 4]"
+field,435,mr,"['add', 'A', 12]","['add', 'A', 12]",composition ADD,True,"['set', 'A', 27]","['add', 'A', 12]"
+field,436,mr,,,missing pack size,True,,
+field,437,mr,"['add', 'B', 16]","['add', 'B', 16]",composition ADD,True,"['set', 'B', 19]","['add', 'B', 16]"
+field,438,mr,"['add', 'B', 8]","['add', 'B', 8]",composition ADD,True,"['set', 'B', 19]","['add', 'B', 8]"
+field,439,mr,,"['add', 'B', 8]",composition ADD,True,"['set', 'B', 19]","['add', 'B', 8]"
+field,440,mr,,,need whole packs in range,True,,
+field,441,mr,,"['add', 'A', 12]",composition ADD,True,"['set', 'A', 31]","['add', 'A', 12]"
+field,442,mr,,"['add', 'A', 6]",composition ADD,True,"['set', 'A', 31]","['add', 'A', 6]"
+field,443,mr,,"['add', 'C', 16]",composition ADD,True,"['set', 'C', 31]","['add', 'C', 16]"
+field,444,mr,,,incompatible unit,True,,
+field,445,mr,"['add', 'B', 8]","['add', 'B', 8]",composition ADD,True,"['set', 'B', 29]","['add', 'B', 8]"
+field,446,mr,"['add', 'B', 4]","['add', 'B', 4]",composition ADD,True,"['set', 'B', 29]","['add', 'B', 4]"
+field,447,mr,"['add', 'A', 12]","['add', 'A', 12]",composition ADD,True,"['set', 'A', 27]","['add', 'A', 12]"
+field,448,mr,,,missing pack size,True,,
+field,449,mr,"['add', 'C', 16]","['add', 'C', 16]",composition ADD,True,"['set', 'C', 29]","['add', 'C', 16]"
+field,450,mr,"['add', 'C', 8]","['add', 'C', 8]",composition ADD,True,"['set', 'C', 29]","['add', 'C', 8]"
+field,451,mr,,"['set', 'B', 8]",composition SET,True,"['set', 'B', 29]","['set', 'B', 8]"
+field,452,mr,,,need whole packs in range,True,,
+field,453,mr,,"['set', 'B', 12]",composition SET,True,"['set', 'B', 22]","['set', 'B', 12]"
+field,454,mr,,"['set', 'B', 6]",composition SET,True,"['set', 'B', 22]","['set', 'B', 6]"
+field,455,mr,,"['set', 'B', 16]",composition SET,True,"['set', 'B', 31]","['set', 'B', 16]"
+field,456,mr,,,incompatible unit,True,,
+field,457,mr,,"['set', 'A', 8]",composition SET,True,"['set', 'A', 22]","['set', 'A', 8]"
+field,458,mr,,"['set', 'A', 4]",composition SET,True,"['set', 'A', 22]","['set', 'A', 4]"
+field,459,mr,,"['set', 'C', 12]",composition SET,True,"['set', 'C', 29]","['set', 'C', 12]"
+field,460,mr,,,missing pack size,True,,
+field,461,mr,,"['set', 'C', 16]",composition SET,True,"['set', 'C', 27]","['set', 'C', 16]"
+field,462,mr,,"['set', 'C', 8]",composition SET,True,"['set', 'C', 27]","['set', 'C', 8]"
+field,463,mr,,"['set', 'B', 8]",composition SET,True,"['set', 'B', 19]","['set', 'B', 8]"
+field,464,mr,,,need whole packs in range,True,,
+field,465,mr,,"['set', 'A', 12]",composition SET,True,"['set', 'A', 31]","['set', 'A', 12]"
+field,466,mr,,"['set', 'A', 6]",composition SET,True,"['set', 'A', 31]","['set', 'A', 6]"
+field,467,mr,,"['set', 'A', 16]",composition SET,True,"['set', 'A', 27]","['set', 'A', 16]"
+field,468,mr,,,incompatible unit,True,,
+field,469,mr,"['add', 'B', -8]","['add', 'B', -8]",composition SUB,True,"['set', 'B', 31]","['add', 'B', -8]"
+field,470,mr,"['add', 'B', -4]","['add', 'B', -4]",composition SUB,True,"['set', 'B', 31]","['add', 'B', -4]"
+field,471,mr,"['add', 'A', -12]","['add', 'A', -12]",composition SUB,True,"['set', 'A', 22]","['add', 'A', -12]"
+field,472,mr,,,missing pack size,True,,
+field,473,mr,"['add', 'B', -16]","['add', 'B', -16]",composition SUB,True,"['set', 'B', 19]","['add', 'B', -16]"
+field,474,mr,"['add', 'B', -8]","['add', 'B', -8]",composition SUB,True,"['set', 'B', 19]","['add', 'B', -8]"
+field,475,mr,,"['add', 'B', -8]",composition SUB,True,"['set', 'B', 27]","['add', 'B', -8]"
+field,476,mr,,,need whole packs in range,True,,
+field,477,mr,,"['add', 'A', -12]",composition SUB,True,"['set', 'A', 27]","['add', 'A', -12]"
+field,478,mr,,"['add', 'A', -6]",composition SUB,True,"['set', 'A', 27]","['add', 'A', -6]"
+field,479,mr,,"['add', 'C', -16]",composition SUB,True,"['set', 'C', 19]","['add', 'C', -16]"
+field,480,mr,,,incompatible unit,True,,
+field,481,mr,"['add', 'A', -8]","['add', 'A', -8]",composition SUB,True,"['set', 'A', 29]","['add', 'A', -8]"
+field,482,mr,"['add', 'A', -4]","['add', 'A', -4]",composition SUB,True,"['set', 'A', 29]","['add', 'A', -4]"
+field,483,mr,"['add', 'B', -12]","['add', 'B', -12]",composition SUB,True,"['set', 'B', 27]","['add', 'B', -12]"
+field,484,mr,,,missing pack size,True,,
+field,485,mr,"['add', 'C', -16]","['add', 'C', -16]",composition SUB,True,"['set', 'C', 19]","['add', 'C', -16]"
+field,486,mr,"['add', 'C', -8]","['add', 'C', -8]",composition SUB,True,"['set', 'C', 19]","['add', 'C', -8]"
+field,487,mr,,,unsupported modifier,True,,
+field,488,mr,,,unsupported modifier,True,,
+field,489,mr,,,unsupported modifier,True,,
+field,490,mr,,,unsupported modifier,True,,
+field,491,mr,,,unsupported modifier,True,,
+field,492,mr,,,unsupported modifier,True,,
+field,493,mr,,,unsupported modifier,True,,
+field,494,mr,,,unsupported modifier,True,,
+field,495,mr,,,unsupported modifier,True,,
+field,496,mr,,,unsupported modifier,True,,
+field,497,mr,,,unsupported modifier,True,,
+field,498,mr,,,unsupported modifier,True,,
+field,499,mr,,,unsupported modifier,True,,
+field,500,mr,,,unsupported modifier,True,,
+field,501,mr,,,unsupported modifier,True,,
+field,502,mr,,,unsupported modifier,True,,
+field,503,mr,,,unsupported modifier,True,,
+field,504,mr,,,unsupported modifier,True,,
+field,505,mr,,,identify one item,True,,
+field,506,mr,,,identify one item,True,,
+field,507,mr,,,identify one item,True,,
+field,508,mr,,,identify one item,True,,
+field,509,mr,,,identify one item,True,,
+field,510,mr,,,identify one item,True,,
+field,511,mr,,,unsupported syntax,True,,
+field,512,mr,,,unsupported syntax,True,,
+field,513,mr,,,unsupported syntax,True,,
+field,514,mr,,,unsupported syntax,True,,
+field,515,mr,,,unsupported syntax,True,,
+field,516,mr,,,unsupported syntax,True,,
+field,517,mr,,,unsupported modifier,True,,
+field,518,mr,,,unsupported modifier,True,,
+field,519,mr,,,unsupported modifier,True,,
+field,520,mr,,,unsupported modifier,True,,
+field,521,mr,,,unsupported modifier,True,,
+field,522,mr,,,unsupported modifier,True,,
+field,523,mr,,,unsupported modifier,True,,
+field,524,mr,,,unsupported modifier,True,,
+field,525,mr,,,unsupported modifier,True,,
+field,526,mr,,,unsupported modifier,True,,
+field,527,mr,,,unsupported modifier,True,,
+field,528,mr,,,unsupported modifier,True,,
+field,529,mr,,,unsupported modifier,True,,
+field,530,mr,,,unsupported modifier,True,,
+field,531,mr,,,unsupported modifier,True,,
+field,532,mr,,,unsupported modifier,True,,
+field,533,mr,,,unsupported modifier,True,,
+field,534,mr,,,unsupported modifier,True,,
+field,535,mr,,,unsupported modifier,True,,
+field,536,mr,,,unsupported modifier,True,,
+field,537,mr,,,unsupported modifier,True,,
+field,538,mr,,,unsupported modifier,True,,
+field,539,mr,,,unsupported modifier,True,,
+field,540,mr,,,unsupported modifier,True,,
+field,541,mr,"['add', 'B', 8]","['add', 'B', 8]",composition ADD,True,"['set', 'B', 31]","['add', 'B', 8]"
+field,542,mr,"['add', 'B', 4]","['add', 'B', 4]",composition ADD,True,"['set', 'B', 31]","['add', 'B', 4]"
+field,543,mr,"['add', 'B', 12]","['add', 'B', 12]",composition ADD,True,"['set', 'B', 19]","['add', 'B', 12]"
+field,544,mr,,,missing pack size,True,,
+field,545,mr,"['add', 'C', 16]","['add', 'C', 16]",composition ADD,True,"['set', 'C', 22]","['add', 'C', 16]"
+field,546,mr,"['add', 'C', 8]","['add', 'C', 8]",composition ADD,True,"['set', 'C', 22]","['add', 'C', 8]"
+field,547,mr,,"['add', 'A', 8]",composition ADD,True,"['set', 'A', 22]","['add', 'A', 8]"
+field,548,mr,,,need whole packs in range,True,,
+field,549,mr,,"['add', 'B', 12]",composition ADD,True,"['set', 'B', 27]","['add', 'B', 12]"
+field,550,mr,,"['add', 'B', 6]",composition ADD,True,"['set', 'B', 27]","['add', 'B', 6]"
+field,551,mr,,"['add', 'A', 16]",composition ADD,True,"['set', 'A', 19]","['add', 'A', 16]"
+field,552,mr,,,incompatible unit,True,,
+field,553,mr,"['add', 'B', 8]","['add', 'B', 8]",composition ADD,True,"['set', 'B', 19]","['add', 'B', 8]"
+field,554,mr,"['add', 'B', 4]","['add', 'B', 4]",composition ADD,True,"['set', 'B', 19]","['add', 'B', 4]"
+field,555,mr,"['add', 'A', 12]","['add', 'A', 12]",composition ADD,True,"['set', 'A', 29]","['add', 'A', 12]"
+field,556,mr,,,missing pack size,True,,
+field,557,mr,"['add', 'A', 16]","['add', 'A', 16]",composition ADD,True,"['set', 'A', 27]","['add', 'A', 16]"
+field,558,mr,"['add', 'A', 8]","['add', 'A', 8]",composition ADD,True,"['set', 'A', 27]","['add', 'A', 8]"
+field,559,mr,,"['set', 'B', 8]",composition SET,True,"['set', 'B', 22]","['set', 'B', 8]"
+field,560,mr,,,need whole packs in range,True,,
+field,561,mr,,"['set', 'B', 12]",composition SET,True,"['set', 'B', 27]","['set', 'B', 12]"
+field,562,mr,,"['set', 'B', 6]",composition SET,True,"['set', 'B', 27]","['set', 'B', 6]"
+field,563,mr,,"['set', 'C', 16]",composition SET,True,"['set', 'C', 27]","['set', 'C', 16]"
+field,564,mr,,,incompatible unit,True,,
+field,565,mr,,"['set', 'C', 8]",composition SET,True,"['set', 'C', 19]","['set', 'C', 8]"
+field,566,mr,,"['set', 'C', 4]",composition SET,True,"['set', 'C', 19]","['set', 'C', 4]"
+field,567,mr,,"['set', 'C', 12]",composition SET,True,"['set', 'C', 22]","['set', 'C', 12]"
+field,568,mr,,,missing pack size,True,,
+field,569,mr,,"['set', 'B', 16]",composition SET,True,"['set', 'B', 31]","['set', 'B', 16]"
+field,570,mr,,"['set', 'B', 8]",composition SET,True,"['set', 'B', 31]","['set', 'B', 8]"
+field,571,mr,,"['set', 'C', 8]",composition SET,True,"['set', 'C', 31]","['set', 'C', 8]"
+field,572,mr,,,need whole packs in range,True,,
+field,573,mr,,"['set', 'B', 12]",composition SET,True,"['set', 'B', 19]","['set', 'B', 12]"
+field,574,mr,,"['set', 'B', 6]",composition SET,True,"['set', 'B', 19]","['set', 'B', 6]"
+field,575,mr,,"['set', 'B', 16]",composition SET,True,"['set', 'B', 27]","['set', 'B', 16]"
+field,576,mr,,,incompatible unit,True,,
+field,577,mr,"['add', 'C', -8]","['add', 'C', -8]",composition SUB,True,"['set', 'C', 22]","['add', 'C', -8]"
+field,578,mr,"['add', 'C', -4]","['add', 'C', -4]",composition SUB,True,"['set', 'C', 22]","['add', 'C', -4]"
+field,579,mr,"['add', 'A', -12]","['add', 'A', -12]",composition SUB,True,"['set', 'A', 27]","['add', 'A', -12]"
+field,580,mr,,,missing pack size,True,,
+field,581,mr,"['add', 'C', -16]","['add', 'C', -16]",composition SUB,True,"['set', 'C', 29]","['add', 'C', -16]"
+field,582,mr,"['add', 'C', -8]","['add', 'C', -8]",composition SUB,True,"['set', 'C', 29]","['add', 'C', -8]"
+field,583,mr,,"['add', 'B', -8]",composition SUB,True,"['set', 'B', 31]","['add', 'B', -8]"
+field,584,mr,,,need whole packs in range,True,,
+field,585,mr,,"['add', 'B', -12]",composition SUB,True,"['set', 'B', 29]","['add', 'B', -12]"
+field,586,mr,,"['add', 'B', -6]",composition SUB,True,"['set', 'B', 29]","['add', 'B', -6]"
+field,587,mr,,"['add', 'B', -16]",composition SUB,True,"['set', 'B', 22]","['add', 'B', -16]"
+field,588,mr,,,incompatible unit,True,,
+field,589,mr,"['add', 'B', -8]","['add', 'B', -8]",composition SUB,True,"['set', 'B', 29]","['add', 'B', -8]"
+field,590,mr,"['add', 'B', -4]","['add', 'B', -4]",composition SUB,True,"['set', 'B', 29]","['add', 'B', -4]"
+field,591,mr,"['add', 'A', -12]","['add', 'A', -12]",composition SUB,True,"['set', 'A', 27]","['add', 'A', -12]"
+field,592,mr,,,missing pack size,True,,
+field,593,mr,"['add', 'B', -16]","['add', 'B', -16]",composition SUB,True,"['set', 'B', 19]","['add', 'B', -16]"
+field,594,mr,"['add', 'B', -8]","['add', 'B', -8]",composition SUB,True,"['set', 'B', 19]","['add', 'B', -8]"
+field,595,mr,,,unsupported modifier,True,,
+field,596,mr,,,unsupported modifier,True,,
+field,597,mr,,,unsupported modifier,True,,
+field,598,mr,,,unsupported modifier,True,,
+field,599,mr,,,unsupported modifier,True,,
+field,600,mr,,,unsupported modifier,True,,
+field,601,mr,,,unsupported modifier,True,,
+field,602,mr,,,unsupported modifier,True,,
+field,603,mr,,,unsupported modifier,True,,
+field,604,mr,,,unsupported modifier,True,,
+field,605,mr,,,unsupported modifier,True,,
+field,606,mr,,,unsupported modifier,True,,
+field,607,mr,,,unsupported modifier,True,,
+field,608,mr,,,unsupported modifier,True,,
+field,609,mr,,,unsupported modifier,True,,
+field,610,mr,,,unsupported modifier,True,,
+field,611,mr,,,unsupported modifier,True,,
+field,612,mr,,,unsupported modifier,True,,
+field,613,mr,,,identify one item,True,,
+field,614,mr,,,identify one item,True,,
+field,615,mr,,,identify one item,True,,
+field,616,mr,,,identify one item,True,,
+field,617,mr,,,identify one item,True,,
+field,618,mr,,,identify one item,True,,
+field,619,mr,,,unsupported syntax,True,,
+field,620,mr,,,unsupported syntax,True,,
+field,621,mr,,,unsupported syntax,True,,
+field,622,mr,,,unsupported syntax,True,,
+field,623,mr,,,unsupported syntax,True,,
+field,624,mr,,,unsupported syntax,True,,
+field,625,mr,,,unsupported modifier,True,,
+field,626,mr,,,unsupported modifier,True,,
+field,627,mr,,,unsupported modifier,True,,
+field,628,mr,,,unsupported modifier,True,,
+field,629,mr,,,unsupported modifier,True,,
+field,630,mr,,,unsupported modifier,True,,
+field,631,mr,,,unsupported modifier,True,,
+field,632,mr,,,unsupported modifier,True,,
+field,633,mr,,,unsupported modifier,True,,
+field,634,mr,,,unsupported modifier,True,,
+field,635,mr,,,unsupported modifier,True,,
+field,636,mr,,,unsupported modifier,True,,
+field,637,mr,,,unsupported modifier,True,,
+field,638,mr,,,unsupported modifier,True,,
+field,639,mr,,,unsupported modifier,True,,
+field,640,mr,,,unsupported modifier,True,,
+field,641,mr,,,unsupported modifier,True,,
+field,642,mr,,,unsupported modifier,True,,
+field,643,mr,,,unsupported modifier,True,,
+field,644,mr,,,unsupported modifier,True,,
+field,645,mr,,,unsupported modifier,True,,
+field,646,mr,,,unsupported modifier,True,,
+field,647,mr,,,unsupported modifier,True,,
+field,648,mr,,,unsupported modifier,True,,
+field,649,mix,"['add', 'B', 8]","['add', 'B', 8]",composition ADD,True,"['set', 'B', 31]","['add', 'B', 8]"
+field,650,mix,"['add', 'B', 4]","['add', 'B', 4]",composition ADD,True,"['set', 'B', 31]","['add', 'B', 4]"
+field,651,mix,"['add', 'C', 12]","['add', 'C', 12]",composition ADD,True,"['set', 'C', 19]","['add', 'C', 12]"
+field,652,mix,,,missing pack size,True,,
+field,653,mix,"['add', 'C', 16]","['add', 'C', 16]",composition ADD,True,"['set', 'C', 22]","['add', 'C', 16]"
+field,654,mix,"['add', 'C', 8]","['add', 'C', 8]",composition ADD,True,"['set', 'C', 22]","['add', 'C', 8]"
+field,655,mix,"['add', 'B', 8]","['add', 'B', 8]",composition ADD,True,"['set', 'B', 22]","['add', 'B', 8]"
+field,656,mix,,,need whole packs in range,True,,
+field,657,mix,"['add', 'C', 12]","['add', 'C', 12]",composition ADD,True,"['set', 'C', 22]","['add', 'C', 12]"
+field,658,mix,"['add', 'C', 6]","['add', 'C', 6]",composition ADD,True,"['set', 'C', 22]","['add', 'C', 6]"
+field,659,mix,"['add', 'A', 16]","['add', 'A', 16]",composition ADD,True,"['set', 'A', 29]","['add', 'A', 16]"
+field,660,mix,,,incompatible unit,True,,
+field,661,mix,,"['add', 'A', 8]",composition ADD,True,"['set', 'A', 29]","['add', 'A', 8]"
+field,662,mix,,"['add', 'A', 4]",composition ADD,True,"['set', 'A', 29]","['add', 'A', 4]"
+field,663,mix,,"['add', 'C', 12]",composition ADD,True,"['set', 'C', 22]","['add', 'C', 12]"
+field,664,mix,,,missing pack size,True,,
+field,665,mix,,"['add', 'B', 16]",composition ADD,True,"['set', 'B', 31]","['add', 'B', 16]"
+field,666,mix,,"['add', 'B', 8]",composition ADD,True,"['set', 'B', 31]","['add', 'B', 8]"
+field,667,mix,,"['set', 'C', 8]",composition SET,True,"['set', 'C', 19]","['set', 'C', 8]"
+field,668,mix,,,need whole packs in range,True,,
+field,669,mix,,"['set', 'C', 12]",composition SET,True,"['set', 'C', 22]","['set', 'C', 12]"
+field,670,mix,,"['set', 'C', 6]",composition SET,True,"['set', 'C', 22]","['set', 'C', 6]"
+field,671,mix,,"['set', 'A', 16]",composition SET,True,"['set', 'A', 29]","['set', 'A', 16]"
+field,672,mix,,,incompatible unit,True,,
+field,673,mix,"['set', 'B', 8]","['set', 'B', 8]",composition SET,True,"['set', 'B', 22]","['set', 'B', 8]"
+field,674,mix,"['set', 'B', 4]","['set', 'B', 4]",composition SET,True,"['set', 'B', 22]","['set', 'B', 4]"
+field,675,mix,"['set', 'C', 12]","['set', 'C', 12]",composition SET,True,"['set', 'C', 19]","['set', 'C', 12]"
+field,676,mix,,,missing pack size,True,,
+field,677,mix,"['set', 'A', 16]","['set', 'A', 16]",composition SET,True,"['set', 'A', 29]","['set', 'A', 16]"
+field,678,mix,"['set', 'A', 8]","['set', 'A', 8]",composition SET,True,"['set', 'A', 29]","['set', 'A', 8]"
+field,679,mix,,"['set', 'A', 8]",composition SET,True,"['set', 'A', 22]","['set', 'A', 8]"
+field,680,mix,,,need whole packs in range,True,,
+field,681,mix,,"['set', 'A', 12]",composition SET,True,"['set', 'A', 31]","['set', 'A', 12]"
+field,682,mix,,"['set', 'A', 6]",composition SET,True,"['set', 'A', 31]","['set', 'A', 6]"
+field,683,mix,,"['set', 'C', 16]",composition SET,True,"['set', 'C', 19]","['set', 'C', 16]"
+field,684,mix,,,incompatible unit,True,,
+field,685,mix,"['add', 'C', -8]","['add', 'C', -8]",composition SUB,True,"['set', 'C', 22]","['add', 'C', -8]"
+field,686,mix,"['add', 'C', -4]","['add', 'C', -4]",composition SUB,True,"['set', 'C', 22]","['add', 'C', -4]"
+field,687,mix,"['add', 'A', -12]","['add', 'A', -12]",composition SUB,True,"['set', 'A', 22]","['add', 'A', -12]"
+field,688,mix,,,missing pack size,True,,
+field,689,mix,"['add', 'A', -16]","['add', 'A', -16]",composition SUB,True,"['set', 'A', 27]","['add', 'A', -16]"
+field,690,mix,"['add', 'A', -8]","['add', 'A', -8]",composition SUB,True,"['set', 'A', 27]","['add', 'A', -8]"
+field,691,mix,,"['add', 'C', -8]",composition SUB,True,"['set', 'C', 19]","['add', 'C', -8]"
+field,692,mix,,,need whole packs in range,True,,
+field,693,mix,,"['add', 'A', -12]",composition SUB,True,"['set', 'A', 27]","['add', 'A', -12]"
+field,694,mix,,"['add', 'A', -6]",composition SUB,True,"['set', 'A', 27]","['add', 'A', -6]"
+field,695,mix,,"['add', 'A', -16]",composition SUB,True,"['set', 'A', 19]","['add', 'A', -16]"
+field,696,mix,,,incompatible unit,True,,
+field,697,mix,,"['add', 'A', -8]",composition SUB,True,"['set', 'A', 31]","['add', 'A', -8]"
+field,698,mix,,"['add', 'A', -4]",composition SUB,True,"['set', 'A', 31]","['add', 'A', -4]"
+field,699,mix,,"['add', 'A', -12]",composition SUB,True,"['set', 'A', 22]","['add', 'A', -12]"
+field,700,mix,,,missing pack size,True,,
+field,701,mix,,"['add', 'C', -16]",composition SUB,True,"['set', 'C', 19]","['add', 'C', -16]"
+field,702,mix,,"['add', 'C', -8]",composition SUB,True,"['set', 'C', 19]","['add', 'C', -8]"
+field,703,mix,,,qualifier,True,,
+field,704,mix,,,qualifier,True,,
+field,705,mix,,,qualifier,True,,
+field,706,mix,,,qualifier,True,,
+field,707,mix,,,qualifier,True,,
+field,708,mix,,,qualifier,True,,
+field,709,mix,,,unsupported modifier,True,,
+field,710,mix,,,unsupported modifier,True,,
+field,711,mix,,,unsupported modifier,True,,
+field,712,mix,,,unsupported modifier,True,,
+field,713,mix,,,unsupported modifier,True,,
+field,714,mix,,,unsupported modifier,True,,
+field,715,mix,,,unsupported modifier,True,,
+field,716,mix,,,unsupported modifier,True,,
+field,717,mix,,,unsupported modifier,True,,
+field,718,mix,,,unsupported modifier,True,,
+field,719,mix,,,unsupported modifier,True,,
+field,720,mix,,,unsupported modifier,True,,
+field,721,mix,,,identify one item,True,,
+field,722,mix,,,identify one item,True,,
+field,723,mix,,,identify one item,True,,
+field,724,mix,,,identify one item,True,,
+field,725,mix,,,identify one item,True,,
+field,726,mix,,,identify one item,True,,
+field,727,mix,,,unsupported syntax,True,,
+field,728,mix,,,unsupported syntax,True,,
+field,729,mix,,,unsupported syntax,True,,
+field,730,mix,,,unsupported syntax,True,,
+field,731,mix,,,unsupported syntax,True,,
+field,732,mix,,,unsupported syntax,True,,
+field,733,mix,,,unsupported modifier,True,,
+field,734,mix,,,unsupported modifier,True,,
+field,735,mix,,,unsupported modifier,True,,
+field,736,mix,,,unsupported modifier,True,,
+field,737,mix,,,unsupported modifier,True,,
+field,738,mix,,,unsupported modifier,True,,
+field,739,mix,,,unsupported modifier,True,,
+field,740,mix,,,unsupported modifier,True,,
+field,741,mix,,,unsupported modifier,True,,
+field,742,mix,,,unsupported modifier,True,,
+field,743,mix,,,unsupported modifier,True,,
+field,744,mix,,,unsupported modifier,True,,
+field,745,mix,,,unsupported modifier,True,,
+field,746,mix,,,unsupported modifier,True,,
+field,747,mix,,,unsupported modifier,True,,
+field,748,mix,,,unsupported modifier,True,,
+field,749,mix,,,unsupported modifier,True,,
+field,750,mix,,,unsupported modifier,True,,
+field,751,mix,,,unsupported modifier,True,,
+field,752,mix,,,unsupported modifier,True,,
+field,753,mix,,,unsupported modifier,True,,
+field,754,mix,,,unsupported modifier,True,,
+field,755,mix,,,unsupported modifier,True,,
+field,756,mix,,,unsupported modifier,True,,
+field,757,mix,"['add', 'A', 8]","['add', 'A', 8]",composition ADD,True,"['set', 'A', 27]","['add', 'A', 8]"
+field,758,mix,"['add', 'A', 4]","['add', 'A', 4]",composition ADD,True,"['set', 'A', 27]","['add', 'A', 4]"
+field,759,mix,"['add', 'B', 12]","['add', 'B', 12]",composition ADD,True,"['set', 'B', 27]","['add', 'B', 12]"
+field,760,mix,,,missing pack size,True,,
+field,761,mix,"['add', 'B', 16]","['add', 'B', 16]",composition ADD,True,"['set', 'B', 22]","['add', 'B', 16]"
+field,762,mix,"['add', 'B', 8]","['add', 'B', 8]",composition ADD,True,"['set', 'B', 22]","['add', 'B', 8]"
+field,763,mix,"['add', 'A', 8]","['add', 'A', 8]",composition ADD,True,"['set', 'A', 19]","['add', 'A', 8]"
+field,764,mix,,,need whole packs in range,True,,
+field,765,mix,"['add', 'C', 12]","['add', 'C', 12]",composition ADD,True,"['set', 'C', 19]","['add', 'C', 12]"
+field,766,mix,"['add', 'C', 6]","['add', 'C', 6]",composition ADD,True,"['set', 'C', 19]","['add', 'C', 6]"
+field,767,mix,"['add', 'A', 16]","['add', 'A', 16]",composition ADD,True,"['set', 'A', 29]","['add', 'A', 16]"
+field,768,mix,,,incompatible unit,True,,
+field,769,mix,,"['add', 'A', 8]",composition ADD,True,"['set', 'A', 22]","['add', 'A', 8]"
+field,770,mix,,"['add', 'A', 4]",composition ADD,True,"['set', 'A', 22]","['add', 'A', 4]"
+field,771,mix,,"['add', 'A', 12]",composition ADD,True,"['set', 'A', 22]","['add', 'A', 12]"
+field,772,mix,,,missing pack size,True,,
+field,773,mix,,"['add', 'C', 16]",composition ADD,True,"['set', 'C', 19]","['add', 'C', 16]"
+field,774,mix,,"['add', 'C', 8]",composition ADD,True,"['set', 'C', 19]","['add', 'C', 8]"
+field,775,mix,,"['set', 'B', 8]",composition SET,True,"['set', 'B', 19]","['set', 'B', 8]"
+field,776,mix,,,need whole packs in range,True,,
+field,777,mix,,"['set', 'B', 12]",composition SET,True,"['set', 'B', 31]","['set', 'B', 12]"
+field,778,mix,,"['set', 'B', 6]",composition SET,True,"['set', 'B', 31]","['set', 'B', 6]"
+field,779,mix,,"['set', 'B', 16]",composition SET,True,"['set', 'B', 29]","['set', 'B', 16]"
+field,780,mix,,,incompatible unit,True,,
+field,781,mix,"['set', 'C', 8]","['set', 'C', 8]",composition SET,True,"['set', 'C', 31]","['set', 'C', 8]"
+field,782,mix,"['set', 'C', 4]","['set', 'C', 4]",composition SET,True,"['set', 'C', 31]","['set', 'C', 4]"
+field,783,mix,"['set', 'C', 12]","['set', 'C', 12]",composition SET,True,"['set', 'C', 29]","['set', 'C', 12]"
+field,784,mix,,,missing pack size,True,,
+field,785,mix,"['set', 'C', 16]","['set', 'C', 16]",composition SET,True,"['set', 'C', 29]","['set', 'C', 16]"
+field,786,mix,"['set', 'C', 8]","['set', 'C', 8]",composition SET,True,"['set', 'C', 29]","['set', 'C', 8]"
+field,787,mix,,"['set', 'C', 8]",composition SET,True,"['set', 'C', 19]","['set', 'C', 8]"
+field,788,mix,,,need whole packs in range,True,,
+field,789,mix,,"['set', 'B', 12]",composition SET,True,"['set', 'B', 31]","['set', 'B', 12]"
+field,790,mix,,"['set', 'B', 6]",composition SET,True,"['set', 'B', 31]","['set', 'B', 6]"
+field,791,mix,,"['set', 'C', 16]",composition SET,True,"['set', 'C', 19]","['set', 'C', 16]"
+field,792,mix,,,incompatible unit,True,,
+field,793,mix,"['add', 'C', -8]","['add', 'C', -8]",composition SUB,True,"['set', 'C', 22]","['add', 'C', -8]"
+field,794,mix,"['add', 'C', -4]","['add', 'C', -4]",composition SUB,True,"['set', 'C', 22]","['add', 'C', -4]"
+field,795,mix,"['add', 'A', -12]","['add', 'A', -12]",composition SUB,True,"['set', 'A', 22]","['add', 'A', -12]"
+field,796,mix,,,missing pack size,True,,
+field,797,mix,"['add', 'B', -16]","['add', 'B', -16]",composition SUB,True,"['set', 'B', 27]","['add', 'B', -16]"
+field,798,mix,"['add', 'B', -8]","['add', 'B', -8]",composition SUB,True,"['set', 'B', 27]","['add', 'B', -8]"
+field,799,mix,,"['add', 'C', -8]",composition SUB,True,"['set', 'C', 19]","['add', 'C', -8]"
+field,800,mix,,,need whole packs in range,True,,
+field,801,mix,,"['add', 'A', -12]",composition SUB,True,"['set', 'A', 27]","['add', 'A', -12]"
+field,802,mix,,"['add', 'A', -6]",composition SUB,True,"['set', 'A', 27]","['add', 'A', -6]"
+field,803,mix,,"['add', 'C', -16]",composition SUB,True,"['set', 'C', 31]","['add', 'C', -16]"
+field,804,mix,,,incompatible unit,True,,
+field,805,mix,,"['add', 'C', -8]",composition SUB,True,"['set', 'C', 27]","['add', 'C', -8]"
+field,806,mix,,"['add', 'C', -4]",composition SUB,True,"['set', 'C', 27]","['add', 'C', -4]"
+field,807,mix,,"['add', 'B', -12]",composition SUB,True,"['set', 'B', 27]","['add', 'B', -12]"
+field,808,mix,,,missing pack size,True,,
+field,809,mix,,"['add', 'C', -16]",composition SUB,True,"['set', 'C', 19]","['add', 'C', -16]"
+field,810,mix,,"['add', 'C', -8]",composition SUB,True,"['set', 'C', 19]","['add', 'C', -8]"
+field,811,mix,,,qualifier,True,,
+field,812,mix,,,qualifier,True,,
+field,813,mix,,,qualifier,True,,
+field,814,mix,,,qualifier,True,,
+field,815,mix,,,qualifier,True,,
+field,816,mix,,,qualifier,True,,
+field,817,mix,,,unsupported modifier,True,,
+field,818,mix,,,unsupported modifier,True,,
+field,819,mix,,,unsupported modifier,True,,
+field,820,mix,,,unsupported modifier,True,,
+field,821,mix,,,unsupported modifier,True,,
+field,822,mix,,,unsupported modifier,True,,
+field,823,mix,,,unsupported modifier,True,,
+field,824,mix,,,unsupported modifier,True,,
+field,825,mix,,,unsupported modifier,True,,
+field,826,mix,,,unsupported modifier,True,,
+field,827,mix,,,unsupported modifier,True,,
+field,828,mix,,,unsupported modifier,True,,
+field,829,mix,,,identify one item,True,,
+field,830,mix,,,identify one item,True,,
+field,831,mix,,,identify one item,True,,
+field,832,mix,,,identify one item,True,,
+field,833,mix,,,identify one item,True,,
+field,834,mix,,,identify one item,True,,
+field,835,mix,,,unsupported syntax,True,,
+field,836,mix,,,unsupported syntax,True,,
+field,837,mix,,,unsupported syntax,True,,
+field,838,mix,,,unsupported syntax,True,,
+field,839,mix,,,unsupported syntax,True,,
+field,840,mix,,,unsupported syntax,True,,
+field,841,mix,,,unsupported modifier,True,,
+field,842,mix,,,unsupported modifier,True,,
+field,843,mix,,,unsupported modifier,True,,
+field,844,mix,,,unsupported modifier,True,,
+field,845,mix,,,unsupported modifier,True,,
+field,846,mix,,,unsupported modifier,True,,
+field,847,mix,,,unsupported modifier,True,,
+field,848,mix,,,unsupported modifier,True,,
+field,849,mix,,,unsupported modifier,True,,
+field,850,mix,,,unsupported modifier,True,,
+field,851,mix,,,unsupported modifier,True,,
+field,852,mix,,,unsupported modifier,True,,
+field,853,mix,,,unsupported modifier,True,,
+field,854,mix,,,unsupported modifier,True,,
+field,855,mix,,,unsupported modifier,True,,
+field,856,mix,,,unsupported modifier,True,,
+field,857,mix,,,unsupported modifier,True,,
+field,858,mix,,,unsupported modifier,True,,
+field,859,mix,,,unsupported modifier,True,,
+field,860,mix,,,unsupported modifier,True,,
+field,861,mix,,,unsupported modifier,True,,
+field,862,mix,,,unsupported modifier,True,,
+field,863,mix,,,unsupported modifier,True,,
+field,864,mix,,,unsupported modifier,True,,
