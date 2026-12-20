@@ -1,0 +1,26 @@
+{
+  "dash": {
+    "slurp": 57,
+    "tasks": 206,
+    "not_single": 61,
+    "correction": 90,
+    "dash": 286,
+    "ref_no_selections": 35,
+    "ref_qty_gt_one": 0,
+    "no_option_product": 14,
+    "line_correct": 93,
+    "held": 193,
+    "repeat_or_empty": 53,
+    "complete_correct": 4,
+    "bad_reference": 3,
+    "same_line": 1
+  },
+  "slurp": {
+    "n": 57,
+    "eligible": 0,
+    "served": 0,
+    "held_valid": 0,
+    "wrong": 0,
+    "held_required": 57
+  }
+}
