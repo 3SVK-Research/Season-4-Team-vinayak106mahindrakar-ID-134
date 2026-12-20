@@ -15,3 +15,7 @@ Use all unique English takeaway requests from the official test JSONL. Fix the m
 ## Independent quantity stress test
 
 All scored DoorDash references were for one unit. Before opening UCI Online Retail II, choose the first 500 distinct merchandise descriptions with positive price, integer quantity 2 to 999 and invoice before December 2010 in the first sheet. This avoids overlap in time with the earlier Online Retail evaluation. Exclude exact description matches from the earlier retail replay. Test four new count-bearing forms per row, plus four matched holds for speculation, ungrounded party size, conditional and per-person use. Use two other catalogue descriptions as distractors. Keep even punctuation-heavy descriptions and disclose misses. No neural model sees any customer identity. These are authentic transaction data with constructed language.
+
+## Punctuation replication
+
+The first 500 product descriptions exposed catalogue punctuation as a limitation. Preserve these results. A separate variant treats the entire exact menu label as one literal token, allowing punctuation inside a registered name only. Compare the next 500 distinct qualified products from the same first sheet on the same eight forms. These rows are a product generalization test. Language templates are shared.
