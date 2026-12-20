@@ -81,3 +81,24 @@ English exposed 48 parser misses in count constructions. Romanized mixed request
 After the initial experiment, we wrote [32 targeted boundary cases](src/boundary.py). The initial catalogue rule handled only three of eight actionable paraphrases. It withheld 23 of the 24 designated safety cases. It interpreted “add １ L of cider?” as an instruction because punctuation stripping erased the question. Our conservative reference requires explicit confirmation for interrogatives. This is a policy choice. See the [initial decisions](assets/boundary.csv).
 
 The [revised preview](src/guarded_preview.py) checks for questions before punctuation normalization, adds count phrasing and unit variants, rejects ambiguous catalogue wording and validates its input. On replay it handled seven of eight paraphrases and withheld all 24 designated unsafe requests. The remaining mixed-language negation was held. It also passed the 960 original rows after revision. These are **development regression tests** using examples seen during revision. They are excluded from the primary results. [Revised decisions](assets/after-revision.csv).
+
+## Does the answer actually depend on pack size?
+
+The [paired diagnostic](assets/sensitivity.json) separates cases where the correct answer must change from controls where it must stay fixed. Each cell counts **both worlds correct**. Every pair differs in exactly one pack field, which the diagnostic asserts before scoring.
+
+| Policy | Different valid counts / 48 | One hold / 240 | Same valid count / 96 | Both hold / 96 |
+|---|---:|---:|---:|---:|
+| 4B | 0 | 0 | 91 | 91 |
+| 2B V3 | 0 | 19 | 21 | 96 |
+| Agreement | 0 | 19 | 21 | 96 |
+| Unit veto | 0 | 0 | 91 | 96 |
+| Catalogue | 48 | 228 | 72 | 96 |
+| Checked 4B | 0 | 122 | 68 | 96 |
+
+**Every one of the 182 pair successes for 4B came from unchanged-answer controls.** A high count on the controls can conceal a complete failure to respond correctly when metadata matters. For the 48 pairs requiring two different valid counts, 4B changed its output basket or hold decision only four times and 2B V3 never changed it. The 48 pairs represent just eight scenarios in six orders. This is evidence of a specific failure, not an estimate for all possible conversions.
+
+The model-gated policy loses a benefit of the deterministic parser. A gate can suppress an unsafe edit, but it also blocks a valid conversion if the model cannot identify the product and action. Among the policies above, the standalone parser is the appropriate default for the supported grammar. Unsupported requests require clarification.
+
+### How stable are the intervals?
+
+The 80-scenario analysis still mixes translated variants of common patterns. A more conservative sensitivity analysis resamples the **ten request types**, keeping both dimensions, languages, orders and paired worlds together (5,000 draws, seed 141). The checked 4B interval versus 4B widens to −3.33 to +41.35 points and spans zero. The standalone catalogue interval is +10.94 to +64.69, and agreement is −26.98 to +11.04. Ten handpicked types are too few for population claims. These descriptive intervals show why a large row count alone is insufficient.

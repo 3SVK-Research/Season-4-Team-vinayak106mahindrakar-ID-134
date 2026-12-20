@@ -1,0 +1,170 @@
+{
+  "4B": {
+    "by_pair_type": {
+      "different_counts": {
+        "n": 48,
+        "both": 0,
+        "changed": 4
+      },
+      "one_hold": {
+        "n": 240,
+        "both": 0,
+        "changed": 27
+      },
+      "same_counts": {
+        "n": 96,
+        "both": 91,
+        "changed": 2
+      },
+      "both_hold": {
+        "n": 96,
+        "both": 91,
+        "changed": 2
+      }
+    },
+    "by_kind_95pp": [
+      0.0,
+      0.0
+    ]
+  },
+  "2B": {
+    "by_pair_type": {
+      "different_counts": {
+        "n": 48,
+        "both": 0,
+        "changed": 0
+      },
+      "one_hold": {
+        "n": 240,
+        "both": 19,
+        "changed": 51
+      },
+      "same_counts": {
+        "n": 96,
+        "both": 21,
+        "changed": 18
+      },
+      "both_hold": {
+        "n": 96,
+        "both": 96,
+        "changed": 0
+      }
+    },
+    "by_kind_95pp": [
+      -28.65,
+      7.29
+    ]
+  },
+  "Agreement": {
+    "by_pair_type": {
+      "different_counts": {
+        "n": 48,
+        "both": 0,
+        "changed": 0
+      },
+      "one_hold": {
+        "n": 240,
+        "both": 19,
+        "changed": 33
+      },
+      "same_counts": {
+        "n": 96,
+        "both": 21,
+        "changed": 18
+      },
+      "both_hold": {
+        "n": 96,
+        "both": 96,
+        "changed": 0
+      }
+    },
+    "by_kind_95pp": [
+      -26.98,
+      11.04
+    ]
+  },
+  "Unit veto": {
+    "by_pair_type": {
+      "different_counts": {
+        "n": 48,
+        "both": 0,
+        "changed": 0
+      },
+      "one_hold": {
+        "n": 240,
+        "both": 0,
+        "changed": 0
+      },
+      "same_counts": {
+        "n": 96,
+        "both": 91,
+        "changed": 2
+      },
+      "both_hold": {
+        "n": 96,
+        "both": 96,
+        "changed": 0
+      }
+    },
+    "by_kind_95pp": [
+      1.15,
+      19.38
+    ]
+  },
+  "Catalogue": {
+    "by_pair_type": {
+      "different_counts": {
+        "n": 48,
+        "both": 48,
+        "changed": 48
+      },
+      "one_hold": {
+        "n": 240,
+        "both": 228,
+        "changed": 228
+      },
+      "same_counts": {
+        "n": 96,
+        "both": 72,
+        "changed": 0
+      },
+      "both_hold": {
+        "n": 96,
+        "both": 96,
+        "changed": 0
+      }
+    },
+    "by_kind_95pp": [
+      10.94,
+      64.69
+    ]
+  },
+  "Checked 4B": {
+    "by_pair_type": {
+      "different_counts": {
+        "n": 48,
+        "both": 0,
+        "changed": 4
+      },
+      "one_hold": {
+        "n": 240,
+        "both": 122,
+        "changed": 122
+      },
+      "same_counts": {
+        "n": 96,
+        "both": 68,
+        "changed": 2
+      },
+      "both_hold": {
+        "n": 96,
+        "both": 96,
+        "changed": 0
+      }
+    },
+    "by_kind_95pp": [
+      -3.33,
+      41.35
+    ]
+  }
+}

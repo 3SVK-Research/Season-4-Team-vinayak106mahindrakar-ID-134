@@ -40,3 +40,5 @@ node test_explorer.cjs
 ```
 
 All participant-created examples in this study are synthetic. Development used AI assistance for implementation, test generation and writing. Claims in the paper are tied to executable checks and archived predictions.
+
+Run `python3 sensitivity.py` from src for the paired-world diagnostics and ten-type cluster sensitivity analysis.
