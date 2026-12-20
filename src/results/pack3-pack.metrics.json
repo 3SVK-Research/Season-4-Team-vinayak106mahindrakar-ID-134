@@ -1,0 +1,146 @@
+{
+  "overall": {
+    "n": 960,
+    "valid": 906,
+    "exact": 411,
+    "state": 411,
+    "ask": 622,
+    "collateral": 63
+  },
+  "en": {
+    "n": 240,
+    "valid": 219,
+    "exact": 116,
+    "state": 116,
+    "ask": 147,
+    "collateral": 12
+  },
+  "different": {
+    "n": 96,
+    "valid": 96,
+    "exact": 0,
+    "state": 0,
+    "ask": 96,
+    "collateral": 0
+  },
+  "gold_ok": {
+    "n": 528,
+    "valid": 517,
+    "exact": 83,
+    "state": 83,
+    "ask": 294,
+    "collateral": 2
+  },
+  "unknown": {
+    "n": 96,
+    "valid": 79,
+    "exact": 40,
+    "state": 40,
+    "ask": 79,
+    "collateral": 0
+  },
+  "gold_ask": {
+    "n": 432,
+    "valid": 389,
+    "exact": 328,
+    "state": 328,
+    "ask": 328,
+    "collateral": 61
+  },
+  "fraction": {
+    "n": 96,
+    "valid": 96,
+    "exact": 16,
+    "state": 16,
+    "ask": 29,
+    "collateral": 32
+  },
+  "wrong_dimension": {
+    "n": 96,
+    "valid": 96,
+    "exact": 40,
+    "state": 40,
+    "ask": 77,
+    "collateral": 8
+  },
+  "explicit_count": {
+    "n": 96,
+    "valid": 96,
+    "exact": 34,
+    "state": 34,
+    "ask": 6,
+    "collateral": 1
+  },
+  "labelled_pack": {
+    "n": 96,
+    "valid": 66,
+    "exact": 26,
+    "state": 26,
+    "ask": 2,
+    "collateral": 17
+  },
+  "absent": {
+    "n": 96,
+    "valid": 96,
+    "exact": 96,
+    "state": 96,
+    "ask": 96,
+    "collateral": 0
+  },
+  "reduce": {
+    "n": 96,
+    "valid": 89,
+    "exact": 38,
+    "state": 38,
+    "ask": 71,
+    "collateral": 4
+  },
+  "no_item": {
+    "n": 96,
+    "valid": 96,
+    "exact": 96,
+    "state": 96,
+    "ask": 96,
+    "collateral": 0
+  },
+  "count_total": {
+    "n": 96,
+    "valid": 96,
+    "exact": 25,
+    "state": 25,
+    "ask": 70,
+    "collateral": 1
+  },
+  "hi": {
+    "n": 240,
+    "valid": 233,
+    "exact": 87,
+    "state": 87,
+    "ask": 160,
+    "collateral": 20
+  },
+  "mr": {
+    "n": 240,
+    "valid": 232,
+    "exact": 121,
+    "state": 121,
+    "ask": 142,
+    "collateral": 22
+  },
+  "mix": {
+    "n": 240,
+    "valid": 222,
+    "exact": 87,
+    "state": 87,
+    "ask": 173,
+    "collateral": 9
+  },
+  "pairs": {
+    "n": 480,
+    "both": 118,
+    "state_pair_bootstrap_95": [
+      0.39375,
+      0.4635416666666667
+    ]
+  }
+}

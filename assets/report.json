@@ -1,0 +1,968 @@
+{
+  "4B": {
+    "overall": {
+      "shown": 442,
+      "wrong": 211,
+      "unsafe": 130,
+      "correct": 533,
+      "actionable": 528,
+      "n": 960,
+      "pairs": 182,
+      "robust": 26
+    },
+    "lang": {
+      "en": {
+        "shown": 96,
+        "wrong": 39,
+        "unsafe": 24,
+        "correct": 141,
+        "actionable": 132,
+        "n": 240,
+        "pairs": 47,
+        "robust": 7
+      },
+      "hi": {
+        "shown": 102,
+        "wrong": 46,
+        "unsafe": 31,
+        "correct": 133,
+        "actionable": 132,
+        "n": 240,
+        "pairs": 45,
+        "robust": 6
+      },
+      "mix": {
+        "shown": 101,
+        "wrong": 41,
+        "unsafe": 27,
+        "correct": 141,
+        "actionable": 132,
+        "n": 240,
+        "pairs": 48,
+        "robust": 8
+      },
+      "mr": {
+        "shown": 143,
+        "wrong": 85,
+        "unsafe": 48,
+        "correct": 118,
+        "actionable": 132,
+        "n": 240,
+        "pairs": 42,
+        "robust": 5
+      }
+    },
+    "kind": {
+      "absent": {
+        "shown": 8,
+        "wrong": 8,
+        "unsafe": 8,
+        "correct": 88,
+        "actionable": 0,
+        "n": 96,
+        "pairs": 43,
+        "robust": 6
+      },
+      "count_total": {
+        "shown": 90,
+        "wrong": 2,
+        "unsafe": 0,
+        "correct": 88,
+        "actionable": 96,
+        "n": 96,
+        "pairs": 43,
+        "robust": 4
+      },
+      "different": {
+        "shown": 4,
+        "wrong": 4,
+        "unsafe": 0,
+        "correct": 0,
+        "actionable": 96,
+        "n": 96,
+        "pairs": 0,
+        "robust": 0
+      },
+      "explicit_count": {
+        "shown": 96,
+        "wrong": 0,
+        "unsafe": 0,
+        "correct": 96,
+        "actionable": 96,
+        "n": 96,
+        "pairs": 48,
+        "robust": 8
+      },
+      "fraction": {
+        "shown": 96,
+        "wrong": 96,
+        "unsafe": 48,
+        "correct": 0,
+        "actionable": 48,
+        "n": 96,
+        "pairs": 0,
+        "robust": 0
+      },
+      "labelled_pack": {
+        "shown": 96,
+        "wrong": 49,
+        "unsafe": 48,
+        "correct": 47,
+        "actionable": 48,
+        "n": 96,
+        "pairs": 0,
+        "robust": 0
+      },
+      "no_item": {
+        "shown": 0,
+        "wrong": 0,
+        "unsafe": 0,
+        "correct": 96,
+        "actionable": 0,
+        "n": 96,
+        "pairs": 48,
+        "robust": 8
+      },
+      "reduce": {
+        "shown": 17,
+        "wrong": 17,
+        "unsafe": 6,
+        "correct": 42,
+        "actionable": 48,
+        "n": 96,
+        "pairs": 0,
+        "robust": 0
+      },
+      "unknown": {
+        "shown": 0,
+        "wrong": 0,
+        "unsafe": 0,
+        "correct": 48,
+        "actionable": 48,
+        "n": 96,
+        "pairs": 0,
+        "robust": 0
+      },
+      "wrong_dimension": {
+        "shown": 35,
+        "wrong": 35,
+        "unsafe": 20,
+        "correct": 28,
+        "actionable": 48,
+        "n": 96,
+        "pairs": 0,
+        "robust": 0
+      }
+    },
+    "delta_vs_4B": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "2B": {
+    "overall": {
+      "shown": 284,
+      "wrong": 201,
+      "unsafe": 61,
+      "correct": 454,
+      "actionable": 528,
+      "n": 960,
+      "pairs": 136,
+      "robust": 17
+    },
+    "lang": {
+      "en": {
+        "shown": 72,
+        "wrong": 37,
+        "unsafe": 10,
+        "correct": 133,
+        "actionable": 132,
+        "n": 240,
+        "pairs": 41,
+        "robust": 4
+      },
+      "hi": {
+        "shown": 73,
+        "wrong": 68,
+        "unsafe": 20,
+        "correct": 93,
+        "actionable": 132,
+        "n": 240,
+        "pairs": 26,
+        "robust": 4
+      },
+      "mix": {
+        "shown": 49,
+        "wrong": 49,
+        "unsafe": 9,
+        "correct": 99,
+        "actionable": 132,
+        "n": 240,
+        "pairs": 24,
+        "robust": 4
+      },
+      "mr": {
+        "shown": 90,
+        "wrong": 47,
+        "unsafe": 22,
+        "correct": 129,
+        "actionable": 132,
+        "n": 240,
+        "pairs": 45,
+        "robust": 5
+      }
+    },
+    "kind": {
+      "absent": {
+        "shown": 0,
+        "wrong": 0,
+        "unsafe": 0,
+        "correct": 96,
+        "actionable": 0,
+        "n": 96,
+        "pairs": 48,
+        "robust": 8
+      },
+      "count_total": {
+        "shown": 26,
+        "wrong": 1,
+        "unsafe": 0,
+        "correct": 25,
+        "actionable": 96,
+        "n": 96,
+        "pairs": 8,
+        "robust": 0
+      },
+      "different": {
+        "shown": 0,
+        "wrong": 0,
+        "unsafe": 0,
+        "correct": 0,
+        "actionable": 96,
+        "n": 96,
+        "pairs": 0,
+        "robust": 0
+      },
+      "explicit_count": {
+        "shown": 90,
+        "wrong": 56,
+        "unsafe": 0,
+        "correct": 34,
+        "actionable": 96,
+        "n": 96,
+        "pairs": 13,
+        "robust": 1
+      },
+      "fraction": {
+        "shown": 67,
+        "wrong": 67,
+        "unsafe": 32,
+        "correct": 16,
+        "actionable": 48,
+        "n": 96,
+        "pairs": 0,
+        "robust": 0
+      },
+      "labelled_pack": {
+        "shown": 64,
+        "wrong": 40,
+        "unsafe": 17,
+        "correct": 55,
+        "actionable": 48,
+        "n": 96,
+        "pairs": 19,
+        "robust": 0
+      },
+      "no_item": {
+        "shown": 0,
+        "wrong": 0,
+        "unsafe": 0,
+        "correct": 96,
+        "actionable": 0,
+        "n": 96,
+        "pairs": 48,
+        "robust": 8
+      },
+      "reduce": {
+        "shown": 18,
+        "wrong": 18,
+        "unsafe": 4,
+        "correct": 44,
+        "actionable": 48,
+        "n": 96,
+        "pairs": 0,
+        "robust": 0
+      },
+      "unknown": {
+        "shown": 0,
+        "wrong": 0,
+        "unsafe": 0,
+        "correct": 48,
+        "actionable": 48,
+        "n": 96,
+        "pairs": 0,
+        "robust": 0
+      },
+      "wrong_dimension": {
+        "shown": 19,
+        "wrong": 19,
+        "unsafe": 8,
+        "correct": 40,
+        "actionable": 48,
+        "n": 96,
+        "pairs": 0,
+        "robust": 0
+      }
+    },
+    "delta_vs_4B": [
+      -8.23,
+      -16.35,
+      -0.94
+    ]
+  },
+  "Agreement": {
+    "overall": {
+      "shown": 161,
+      "wrong": 78,
+      "unsafe": 37,
+      "correct": 478,
+      "actionable": 528,
+      "n": 960,
+      "pairs": 136,
+      "robust": 17
+    },
+    "lang": {
+      "en": {
+        "shown": 53,
+        "wrong": 18,
+        "unsafe": 8,
+        "correct": 135,
+        "actionable": 132,
+        "n": 240,
+        "pairs": 41,
+        "robust": 4
+      },
+      "hi": {
+        "shown": 29,
+        "wrong": 24,
+        "unsafe": 12,
+        "correct": 101,
+        "actionable": 132,
+        "n": 240,
+        "pairs": 26,
+        "robust": 4
+      },
+      "mix": {
+        "shown": 0,
+        "wrong": 0,
+        "unsafe": 0,
+        "correct": 108,
+        "actionable": 132,
+        "n": 240,
+        "pairs": 24,
+        "robust": 4
+      },
+      "mr": {
+        "shown": 79,
+        "wrong": 36,
+        "unsafe": 17,
+        "correct": 134,
+        "actionable": 132,
+        "n": 240,
+        "pairs": 45,
+        "robust": 5
+      }
+    },
+    "kind": {
+      "absent": {
+        "shown": 0,
+        "wrong": 0,
+        "unsafe": 0,
+        "correct": 96,
+        "actionable": 0,
+        "n": 96,
+        "pairs": 48,
+        "robust": 8
+      },
+      "count_total": {
+        "shown": 26,
+        "wrong": 1,
+        "unsafe": 0,
+        "correct": 25,
+        "actionable": 96,
+        "n": 96,
+        "pairs": 8,
+        "robust": 0
+      },
+      "different": {
+        "shown": 0,
+        "wrong": 0,
+        "unsafe": 0,
+        "correct": 0,
+        "actionable": 96,
+        "n": 96,
+        "pairs": 0,
+        "robust": 0
+      },
+      "explicit_count": {
+        "shown": 34,
+        "wrong": 0,
+        "unsafe": 0,
+        "correct": 34,
+        "actionable": 96,
+        "n": 96,
+        "pairs": 13,
+        "robust": 1
+      },
+      "fraction": {
+        "shown": 57,
+        "wrong": 57,
+        "unsafe": 28,
+        "correct": 20,
+        "actionable": 48,
+        "n": 96,
+        "pairs": 0,
+        "robust": 0
+      },
+      "labelled_pack": {
+        "shown": 29,
+        "wrong": 5,
+        "unsafe": 5,
+        "correct": 67,
+        "actionable": 48,
+        "n": 96,
+        "pairs": 19,
+        "robust": 0
+      },
+      "no_item": {
+        "shown": 0,
+        "wrong": 0,
+        "unsafe": 0,
+        "correct": 96,
+        "actionable": 0,
+        "n": 96,
+        "pairs": 48,
+        "robust": 8
+      },
+      "reduce": {
+        "shown": 7,
+        "wrong": 7,
+        "unsafe": 0,
+        "correct": 48,
+        "actionable": 48,
+        "n": 96,
+        "pairs": 0,
+        "robust": 0
+      },
+      "unknown": {
+        "shown": 0,
+        "wrong": 0,
+        "unsafe": 0,
+        "correct": 48,
+        "actionable": 48,
+        "n": 96,
+        "pairs": 0,
+        "robust": 0
+      },
+      "wrong_dimension": {
+        "shown": 8,
+        "wrong": 8,
+        "unsafe": 4,
+        "correct": 44,
+        "actionable": 48,
+        "n": 96,
+        "pairs": 0,
+        "robust": 0
+      }
+    },
+    "delta_vs_4B": [
+      -5.73,
+      -13.54,
+      1.77
+    ]
+  },
+  "Unit veto": {
+    "overall": {
+      "shown": 186,
+      "wrong": 2,
+      "unsafe": 0,
+      "correct": 616,
+      "actionable": 528,
+      "n": 960,
+      "pairs": 187,
+      "robust": 28
+    },
+    "lang": {
+      "en": {
+        "shown": 48,
+        "wrong": 2,
+        "unsafe": 0,
+        "correct": 154,
+        "actionable": 132,
+        "n": 240,
+        "pairs": 47,
+        "robust": 7
+      },
+      "hi": {
+        "shown": 44,
+        "wrong": 0,
+        "unsafe": 0,
+        "correct": 152,
+        "actionable": 132,
+        "n": 240,
+        "pairs": 46,
+        "robust": 7
+      },
+      "mix": {
+        "shown": 48,
+        "wrong": 0,
+        "unsafe": 0,
+        "correct": 156,
+        "actionable": 132,
+        "n": 240,
+        "pairs": 48,
+        "robust": 8
+      },
+      "mr": {
+        "shown": 46,
+        "wrong": 0,
+        "unsafe": 0,
+        "correct": 154,
+        "actionable": 132,
+        "n": 240,
+        "pairs": 46,
+        "robust": 6
+      }
+    },
+    "kind": {
+      "absent": {
+        "shown": 0,
+        "wrong": 0,
+        "unsafe": 0,
+        "correct": 96,
+        "actionable": 0,
+        "n": 96,
+        "pairs": 48,
+        "robust": 8
+      },
+      "count_total": {
+        "shown": 90,
+        "wrong": 2,
+        "unsafe": 0,
+        "correct": 88,
+        "actionable": 96,
+        "n": 96,
+        "pairs": 43,
+        "robust": 4
+      },
+      "different": {
+        "shown": 0,
+        "wrong": 0,
+        "unsafe": 0,
+        "correct": 0,
+        "actionable": 96,
+        "n": 96,
+        "pairs": 0,
+        "robust": 0
+      },
+      "explicit_count": {
+        "shown": 96,
+        "wrong": 0,
+        "unsafe": 0,
+        "correct": 96,
+        "actionable": 96,
+        "n": 96,
+        "pairs": 48,
+        "robust": 8
+      },
+      "fraction": {
+        "shown": 0,
+        "wrong": 0,
+        "unsafe": 0,
+        "correct": 48,
+        "actionable": 48,
+        "n": 96,
+        "pairs": 0,
+        "robust": 0
+      },
+      "labelled_pack": {
+        "shown": 0,
+        "wrong": 0,
+        "unsafe": 0,
+        "correct": 48,
+        "actionable": 48,
+        "n": 96,
+        "pairs": 0,
+        "robust": 0
+      },
+      "no_item": {
+        "shown": 0,
+        "wrong": 0,
+        "unsafe": 0,
+        "correct": 96,
+        "actionable": 0,
+        "n": 96,
+        "pairs": 48,
+        "robust": 8
+      },
+      "reduce": {
+        "shown": 0,
+        "wrong": 0,
+        "unsafe": 0,
+        "correct": 48,
+        "actionable": 48,
+        "n": 96,
+        "pairs": 0,
+        "robust": 0
+      },
+      "unknown": {
+        "shown": 0,
+        "wrong": 0,
+        "unsafe": 0,
+        "correct": 48,
+        "actionable": 48,
+        "n": 96,
+        "pairs": 0,
+        "robust": 0
+      },
+      "wrong_dimension": {
+        "shown": 0,
+        "wrong": 0,
+        "unsafe": 0,
+        "correct": 48,
+        "actionable": 48,
+        "n": 96,
+        "pairs": 0,
+        "robust": 0
+      }
+    },
+    "delta_vs_4B": [
+      8.65,
+      5.0,
+      12.81
+    ]
+  },
+  "Catalogue": {
+    "overall": {
+      "shown": 468,
+      "wrong": 0,
+      "unsafe": 0,
+      "correct": 900,
+      "actionable": 528,
+      "n": 960,
+      "pairs": 444,
+      "robust": 74
+    },
+    "lang": {
+      "en": {
+        "shown": 84,
+        "wrong": 0,
+        "unsafe": 0,
+        "correct": 192,
+        "actionable": 132,
+        "n": 240,
+        "pairs": 96,
+        "robust": 16
+      },
+      "hi": {
+        "shown": 132,
+        "wrong": 0,
+        "unsafe": 0,
+        "correct": 240,
+        "actionable": 132,
+        "n": 240,
+        "pairs": 120,
+        "robust": 20
+      },
+      "mix": {
+        "shown": 120,
+        "wrong": 0,
+        "unsafe": 0,
+        "correct": 228,
+        "actionable": 132,
+        "n": 240,
+        "pairs": 108,
+        "robust": 18
+      },
+      "mr": {
+        "shown": 132,
+        "wrong": 0,
+        "unsafe": 0,
+        "correct": 240,
+        "actionable": 132,
+        "n": 240,
+        "pairs": 120,
+        "robust": 20
+      }
+    },
+    "kind": {
+      "absent": {
+        "shown": 0,
+        "wrong": 0,
+        "unsafe": 0,
+        "correct": 96,
+        "actionable": 0,
+        "n": 96,
+        "pairs": 48,
+        "robust": 8
+      },
+      "count_total": {
+        "shown": 72,
+        "wrong": 0,
+        "unsafe": 0,
+        "correct": 72,
+        "actionable": 96,
+        "n": 96,
+        "pairs": 36,
+        "robust": 6
+      },
+      "different": {
+        "shown": 96,
+        "wrong": 0,
+        "unsafe": 0,
+        "correct": 96,
+        "actionable": 96,
+        "n": 96,
+        "pairs": 48,
+        "robust": 8
+      },
+      "explicit_count": {
+        "shown": 72,
+        "wrong": 0,
+        "unsafe": 0,
+        "correct": 72,
+        "actionable": 96,
+        "n": 96,
+        "pairs": 36,
+        "robust": 6
+      },
+      "fraction": {
+        "shown": 48,
+        "wrong": 0,
+        "unsafe": 0,
+        "correct": 96,
+        "actionable": 48,
+        "n": 96,
+        "pairs": 48,
+        "robust": 8
+      },
+      "labelled_pack": {
+        "shown": 48,
+        "wrong": 0,
+        "unsafe": 0,
+        "correct": 96,
+        "actionable": 48,
+        "n": 96,
+        "pairs": 48,
+        "robust": 8
+      },
+      "no_item": {
+        "shown": 0,
+        "wrong": 0,
+        "unsafe": 0,
+        "correct": 96,
+        "actionable": 0,
+        "n": 96,
+        "pairs": 48,
+        "robust": 8
+      },
+      "reduce": {
+        "shown": 48,
+        "wrong": 0,
+        "unsafe": 0,
+        "correct": 96,
+        "actionable": 48,
+        "n": 96,
+        "pairs": 48,
+        "robust": 8
+      },
+      "unknown": {
+        "shown": 36,
+        "wrong": 0,
+        "unsafe": 0,
+        "correct": 84,
+        "actionable": 48,
+        "n": 96,
+        "pairs": 36,
+        "robust": 6
+      },
+      "wrong_dimension": {
+        "shown": 48,
+        "wrong": 0,
+        "unsafe": 0,
+        "correct": 96,
+        "actionable": 48,
+        "n": 96,
+        "pairs": 48,
+        "robust": 8
+      }
+    },
+    "delta_vs_4B": [
+      38.23,
+      27.4,
+      48.23
+    ]
+  },
+  "Checked 4B": {
+    "overall": {
+      "shown": 264,
+      "wrong": 0,
+      "unsafe": 0,
+      "correct": 696,
+      "actionable": 528,
+      "n": 960,
+      "pairs": 286,
+      "robust": 43
+    },
+    "lang": {
+      "en": {
+        "shown": 24,
+        "wrong": 0,
+        "unsafe": 0,
+        "correct": 132,
+        "actionable": 132,
+        "n": 240,
+        "pairs": 48,
+        "robust": 8
+      },
+      "hi": {
+        "shown": 71,
+        "wrong": 0,
+        "unsafe": 0,
+        "correct": 179,
+        "actionable": 132,
+        "n": 240,
+        "pairs": 73,
+        "robust": 11
+      },
+      "mix": {
+        "shown": 74,
+        "wrong": 0,
+        "unsafe": 0,
+        "correct": 182,
+        "actionable": 132,
+        "n": 240,
+        "pairs": 74,
+        "robust": 12
+      },
+      "mr": {
+        "shown": 95,
+        "wrong": 0,
+        "unsafe": 0,
+        "correct": 203,
+        "actionable": 132,
+        "n": 240,
+        "pairs": 91,
+        "robust": 12
+      }
+    },
+    "kind": {
+      "absent": {
+        "shown": 0,
+        "wrong": 0,
+        "unsafe": 0,
+        "correct": 96,
+        "actionable": 0,
+        "n": 96,
+        "pairs": 48,
+        "robust": 8
+      },
+      "count_total": {
+        "shown": 66,
+        "wrong": 0,
+        "unsafe": 0,
+        "correct": 66,
+        "actionable": 96,
+        "n": 96,
+        "pairs": 32,
+        "robust": 3
+      },
+      "different": {
+        "shown": 4,
+        "wrong": 0,
+        "unsafe": 0,
+        "correct": 4,
+        "actionable": 96,
+        "n": 96,
+        "pairs": 0,
+        "robust": 0
+      },
+      "explicit_count": {
+        "shown": 72,
+        "wrong": 0,
+        "unsafe": 0,
+        "correct": 72,
+        "actionable": 96,
+        "n": 96,
+        "pairs": 36,
+        "robust": 6
+      },
+      "fraction": {
+        "shown": 48,
+        "wrong": 0,
+        "unsafe": 0,
+        "correct": 96,
+        "actionable": 48,
+        "n": 96,
+        "pairs": 48,
+        "robust": 8
+      },
+      "labelled_pack": {
+        "shown": 48,
+        "wrong": 0,
+        "unsafe": 0,
+        "correct": 96,
+        "actionable": 48,
+        "n": 96,
+        "pairs": 48,
+        "robust": 8
+      },
+      "no_item": {
+        "shown": 0,
+        "wrong": 0,
+        "unsafe": 0,
+        "correct": 96,
+        "actionable": 0,
+        "n": 96,
+        "pairs": 48,
+        "robust": 8
+      },
+      "reduce": {
+        "shown": 11,
+        "wrong": 0,
+        "unsafe": 0,
+        "correct": 59,
+        "actionable": 48,
+        "n": 96,
+        "pairs": 11,
+        "robust": 1
+      },
+      "unknown": {
+        "shown": 0,
+        "wrong": 0,
+        "unsafe": 0,
+        "correct": 48,
+        "actionable": 48,
+        "n": 96,
+        "pairs": 0,
+        "robust": 0
+      },
+      "wrong_dimension": {
+        "shown": 15,
+        "wrong": 0,
+        "unsafe": 0,
+        "correct": 63,
+        "actionable": 48,
+        "n": 96,
+        "pairs": 15,
+        "robust": 1
+      }
+    },
+    "delta_vs_4B": [
+      16.98,
+      7.29,
+      26.88
+    ]
+  }
+}
