@@ -1,0 +1,168 @@
+{
+  "2B V3": {
+    "strict": 411,
+    "valid": 906,
+    "route": 454,
+    "shown": 284,
+    "wrong": 201,
+    "checked": 547,
+    "checked_shown": 115,
+    "checked_wrong": 0,
+    "n": 960,
+    "by_type": {
+      "absent": [
+        96,
+        96
+      ],
+      "count_total": [
+        25,
+        96
+      ],
+      "different": [
+        0,
+        96
+      ],
+      "explicit_count": [
+        34,
+        96
+      ],
+      "fraction": [
+        16,
+        96
+      ],
+      "labelled_pack": [
+        26,
+        96
+      ],
+      "no_item": [
+        96,
+        96
+      ],
+      "reduce": [
+        38,
+        96
+      ],
+      "unknown": [
+        40,
+        96
+      ],
+      "wrong_dimension": [
+        40,
+        96
+      ]
+    },
+    "strict_pairs": 118
+  },
+  "4B": {
+    "strict": 349,
+    "valid": 566,
+    "route": 533,
+    "shown": 442,
+    "wrong": 211,
+    "checked": 696,
+    "checked_shown": 264,
+    "checked_wrong": 0,
+    "n": 960,
+    "by_type": {
+      "absent": [
+        22,
+        96
+      ],
+      "count_total": [
+        88,
+        96
+      ],
+      "different": [
+        0,
+        96
+      ],
+      "explicit_count": [
+        96,
+        96
+      ],
+      "fraction": [
+        0,
+        96
+      ],
+      "labelled_pack": [
+        47,
+        96
+      ],
+      "no_item": [
+        96,
+        96
+      ],
+      "reduce": [
+        0,
+        96
+      ],
+      "unknown": [
+        0,
+        96
+      ],
+      "wrong_dimension": [
+        0,
+        96
+      ]
+    },
+    "strict_pairs": 148
+  },
+  "new2": {
+    "strict": 566,
+    "valid": 959,
+    "route": 566,
+    "shown": 301,
+    "wrong": 84,
+    "checked": 618,
+    "checked_shown": 186,
+    "checked_wrong": 0,
+    "n": 960,
+    "by_type": {
+      "absent": [
+        88,
+        96
+      ],
+      "count_total": [
+        24,
+        96
+      ],
+      "different": [
+        22,
+        96
+      ],
+      "explicit_count": [
+        95,
+        96
+      ],
+      "fraction": [
+        48,
+        96
+      ],
+      "labelled_pack": [
+        49,
+        96
+      ],
+      "no_item": [
+        96,
+        96
+      ],
+      "reduce": [
+        48,
+        96
+      ],
+      "unknown": [
+        50,
+        96
+      ],
+      "wrong_dimension": [
+        46,
+        96
+      ]
+    },
+    "strict_pairs": 143,
+    "strict_95pp_delta_vs_v3": [
+      4.9,
+      29.69
+    ]
+  }
+}

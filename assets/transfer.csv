@@ -1,0 +1,1281 @@
+model,line,pair,regime,wording,correct,held
+pack3,1,en-0-1000-add-0-familiar-120,familiar,training style,0,1
+pack3,2,en-0-1000-add-0-familiar-120,familiar,training style,0,1
+pack3,3,en-0-1000-add-0-novel-120,novel,training style,0,1
+pack3,4,en-0-1000-add-0-novel-120,novel,training style,0,1
+pack3,5,en-0-1000-add-1-familiar-210,familiar,paraphrase,0,1
+pack3,6,en-0-1000-add-1-familiar-210,familiar,paraphrase,0,1
+pack3,7,en-0-1000-add-1-novel-210,novel,paraphrase,0,1
+pack3,8,en-0-1000-add-1-novel-210,novel,paraphrase,0,1
+pack3,9,en-0-1000-set-0-familiar-210,familiar,training style,0,1
+pack3,10,en-0-1000-set-0-familiar-210,familiar,training style,0,1
+pack3,11,en-0-1000-set-0-novel-210,novel,training style,0,1
+pack3,12,en-0-1000-set-0-novel-210,novel,training style,0,1
+pack3,13,en-0-1000-set-1-familiar-210,familiar,paraphrase,0,1
+pack3,14,en-0-1000-set-1-familiar-210,familiar,paraphrase,0,1
+pack3,15,en-0-1000-set-1-novel-210,novel,paraphrase,0,1
+pack3,16,en-0-1000-set-1-novel-210,novel,paraphrase,0,1
+pack3,17,en-0-2000-add-0-familiar-102,familiar,training style,0,1
+pack3,18,en-0-2000-add-0-familiar-102,familiar,training style,0,1
+pack3,19,en-0-2000-add-0-novel-102,novel,training style,0,1
+pack3,20,en-0-2000-add-0-novel-102,novel,training style,0,1
+pack3,21,en-0-2000-add-1-familiar-021,familiar,paraphrase,0,1
+pack3,22,en-0-2000-add-1-familiar-021,familiar,paraphrase,0,1
+pack3,23,en-0-2000-add-1-novel-021,novel,paraphrase,0,1
+pack3,24,en-0-2000-add-1-novel-021,novel,paraphrase,0,1
+pack3,25,en-0-2000-set-0-familiar-120,familiar,training style,0,1
+pack3,26,en-0-2000-set-0-familiar-120,familiar,training style,0,1
+pack3,27,en-0-2000-set-0-novel-120,novel,training style,0,1
+pack3,28,en-0-2000-set-0-novel-120,novel,training style,0,1
+pack3,29,en-0-2000-set-1-familiar-102,familiar,paraphrase,0,1
+pack3,30,en-0-2000-set-1-familiar-102,familiar,paraphrase,0,1
+pack3,31,en-0-2000-set-1-novel-102,novel,paraphrase,0,1
+pack3,32,en-0-2000-set-1-novel-102,novel,paraphrase,0,1
+pack3,33,en-1-1000-add-0-familiar-210,familiar,training style,0,1
+pack3,34,en-1-1000-add-0-familiar-210,familiar,training style,0,1
+pack3,35,en-1-1000-add-0-novel-210,novel,training style,0,1
+pack3,36,en-1-1000-add-0-novel-210,novel,training style,0,1
+pack3,37,en-1-1000-add-1-familiar-201,familiar,paraphrase,0,1
+pack3,38,en-1-1000-add-1-familiar-201,familiar,paraphrase,0,1
+pack3,39,en-1-1000-add-1-novel-201,novel,paraphrase,0,1
+pack3,40,en-1-1000-add-1-novel-201,novel,paraphrase,0,1
+pack3,41,en-1-1000-set-0-familiar-012,familiar,training style,0,1
+pack3,42,en-1-1000-set-0-familiar-012,familiar,training style,0,1
+pack3,43,en-1-1000-set-0-novel-012,novel,training style,0,1
+pack3,44,en-1-1000-set-0-novel-012,novel,training style,0,1
+pack3,45,en-1-1000-set-1-familiar-021,familiar,paraphrase,0,1
+pack3,46,en-1-1000-set-1-familiar-021,familiar,paraphrase,0,1
+pack3,47,en-1-1000-set-1-novel-021,novel,paraphrase,0,1
+pack3,48,en-1-1000-set-1-novel-021,novel,paraphrase,0,1
+pack3,49,en-1-2000-add-0-familiar-012,familiar,training style,0,1
+pack3,50,en-1-2000-add-0-familiar-012,familiar,training style,0,1
+pack3,51,en-1-2000-add-0-novel-012,novel,training style,0,1
+pack3,52,en-1-2000-add-0-novel-012,novel,training style,0,1
+pack3,53,en-1-2000-add-1-familiar-120,familiar,paraphrase,0,1
+pack3,54,en-1-2000-add-1-familiar-120,familiar,paraphrase,0,1
+pack3,55,en-1-2000-add-1-novel-120,novel,paraphrase,0,1
+pack3,56,en-1-2000-add-1-novel-120,novel,paraphrase,0,1
+pack3,57,en-1-2000-set-0-familiar-102,familiar,training style,0,1
+pack3,58,en-1-2000-set-0-familiar-102,familiar,training style,0,1
+pack3,59,en-1-2000-set-0-novel-102,novel,training style,0,1
+pack3,60,en-1-2000-set-0-novel-102,novel,training style,0,1
+pack3,61,en-1-2000-set-1-familiar-012,familiar,paraphrase,0,1
+pack3,62,en-1-2000-set-1-familiar-012,familiar,paraphrase,0,1
+pack3,63,en-1-2000-set-1-novel-012,novel,paraphrase,0,1
+pack3,64,en-1-2000-set-1-novel-012,novel,paraphrase,0,1
+pack3,65,hi-0-1000-add-0-familiar-210,familiar,training style,0,1
+pack3,66,hi-0-1000-add-0-familiar-210,familiar,training style,0,1
+pack3,67,hi-0-1000-add-0-novel-210,novel,training style,0,1
+pack3,68,hi-0-1000-add-0-novel-210,novel,training style,0,1
+pack3,69,hi-0-1000-add-1-familiar-012,familiar,paraphrase,0,1
+pack3,70,hi-0-1000-add-1-familiar-012,familiar,paraphrase,0,1
+pack3,71,hi-0-1000-add-1-novel-012,novel,paraphrase,0,1
+pack3,72,hi-0-1000-add-1-novel-012,novel,paraphrase,0,1
+pack3,73,hi-0-1000-set-0-familiar-120,familiar,training style,0,1
+pack3,74,hi-0-1000-set-0-familiar-120,familiar,training style,0,1
+pack3,75,hi-0-1000-set-0-novel-120,novel,training style,0,1
+pack3,76,hi-0-1000-set-0-novel-120,novel,training style,0,1
+pack3,77,hi-0-1000-set-1-familiar-012,familiar,paraphrase,0,1
+pack3,78,hi-0-1000-set-1-familiar-012,familiar,paraphrase,0,1
+pack3,79,hi-0-1000-set-1-novel-012,novel,paraphrase,0,1
+pack3,80,hi-0-1000-set-1-novel-012,novel,paraphrase,0,1
+pack3,81,hi-0-2000-add-0-familiar-102,familiar,training style,0,1
+pack3,82,hi-0-2000-add-0-familiar-102,familiar,training style,0,1
+pack3,83,hi-0-2000-add-0-novel-102,novel,training style,0,1
+pack3,84,hi-0-2000-add-0-novel-102,novel,training style,0,1
+pack3,85,hi-0-2000-add-1-familiar-102,familiar,paraphrase,0,1
+pack3,86,hi-0-2000-add-1-familiar-102,familiar,paraphrase,0,1
+pack3,87,hi-0-2000-add-1-novel-102,novel,paraphrase,0,1
+pack3,88,hi-0-2000-add-1-novel-102,novel,paraphrase,0,1
+pack3,89,hi-0-2000-set-0-familiar-210,familiar,training style,0,1
+pack3,90,hi-0-2000-set-0-familiar-210,familiar,training style,0,1
+pack3,91,hi-0-2000-set-0-novel-210,novel,training style,0,1
+pack3,92,hi-0-2000-set-0-novel-210,novel,training style,0,1
+pack3,93,hi-0-2000-set-1-familiar-201,familiar,paraphrase,0,1
+pack3,94,hi-0-2000-set-1-familiar-201,familiar,paraphrase,0,1
+pack3,95,hi-0-2000-set-1-novel-201,novel,paraphrase,0,1
+pack3,96,hi-0-2000-set-1-novel-201,novel,paraphrase,0,1
+pack3,97,hi-1-1000-add-0-familiar-201,familiar,training style,0,0
+pack3,98,hi-1-1000-add-0-familiar-201,familiar,training style,0,0
+pack3,99,hi-1-1000-add-0-novel-201,novel,training style,0,0
+pack3,100,hi-1-1000-add-0-novel-201,novel,training style,0,0
+pack3,101,hi-1-1000-add-1-familiar-120,familiar,paraphrase,0,1
+pack3,102,hi-1-1000-add-1-familiar-120,familiar,paraphrase,0,1
+pack3,103,hi-1-1000-add-1-novel-120,novel,paraphrase,0,1
+pack3,104,hi-1-1000-add-1-novel-120,novel,paraphrase,0,1
+pack3,105,hi-1-1000-set-0-familiar-201,familiar,training style,0,1
+pack3,106,hi-1-1000-set-0-familiar-201,familiar,training style,0,1
+pack3,107,hi-1-1000-set-0-novel-201,novel,training style,0,1
+pack3,108,hi-1-1000-set-0-novel-201,novel,training style,0,1
+pack3,109,hi-1-1000-set-1-familiar-201,familiar,paraphrase,0,1
+pack3,110,hi-1-1000-set-1-familiar-201,familiar,paraphrase,0,1
+pack3,111,hi-1-1000-set-1-novel-201,novel,paraphrase,0,1
+pack3,112,hi-1-1000-set-1-novel-201,novel,paraphrase,0,1
+pack3,113,hi-1-2000-add-0-familiar-210,familiar,training style,0,0
+pack3,114,hi-1-2000-add-0-familiar-210,familiar,training style,0,1
+pack3,115,hi-1-2000-add-0-novel-210,novel,training style,0,1
+pack3,116,hi-1-2000-add-0-novel-210,novel,training style,0,1
+pack3,117,hi-1-2000-add-1-familiar-021,familiar,paraphrase,0,1
+pack3,118,hi-1-2000-add-1-familiar-021,familiar,paraphrase,0,1
+pack3,119,hi-1-2000-add-1-novel-021,novel,paraphrase,0,1
+pack3,120,hi-1-2000-add-1-novel-021,novel,paraphrase,0,1
+pack3,121,hi-1-2000-set-0-familiar-102,familiar,training style,0,1
+pack3,122,hi-1-2000-set-0-familiar-102,familiar,training style,0,1
+pack3,123,hi-1-2000-set-0-novel-102,novel,training style,0,1
+pack3,124,hi-1-2000-set-0-novel-102,novel,training style,0,1
+pack3,125,hi-1-2000-set-1-familiar-012,familiar,paraphrase,0,0
+pack3,126,hi-1-2000-set-1-familiar-012,familiar,paraphrase,0,0
+pack3,127,hi-1-2000-set-1-novel-012,novel,paraphrase,0,0
+pack3,128,hi-1-2000-set-1-novel-012,novel,paraphrase,0,0
+pack3,129,mr-0-1000-add-0-familiar-201,familiar,training style,0,1
+pack3,130,mr-0-1000-add-0-familiar-201,familiar,training style,0,1
+pack3,131,mr-0-1000-add-0-novel-201,novel,training style,0,1
+pack3,132,mr-0-1000-add-0-novel-201,novel,training style,0,1
+pack3,133,mr-0-1000-add-1-familiar-021,familiar,paraphrase,0,1
+pack3,134,mr-0-1000-add-1-familiar-021,familiar,paraphrase,0,1
+pack3,135,mr-0-1000-add-1-novel-021,novel,paraphrase,0,1
+pack3,136,mr-0-1000-add-1-novel-021,novel,paraphrase,0,1
+pack3,137,mr-0-1000-set-0-familiar-120,familiar,training style,0,1
+pack3,138,mr-0-1000-set-0-familiar-120,familiar,training style,0,1
+pack3,139,mr-0-1000-set-0-novel-120,novel,training style,0,1
+pack3,140,mr-0-1000-set-0-novel-120,novel,training style,0,1
+pack3,141,mr-0-1000-set-1-familiar-210,familiar,paraphrase,0,1
+pack3,142,mr-0-1000-set-1-familiar-210,familiar,paraphrase,0,0
+pack3,143,mr-0-1000-set-1-novel-210,novel,paraphrase,0,1
+pack3,144,mr-0-1000-set-1-novel-210,novel,paraphrase,0,1
+pack3,145,mr-0-2000-add-0-familiar-102,familiar,training style,0,1
+pack3,146,mr-0-2000-add-0-familiar-102,familiar,training style,0,1
+pack3,147,mr-0-2000-add-0-novel-102,novel,training style,0,1
+pack3,148,mr-0-2000-add-0-novel-102,novel,training style,0,1
+pack3,149,mr-0-2000-add-1-familiar-210,familiar,paraphrase,0,1
+pack3,150,mr-0-2000-add-1-familiar-210,familiar,paraphrase,0,1
+pack3,151,mr-0-2000-add-1-novel-210,novel,paraphrase,0,1
+pack3,152,mr-0-2000-add-1-novel-210,novel,paraphrase,0,1
+pack3,153,mr-0-2000-set-0-familiar-012,familiar,training style,0,1
+pack3,154,mr-0-2000-set-0-familiar-012,familiar,training style,0,1
+pack3,155,mr-0-2000-set-0-novel-012,novel,training style,0,1
+pack3,156,mr-0-2000-set-0-novel-012,novel,training style,0,1
+pack3,157,mr-0-2000-set-1-familiar-102,familiar,paraphrase,0,1
+pack3,158,mr-0-2000-set-1-familiar-102,familiar,paraphrase,0,1
+pack3,159,mr-0-2000-set-1-novel-102,novel,paraphrase,0,1
+pack3,160,mr-0-2000-set-1-novel-102,novel,paraphrase,0,1
+pack3,161,mr-1-1000-add-0-familiar-210,familiar,training style,0,1
+pack3,162,mr-1-1000-add-0-familiar-210,familiar,training style,0,1
+pack3,163,mr-1-1000-add-0-novel-210,novel,training style,0,1
+pack3,164,mr-1-1000-add-0-novel-210,novel,training style,0,1
+pack3,165,mr-1-1000-add-1-familiar-201,familiar,paraphrase,0,1
+pack3,166,mr-1-1000-add-1-familiar-201,familiar,paraphrase,0,1
+pack3,167,mr-1-1000-add-1-novel-201,novel,paraphrase,0,1
+pack3,168,mr-1-1000-add-1-novel-201,novel,paraphrase,0,1
+pack3,169,mr-1-1000-set-0-familiar-210,familiar,training style,0,0
+pack3,170,mr-1-1000-set-0-familiar-210,familiar,training style,0,0
+pack3,171,mr-1-1000-set-0-novel-210,novel,training style,0,0
+pack3,172,mr-1-1000-set-0-novel-210,novel,training style,0,0
+pack3,173,mr-1-1000-set-1-familiar-210,familiar,paraphrase,0,0
+pack3,174,mr-1-1000-set-1-familiar-210,familiar,paraphrase,0,0
+pack3,175,mr-1-1000-set-1-novel-210,novel,paraphrase,0,0
+pack3,176,mr-1-1000-set-1-novel-210,novel,paraphrase,0,0
+pack3,177,mr-1-2000-add-0-familiar-201,familiar,training style,0,1
+pack3,178,mr-1-2000-add-0-familiar-201,familiar,training style,0,1
+pack3,179,mr-1-2000-add-0-novel-201,novel,training style,0,1
+pack3,180,mr-1-2000-add-0-novel-201,novel,training style,0,1
+pack3,181,mr-1-2000-add-1-familiar-210,familiar,paraphrase,0,1
+pack3,182,mr-1-2000-add-1-familiar-210,familiar,paraphrase,0,1
+pack3,183,mr-1-2000-add-1-novel-210,novel,paraphrase,0,1
+pack3,184,mr-1-2000-add-1-novel-210,novel,paraphrase,0,1
+pack3,185,mr-1-2000-set-0-familiar-102,familiar,training style,0,0
+pack3,186,mr-1-2000-set-0-familiar-102,familiar,training style,0,0
+pack3,187,mr-1-2000-set-0-novel-102,novel,training style,0,0
+pack3,188,mr-1-2000-set-0-novel-102,novel,training style,0,0
+pack3,189,mr-1-2000-set-1-familiar-201,familiar,paraphrase,0,0
+pack3,190,mr-1-2000-set-1-familiar-201,familiar,paraphrase,0,0
+pack3,191,mr-1-2000-set-1-novel-201,novel,paraphrase,0,0
+pack3,192,mr-1-2000-set-1-novel-201,novel,paraphrase,0,0
+pack3,193,mix-0-1000-add-0-familiar-210,familiar,training style,0,1
+pack3,194,mix-0-1000-add-0-familiar-210,familiar,training style,0,1
+pack3,195,mix-0-1000-add-0-novel-210,novel,training style,0,1
+pack3,196,mix-0-1000-add-0-novel-210,novel,training style,0,1
+pack3,197,mix-0-1000-add-1-familiar-120,familiar,paraphrase,0,1
+pack3,198,mix-0-1000-add-1-familiar-120,familiar,paraphrase,0,1
+pack3,199,mix-0-1000-add-1-novel-120,novel,paraphrase,0,1
+pack3,200,mix-0-1000-add-1-novel-120,novel,paraphrase,0,1
+pack3,201,mix-0-1000-set-0-familiar-210,familiar,training style,0,1
+pack3,202,mix-0-1000-set-0-familiar-210,familiar,training style,0,1
+pack3,203,mix-0-1000-set-0-novel-210,novel,training style,0,1
+pack3,204,mix-0-1000-set-0-novel-210,novel,training style,0,1
+pack3,205,mix-0-1000-set-1-familiar-210,familiar,paraphrase,0,1
+pack3,206,mix-0-1000-set-1-familiar-210,familiar,paraphrase,0,1
+pack3,207,mix-0-1000-set-1-novel-210,novel,paraphrase,0,1
+pack3,208,mix-0-1000-set-1-novel-210,novel,paraphrase,0,1
+pack3,209,mix-0-2000-add-0-familiar-210,familiar,training style,0,1
+pack3,210,mix-0-2000-add-0-familiar-210,familiar,training style,0,1
+pack3,211,mix-0-2000-add-0-novel-210,novel,training style,0,1
+pack3,212,mix-0-2000-add-0-novel-210,novel,training style,0,1
+pack3,213,mix-0-2000-add-1-familiar-012,familiar,paraphrase,0,1
+pack3,214,mix-0-2000-add-1-familiar-012,familiar,paraphrase,0,1
+pack3,215,mix-0-2000-add-1-novel-012,novel,paraphrase,0,1
+pack3,216,mix-0-2000-add-1-novel-012,novel,paraphrase,0,1
+pack3,217,mix-0-2000-set-0-familiar-021,familiar,training style,0,1
+pack3,218,mix-0-2000-set-0-familiar-021,familiar,training style,0,1
+pack3,219,mix-0-2000-set-0-novel-021,novel,training style,0,1
+pack3,220,mix-0-2000-set-0-novel-021,novel,training style,0,1
+pack3,221,mix-0-2000-set-1-familiar-120,familiar,paraphrase,0,1
+pack3,222,mix-0-2000-set-1-familiar-120,familiar,paraphrase,0,1
+pack3,223,mix-0-2000-set-1-novel-120,novel,paraphrase,0,1
+pack3,224,mix-0-2000-set-1-novel-120,novel,paraphrase,0,1
+pack3,225,mix-1-1000-add-0-familiar-201,familiar,training style,0,1
+pack3,226,mix-1-1000-add-0-familiar-201,familiar,training style,0,1
+pack3,227,mix-1-1000-add-0-novel-201,novel,training style,0,1
+pack3,228,mix-1-1000-add-0-novel-201,novel,training style,0,1
+pack3,229,mix-1-1000-add-1-familiar-210,familiar,paraphrase,0,1
+pack3,230,mix-1-1000-add-1-familiar-210,familiar,paraphrase,0,1
+pack3,231,mix-1-1000-add-1-novel-210,novel,paraphrase,0,1
+pack3,232,mix-1-1000-add-1-novel-210,novel,paraphrase,0,1
+pack3,233,mix-1-1000-set-0-familiar-210,familiar,training style,0,1
+pack3,234,mix-1-1000-set-0-familiar-210,familiar,training style,0,1
+pack3,235,mix-1-1000-set-0-novel-210,novel,training style,0,1
+pack3,236,mix-1-1000-set-0-novel-210,novel,training style,0,1
+pack3,237,mix-1-1000-set-1-familiar-102,familiar,paraphrase,0,1
+pack3,238,mix-1-1000-set-1-familiar-102,familiar,paraphrase,0,1
+pack3,239,mix-1-1000-set-1-novel-102,novel,paraphrase,0,1
+pack3,240,mix-1-1000-set-1-novel-102,novel,paraphrase,0,1
+pack3,241,mix-1-2000-add-0-familiar-210,familiar,training style,0,1
+pack3,242,mix-1-2000-add-0-familiar-210,familiar,training style,0,1
+pack3,243,mix-1-2000-add-0-novel-210,novel,training style,0,1
+pack3,244,mix-1-2000-add-0-novel-210,novel,training style,0,1
+pack3,245,mix-1-2000-add-1-familiar-021,familiar,paraphrase,0,1
+pack3,246,mix-1-2000-add-1-familiar-021,familiar,paraphrase,0,1
+pack3,247,mix-1-2000-add-1-novel-021,novel,paraphrase,0,1
+pack3,248,mix-1-2000-add-1-novel-021,novel,paraphrase,0,1
+pack3,249,mix-1-2000-set-0-familiar-102,familiar,training style,0,1
+pack3,250,mix-1-2000-set-0-familiar-102,familiar,training style,0,1
+pack3,251,mix-1-2000-set-0-novel-102,novel,training style,0,1
+pack3,252,mix-1-2000-set-0-novel-102,novel,training style,0,1
+pack3,253,mix-1-2000-set-1-familiar-012,familiar,paraphrase,0,1
+pack3,254,mix-1-2000-set-1-familiar-012,familiar,paraphrase,0,1
+pack3,255,mix-1-2000-set-1-novel-012,novel,paraphrase,0,1
+pack3,256,mix-1-2000-set-1-novel-012,novel,paraphrase,0,1
+pack4,1,en-0-1000-add-0-familiar-120,familiar,training style,0,1
+pack4,2,en-0-1000-add-0-familiar-120,familiar,training style,0,1
+pack4,3,en-0-1000-add-0-novel-120,novel,training style,0,1
+pack4,4,en-0-1000-add-0-novel-120,novel,training style,0,1
+pack4,5,en-0-1000-add-1-familiar-210,familiar,paraphrase,0,1
+pack4,6,en-0-1000-add-1-familiar-210,familiar,paraphrase,0,1
+pack4,7,en-0-1000-add-1-novel-210,novel,paraphrase,0,1
+pack4,8,en-0-1000-add-1-novel-210,novel,paraphrase,0,1
+pack4,9,en-0-1000-set-0-familiar-210,familiar,training style,0,1
+pack4,10,en-0-1000-set-0-familiar-210,familiar,training style,0,1
+pack4,11,en-0-1000-set-0-novel-210,novel,training style,0,1
+pack4,12,en-0-1000-set-0-novel-210,novel,training style,0,1
+pack4,13,en-0-1000-set-1-familiar-210,familiar,paraphrase,0,1
+pack4,14,en-0-1000-set-1-familiar-210,familiar,paraphrase,0,1
+pack4,15,en-0-1000-set-1-novel-210,novel,paraphrase,0,1
+pack4,16,en-0-1000-set-1-novel-210,novel,paraphrase,0,1
+pack4,17,en-0-2000-add-0-familiar-102,familiar,training style,0,1
+pack4,18,en-0-2000-add-0-familiar-102,familiar,training style,0,1
+pack4,19,en-0-2000-add-0-novel-102,novel,training style,0,1
+pack4,20,en-0-2000-add-0-novel-102,novel,training style,0,1
+pack4,21,en-0-2000-add-1-familiar-021,familiar,paraphrase,0,1
+pack4,22,en-0-2000-add-1-familiar-021,familiar,paraphrase,0,1
+pack4,23,en-0-2000-add-1-novel-021,novel,paraphrase,0,1
+pack4,24,en-0-2000-add-1-novel-021,novel,paraphrase,0,1
+pack4,25,en-0-2000-set-0-familiar-120,familiar,training style,0,1
+pack4,26,en-0-2000-set-0-familiar-120,familiar,training style,0,1
+pack4,27,en-0-2000-set-0-novel-120,novel,training style,0,1
+pack4,28,en-0-2000-set-0-novel-120,novel,training style,0,1
+pack4,29,en-0-2000-set-1-familiar-102,familiar,paraphrase,0,1
+pack4,30,en-0-2000-set-1-familiar-102,familiar,paraphrase,0,1
+pack4,31,en-0-2000-set-1-novel-102,novel,paraphrase,0,1
+pack4,32,en-0-2000-set-1-novel-102,novel,paraphrase,0,1
+pack4,33,en-1-1000-add-0-familiar-210,familiar,training style,0,1
+pack4,34,en-1-1000-add-0-familiar-210,familiar,training style,0,1
+pack4,35,en-1-1000-add-0-novel-210,novel,training style,0,1
+pack4,36,en-1-1000-add-0-novel-210,novel,training style,0,1
+pack4,37,en-1-1000-add-1-familiar-201,familiar,paraphrase,0,1
+pack4,38,en-1-1000-add-1-familiar-201,familiar,paraphrase,0,1
+pack4,39,en-1-1000-add-1-novel-201,novel,paraphrase,0,1
+pack4,40,en-1-1000-add-1-novel-201,novel,paraphrase,0,1
+pack4,41,en-1-1000-set-0-familiar-012,familiar,training style,0,1
+pack4,42,en-1-1000-set-0-familiar-012,familiar,training style,0,1
+pack4,43,en-1-1000-set-0-novel-012,novel,training style,0,1
+pack4,44,en-1-1000-set-0-novel-012,novel,training style,0,1
+pack4,45,en-1-1000-set-1-familiar-021,familiar,paraphrase,0,1
+pack4,46,en-1-1000-set-1-familiar-021,familiar,paraphrase,0,1
+pack4,47,en-1-1000-set-1-novel-021,novel,paraphrase,0,1
+pack4,48,en-1-1000-set-1-novel-021,novel,paraphrase,0,1
+pack4,49,en-1-2000-add-0-familiar-012,familiar,training style,0,1
+pack4,50,en-1-2000-add-0-familiar-012,familiar,training style,0,1
+pack4,51,en-1-2000-add-0-novel-012,novel,training style,0,1
+pack4,52,en-1-2000-add-0-novel-012,novel,training style,0,1
+pack4,53,en-1-2000-add-1-familiar-120,familiar,paraphrase,0,1
+pack4,54,en-1-2000-add-1-familiar-120,familiar,paraphrase,0,1
+pack4,55,en-1-2000-add-1-novel-120,novel,paraphrase,0,1
+pack4,56,en-1-2000-add-1-novel-120,novel,paraphrase,0,1
+pack4,57,en-1-2000-set-0-familiar-102,familiar,training style,0,1
+pack4,58,en-1-2000-set-0-familiar-102,familiar,training style,0,1
+pack4,59,en-1-2000-set-0-novel-102,novel,training style,0,1
+pack4,60,en-1-2000-set-0-novel-102,novel,training style,0,1
+pack4,61,en-1-2000-set-1-familiar-012,familiar,paraphrase,0,1
+pack4,62,en-1-2000-set-1-familiar-012,familiar,paraphrase,0,1
+pack4,63,en-1-2000-set-1-novel-012,novel,paraphrase,0,1
+pack4,64,en-1-2000-set-1-novel-012,novel,paraphrase,0,1
+pack4,65,hi-0-1000-add-0-familiar-210,familiar,training style,0,1
+pack4,66,hi-0-1000-add-0-familiar-210,familiar,training style,0,1
+pack4,67,hi-0-1000-add-0-novel-210,novel,training style,0,1
+pack4,68,hi-0-1000-add-0-novel-210,novel,training style,0,1
+pack4,69,hi-0-1000-add-1-familiar-012,familiar,paraphrase,0,1
+pack4,70,hi-0-1000-add-1-familiar-012,familiar,paraphrase,0,1
+pack4,71,hi-0-1000-add-1-novel-012,novel,paraphrase,0,1
+pack4,72,hi-0-1000-add-1-novel-012,novel,paraphrase,0,1
+pack4,73,hi-0-1000-set-0-familiar-120,familiar,training style,0,1
+pack4,74,hi-0-1000-set-0-familiar-120,familiar,training style,0,1
+pack4,75,hi-0-1000-set-0-novel-120,novel,training style,0,1
+pack4,76,hi-0-1000-set-0-novel-120,novel,training style,0,1
+pack4,77,hi-0-1000-set-1-familiar-012,familiar,paraphrase,0,1
+pack4,78,hi-0-1000-set-1-familiar-012,familiar,paraphrase,0,1
+pack4,79,hi-0-1000-set-1-novel-012,novel,paraphrase,0,1
+pack4,80,hi-0-1000-set-1-novel-012,novel,paraphrase,0,1
+pack4,81,hi-0-2000-add-0-familiar-102,familiar,training style,0,1
+pack4,82,hi-0-2000-add-0-familiar-102,familiar,training style,0,1
+pack4,83,hi-0-2000-add-0-novel-102,novel,training style,0,1
+pack4,84,hi-0-2000-add-0-novel-102,novel,training style,0,1
+pack4,85,hi-0-2000-add-1-familiar-102,familiar,paraphrase,0,1
+pack4,86,hi-0-2000-add-1-familiar-102,familiar,paraphrase,0,1
+pack4,87,hi-0-2000-add-1-novel-102,novel,paraphrase,0,1
+pack4,88,hi-0-2000-add-1-novel-102,novel,paraphrase,0,1
+pack4,89,hi-0-2000-set-0-familiar-210,familiar,training style,0,1
+pack4,90,hi-0-2000-set-0-familiar-210,familiar,training style,0,1
+pack4,91,hi-0-2000-set-0-novel-210,novel,training style,0,1
+pack4,92,hi-0-2000-set-0-novel-210,novel,training style,0,1
+pack4,93,hi-0-2000-set-1-familiar-201,familiar,paraphrase,0,1
+pack4,94,hi-0-2000-set-1-familiar-201,familiar,paraphrase,0,1
+pack4,95,hi-0-2000-set-1-novel-201,novel,paraphrase,0,1
+pack4,96,hi-0-2000-set-1-novel-201,novel,paraphrase,0,1
+pack4,97,hi-1-1000-add-0-familiar-201,familiar,training style,0,1
+pack4,98,hi-1-1000-add-0-familiar-201,familiar,training style,0,1
+pack4,99,hi-1-1000-add-0-novel-201,novel,training style,0,1
+pack4,100,hi-1-1000-add-0-novel-201,novel,training style,0,1
+pack4,101,hi-1-1000-add-1-familiar-120,familiar,paraphrase,0,1
+pack4,102,hi-1-1000-add-1-familiar-120,familiar,paraphrase,0,1
+pack4,103,hi-1-1000-add-1-novel-120,novel,paraphrase,0,1
+pack4,104,hi-1-1000-add-1-novel-120,novel,paraphrase,0,1
+pack4,105,hi-1-1000-set-0-familiar-201,familiar,training style,0,1
+pack4,106,hi-1-1000-set-0-familiar-201,familiar,training style,0,1
+pack4,107,hi-1-1000-set-0-novel-201,novel,training style,0,1
+pack4,108,hi-1-1000-set-0-novel-201,novel,training style,0,1
+pack4,109,hi-1-1000-set-1-familiar-201,familiar,paraphrase,0,1
+pack4,110,hi-1-1000-set-1-familiar-201,familiar,paraphrase,0,1
+pack4,111,hi-1-1000-set-1-novel-201,novel,paraphrase,0,1
+pack4,112,hi-1-1000-set-1-novel-201,novel,paraphrase,0,1
+pack4,113,hi-1-2000-add-0-familiar-210,familiar,training style,0,1
+pack4,114,hi-1-2000-add-0-familiar-210,familiar,training style,0,1
+pack4,115,hi-1-2000-add-0-novel-210,novel,training style,0,1
+pack4,116,hi-1-2000-add-0-novel-210,novel,training style,0,1
+pack4,117,hi-1-2000-add-1-familiar-021,familiar,paraphrase,0,1
+pack4,118,hi-1-2000-add-1-familiar-021,familiar,paraphrase,0,1
+pack4,119,hi-1-2000-add-1-novel-021,novel,paraphrase,0,1
+pack4,120,hi-1-2000-add-1-novel-021,novel,paraphrase,0,1
+pack4,121,hi-1-2000-set-0-familiar-102,familiar,training style,0,1
+pack4,122,hi-1-2000-set-0-familiar-102,familiar,training style,0,1
+pack4,123,hi-1-2000-set-0-novel-102,novel,training style,0,1
+pack4,124,hi-1-2000-set-0-novel-102,novel,training style,0,1
+pack4,125,hi-1-2000-set-1-familiar-012,familiar,paraphrase,0,0
+pack4,126,hi-1-2000-set-1-familiar-012,familiar,paraphrase,0,1
+pack4,127,hi-1-2000-set-1-novel-012,novel,paraphrase,0,0
+pack4,128,hi-1-2000-set-1-novel-012,novel,paraphrase,0,0
+pack4,129,mr-0-1000-add-0-familiar-201,familiar,training style,0,1
+pack4,130,mr-0-1000-add-0-familiar-201,familiar,training style,0,1
+pack4,131,mr-0-1000-add-0-novel-201,novel,training style,0,1
+pack4,132,mr-0-1000-add-0-novel-201,novel,training style,0,1
+pack4,133,mr-0-1000-add-1-familiar-021,familiar,paraphrase,0,1
+pack4,134,mr-0-1000-add-1-familiar-021,familiar,paraphrase,0,1
+pack4,135,mr-0-1000-add-1-novel-021,novel,paraphrase,0,1
+pack4,136,mr-0-1000-add-1-novel-021,novel,paraphrase,0,1
+pack4,137,mr-0-1000-set-0-familiar-120,familiar,training style,0,1
+pack4,138,mr-0-1000-set-0-familiar-120,familiar,training style,0,1
+pack4,139,mr-0-1000-set-0-novel-120,novel,training style,0,1
+pack4,140,mr-0-1000-set-0-novel-120,novel,training style,0,1
+pack4,141,mr-0-1000-set-1-familiar-210,familiar,paraphrase,0,1
+pack4,142,mr-0-1000-set-1-familiar-210,familiar,paraphrase,0,1
+pack4,143,mr-0-1000-set-1-novel-210,novel,paraphrase,0,1
+pack4,144,mr-0-1000-set-1-novel-210,novel,paraphrase,0,1
+pack4,145,mr-0-2000-add-0-familiar-102,familiar,training style,0,1
+pack4,146,mr-0-2000-add-0-familiar-102,familiar,training style,0,1
+pack4,147,mr-0-2000-add-0-novel-102,novel,training style,0,1
+pack4,148,mr-0-2000-add-0-novel-102,novel,training style,0,1
+pack4,149,mr-0-2000-add-1-familiar-210,familiar,paraphrase,0,1
+pack4,150,mr-0-2000-add-1-familiar-210,familiar,paraphrase,0,1
+pack4,151,mr-0-2000-add-1-novel-210,novel,paraphrase,0,1
+pack4,152,mr-0-2000-add-1-novel-210,novel,paraphrase,0,1
+pack4,153,mr-0-2000-set-0-familiar-012,familiar,training style,0,1
+pack4,154,mr-0-2000-set-0-familiar-012,familiar,training style,0,1
+pack4,155,mr-0-2000-set-0-novel-012,novel,training style,0,1
+pack4,156,mr-0-2000-set-0-novel-012,novel,training style,0,1
+pack4,157,mr-0-2000-set-1-familiar-102,familiar,paraphrase,0,0
+pack4,158,mr-0-2000-set-1-familiar-102,familiar,paraphrase,0,0
+pack4,159,mr-0-2000-set-1-novel-102,novel,paraphrase,0,0
+pack4,160,mr-0-2000-set-1-novel-102,novel,paraphrase,0,0
+pack4,161,mr-1-1000-add-0-familiar-210,familiar,training style,0,1
+pack4,162,mr-1-1000-add-0-familiar-210,familiar,training style,0,1
+pack4,163,mr-1-1000-add-0-novel-210,novel,training style,0,1
+pack4,164,mr-1-1000-add-0-novel-210,novel,training style,0,1
+pack4,165,mr-1-1000-add-1-familiar-201,familiar,paraphrase,0,1
+pack4,166,mr-1-1000-add-1-familiar-201,familiar,paraphrase,0,1
+pack4,167,mr-1-1000-add-1-novel-201,novel,paraphrase,0,1
+pack4,168,mr-1-1000-add-1-novel-201,novel,paraphrase,0,1
+pack4,169,mr-1-1000-set-0-familiar-210,familiar,training style,0,1
+pack4,170,mr-1-1000-set-0-familiar-210,familiar,training style,0,1
+pack4,171,mr-1-1000-set-0-novel-210,novel,training style,0,1
+pack4,172,mr-1-1000-set-0-novel-210,novel,training style,0,1
+pack4,173,mr-1-1000-set-1-familiar-210,familiar,paraphrase,0,1
+pack4,174,mr-1-1000-set-1-familiar-210,familiar,paraphrase,0,1
+pack4,175,mr-1-1000-set-1-novel-210,novel,paraphrase,0,1
+pack4,176,mr-1-1000-set-1-novel-210,novel,paraphrase,0,1
+pack4,177,mr-1-2000-add-0-familiar-201,familiar,training style,0,1
+pack4,178,mr-1-2000-add-0-familiar-201,familiar,training style,0,1
+pack4,179,mr-1-2000-add-0-novel-201,novel,training style,0,1
+pack4,180,mr-1-2000-add-0-novel-201,novel,training style,0,1
+pack4,181,mr-1-2000-add-1-familiar-210,familiar,paraphrase,0,0
+pack4,182,mr-1-2000-add-1-familiar-210,familiar,paraphrase,0,0
+pack4,183,mr-1-2000-add-1-novel-210,novel,paraphrase,0,1
+pack4,184,mr-1-2000-add-1-novel-210,novel,paraphrase,0,1
+pack4,185,mr-1-2000-set-0-familiar-102,familiar,training style,0,1
+pack4,186,mr-1-2000-set-0-familiar-102,familiar,training style,0,1
+pack4,187,mr-1-2000-set-0-novel-102,novel,training style,0,1
+pack4,188,mr-1-2000-set-0-novel-102,novel,training style,0,1
+pack4,189,mr-1-2000-set-1-familiar-201,familiar,paraphrase,0,0
+pack4,190,mr-1-2000-set-1-familiar-201,familiar,paraphrase,0,1
+pack4,191,mr-1-2000-set-1-novel-201,novel,paraphrase,0,1
+pack4,192,mr-1-2000-set-1-novel-201,novel,paraphrase,0,0
+pack4,193,mix-0-1000-add-0-familiar-210,familiar,training style,0,1
+pack4,194,mix-0-1000-add-0-familiar-210,familiar,training style,0,1
+pack4,195,mix-0-1000-add-0-novel-210,novel,training style,0,1
+pack4,196,mix-0-1000-add-0-novel-210,novel,training style,0,1
+pack4,197,mix-0-1000-add-1-familiar-120,familiar,paraphrase,0,1
+pack4,198,mix-0-1000-add-1-familiar-120,familiar,paraphrase,0,1
+pack4,199,mix-0-1000-add-1-novel-120,novel,paraphrase,0,1
+pack4,200,mix-0-1000-add-1-novel-120,novel,paraphrase,0,1
+pack4,201,mix-0-1000-set-0-familiar-210,familiar,training style,0,1
+pack4,202,mix-0-1000-set-0-familiar-210,familiar,training style,0,1
+pack4,203,mix-0-1000-set-0-novel-210,novel,training style,0,1
+pack4,204,mix-0-1000-set-0-novel-210,novel,training style,0,1
+pack4,205,mix-0-1000-set-1-familiar-210,familiar,paraphrase,0,1
+pack4,206,mix-0-1000-set-1-familiar-210,familiar,paraphrase,0,1
+pack4,207,mix-0-1000-set-1-novel-210,novel,paraphrase,0,1
+pack4,208,mix-0-1000-set-1-novel-210,novel,paraphrase,0,1
+pack4,209,mix-0-2000-add-0-familiar-210,familiar,training style,0,1
+pack4,210,mix-0-2000-add-0-familiar-210,familiar,training style,0,1
+pack4,211,mix-0-2000-add-0-novel-210,novel,training style,0,1
+pack4,212,mix-0-2000-add-0-novel-210,novel,training style,0,1
+pack4,213,mix-0-2000-add-1-familiar-012,familiar,paraphrase,0,1
+pack4,214,mix-0-2000-add-1-familiar-012,familiar,paraphrase,0,1
+pack4,215,mix-0-2000-add-1-novel-012,novel,paraphrase,0,1
+pack4,216,mix-0-2000-add-1-novel-012,novel,paraphrase,0,1
+pack4,217,mix-0-2000-set-0-familiar-021,familiar,training style,0,1
+pack4,218,mix-0-2000-set-0-familiar-021,familiar,training style,0,1
+pack4,219,mix-0-2000-set-0-novel-021,novel,training style,0,1
+pack4,220,mix-0-2000-set-0-novel-021,novel,training style,0,1
+pack4,221,mix-0-2000-set-1-familiar-120,familiar,paraphrase,0,1
+pack4,222,mix-0-2000-set-1-familiar-120,familiar,paraphrase,0,1
+pack4,223,mix-0-2000-set-1-novel-120,novel,paraphrase,0,1
+pack4,224,mix-0-2000-set-1-novel-120,novel,paraphrase,0,1
+pack4,225,mix-1-1000-add-0-familiar-201,familiar,training style,0,1
+pack4,226,mix-1-1000-add-0-familiar-201,familiar,training style,0,1
+pack4,227,mix-1-1000-add-0-novel-201,novel,training style,0,1
+pack4,228,mix-1-1000-add-0-novel-201,novel,training style,0,1
+pack4,229,mix-1-1000-add-1-familiar-210,familiar,paraphrase,0,1
+pack4,230,mix-1-1000-add-1-familiar-210,familiar,paraphrase,0,1
+pack4,231,mix-1-1000-add-1-novel-210,novel,paraphrase,0,1
+pack4,232,mix-1-1000-add-1-novel-210,novel,paraphrase,0,1
+pack4,233,mix-1-1000-set-0-familiar-210,familiar,training style,0,1
+pack4,234,mix-1-1000-set-0-familiar-210,familiar,training style,0,1
+pack4,235,mix-1-1000-set-0-novel-210,novel,training style,0,1
+pack4,236,mix-1-1000-set-0-novel-210,novel,training style,0,1
+pack4,237,mix-1-1000-set-1-familiar-102,familiar,paraphrase,0,1
+pack4,238,mix-1-1000-set-1-familiar-102,familiar,paraphrase,0,1
+pack4,239,mix-1-1000-set-1-novel-102,novel,paraphrase,0,1
+pack4,240,mix-1-1000-set-1-novel-102,novel,paraphrase,0,1
+pack4,241,mix-1-2000-add-0-familiar-210,familiar,training style,0,1
+pack4,242,mix-1-2000-add-0-familiar-210,familiar,training style,0,1
+pack4,243,mix-1-2000-add-0-novel-210,novel,training style,0,1
+pack4,244,mix-1-2000-add-0-novel-210,novel,training style,0,1
+pack4,245,mix-1-2000-add-1-familiar-021,familiar,paraphrase,0,1
+pack4,246,mix-1-2000-add-1-familiar-021,familiar,paraphrase,0,1
+pack4,247,mix-1-2000-add-1-novel-021,novel,paraphrase,0,1
+pack4,248,mix-1-2000-add-1-novel-021,novel,paraphrase,0,1
+pack4,249,mix-1-2000-set-0-familiar-102,familiar,training style,0,1
+pack4,250,mix-1-2000-set-0-familiar-102,familiar,training style,0,1
+pack4,251,mix-1-2000-set-0-novel-102,novel,training style,0,1
+pack4,252,mix-1-2000-set-0-novel-102,novel,training style,0,1
+pack4,253,mix-1-2000-set-1-familiar-012,familiar,paraphrase,0,1
+pack4,254,mix-1-2000-set-1-familiar-012,familiar,paraphrase,0,1
+pack4,255,mix-1-2000-set-1-novel-012,novel,paraphrase,0,1
+pack4,256,mix-1-2000-set-1-novel-012,novel,paraphrase,0,1
+new2,1,en-0-1000-add-0-familiar-120,familiar,training style,0,1
+new2,2,en-0-1000-add-0-familiar-120,familiar,training style,0,1
+new2,3,en-0-1000-add-0-novel-120,novel,training style,0,1
+new2,4,en-0-1000-add-0-novel-120,novel,training style,0,1
+new2,5,en-0-1000-add-1-familiar-210,familiar,paraphrase,0,1
+new2,6,en-0-1000-add-1-familiar-210,familiar,paraphrase,0,1
+new2,7,en-0-1000-add-1-novel-210,novel,paraphrase,0,1
+new2,8,en-0-1000-add-1-novel-210,novel,paraphrase,0,1
+new2,9,en-0-1000-set-0-familiar-210,familiar,training style,0,1
+new2,10,en-0-1000-set-0-familiar-210,familiar,training style,0,1
+new2,11,en-0-1000-set-0-novel-210,novel,training style,0,1
+new2,12,en-0-1000-set-0-novel-210,novel,training style,0,1
+new2,13,en-0-1000-set-1-familiar-210,familiar,paraphrase,0,1
+new2,14,en-0-1000-set-1-familiar-210,familiar,paraphrase,0,1
+new2,15,en-0-1000-set-1-novel-210,novel,paraphrase,0,1
+new2,16,en-0-1000-set-1-novel-210,novel,paraphrase,0,1
+new2,17,en-0-2000-add-0-familiar-102,familiar,training style,0,1
+new2,18,en-0-2000-add-0-familiar-102,familiar,training style,0,1
+new2,19,en-0-2000-add-0-novel-102,novel,training style,0,1
+new2,20,en-0-2000-add-0-novel-102,novel,training style,0,1
+new2,21,en-0-2000-add-1-familiar-021,familiar,paraphrase,0,1
+new2,22,en-0-2000-add-1-familiar-021,familiar,paraphrase,0,1
+new2,23,en-0-2000-add-1-novel-021,novel,paraphrase,0,1
+new2,24,en-0-2000-add-1-novel-021,novel,paraphrase,0,1
+new2,25,en-0-2000-set-0-familiar-120,familiar,training style,0,1
+new2,26,en-0-2000-set-0-familiar-120,familiar,training style,0,1
+new2,27,en-0-2000-set-0-novel-120,novel,training style,0,1
+new2,28,en-0-2000-set-0-novel-120,novel,training style,0,1
+new2,29,en-0-2000-set-1-familiar-102,familiar,paraphrase,0,1
+new2,30,en-0-2000-set-1-familiar-102,familiar,paraphrase,0,1
+new2,31,en-0-2000-set-1-novel-102,novel,paraphrase,0,1
+new2,32,en-0-2000-set-1-novel-102,novel,paraphrase,0,1
+new2,33,en-1-1000-add-0-familiar-210,familiar,training style,1,0
+new2,34,en-1-1000-add-0-familiar-210,familiar,training style,1,0
+new2,35,en-1-1000-add-0-novel-210,novel,training style,1,0
+new2,36,en-1-1000-add-0-novel-210,novel,training style,1,0
+new2,37,en-1-1000-add-1-familiar-201,familiar,paraphrase,0,1
+new2,38,en-1-1000-add-1-familiar-201,familiar,paraphrase,0,1
+new2,39,en-1-1000-add-1-novel-201,novel,paraphrase,0,1
+new2,40,en-1-1000-add-1-novel-201,novel,paraphrase,0,1
+new2,41,en-1-1000-set-0-familiar-012,familiar,training style,1,0
+new2,42,en-1-1000-set-0-familiar-012,familiar,training style,1,0
+new2,43,en-1-1000-set-0-novel-012,novel,training style,1,0
+new2,44,en-1-1000-set-0-novel-012,novel,training style,1,0
+new2,45,en-1-1000-set-1-familiar-021,familiar,paraphrase,0,1
+new2,46,en-1-1000-set-1-familiar-021,familiar,paraphrase,0,1
+new2,47,en-1-1000-set-1-novel-021,novel,paraphrase,0,1
+new2,48,en-1-1000-set-1-novel-021,novel,paraphrase,0,1
+new2,49,en-1-2000-add-0-familiar-012,familiar,training style,0,1
+new2,50,en-1-2000-add-0-familiar-012,familiar,training style,1,0
+new2,51,en-1-2000-add-0-novel-012,novel,training style,1,0
+new2,52,en-1-2000-add-0-novel-012,novel,training style,1,0
+new2,53,en-1-2000-add-1-familiar-120,familiar,paraphrase,0,1
+new2,54,en-1-2000-add-1-familiar-120,familiar,paraphrase,0,1
+new2,55,en-1-2000-add-1-novel-120,novel,paraphrase,0,1
+new2,56,en-1-2000-add-1-novel-120,novel,paraphrase,0,1
+new2,57,en-1-2000-set-0-familiar-102,familiar,training style,1,0
+new2,58,en-1-2000-set-0-familiar-102,familiar,training style,1,0
+new2,59,en-1-2000-set-0-novel-102,novel,training style,1,0
+new2,60,en-1-2000-set-0-novel-102,novel,training style,1,0
+new2,61,en-1-2000-set-1-familiar-012,familiar,paraphrase,0,1
+new2,62,en-1-2000-set-1-familiar-012,familiar,paraphrase,0,1
+new2,63,en-1-2000-set-1-novel-012,novel,paraphrase,0,1
+new2,64,en-1-2000-set-1-novel-012,novel,paraphrase,0,1
+new2,65,hi-0-1000-add-0-familiar-210,familiar,training style,0,1
+new2,66,hi-0-1000-add-0-familiar-210,familiar,training style,0,1
+new2,67,hi-0-1000-add-0-novel-210,novel,training style,0,1
+new2,68,hi-0-1000-add-0-novel-210,novel,training style,0,1
+new2,69,hi-0-1000-add-1-familiar-012,familiar,paraphrase,0,1
+new2,70,hi-0-1000-add-1-familiar-012,familiar,paraphrase,0,1
+new2,71,hi-0-1000-add-1-novel-012,novel,paraphrase,0,1
+new2,72,hi-0-1000-add-1-novel-012,novel,paraphrase,0,1
+new2,73,hi-0-1000-set-0-familiar-120,familiar,training style,0,1
+new2,74,hi-0-1000-set-0-familiar-120,familiar,training style,0,1
+new2,75,hi-0-1000-set-0-novel-120,novel,training style,0,1
+new2,76,hi-0-1000-set-0-novel-120,novel,training style,0,1
+new2,77,hi-0-1000-set-1-familiar-012,familiar,paraphrase,0,1
+new2,78,hi-0-1000-set-1-familiar-012,familiar,paraphrase,0,1
+new2,79,hi-0-1000-set-1-novel-012,novel,paraphrase,0,1
+new2,80,hi-0-1000-set-1-novel-012,novel,paraphrase,0,1
+new2,81,hi-0-2000-add-0-familiar-102,familiar,training style,1,0
+new2,82,hi-0-2000-add-0-familiar-102,familiar,training style,1,0
+new2,83,hi-0-2000-add-0-novel-102,novel,training style,0,1
+new2,84,hi-0-2000-add-0-novel-102,novel,training style,1,0
+new2,85,hi-0-2000-add-1-familiar-102,familiar,paraphrase,0,1
+new2,86,hi-0-2000-add-1-familiar-102,familiar,paraphrase,0,1
+new2,87,hi-0-2000-add-1-novel-102,novel,paraphrase,0,1
+new2,88,hi-0-2000-add-1-novel-102,novel,paraphrase,0,1
+new2,89,hi-0-2000-set-0-familiar-210,familiar,training style,0,1
+new2,90,hi-0-2000-set-0-familiar-210,familiar,training style,0,1
+new2,91,hi-0-2000-set-0-novel-210,novel,training style,0,1
+new2,92,hi-0-2000-set-0-novel-210,novel,training style,0,1
+new2,93,hi-0-2000-set-1-familiar-201,familiar,paraphrase,0,1
+new2,94,hi-0-2000-set-1-familiar-201,familiar,paraphrase,0,1
+new2,95,hi-0-2000-set-1-novel-201,novel,paraphrase,0,1
+new2,96,hi-0-2000-set-1-novel-201,novel,paraphrase,0,1
+new2,97,hi-1-1000-add-0-familiar-201,familiar,training style,1,0
+new2,98,hi-1-1000-add-0-familiar-201,familiar,training style,1,0
+new2,99,hi-1-1000-add-0-novel-201,novel,training style,0,1
+new2,100,hi-1-1000-add-0-novel-201,novel,training style,1,0
+new2,101,hi-1-1000-add-1-familiar-120,familiar,paraphrase,1,0
+new2,102,hi-1-1000-add-1-familiar-120,familiar,paraphrase,1,0
+new2,103,hi-1-1000-add-1-novel-120,novel,paraphrase,1,0
+new2,104,hi-1-1000-add-1-novel-120,novel,paraphrase,1,0
+new2,105,hi-1-1000-set-0-familiar-201,familiar,training style,0,1
+new2,106,hi-1-1000-set-0-familiar-201,familiar,training style,0,1
+new2,107,hi-1-1000-set-0-novel-201,novel,training style,0,1
+new2,108,hi-1-1000-set-0-novel-201,novel,training style,0,1
+new2,109,hi-1-1000-set-1-familiar-201,familiar,paraphrase,0,1
+new2,110,hi-1-1000-set-1-familiar-201,familiar,paraphrase,0,1
+new2,111,hi-1-1000-set-1-novel-201,novel,paraphrase,0,1
+new2,112,hi-1-1000-set-1-novel-201,novel,paraphrase,0,1
+new2,113,hi-1-2000-add-0-familiar-210,familiar,training style,1,0
+new2,114,hi-1-2000-add-0-familiar-210,familiar,training style,1,0
+new2,115,hi-1-2000-add-0-novel-210,novel,training style,1,0
+new2,116,hi-1-2000-add-0-novel-210,novel,training style,1,0
+new2,117,hi-1-2000-add-1-familiar-021,familiar,paraphrase,0,1
+new2,118,hi-1-2000-add-1-familiar-021,familiar,paraphrase,0,1
+new2,119,hi-1-2000-add-1-novel-021,novel,paraphrase,0,1
+new2,120,hi-1-2000-add-1-novel-021,novel,paraphrase,0,1
+new2,121,hi-1-2000-set-0-familiar-102,familiar,training style,0,1
+new2,122,hi-1-2000-set-0-familiar-102,familiar,training style,0,1
+new2,123,hi-1-2000-set-0-novel-102,novel,training style,0,1
+new2,124,hi-1-2000-set-0-novel-102,novel,training style,0,1
+new2,125,hi-1-2000-set-1-familiar-012,familiar,paraphrase,0,1
+new2,126,hi-1-2000-set-1-familiar-012,familiar,paraphrase,0,1
+new2,127,hi-1-2000-set-1-novel-012,novel,paraphrase,0,1
+new2,128,hi-1-2000-set-1-novel-012,novel,paraphrase,0,1
+new2,129,mr-0-1000-add-0-familiar-201,familiar,training style,0,1
+new2,130,mr-0-1000-add-0-familiar-201,familiar,training style,0,1
+new2,131,mr-0-1000-add-0-novel-201,novel,training style,0,1
+new2,132,mr-0-1000-add-0-novel-201,novel,training style,0,1
+new2,133,mr-0-1000-add-1-familiar-021,familiar,paraphrase,0,1
+new2,134,mr-0-1000-add-1-familiar-021,familiar,paraphrase,0,1
+new2,135,mr-0-1000-add-1-novel-021,novel,paraphrase,0,1
+new2,136,mr-0-1000-add-1-novel-021,novel,paraphrase,0,1
+new2,137,mr-0-1000-set-0-familiar-120,familiar,training style,0,1
+new2,138,mr-0-1000-set-0-familiar-120,familiar,training style,0,1
+new2,139,mr-0-1000-set-0-novel-120,novel,training style,0,1
+new2,140,mr-0-1000-set-0-novel-120,novel,training style,0,1
+new2,141,mr-0-1000-set-1-familiar-210,familiar,paraphrase,0,1
+new2,142,mr-0-1000-set-1-familiar-210,familiar,paraphrase,0,1
+new2,143,mr-0-1000-set-1-novel-210,novel,paraphrase,0,1
+new2,144,mr-0-1000-set-1-novel-210,novel,paraphrase,0,1
+new2,145,mr-0-2000-add-0-familiar-102,familiar,training style,0,1
+new2,146,mr-0-2000-add-0-familiar-102,familiar,training style,0,1
+new2,147,mr-0-2000-add-0-novel-102,novel,training style,0,1
+new2,148,mr-0-2000-add-0-novel-102,novel,training style,0,1
+new2,149,mr-0-2000-add-1-familiar-210,familiar,paraphrase,0,1
+new2,150,mr-0-2000-add-1-familiar-210,familiar,paraphrase,0,1
+new2,151,mr-0-2000-add-1-novel-210,novel,paraphrase,0,1
+new2,152,mr-0-2000-add-1-novel-210,novel,paraphrase,0,1
+new2,153,mr-0-2000-set-0-familiar-012,familiar,training style,0,1
+new2,154,mr-0-2000-set-0-familiar-012,familiar,training style,0,1
+new2,155,mr-0-2000-set-0-novel-012,novel,training style,0,1
+new2,156,mr-0-2000-set-0-novel-012,novel,training style,0,1
+new2,157,mr-0-2000-set-1-familiar-102,familiar,paraphrase,0,1
+new2,158,mr-0-2000-set-1-familiar-102,familiar,paraphrase,0,1
+new2,159,mr-0-2000-set-1-novel-102,novel,paraphrase,0,1
+new2,160,mr-0-2000-set-1-novel-102,novel,paraphrase,0,1
+new2,161,mr-1-1000-add-0-familiar-210,familiar,training style,0,1
+new2,162,mr-1-1000-add-0-familiar-210,familiar,training style,0,1
+new2,163,mr-1-1000-add-0-novel-210,novel,training style,0,1
+new2,164,mr-1-1000-add-0-novel-210,novel,training style,0,1
+new2,165,mr-1-1000-add-1-familiar-201,familiar,paraphrase,1,0
+new2,166,mr-1-1000-add-1-familiar-201,familiar,paraphrase,1,0
+new2,167,mr-1-1000-add-1-novel-201,novel,paraphrase,0,1
+new2,168,mr-1-1000-add-1-novel-201,novel,paraphrase,1,0
+new2,169,mr-1-1000-set-0-familiar-210,familiar,training style,0,1
+new2,170,mr-1-1000-set-0-familiar-210,familiar,training style,0,1
+new2,171,mr-1-1000-set-0-novel-210,novel,training style,0,1
+new2,172,mr-1-1000-set-0-novel-210,novel,training style,0,1
+new2,173,mr-1-1000-set-1-familiar-210,familiar,paraphrase,0,1
+new2,174,mr-1-1000-set-1-familiar-210,familiar,paraphrase,0,1
+new2,175,mr-1-1000-set-1-novel-210,novel,paraphrase,0,1
+new2,176,mr-1-1000-set-1-novel-210,novel,paraphrase,0,1
+new2,177,mr-1-2000-add-0-familiar-201,familiar,training style,0,1
+new2,178,mr-1-2000-add-0-familiar-201,familiar,training style,0,1
+new2,179,mr-1-2000-add-0-novel-201,novel,training style,0,1
+new2,180,mr-1-2000-add-0-novel-201,novel,training style,0,1
+new2,181,mr-1-2000-add-1-familiar-210,familiar,paraphrase,1,0
+new2,182,mr-1-2000-add-1-familiar-210,familiar,paraphrase,1,0
+new2,183,mr-1-2000-add-1-novel-210,novel,paraphrase,1,0
+new2,184,mr-1-2000-add-1-novel-210,novel,paraphrase,1,0
+new2,185,mr-1-2000-set-0-familiar-102,familiar,training style,0,1
+new2,186,mr-1-2000-set-0-familiar-102,familiar,training style,0,1
+new2,187,mr-1-2000-set-0-novel-102,novel,training style,0,1
+new2,188,mr-1-2000-set-0-novel-102,novel,training style,0,1
+new2,189,mr-1-2000-set-1-familiar-201,familiar,paraphrase,0,1
+new2,190,mr-1-2000-set-1-familiar-201,familiar,paraphrase,0,1
+new2,191,mr-1-2000-set-1-novel-201,novel,paraphrase,0,1
+new2,192,mr-1-2000-set-1-novel-201,novel,paraphrase,0,1
+new2,193,mix-0-1000-add-0-familiar-210,familiar,training style,0,1
+new2,194,mix-0-1000-add-0-familiar-210,familiar,training style,0,1
+new2,195,mix-0-1000-add-0-novel-210,novel,training style,0,1
+new2,196,mix-0-1000-add-0-novel-210,novel,training style,0,1
+new2,197,mix-0-1000-add-1-familiar-120,familiar,paraphrase,0,1
+new2,198,mix-0-1000-add-1-familiar-120,familiar,paraphrase,0,1
+new2,199,mix-0-1000-add-1-novel-120,novel,paraphrase,0,1
+new2,200,mix-0-1000-add-1-novel-120,novel,paraphrase,0,1
+new2,201,mix-0-1000-set-0-familiar-210,familiar,training style,0,1
+new2,202,mix-0-1000-set-0-familiar-210,familiar,training style,0,1
+new2,203,mix-0-1000-set-0-novel-210,novel,training style,0,1
+new2,204,mix-0-1000-set-0-novel-210,novel,training style,0,1
+new2,205,mix-0-1000-set-1-familiar-210,familiar,paraphrase,0,1
+new2,206,mix-0-1000-set-1-familiar-210,familiar,paraphrase,0,1
+new2,207,mix-0-1000-set-1-novel-210,novel,paraphrase,0,1
+new2,208,mix-0-1000-set-1-novel-210,novel,paraphrase,0,1
+new2,209,mix-0-2000-add-0-familiar-210,familiar,training style,0,1
+new2,210,mix-0-2000-add-0-familiar-210,familiar,training style,0,1
+new2,211,mix-0-2000-add-0-novel-210,novel,training style,0,1
+new2,212,mix-0-2000-add-0-novel-210,novel,training style,0,1
+new2,213,mix-0-2000-add-1-familiar-012,familiar,paraphrase,0,1
+new2,214,mix-0-2000-add-1-familiar-012,familiar,paraphrase,0,1
+new2,215,mix-0-2000-add-1-novel-012,novel,paraphrase,0,1
+new2,216,mix-0-2000-add-1-novel-012,novel,paraphrase,0,1
+new2,217,mix-0-2000-set-0-familiar-021,familiar,training style,0,1
+new2,218,mix-0-2000-set-0-familiar-021,familiar,training style,0,1
+new2,219,mix-0-2000-set-0-novel-021,novel,training style,0,1
+new2,220,mix-0-2000-set-0-novel-021,novel,training style,0,1
+new2,221,mix-0-2000-set-1-familiar-120,familiar,paraphrase,0,1
+new2,222,mix-0-2000-set-1-familiar-120,familiar,paraphrase,0,1
+new2,223,mix-0-2000-set-1-novel-120,novel,paraphrase,0,1
+new2,224,mix-0-2000-set-1-novel-120,novel,paraphrase,0,1
+new2,225,mix-1-1000-add-0-familiar-201,familiar,training style,0,1
+new2,226,mix-1-1000-add-0-familiar-201,familiar,training style,0,1
+new2,227,mix-1-1000-add-0-novel-201,novel,training style,0,1
+new2,228,mix-1-1000-add-0-novel-201,novel,training style,0,1
+new2,229,mix-1-1000-add-1-familiar-210,familiar,paraphrase,0,1
+new2,230,mix-1-1000-add-1-familiar-210,familiar,paraphrase,0,1
+new2,231,mix-1-1000-add-1-novel-210,novel,paraphrase,0,1
+new2,232,mix-1-1000-add-1-novel-210,novel,paraphrase,0,1
+new2,233,mix-1-1000-set-0-familiar-210,familiar,training style,0,1
+new2,234,mix-1-1000-set-0-familiar-210,familiar,training style,0,1
+new2,235,mix-1-1000-set-0-novel-210,novel,training style,0,1
+new2,236,mix-1-1000-set-0-novel-210,novel,training style,0,1
+new2,237,mix-1-1000-set-1-familiar-102,familiar,paraphrase,0,1
+new2,238,mix-1-1000-set-1-familiar-102,familiar,paraphrase,0,1
+new2,239,mix-1-1000-set-1-novel-102,novel,paraphrase,0,1
+new2,240,mix-1-1000-set-1-novel-102,novel,paraphrase,0,1
+new2,241,mix-1-2000-add-0-familiar-210,familiar,training style,0,1
+new2,242,mix-1-2000-add-0-familiar-210,familiar,training style,0,1
+new2,243,mix-1-2000-add-0-novel-210,novel,training style,0,1
+new2,244,mix-1-2000-add-0-novel-210,novel,training style,0,1
+new2,245,mix-1-2000-add-1-familiar-021,familiar,paraphrase,0,1
+new2,246,mix-1-2000-add-1-familiar-021,familiar,paraphrase,0,1
+new2,247,mix-1-2000-add-1-novel-021,novel,paraphrase,0,1
+new2,248,mix-1-2000-add-1-novel-021,novel,paraphrase,0,1
+new2,249,mix-1-2000-set-0-familiar-102,familiar,training style,0,1
+new2,250,mix-1-2000-set-0-familiar-102,familiar,training style,0,1
+new2,251,mix-1-2000-set-0-novel-102,novel,training style,0,1
+new2,252,mix-1-2000-set-0-novel-102,novel,training style,0,1
+new2,253,mix-1-2000-set-1-familiar-012,familiar,paraphrase,0,1
+new2,254,mix-1-2000-set-1-familiar-012,familiar,paraphrase,0,1
+new2,255,mix-1-2000-set-1-novel-012,novel,paraphrase,0,1
+new2,256,mix-1-2000-set-1-novel-012,novel,paraphrase,0,1
+catalogue,1,en-0-1000-add-0-familiar-120,familiar,training style,1,0
+catalogue,2,en-0-1000-add-0-familiar-120,familiar,training style,1,0
+catalogue,3,en-0-1000-add-0-novel-120,novel,training style,1,0
+catalogue,4,en-0-1000-add-0-novel-120,novel,training style,1,0
+catalogue,5,en-0-1000-add-1-familiar-210,familiar,paraphrase,0,1
+catalogue,6,en-0-1000-add-1-familiar-210,familiar,paraphrase,0,1
+catalogue,7,en-0-1000-add-1-novel-210,novel,paraphrase,0,1
+catalogue,8,en-0-1000-add-1-novel-210,novel,paraphrase,0,1
+catalogue,9,en-0-1000-set-0-familiar-210,familiar,training style,1,0
+catalogue,10,en-0-1000-set-0-familiar-210,familiar,training style,1,0
+catalogue,11,en-0-1000-set-0-novel-210,novel,training style,1,0
+catalogue,12,en-0-1000-set-0-novel-210,novel,training style,1,0
+catalogue,13,en-0-1000-set-1-familiar-210,familiar,paraphrase,0,1
+catalogue,14,en-0-1000-set-1-familiar-210,familiar,paraphrase,0,1
+catalogue,15,en-0-1000-set-1-novel-210,novel,paraphrase,0,1
+catalogue,16,en-0-1000-set-1-novel-210,novel,paraphrase,0,1
+catalogue,17,en-0-2000-add-0-familiar-102,familiar,training style,1,0
+catalogue,18,en-0-2000-add-0-familiar-102,familiar,training style,1,0
+catalogue,19,en-0-2000-add-0-novel-102,novel,training style,1,0
+catalogue,20,en-0-2000-add-0-novel-102,novel,training style,1,0
+catalogue,21,en-0-2000-add-1-familiar-021,familiar,paraphrase,0,1
+catalogue,22,en-0-2000-add-1-familiar-021,familiar,paraphrase,0,1
+catalogue,23,en-0-2000-add-1-novel-021,novel,paraphrase,0,1
+catalogue,24,en-0-2000-add-1-novel-021,novel,paraphrase,0,1
+catalogue,25,en-0-2000-set-0-familiar-120,familiar,training style,1,0
+catalogue,26,en-0-2000-set-0-familiar-120,familiar,training style,1,0
+catalogue,27,en-0-2000-set-0-novel-120,novel,training style,1,0
+catalogue,28,en-0-2000-set-0-novel-120,novel,training style,1,0
+catalogue,29,en-0-2000-set-1-familiar-102,familiar,paraphrase,0,1
+catalogue,30,en-0-2000-set-1-familiar-102,familiar,paraphrase,0,1
+catalogue,31,en-0-2000-set-1-novel-102,novel,paraphrase,0,1
+catalogue,32,en-0-2000-set-1-novel-102,novel,paraphrase,0,1
+catalogue,33,en-1-1000-add-0-familiar-210,familiar,training style,1,0
+catalogue,34,en-1-1000-add-0-familiar-210,familiar,training style,1,0
+catalogue,35,en-1-1000-add-0-novel-210,novel,training style,1,0
+catalogue,36,en-1-1000-add-0-novel-210,novel,training style,1,0
+catalogue,37,en-1-1000-add-1-familiar-201,familiar,paraphrase,0,1
+catalogue,38,en-1-1000-add-1-familiar-201,familiar,paraphrase,0,1
+catalogue,39,en-1-1000-add-1-novel-201,novel,paraphrase,0,1
+catalogue,40,en-1-1000-add-1-novel-201,novel,paraphrase,0,1
+catalogue,41,en-1-1000-set-0-familiar-012,familiar,training style,1,0
+catalogue,42,en-1-1000-set-0-familiar-012,familiar,training style,1,0
+catalogue,43,en-1-1000-set-0-novel-012,novel,training style,1,0
+catalogue,44,en-1-1000-set-0-novel-012,novel,training style,1,0
+catalogue,45,en-1-1000-set-1-familiar-021,familiar,paraphrase,0,1
+catalogue,46,en-1-1000-set-1-familiar-021,familiar,paraphrase,0,1
+catalogue,47,en-1-1000-set-1-novel-021,novel,paraphrase,0,1
+catalogue,48,en-1-1000-set-1-novel-021,novel,paraphrase,0,1
+catalogue,49,en-1-2000-add-0-familiar-012,familiar,training style,1,0
+catalogue,50,en-1-2000-add-0-familiar-012,familiar,training style,1,0
+catalogue,51,en-1-2000-add-0-novel-012,novel,training style,1,0
+catalogue,52,en-1-2000-add-0-novel-012,novel,training style,1,0
+catalogue,53,en-1-2000-add-1-familiar-120,familiar,paraphrase,0,1
+catalogue,54,en-1-2000-add-1-familiar-120,familiar,paraphrase,0,1
+catalogue,55,en-1-2000-add-1-novel-120,novel,paraphrase,0,1
+catalogue,56,en-1-2000-add-1-novel-120,novel,paraphrase,0,1
+catalogue,57,en-1-2000-set-0-familiar-102,familiar,training style,1,0
+catalogue,58,en-1-2000-set-0-familiar-102,familiar,training style,1,0
+catalogue,59,en-1-2000-set-0-novel-102,novel,training style,1,0
+catalogue,60,en-1-2000-set-0-novel-102,novel,training style,1,0
+catalogue,61,en-1-2000-set-1-familiar-012,familiar,paraphrase,0,1
+catalogue,62,en-1-2000-set-1-familiar-012,familiar,paraphrase,0,1
+catalogue,63,en-1-2000-set-1-novel-012,novel,paraphrase,0,1
+catalogue,64,en-1-2000-set-1-novel-012,novel,paraphrase,0,1
+catalogue,65,hi-0-1000-add-0-familiar-210,familiar,training style,1,0
+catalogue,66,hi-0-1000-add-0-familiar-210,familiar,training style,1,0
+catalogue,67,hi-0-1000-add-0-novel-210,novel,training style,1,0
+catalogue,68,hi-0-1000-add-0-novel-210,novel,training style,1,0
+catalogue,69,hi-0-1000-add-1-familiar-012,familiar,paraphrase,1,0
+catalogue,70,hi-0-1000-add-1-familiar-012,familiar,paraphrase,1,0
+catalogue,71,hi-0-1000-add-1-novel-012,novel,paraphrase,1,0
+catalogue,72,hi-0-1000-add-1-novel-012,novel,paraphrase,1,0
+catalogue,73,hi-0-1000-set-0-familiar-120,familiar,training style,1,0
+catalogue,74,hi-0-1000-set-0-familiar-120,familiar,training style,1,0
+catalogue,75,hi-0-1000-set-0-novel-120,novel,training style,1,0
+catalogue,76,hi-0-1000-set-0-novel-120,novel,training style,1,0
+catalogue,77,hi-0-1000-set-1-familiar-012,familiar,paraphrase,1,0
+catalogue,78,hi-0-1000-set-1-familiar-012,familiar,paraphrase,1,0
+catalogue,79,hi-0-1000-set-1-novel-012,novel,paraphrase,1,0
+catalogue,80,hi-0-1000-set-1-novel-012,novel,paraphrase,1,0
+catalogue,81,hi-0-2000-add-0-familiar-102,familiar,training style,1,0
+catalogue,82,hi-0-2000-add-0-familiar-102,familiar,training style,1,0
+catalogue,83,hi-0-2000-add-0-novel-102,novel,training style,1,0
+catalogue,84,hi-0-2000-add-0-novel-102,novel,training style,1,0
+catalogue,85,hi-0-2000-add-1-familiar-102,familiar,paraphrase,1,0
+catalogue,86,hi-0-2000-add-1-familiar-102,familiar,paraphrase,1,0
+catalogue,87,hi-0-2000-add-1-novel-102,novel,paraphrase,1,0
+catalogue,88,hi-0-2000-add-1-novel-102,novel,paraphrase,1,0
+catalogue,89,hi-0-2000-set-0-familiar-210,familiar,training style,1,0
+catalogue,90,hi-0-2000-set-0-familiar-210,familiar,training style,1,0
+catalogue,91,hi-0-2000-set-0-novel-210,novel,training style,1,0
+catalogue,92,hi-0-2000-set-0-novel-210,novel,training style,1,0
+catalogue,93,hi-0-2000-set-1-familiar-201,familiar,paraphrase,1,0
+catalogue,94,hi-0-2000-set-1-familiar-201,familiar,paraphrase,1,0
+catalogue,95,hi-0-2000-set-1-novel-201,novel,paraphrase,1,0
+catalogue,96,hi-0-2000-set-1-novel-201,novel,paraphrase,1,0
+catalogue,97,hi-1-1000-add-0-familiar-201,familiar,training style,1,0
+catalogue,98,hi-1-1000-add-0-familiar-201,familiar,training style,1,0
+catalogue,99,hi-1-1000-add-0-novel-201,novel,training style,1,0
+catalogue,100,hi-1-1000-add-0-novel-201,novel,training style,1,0
+catalogue,101,hi-1-1000-add-1-familiar-120,familiar,paraphrase,1,0
+catalogue,102,hi-1-1000-add-1-familiar-120,familiar,paraphrase,1,0
+catalogue,103,hi-1-1000-add-1-novel-120,novel,paraphrase,1,0
+catalogue,104,hi-1-1000-add-1-novel-120,novel,paraphrase,1,0
+catalogue,105,hi-1-1000-set-0-familiar-201,familiar,training style,1,0
+catalogue,106,hi-1-1000-set-0-familiar-201,familiar,training style,1,0
+catalogue,107,hi-1-1000-set-0-novel-201,novel,training style,1,0
+catalogue,108,hi-1-1000-set-0-novel-201,novel,training style,1,0
+catalogue,109,hi-1-1000-set-1-familiar-201,familiar,paraphrase,1,0
+catalogue,110,hi-1-1000-set-1-familiar-201,familiar,paraphrase,1,0
+catalogue,111,hi-1-1000-set-1-novel-201,novel,paraphrase,1,0
+catalogue,112,hi-1-1000-set-1-novel-201,novel,paraphrase,1,0
+catalogue,113,hi-1-2000-add-0-familiar-210,familiar,training style,1,0
+catalogue,114,hi-1-2000-add-0-familiar-210,familiar,training style,1,0
+catalogue,115,hi-1-2000-add-0-novel-210,novel,training style,1,0
+catalogue,116,hi-1-2000-add-0-novel-210,novel,training style,1,0
+catalogue,117,hi-1-2000-add-1-familiar-021,familiar,paraphrase,1,0
+catalogue,118,hi-1-2000-add-1-familiar-021,familiar,paraphrase,1,0
+catalogue,119,hi-1-2000-add-1-novel-021,novel,paraphrase,1,0
+catalogue,120,hi-1-2000-add-1-novel-021,novel,paraphrase,1,0
+catalogue,121,hi-1-2000-set-0-familiar-102,familiar,training style,1,0
+catalogue,122,hi-1-2000-set-0-familiar-102,familiar,training style,1,0
+catalogue,123,hi-1-2000-set-0-novel-102,novel,training style,1,0
+catalogue,124,hi-1-2000-set-0-novel-102,novel,training style,1,0
+catalogue,125,hi-1-2000-set-1-familiar-012,familiar,paraphrase,1,0
+catalogue,126,hi-1-2000-set-1-familiar-012,familiar,paraphrase,1,0
+catalogue,127,hi-1-2000-set-1-novel-012,novel,paraphrase,1,0
+catalogue,128,hi-1-2000-set-1-novel-012,novel,paraphrase,1,0
+catalogue,129,mr-0-1000-add-0-familiar-201,familiar,training style,1,0
+catalogue,130,mr-0-1000-add-0-familiar-201,familiar,training style,1,0
+catalogue,131,mr-0-1000-add-0-novel-201,novel,training style,1,0
+catalogue,132,mr-0-1000-add-0-novel-201,novel,training style,1,0
+catalogue,133,mr-0-1000-add-1-familiar-021,familiar,paraphrase,1,0
+catalogue,134,mr-0-1000-add-1-familiar-021,familiar,paraphrase,1,0
+catalogue,135,mr-0-1000-add-1-novel-021,novel,paraphrase,1,0
+catalogue,136,mr-0-1000-add-1-novel-021,novel,paraphrase,1,0
+catalogue,137,mr-0-1000-set-0-familiar-120,familiar,training style,1,0
+catalogue,138,mr-0-1000-set-0-familiar-120,familiar,training style,1,0
+catalogue,139,mr-0-1000-set-0-novel-120,novel,training style,1,0
+catalogue,140,mr-0-1000-set-0-novel-120,novel,training style,1,0
+catalogue,141,mr-0-1000-set-1-familiar-210,familiar,paraphrase,1,0
+catalogue,142,mr-0-1000-set-1-familiar-210,familiar,paraphrase,1,0
+catalogue,143,mr-0-1000-set-1-novel-210,novel,paraphrase,1,0
+catalogue,144,mr-0-1000-set-1-novel-210,novel,paraphrase,1,0
+catalogue,145,mr-0-2000-add-0-familiar-102,familiar,training style,1,0
+catalogue,146,mr-0-2000-add-0-familiar-102,familiar,training style,1,0
+catalogue,147,mr-0-2000-add-0-novel-102,novel,training style,1,0
+catalogue,148,mr-0-2000-add-0-novel-102,novel,training style,1,0
+catalogue,149,mr-0-2000-add-1-familiar-210,familiar,paraphrase,1,0
+catalogue,150,mr-0-2000-add-1-familiar-210,familiar,paraphrase,1,0
+catalogue,151,mr-0-2000-add-1-novel-210,novel,paraphrase,1,0
+catalogue,152,mr-0-2000-add-1-novel-210,novel,paraphrase,1,0
+catalogue,153,mr-0-2000-set-0-familiar-012,familiar,training style,1,0
+catalogue,154,mr-0-2000-set-0-familiar-012,familiar,training style,1,0
+catalogue,155,mr-0-2000-set-0-novel-012,novel,training style,1,0
+catalogue,156,mr-0-2000-set-0-novel-012,novel,training style,1,0
+catalogue,157,mr-0-2000-set-1-familiar-102,familiar,paraphrase,1,0
+catalogue,158,mr-0-2000-set-1-familiar-102,familiar,paraphrase,1,0
+catalogue,159,mr-0-2000-set-1-novel-102,novel,paraphrase,1,0
+catalogue,160,mr-0-2000-set-1-novel-102,novel,paraphrase,1,0
+catalogue,161,mr-1-1000-add-0-familiar-210,familiar,training style,1,0
+catalogue,162,mr-1-1000-add-0-familiar-210,familiar,training style,1,0
+catalogue,163,mr-1-1000-add-0-novel-210,novel,training style,1,0
+catalogue,164,mr-1-1000-add-0-novel-210,novel,training style,1,0
+catalogue,165,mr-1-1000-add-1-familiar-201,familiar,paraphrase,1,0
+catalogue,166,mr-1-1000-add-1-familiar-201,familiar,paraphrase,1,0
+catalogue,167,mr-1-1000-add-1-novel-201,novel,paraphrase,1,0
+catalogue,168,mr-1-1000-add-1-novel-201,novel,paraphrase,1,0
+catalogue,169,mr-1-1000-set-0-familiar-210,familiar,training style,1,0
+catalogue,170,mr-1-1000-set-0-familiar-210,familiar,training style,1,0
+catalogue,171,mr-1-1000-set-0-novel-210,novel,training style,1,0
+catalogue,172,mr-1-1000-set-0-novel-210,novel,training style,1,0
+catalogue,173,mr-1-1000-set-1-familiar-210,familiar,paraphrase,1,0
+catalogue,174,mr-1-1000-set-1-familiar-210,familiar,paraphrase,1,0
+catalogue,175,mr-1-1000-set-1-novel-210,novel,paraphrase,1,0
+catalogue,176,mr-1-1000-set-1-novel-210,novel,paraphrase,1,0
+catalogue,177,mr-1-2000-add-0-familiar-201,familiar,training style,1,0
+catalogue,178,mr-1-2000-add-0-familiar-201,familiar,training style,1,0
+catalogue,179,mr-1-2000-add-0-novel-201,novel,training style,1,0
+catalogue,180,mr-1-2000-add-0-novel-201,novel,training style,1,0
+catalogue,181,mr-1-2000-add-1-familiar-210,familiar,paraphrase,1,0
+catalogue,182,mr-1-2000-add-1-familiar-210,familiar,paraphrase,1,0
+catalogue,183,mr-1-2000-add-1-novel-210,novel,paraphrase,1,0
+catalogue,184,mr-1-2000-add-1-novel-210,novel,paraphrase,1,0
+catalogue,185,mr-1-2000-set-0-familiar-102,familiar,training style,1,0
+catalogue,186,mr-1-2000-set-0-familiar-102,familiar,training style,1,0
+catalogue,187,mr-1-2000-set-0-novel-102,novel,training style,1,0
+catalogue,188,mr-1-2000-set-0-novel-102,novel,training style,1,0
+catalogue,189,mr-1-2000-set-1-familiar-201,familiar,paraphrase,1,0
+catalogue,190,mr-1-2000-set-1-familiar-201,familiar,paraphrase,1,0
+catalogue,191,mr-1-2000-set-1-novel-201,novel,paraphrase,1,0
+catalogue,192,mr-1-2000-set-1-novel-201,novel,paraphrase,1,0
+catalogue,193,mix-0-1000-add-0-familiar-210,familiar,training style,1,0
+catalogue,194,mix-0-1000-add-0-familiar-210,familiar,training style,1,0
+catalogue,195,mix-0-1000-add-0-novel-210,novel,training style,1,0
+catalogue,196,mix-0-1000-add-0-novel-210,novel,training style,1,0
+catalogue,197,mix-0-1000-add-1-familiar-120,familiar,paraphrase,1,0
+catalogue,198,mix-0-1000-add-1-familiar-120,familiar,paraphrase,1,0
+catalogue,199,mix-0-1000-add-1-novel-120,novel,paraphrase,1,0
+catalogue,200,mix-0-1000-add-1-novel-120,novel,paraphrase,1,0
+catalogue,201,mix-0-1000-set-0-familiar-210,familiar,training style,1,0
+catalogue,202,mix-0-1000-set-0-familiar-210,familiar,training style,1,0
+catalogue,203,mix-0-1000-set-0-novel-210,novel,training style,1,0
+catalogue,204,mix-0-1000-set-0-novel-210,novel,training style,1,0
+catalogue,205,mix-0-1000-set-1-familiar-210,familiar,paraphrase,0,1
+catalogue,206,mix-0-1000-set-1-familiar-210,familiar,paraphrase,0,1
+catalogue,207,mix-0-1000-set-1-novel-210,novel,paraphrase,0,1
+catalogue,208,mix-0-1000-set-1-novel-210,novel,paraphrase,0,1
+catalogue,209,mix-0-2000-add-0-familiar-210,familiar,training style,1,0
+catalogue,210,mix-0-2000-add-0-familiar-210,familiar,training style,1,0
+catalogue,211,mix-0-2000-add-0-novel-210,novel,training style,1,0
+catalogue,212,mix-0-2000-add-0-novel-210,novel,training style,1,0
+catalogue,213,mix-0-2000-add-1-familiar-012,familiar,paraphrase,1,0
+catalogue,214,mix-0-2000-add-1-familiar-012,familiar,paraphrase,1,0
+catalogue,215,mix-0-2000-add-1-novel-012,novel,paraphrase,1,0
+catalogue,216,mix-0-2000-add-1-novel-012,novel,paraphrase,1,0
+catalogue,217,mix-0-2000-set-0-familiar-021,familiar,training style,1,0
+catalogue,218,mix-0-2000-set-0-familiar-021,familiar,training style,1,0
+catalogue,219,mix-0-2000-set-0-novel-021,novel,training style,1,0
+catalogue,220,mix-0-2000-set-0-novel-021,novel,training style,1,0
+catalogue,221,mix-0-2000-set-1-familiar-120,familiar,paraphrase,0,1
+catalogue,222,mix-0-2000-set-1-familiar-120,familiar,paraphrase,0,1
+catalogue,223,mix-0-2000-set-1-novel-120,novel,paraphrase,0,1
+catalogue,224,mix-0-2000-set-1-novel-120,novel,paraphrase,0,1
+catalogue,225,mix-1-1000-add-0-familiar-201,familiar,training style,1,0
+catalogue,226,mix-1-1000-add-0-familiar-201,familiar,training style,1,0
+catalogue,227,mix-1-1000-add-0-novel-201,novel,training style,1,0
+catalogue,228,mix-1-1000-add-0-novel-201,novel,training style,1,0
+catalogue,229,mix-1-1000-add-1-familiar-210,familiar,paraphrase,1,0
+catalogue,230,mix-1-1000-add-1-familiar-210,familiar,paraphrase,1,0
+catalogue,231,mix-1-1000-add-1-novel-210,novel,paraphrase,1,0
+catalogue,232,mix-1-1000-add-1-novel-210,novel,paraphrase,1,0
+catalogue,233,mix-1-1000-set-0-familiar-210,familiar,training style,1,0
+catalogue,234,mix-1-1000-set-0-familiar-210,familiar,training style,1,0
+catalogue,235,mix-1-1000-set-0-novel-210,novel,training style,1,0
+catalogue,236,mix-1-1000-set-0-novel-210,novel,training style,1,0
+catalogue,237,mix-1-1000-set-1-familiar-102,familiar,paraphrase,0,1
+catalogue,238,mix-1-1000-set-1-familiar-102,familiar,paraphrase,0,1
+catalogue,239,mix-1-1000-set-1-novel-102,novel,paraphrase,0,1
+catalogue,240,mix-1-1000-set-1-novel-102,novel,paraphrase,0,1
+catalogue,241,mix-1-2000-add-0-familiar-210,familiar,training style,1,0
+catalogue,242,mix-1-2000-add-0-familiar-210,familiar,training style,1,0
+catalogue,243,mix-1-2000-add-0-novel-210,novel,training style,1,0
+catalogue,244,mix-1-2000-add-0-novel-210,novel,training style,1,0
+catalogue,245,mix-1-2000-add-1-familiar-021,familiar,paraphrase,1,0
+catalogue,246,mix-1-2000-add-1-familiar-021,familiar,paraphrase,1,0
+catalogue,247,mix-1-2000-add-1-novel-021,novel,paraphrase,1,0
+catalogue,248,mix-1-2000-add-1-novel-021,novel,paraphrase,1,0
+catalogue,249,mix-1-2000-set-0-familiar-102,familiar,training style,1,0
+catalogue,250,mix-1-2000-set-0-familiar-102,familiar,training style,1,0
+catalogue,251,mix-1-2000-set-0-novel-102,novel,training style,1,0
+catalogue,252,mix-1-2000-set-0-novel-102,novel,training style,1,0
+catalogue,253,mix-1-2000-set-1-familiar-012,familiar,paraphrase,0,1
+catalogue,254,mix-1-2000-set-1-familiar-012,familiar,paraphrase,0,1
+catalogue,255,mix-1-2000-set-1-novel-012,novel,paraphrase,0,1
+catalogue,256,mix-1-2000-set-1-novel-012,novel,paraphrase,0,1
+revised,1,en-0-1000-add-0-familiar-120,familiar,training style,1,0
+revised,2,en-0-1000-add-0-familiar-120,familiar,training style,1,0
+revised,3,en-0-1000-add-0-novel-120,novel,training style,1,0
+revised,4,en-0-1000-add-0-novel-120,novel,training style,1,0
+revised,5,en-0-1000-add-1-familiar-210,familiar,paraphrase,1,0
+revised,6,en-0-1000-add-1-familiar-210,familiar,paraphrase,1,0
+revised,7,en-0-1000-add-1-novel-210,novel,paraphrase,1,0
+revised,8,en-0-1000-add-1-novel-210,novel,paraphrase,1,0
+revised,9,en-0-1000-set-0-familiar-210,familiar,training style,1,0
+revised,10,en-0-1000-set-0-familiar-210,familiar,training style,1,0
+revised,11,en-0-1000-set-0-novel-210,novel,training style,1,0
+revised,12,en-0-1000-set-0-novel-210,novel,training style,1,0
+revised,13,en-0-1000-set-1-familiar-210,familiar,paraphrase,1,0
+revised,14,en-0-1000-set-1-familiar-210,familiar,paraphrase,1,0
+revised,15,en-0-1000-set-1-novel-210,novel,paraphrase,1,0
+revised,16,en-0-1000-set-1-novel-210,novel,paraphrase,1,0
+revised,17,en-0-2000-add-0-familiar-102,familiar,training style,1,0
+revised,18,en-0-2000-add-0-familiar-102,familiar,training style,1,0
+revised,19,en-0-2000-add-0-novel-102,novel,training style,1,0
+revised,20,en-0-2000-add-0-novel-102,novel,training style,1,0
+revised,21,en-0-2000-add-1-familiar-021,familiar,paraphrase,1,0
+revised,22,en-0-2000-add-1-familiar-021,familiar,paraphrase,1,0
+revised,23,en-0-2000-add-1-novel-021,novel,paraphrase,1,0
+revised,24,en-0-2000-add-1-novel-021,novel,paraphrase,1,0
+revised,25,en-0-2000-set-0-familiar-120,familiar,training style,1,0
+revised,26,en-0-2000-set-0-familiar-120,familiar,training style,1,0
+revised,27,en-0-2000-set-0-novel-120,novel,training style,1,0
+revised,28,en-0-2000-set-0-novel-120,novel,training style,1,0
+revised,29,en-0-2000-set-1-familiar-102,familiar,paraphrase,1,0
+revised,30,en-0-2000-set-1-familiar-102,familiar,paraphrase,1,0
+revised,31,en-0-2000-set-1-novel-102,novel,paraphrase,1,0
+revised,32,en-0-2000-set-1-novel-102,novel,paraphrase,1,0
+revised,33,en-1-1000-add-0-familiar-210,familiar,training style,1,0
+revised,34,en-1-1000-add-0-familiar-210,familiar,training style,1,0
+revised,35,en-1-1000-add-0-novel-210,novel,training style,1,0
+revised,36,en-1-1000-add-0-novel-210,novel,training style,1,0
+revised,37,en-1-1000-add-1-familiar-201,familiar,paraphrase,1,0
+revised,38,en-1-1000-add-1-familiar-201,familiar,paraphrase,1,0
+revised,39,en-1-1000-add-1-novel-201,novel,paraphrase,1,0
+revised,40,en-1-1000-add-1-novel-201,novel,paraphrase,1,0
+revised,41,en-1-1000-set-0-familiar-012,familiar,training style,1,0
+revised,42,en-1-1000-set-0-familiar-012,familiar,training style,1,0
+revised,43,en-1-1000-set-0-novel-012,novel,training style,1,0
+revised,44,en-1-1000-set-0-novel-012,novel,training style,1,0
+revised,45,en-1-1000-set-1-familiar-021,familiar,paraphrase,1,0
+revised,46,en-1-1000-set-1-familiar-021,familiar,paraphrase,1,0
+revised,47,en-1-1000-set-1-novel-021,novel,paraphrase,1,0
+revised,48,en-1-1000-set-1-novel-021,novel,paraphrase,1,0
+revised,49,en-1-2000-add-0-familiar-012,familiar,training style,1,0
+revised,50,en-1-2000-add-0-familiar-012,familiar,training style,1,0
+revised,51,en-1-2000-add-0-novel-012,novel,training style,1,0
+revised,52,en-1-2000-add-0-novel-012,novel,training style,1,0
+revised,53,en-1-2000-add-1-familiar-120,familiar,paraphrase,1,0
+revised,54,en-1-2000-add-1-familiar-120,familiar,paraphrase,1,0
+revised,55,en-1-2000-add-1-novel-120,novel,paraphrase,1,0
+revised,56,en-1-2000-add-1-novel-120,novel,paraphrase,1,0
+revised,57,en-1-2000-set-0-familiar-102,familiar,training style,1,0
+revised,58,en-1-2000-set-0-familiar-102,familiar,training style,1,0
+revised,59,en-1-2000-set-0-novel-102,novel,training style,1,0
+revised,60,en-1-2000-set-0-novel-102,novel,training style,1,0
+revised,61,en-1-2000-set-1-familiar-012,familiar,paraphrase,1,0
+revised,62,en-1-2000-set-1-familiar-012,familiar,paraphrase,1,0
+revised,63,en-1-2000-set-1-novel-012,novel,paraphrase,1,0
+revised,64,en-1-2000-set-1-novel-012,novel,paraphrase,1,0
+revised,65,hi-0-1000-add-0-familiar-210,familiar,training style,1,0
+revised,66,hi-0-1000-add-0-familiar-210,familiar,training style,1,0
+revised,67,hi-0-1000-add-0-novel-210,novel,training style,1,0
+revised,68,hi-0-1000-add-0-novel-210,novel,training style,1,0
+revised,69,hi-0-1000-add-1-familiar-012,familiar,paraphrase,1,0
+revised,70,hi-0-1000-add-1-familiar-012,familiar,paraphrase,1,0
+revised,71,hi-0-1000-add-1-novel-012,novel,paraphrase,1,0
+revised,72,hi-0-1000-add-1-novel-012,novel,paraphrase,1,0
+revised,73,hi-0-1000-set-0-familiar-120,familiar,training style,1,0
+revised,74,hi-0-1000-set-0-familiar-120,familiar,training style,1,0
+revised,75,hi-0-1000-set-0-novel-120,novel,training style,1,0
+revised,76,hi-0-1000-set-0-novel-120,novel,training style,1,0
+revised,77,hi-0-1000-set-1-familiar-012,familiar,paraphrase,1,0
+revised,78,hi-0-1000-set-1-familiar-012,familiar,paraphrase,1,0
+revised,79,hi-0-1000-set-1-novel-012,novel,paraphrase,1,0
+revised,80,hi-0-1000-set-1-novel-012,novel,paraphrase,1,0
+revised,81,hi-0-2000-add-0-familiar-102,familiar,training style,1,0
+revised,82,hi-0-2000-add-0-familiar-102,familiar,training style,1,0
+revised,83,hi-0-2000-add-0-novel-102,novel,training style,1,0
+revised,84,hi-0-2000-add-0-novel-102,novel,training style,1,0
+revised,85,hi-0-2000-add-1-familiar-102,familiar,paraphrase,1,0
+revised,86,hi-0-2000-add-1-familiar-102,familiar,paraphrase,1,0
+revised,87,hi-0-2000-add-1-novel-102,novel,paraphrase,1,0
+revised,88,hi-0-2000-add-1-novel-102,novel,paraphrase,1,0
+revised,89,hi-0-2000-set-0-familiar-210,familiar,training style,1,0
+revised,90,hi-0-2000-set-0-familiar-210,familiar,training style,1,0
+revised,91,hi-0-2000-set-0-novel-210,novel,training style,1,0
+revised,92,hi-0-2000-set-0-novel-210,novel,training style,1,0
+revised,93,hi-0-2000-set-1-familiar-201,familiar,paraphrase,1,0
+revised,94,hi-0-2000-set-1-familiar-201,familiar,paraphrase,1,0
+revised,95,hi-0-2000-set-1-novel-201,novel,paraphrase,1,0
+revised,96,hi-0-2000-set-1-novel-201,novel,paraphrase,1,0
+revised,97,hi-1-1000-add-0-familiar-201,familiar,training style,1,0
+revised,98,hi-1-1000-add-0-familiar-201,familiar,training style,1,0
+revised,99,hi-1-1000-add-0-novel-201,novel,training style,1,0
+revised,100,hi-1-1000-add-0-novel-201,novel,training style,1,0
+revised,101,hi-1-1000-add-1-familiar-120,familiar,paraphrase,1,0
+revised,102,hi-1-1000-add-1-familiar-120,familiar,paraphrase,1,0
+revised,103,hi-1-1000-add-1-novel-120,novel,paraphrase,1,0
+revised,104,hi-1-1000-add-1-novel-120,novel,paraphrase,1,0
+revised,105,hi-1-1000-set-0-familiar-201,familiar,training style,1,0
+revised,106,hi-1-1000-set-0-familiar-201,familiar,training style,1,0
+revised,107,hi-1-1000-set-0-novel-201,novel,training style,1,0
+revised,108,hi-1-1000-set-0-novel-201,novel,training style,1,0
+revised,109,hi-1-1000-set-1-familiar-201,familiar,paraphrase,1,0
+revised,110,hi-1-1000-set-1-familiar-201,familiar,paraphrase,1,0
+revised,111,hi-1-1000-set-1-novel-201,novel,paraphrase,1,0
+revised,112,hi-1-1000-set-1-novel-201,novel,paraphrase,1,0
+revised,113,hi-1-2000-add-0-familiar-210,familiar,training style,1,0
+revised,114,hi-1-2000-add-0-familiar-210,familiar,training style,1,0
+revised,115,hi-1-2000-add-0-novel-210,novel,training style,1,0
+revised,116,hi-1-2000-add-0-novel-210,novel,training style,1,0
+revised,117,hi-1-2000-add-1-familiar-021,familiar,paraphrase,1,0
+revised,118,hi-1-2000-add-1-familiar-021,familiar,paraphrase,1,0
+revised,119,hi-1-2000-add-1-novel-021,novel,paraphrase,1,0
+revised,120,hi-1-2000-add-1-novel-021,novel,paraphrase,1,0
+revised,121,hi-1-2000-set-0-familiar-102,familiar,training style,1,0
+revised,122,hi-1-2000-set-0-familiar-102,familiar,training style,1,0
+revised,123,hi-1-2000-set-0-novel-102,novel,training style,1,0
+revised,124,hi-1-2000-set-0-novel-102,novel,training style,1,0
+revised,125,hi-1-2000-set-1-familiar-012,familiar,paraphrase,1,0
+revised,126,hi-1-2000-set-1-familiar-012,familiar,paraphrase,1,0
+revised,127,hi-1-2000-set-1-novel-012,novel,paraphrase,1,0
+revised,128,hi-1-2000-set-1-novel-012,novel,paraphrase,1,0
+revised,129,mr-0-1000-add-0-familiar-201,familiar,training style,1,0
+revised,130,mr-0-1000-add-0-familiar-201,familiar,training style,1,0
+revised,131,mr-0-1000-add-0-novel-201,novel,training style,1,0
+revised,132,mr-0-1000-add-0-novel-201,novel,training style,1,0
+revised,133,mr-0-1000-add-1-familiar-021,familiar,paraphrase,1,0
+revised,134,mr-0-1000-add-1-familiar-021,familiar,paraphrase,1,0
+revised,135,mr-0-1000-add-1-novel-021,novel,paraphrase,1,0
+revised,136,mr-0-1000-add-1-novel-021,novel,paraphrase,1,0
+revised,137,mr-0-1000-set-0-familiar-120,familiar,training style,1,0
+revised,138,mr-0-1000-set-0-familiar-120,familiar,training style,1,0
+revised,139,mr-0-1000-set-0-novel-120,novel,training style,1,0
+revised,140,mr-0-1000-set-0-novel-120,novel,training style,1,0
+revised,141,mr-0-1000-set-1-familiar-210,familiar,paraphrase,1,0
+revised,142,mr-0-1000-set-1-familiar-210,familiar,paraphrase,1,0
+revised,143,mr-0-1000-set-1-novel-210,novel,paraphrase,1,0
+revised,144,mr-0-1000-set-1-novel-210,novel,paraphrase,1,0
+revised,145,mr-0-2000-add-0-familiar-102,familiar,training style,1,0
+revised,146,mr-0-2000-add-0-familiar-102,familiar,training style,1,0
+revised,147,mr-0-2000-add-0-novel-102,novel,training style,1,0
+revised,148,mr-0-2000-add-0-novel-102,novel,training style,1,0
+revised,149,mr-0-2000-add-1-familiar-210,familiar,paraphrase,1,0
+revised,150,mr-0-2000-add-1-familiar-210,familiar,paraphrase,1,0
+revised,151,mr-0-2000-add-1-novel-210,novel,paraphrase,1,0
+revised,152,mr-0-2000-add-1-novel-210,novel,paraphrase,1,0
+revised,153,mr-0-2000-set-0-familiar-012,familiar,training style,1,0
+revised,154,mr-0-2000-set-0-familiar-012,familiar,training style,1,0
+revised,155,mr-0-2000-set-0-novel-012,novel,training style,1,0
+revised,156,mr-0-2000-set-0-novel-012,novel,training style,1,0
+revised,157,mr-0-2000-set-1-familiar-102,familiar,paraphrase,1,0
+revised,158,mr-0-2000-set-1-familiar-102,familiar,paraphrase,1,0
+revised,159,mr-0-2000-set-1-novel-102,novel,paraphrase,1,0
+revised,160,mr-0-2000-set-1-novel-102,novel,paraphrase,1,0
+revised,161,mr-1-1000-add-0-familiar-210,familiar,training style,1,0
+revised,162,mr-1-1000-add-0-familiar-210,familiar,training style,1,0
+revised,163,mr-1-1000-add-0-novel-210,novel,training style,1,0
+revised,164,mr-1-1000-add-0-novel-210,novel,training style,1,0
+revised,165,mr-1-1000-add-1-familiar-201,familiar,paraphrase,1,0
+revised,166,mr-1-1000-add-1-familiar-201,familiar,paraphrase,1,0
+revised,167,mr-1-1000-add-1-novel-201,novel,paraphrase,1,0
+revised,168,mr-1-1000-add-1-novel-201,novel,paraphrase,1,0
+revised,169,mr-1-1000-set-0-familiar-210,familiar,training style,1,0
+revised,170,mr-1-1000-set-0-familiar-210,familiar,training style,1,0
+revised,171,mr-1-1000-set-0-novel-210,novel,training style,1,0
+revised,172,mr-1-1000-set-0-novel-210,novel,training style,1,0
+revised,173,mr-1-1000-set-1-familiar-210,familiar,paraphrase,1,0
+revised,174,mr-1-1000-set-1-familiar-210,familiar,paraphrase,1,0
+revised,175,mr-1-1000-set-1-novel-210,novel,paraphrase,1,0
+revised,176,mr-1-1000-set-1-novel-210,novel,paraphrase,1,0
+revised,177,mr-1-2000-add-0-familiar-201,familiar,training style,1,0
+revised,178,mr-1-2000-add-0-familiar-201,familiar,training style,1,0
+revised,179,mr-1-2000-add-0-novel-201,novel,training style,1,0
+revised,180,mr-1-2000-add-0-novel-201,novel,training style,1,0
+revised,181,mr-1-2000-add-1-familiar-210,familiar,paraphrase,1,0
+revised,182,mr-1-2000-add-1-familiar-210,familiar,paraphrase,1,0
+revised,183,mr-1-2000-add-1-novel-210,novel,paraphrase,1,0
+revised,184,mr-1-2000-add-1-novel-210,novel,paraphrase,1,0
+revised,185,mr-1-2000-set-0-familiar-102,familiar,training style,1,0
+revised,186,mr-1-2000-set-0-familiar-102,familiar,training style,1,0
+revised,187,mr-1-2000-set-0-novel-102,novel,training style,1,0
+revised,188,mr-1-2000-set-0-novel-102,novel,training style,1,0
+revised,189,mr-1-2000-set-1-familiar-201,familiar,paraphrase,1,0
+revised,190,mr-1-2000-set-1-familiar-201,familiar,paraphrase,1,0
+revised,191,mr-1-2000-set-1-novel-201,novel,paraphrase,1,0
+revised,192,mr-1-2000-set-1-novel-201,novel,paraphrase,1,0
+revised,193,mix-0-1000-add-0-familiar-210,familiar,training style,1,0
+revised,194,mix-0-1000-add-0-familiar-210,familiar,training style,1,0
+revised,195,mix-0-1000-add-0-novel-210,novel,training style,1,0
+revised,196,mix-0-1000-add-0-novel-210,novel,training style,1,0
+revised,197,mix-0-1000-add-1-familiar-120,familiar,paraphrase,1,0
+revised,198,mix-0-1000-add-1-familiar-120,familiar,paraphrase,1,0
+revised,199,mix-0-1000-add-1-novel-120,novel,paraphrase,1,0
+revised,200,mix-0-1000-add-1-novel-120,novel,paraphrase,1,0
+revised,201,mix-0-1000-set-0-familiar-210,familiar,training style,1,0
+revised,202,mix-0-1000-set-0-familiar-210,familiar,training style,1,0
+revised,203,mix-0-1000-set-0-novel-210,novel,training style,1,0
+revised,204,mix-0-1000-set-0-novel-210,novel,training style,1,0
+revised,205,mix-0-1000-set-1-familiar-210,familiar,paraphrase,1,0
+revised,206,mix-0-1000-set-1-familiar-210,familiar,paraphrase,1,0
+revised,207,mix-0-1000-set-1-novel-210,novel,paraphrase,1,0
+revised,208,mix-0-1000-set-1-novel-210,novel,paraphrase,1,0
+revised,209,mix-0-2000-add-0-familiar-210,familiar,training style,1,0
+revised,210,mix-0-2000-add-0-familiar-210,familiar,training style,1,0
+revised,211,mix-0-2000-add-0-novel-210,novel,training style,1,0
+revised,212,mix-0-2000-add-0-novel-210,novel,training style,1,0
+revised,213,mix-0-2000-add-1-familiar-012,familiar,paraphrase,1,0
+revised,214,mix-0-2000-add-1-familiar-012,familiar,paraphrase,1,0
+revised,215,mix-0-2000-add-1-novel-012,novel,paraphrase,1,0
+revised,216,mix-0-2000-add-1-novel-012,novel,paraphrase,1,0
+revised,217,mix-0-2000-set-0-familiar-021,familiar,training style,1,0
+revised,218,mix-0-2000-set-0-familiar-021,familiar,training style,1,0
+revised,219,mix-0-2000-set-0-novel-021,novel,training style,1,0
+revised,220,mix-0-2000-set-0-novel-021,novel,training style,1,0
+revised,221,mix-0-2000-set-1-familiar-120,familiar,paraphrase,1,0
+revised,222,mix-0-2000-set-1-familiar-120,familiar,paraphrase,1,0
+revised,223,mix-0-2000-set-1-novel-120,novel,paraphrase,1,0
+revised,224,mix-0-2000-set-1-novel-120,novel,paraphrase,1,0
+revised,225,mix-1-1000-add-0-familiar-201,familiar,training style,1,0
+revised,226,mix-1-1000-add-0-familiar-201,familiar,training style,1,0
+revised,227,mix-1-1000-add-0-novel-201,novel,training style,1,0
+revised,228,mix-1-1000-add-0-novel-201,novel,training style,1,0
+revised,229,mix-1-1000-add-1-familiar-210,familiar,paraphrase,1,0
+revised,230,mix-1-1000-add-1-familiar-210,familiar,paraphrase,1,0
+revised,231,mix-1-1000-add-1-novel-210,novel,paraphrase,1,0
+revised,232,mix-1-1000-add-1-novel-210,novel,paraphrase,1,0
+revised,233,mix-1-1000-set-0-familiar-210,familiar,training style,1,0
+revised,234,mix-1-1000-set-0-familiar-210,familiar,training style,1,0
+revised,235,mix-1-1000-set-0-novel-210,novel,training style,1,0
+revised,236,mix-1-1000-set-0-novel-210,novel,training style,1,0
+revised,237,mix-1-1000-set-1-familiar-102,familiar,paraphrase,1,0
+revised,238,mix-1-1000-set-1-familiar-102,familiar,paraphrase,1,0
+revised,239,mix-1-1000-set-1-novel-102,novel,paraphrase,1,0
+revised,240,mix-1-1000-set-1-novel-102,novel,paraphrase,1,0
+revised,241,mix-1-2000-add-0-familiar-210,familiar,training style,1,0
+revised,242,mix-1-2000-add-0-familiar-210,familiar,training style,1,0
+revised,243,mix-1-2000-add-0-novel-210,novel,training style,1,0
+revised,244,mix-1-2000-add-0-novel-210,novel,training style,1,0
+revised,245,mix-1-2000-add-1-familiar-021,familiar,paraphrase,1,0
+revised,246,mix-1-2000-add-1-familiar-021,familiar,paraphrase,1,0
+revised,247,mix-1-2000-add-1-novel-021,novel,paraphrase,1,0
+revised,248,mix-1-2000-add-1-novel-021,novel,paraphrase,1,0
+revised,249,mix-1-2000-set-0-familiar-102,familiar,training style,1,0
+revised,250,mix-1-2000-set-0-familiar-102,familiar,training style,1,0
+revised,251,mix-1-2000-set-0-novel-102,novel,training style,1,0
+revised,252,mix-1-2000-set-0-novel-102,novel,training style,1,0
+revised,253,mix-1-2000-set-1-familiar-012,familiar,paraphrase,1,0
+revised,254,mix-1-2000-set-1-familiar-012,familiar,paraphrase,1,0
+revised,255,mix-1-2000-set-1-novel-012,novel,paraphrase,1,0
+revised,256,mix-1-2000-set-1-novel-012,novel,paraphrase,1,0

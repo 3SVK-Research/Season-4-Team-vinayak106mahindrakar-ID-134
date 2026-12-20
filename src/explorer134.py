@@ -2,6 +2,7 @@
 import json,csv
 from pathlib import Path
 from evaluate import load_rows
+from pack_policy import parse,combine
 rows=load_rows('data/pack.jsonl')
 models={'4B':'pack4','2B':'pack3'}
 if Path('results/new2-pack.metrics.json').exists():models['Pack 2B']='new2'
@@ -20,5 +21,22 @@ with open('../assets/decisions.csv',newline='') as f:
         c['reason']=x['reason']
         c['policies'][x['policy']]=[json.loads(x['command']),int(x['correct'])]
 assert all(len(c['policies'])==len(report) for c in cases)
+if 'Pack 2B' in runs:
+    summary=json.load(open('../assets/new2-pack.json'))['new2']
+    ds=list(csv.DictReader(open('../assets/new2-pack.csv')))
+    ds=[r for r in ds if r['model']=='new2']
+    for name,field in [('Pack 2B','route'),('Checked Pack 2B','checked')]:
+        pairs,groups={},{}
+        for i,(case,res) in enumerate(zip(cases,ds,strict=True)):
+            assert int(res['line'])==i+1
+            cmd=parse(case['raw']['Pack 2B'],case['cart'])
+            if field=='checked':cmd=combine(case['policies']['Catalogue'][0],cmd)
+            ok=int(res[field])
+            case['policies'][name]=[cmd,ok]
+            pairs.setdefault(res['pair'],[]).append(ok)
+            groups.setdefault(res['scenario'],[]).append(ok)
+        prefix='' if field=='route' else 'checked_'
+        report[name]={'overall':dict(correct=summary[field],shown=summary[prefix+'shown'],wrong=summary[prefix+'wrong'],
+            pairs=sum(map(all,pairs.values())),robust=sum(map(all,groups.values())))}
 bundle=json.dumps([report,cases],ensure_ascii=False,separators=(',',':')).replace('<',r'\u003c')
 Path('../assets/compare.html').write_text(Path('compare134.template').read_text().replace('/*DATA*/',bundle))

@@ -1,0 +1,39 @@
+"""Verify the private submission from a clean checkout. Standard library only."""
+import csv,hashlib,json,re,subprocess,sys,tempfile,shutil
+from pathlib import Path
+from xml.etree import ElementTree
+root=Path(__file__).resolve().parents[1]
+if not __debug__:raise RuntimeError('Run with Python assertions enabled')
+def digest(p):
+    return hashlib.sha256(p.read_bytes()).hexdigest()
+def checks(base,manifest):
+    for line in manifest.read_text().splitlines():
+        expected,name=line.split(None,1)
+        assert digest(base/name)==expected,name
+def files(base):
+    return {str(p.relative_to(base)):digest(p) for p in base.rglob('*') if p.is_file() and p.suffix not in ['.pyc'] and '.git' not in p.parts and '__pycache__' not in p.parts and 'checkpoints' not in p.parts}
+src=root/'src'
+assets=root/'assets'
+for name in ['benchmark','sample','transfer']:
+    checks(src,assets/(name+'.sha256'))
+checks(assets/'pack2',assets/'pack2/SHA256SUMS')
+meta=json.loads((assets/'autoscientist-pack2.json').read_text())
+assert meta['adapter_sha256']==digest(assets/'pack2/adapter_model.safetensors')
+assert meta['training_csv_sha256']==digest(src/'data/packtrain.csv')
+for p in [root/'README.md',root/'paper.md',assets/'models.md']:
+    for href in re.findall(r'\]\(([^)]+)\)',p.read_text()):
+        if not href.startswith('https://'):assert (p.parent/href.split('#')[0]).exists(),href
+ElementTree.parse(assets/'actionable.svg')
+with tempfile.TemporaryDirectory() as folder:
+    dest=Path(folder)/'study'
+    shutil.copytree(root,dest,ignore=shutil.ignore_patterns('.git','checkpoints','__pycache__','.venv','.env*'))
+    before=files(dest)
+    for entry in ['season_data.py','challenge134.py','followup.py prepare','transfer134.py make','train_packs.py verify',
+                  'test_pack.py','verify.py','study.py','sensitivity.py','boundary.py','regress.py','followup.py sample134 new2',
+                  'followup.py pack new2','transfer134.py score','figures.py','explorer134.py']:
+        r=subprocess.run([sys.executable,'-B',*entry.split()],cwd=dest/'src',capture_output=True,text=True)
+        if r.returncode:raise RuntimeError(entry+'\n'+r.stdout[-500:]+'\n'+r.stderr[-900:])
+        print('OK',entry, len(r.stdout.splitlines()) if entry=='verify.py' else '')
+    after=files(dest)
+    assert before==after,[p for p in set(before)|set(after) if before.get(p)!=after.get(p)]
+print('All data, scoring outputs, local links, model checksums and figures verified.')

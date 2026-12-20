@@ -1,0 +1,74 @@
+{
+  "overall": {
+    "n": 256,
+    "valid": 256,
+    "exact": 36,
+    "state": 36,
+    "ask": 220,
+    "collateral": 0
+  },
+  "en": {
+    "n": 64,
+    "valid": 64,
+    "exact": 15,
+    "state": 15,
+    "ask": 49,
+    "collateral": 0
+  },
+  "familiar": {
+    "n": 128,
+    "valid": 128,
+    "exact": 19,
+    "state": 19,
+    "ask": 109,
+    "collateral": 0
+  },
+  "gold_ok": {
+    "n": 256,
+    "valid": 256,
+    "exact": 36,
+    "state": 36,
+    "ask": 220,
+    "collateral": 0
+  },
+  "novel": {
+    "n": 128,
+    "valid": 128,
+    "exact": 17,
+    "state": 17,
+    "ask": 111,
+    "collateral": 0
+  },
+  "hi": {
+    "n": 64,
+    "valid": 64,
+    "exact": 14,
+    "state": 14,
+    "ask": 50,
+    "collateral": 0
+  },
+  "mr": {
+    "n": 64,
+    "valid": 64,
+    "exact": 7,
+    "state": 7,
+    "ask": 57,
+    "collateral": 0
+  },
+  "mix": {
+    "n": 64,
+    "valid": 64,
+    "exact": 0,
+    "state": 0,
+    "ask": 64,
+    "collateral": 0
+  },
+  "pairs": {
+    "n": 128,
+    "both": 16,
+    "state_pair_bootstrap_95": [
+      0.0859375,
+      0.203125
+    ]
+  }
+}

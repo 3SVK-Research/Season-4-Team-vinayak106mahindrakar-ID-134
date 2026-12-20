@@ -4,11 +4,19 @@
 
 [Research paper](paper.md) · [Adaption evidence](assets/models.md) · [Results](assets/report.json) · [Decisions](assets/decisions.csv)
 
+**New for Season 4** · [Pack 2B adapter](assets/pack2/) · [Matched experiment](assets/new2-pack.json) · [Offline comparison](assets/compare.html)
+
+The new model solved 566/960 synthetic requests versus 411/960 for the prior 2B adapter. Both older models agreed on 161 previews and got 78 of those wrong. Open the comparison to see why.
+
 In a basket with six bottles of apple nectar, “add 2 litres” means ten bottles at 500 mL or fourteen at 250 mL. The first two rows of [the benchmark](src/data/pack.jsonl) show this exact comparison. All experiments use simulated orders.
+
+![Actionable requests by model](assets/actionable.svg)
+
+On a second, all-actionable transfer probe, the new model solved 36/256 and asked questions on the remaining 220. The revised grammar handled all 256 controlled cases. [Probe results](assets/transfer.csv) · [Limits and interpretation](paper.md#transfer-probe-with-no-ambiguous-requests)
 
 ## Reproduce locally
 
-Use Python 3.10+ from the repository root. Scoring the saved model outputs requires no SDK, inference credits or GPU.
+From the repository root, run **`python3 src/check_submission.py`** with Python 3.10+ on macOS or Linux. It rebuilds evidence in a temporary copy, checks local links and the new adapter checksum, then compares regenerated files byte for byte. Allow about 150 MB of temporary space. For individual checks, use the commands below. Scoring the saved model outputs requires no SDK, inference credits or GPU.
 
 ```sh
 cd src
@@ -35,6 +43,10 @@ Run the extended checks from src. The last command requires Node.js 18+ with no 
 python3 train_packs.py verify
 python3 boundary.py
 python3 regress.py
+python3 followup.py sample134 new2
+python3 followup.py pack new2
+python3 transfer134.py score
+python3 figures.py
 python3 explorer134.py
 node test_explorer.cjs
 ```
@@ -42,4 +54,12 @@ node test_explorer.cjs
 All participant-created examples in this study are synthetic. Development used AI assistance for implementation, test generation and writing. Claims in the paper are tied to executable checks and archived predictions.
 
 Run `python3 sensitivity.py` from src for the paired-world diagnostics and ten-type cluster sensitivity analysis.
-\n## Follow-up protocol\n\nBefore checkpoint evaluation we selected one random order per scenario with seed 134 (160 rows, all 80 scenarios). This low-compute comparison preserves both worlds per pair. All controls will be rescored on exactly those prompts. If resources permit, run all six orders as a separate analysis. The primary outcome is strict execution against the previous 2B V3 model. For the new run the only training input is data/packtrain.csv. Run \`python3 followup.py prepare\` to reconstruct the matched subset.\n
+\n## Follow-up protocol\n\nBefore checkpoint evaluation we selected one random order per scenario with seed 134 (160 rows, all 80 scenarios). This low-compute comparison preserves both worlds per pair. All controls were rescored on exactly those prompts. All six orders were then evaluated separately. The primary outcome is strict execution against the previous 2B V3 model. For the new run the only training input is data/packtrain.csv. Run \`python3 followup.py prepare\` to reconstruct the matched subset.\n
+## Try a live correction
+
+From src, these two commands use the post-audit guard on the same text. The first previews three additional bottles. The second holds the basket unchanged. To compare a live model alongside the guard, append `--model checkpoints/pack-merged` after following [the merge guide](assets/models.md). This local tool writes no orders.
+
+```sh
+python3 try_order.py "Increase syrup by 900ml" --packs 250ml 300ml 500ml
+python3 try_order.py "Increase syrup by 900ml" --packs 250ml 400ml 500ml
+```

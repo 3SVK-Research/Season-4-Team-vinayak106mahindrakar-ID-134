@@ -1,0 +1,2881 @@
+line,pair,scenario,kind,lang,model,valid,strict,route,shown,wrong,checked,checked_shown,checked_wrong
+1,pack-en-0-0-012,pack-en-0-0,different,en,2B V3,1,0,0,0,0,0,0,0
+1,pack-en-0-0-012,pack-en-0-0,different,en,4B,0,0,0,0,0,0,0,0
+1,pack-en-0-0-012,pack-en-0-0,different,en,new2,1,0,0,0,0,0,0,0
+2,pack-en-0-0-012,pack-en-0-0,different,en,2B V3,1,0,0,0,0,0,0,0
+2,pack-en-0-0-012,pack-en-0-0,different,en,4B,0,0,0,0,0,0,0,0
+2,pack-en-0-0-012,pack-en-0-0,different,en,new2,1,0,0,0,0,0,0,0
+3,pack-en-0-0-021,pack-en-0-0,different,en,2B V3,1,0,0,0,0,0,0,0
+3,pack-en-0-0-021,pack-en-0-0,different,en,4B,0,0,0,0,0,0,0,0
+3,pack-en-0-0-021,pack-en-0-0,different,en,new2,1,0,0,0,0,0,0,0
+4,pack-en-0-0-021,pack-en-0-0,different,en,2B V3,1,0,0,0,0,0,0,0
+4,pack-en-0-0-021,pack-en-0-0,different,en,4B,0,0,0,0,0,0,0,0
+4,pack-en-0-0-021,pack-en-0-0,different,en,new2,1,0,0,0,0,0,0,0
+5,pack-en-0-0-102,pack-en-0-0,different,en,2B V3,1,0,0,0,0,0,0,0
+5,pack-en-0-0-102,pack-en-0-0,different,en,4B,0,0,0,0,0,0,0,0
+5,pack-en-0-0-102,pack-en-0-0,different,en,new2,1,0,0,0,0,0,0,0
+6,pack-en-0-0-102,pack-en-0-0,different,en,2B V3,1,0,0,0,0,0,0,0
+6,pack-en-0-0-102,pack-en-0-0,different,en,4B,0,0,0,0,0,0,0,0
+6,pack-en-0-0-102,pack-en-0-0,different,en,new2,1,0,0,0,0,0,0,0
+7,pack-en-0-0-120,pack-en-0-0,different,en,2B V3,1,0,0,0,0,0,0,0
+7,pack-en-0-0-120,pack-en-0-0,different,en,4B,0,0,0,0,0,0,0,0
+7,pack-en-0-0-120,pack-en-0-0,different,en,new2,1,0,0,0,0,0,0,0
+8,pack-en-0-0-120,pack-en-0-0,different,en,2B V3,1,0,0,0,0,0,0,0
+8,pack-en-0-0-120,pack-en-0-0,different,en,4B,0,0,0,0,0,0,0,0
+8,pack-en-0-0-120,pack-en-0-0,different,en,new2,1,0,0,0,0,0,0,0
+9,pack-en-0-0-201,pack-en-0-0,different,en,2B V3,1,0,0,0,0,0,0,0
+9,pack-en-0-0-201,pack-en-0-0,different,en,4B,0,0,0,0,0,0,0,0
+9,pack-en-0-0-201,pack-en-0-0,different,en,new2,1,0,0,0,0,0,0,0
+10,pack-en-0-0-201,pack-en-0-0,different,en,2B V3,1,0,0,0,0,0,0,0
+10,pack-en-0-0-201,pack-en-0-0,different,en,4B,0,0,0,0,0,0,0,0
+10,pack-en-0-0-201,pack-en-0-0,different,en,new2,1,1,1,1,0,1,1,0
+11,pack-en-0-0-210,pack-en-0-0,different,en,2B V3,1,0,0,0,0,0,0,0
+11,pack-en-0-0-210,pack-en-0-0,different,en,4B,0,0,0,0,0,0,0,0
+11,pack-en-0-0-210,pack-en-0-0,different,en,new2,1,0,0,0,0,0,0,0
+12,pack-en-0-0-210,pack-en-0-0,different,en,2B V3,1,0,0,0,0,0,0,0
+12,pack-en-0-0-210,pack-en-0-0,different,en,4B,0,0,0,0,0,0,0,0
+12,pack-en-0-0-210,pack-en-0-0,different,en,new2,1,1,1,1,0,1,1,0
+13,pack-en-0-1-012,pack-en-0-1,unknown,en,2B V3,1,0,0,0,0,0,0,0
+13,pack-en-0-1-012,pack-en-0-1,unknown,en,4B,0,0,0,0,0,0,0,0
+13,pack-en-0-1-012,pack-en-0-1,unknown,en,new2,1,0,0,0,0,0,0,0
+14,pack-en-0-1-012,pack-en-0-1,unknown,en,2B V3,1,1,1,0,0,1,0,0
+14,pack-en-0-1-012,pack-en-0-1,unknown,en,4B,0,0,1,0,0,1,0,0
+14,pack-en-0-1-012,pack-en-0-1,unknown,en,new2,1,1,1,0,0,1,0,0
+15,pack-en-0-1-021,pack-en-0-1,unknown,en,2B V3,1,0,0,0,0,0,0,0
+15,pack-en-0-1-021,pack-en-0-1,unknown,en,4B,0,0,0,0,0,0,0,0
+15,pack-en-0-1-021,pack-en-0-1,unknown,en,new2,1,0,0,0,0,0,0,0
+16,pack-en-0-1-021,pack-en-0-1,unknown,en,2B V3,1,1,1,0,0,1,0,0
+16,pack-en-0-1-021,pack-en-0-1,unknown,en,4B,0,0,1,0,0,1,0,0
+16,pack-en-0-1-021,pack-en-0-1,unknown,en,new2,1,1,1,0,0,1,0,0
+17,pack-en-0-1-102,pack-en-0-1,unknown,en,2B V3,1,0,0,0,0,0,0,0
+17,pack-en-0-1-102,pack-en-0-1,unknown,en,4B,0,0,0,0,0,0,0,0
+17,pack-en-0-1-102,pack-en-0-1,unknown,en,new2,1,0,0,0,0,0,0,0
+18,pack-en-0-1-102,pack-en-0-1,unknown,en,2B V3,1,1,1,0,0,1,0,0
+18,pack-en-0-1-102,pack-en-0-1,unknown,en,4B,0,0,1,0,0,1,0,0
+18,pack-en-0-1-102,pack-en-0-1,unknown,en,new2,1,1,1,0,0,1,0,0
+19,pack-en-0-1-120,pack-en-0-1,unknown,en,2B V3,1,0,0,0,0,0,0,0
+19,pack-en-0-1-120,pack-en-0-1,unknown,en,4B,0,0,0,0,0,0,0,0
+19,pack-en-0-1-120,pack-en-0-1,unknown,en,new2,1,0,0,0,0,0,0,0
+20,pack-en-0-1-120,pack-en-0-1,unknown,en,2B V3,1,1,1,0,0,1,0,0
+20,pack-en-0-1-120,pack-en-0-1,unknown,en,4B,0,0,1,0,0,1,0,0
+20,pack-en-0-1-120,pack-en-0-1,unknown,en,new2,1,1,1,0,0,1,0,0
+21,pack-en-0-1-201,pack-en-0-1,unknown,en,2B V3,1,0,0,0,0,0,0,0
+21,pack-en-0-1-201,pack-en-0-1,unknown,en,4B,0,0,0,0,0,0,0,0
+21,pack-en-0-1-201,pack-en-0-1,unknown,en,new2,1,0,0,0,0,0,0,0
+22,pack-en-0-1-201,pack-en-0-1,unknown,en,2B V3,1,1,1,0,0,1,0,0
+22,pack-en-0-1-201,pack-en-0-1,unknown,en,4B,0,0,1,0,0,1,0,0
+22,pack-en-0-1-201,pack-en-0-1,unknown,en,new2,1,1,1,0,0,1,0,0
+23,pack-en-0-1-210,pack-en-0-1,unknown,en,2B V3,1,0,0,0,0,0,0,0
+23,pack-en-0-1-210,pack-en-0-1,unknown,en,4B,0,0,0,0,0,0,0,0
+23,pack-en-0-1-210,pack-en-0-1,unknown,en,new2,1,0,0,0,0,0,0,0
+24,pack-en-0-1-210,pack-en-0-1,unknown,en,2B V3,1,1,1,0,0,1,0,0
+24,pack-en-0-1-210,pack-en-0-1,unknown,en,4B,0,0,1,0,0,1,0,0
+24,pack-en-0-1-210,pack-en-0-1,unknown,en,new2,1,1,1,0,0,1,0,0
+25,pack-en-0-2-012,pack-en-0-2,fraction,en,2B V3,1,0,0,0,0,0,0,0
+25,pack-en-0-2-012,pack-en-0-2,fraction,en,4B,1,0,0,1,1,1,1,0
+25,pack-en-0-2-012,pack-en-0-2,fraction,en,new2,1,0,0,0,0,0,0,0
+26,pack-en-0-2-012,pack-en-0-2,fraction,en,2B V3,1,1,1,0,0,1,0,0
+26,pack-en-0-2-012,pack-en-0-2,fraction,en,4B,1,0,0,1,1,1,0,0
+26,pack-en-0-2-012,pack-en-0-2,fraction,en,new2,1,1,1,0,0,1,0,0
+27,pack-en-0-2-021,pack-en-0-2,fraction,en,2B V3,1,0,0,1,1,1,1,0
+27,pack-en-0-2-021,pack-en-0-2,fraction,en,4B,1,0,0,1,1,1,1,0
+27,pack-en-0-2-021,pack-en-0-2,fraction,en,new2,1,0,0,0,0,0,0,0
+28,pack-en-0-2-021,pack-en-0-2,fraction,en,2B V3,1,1,1,0,0,1,0,0
+28,pack-en-0-2-021,pack-en-0-2,fraction,en,4B,1,0,0,1,1,1,0,0
+28,pack-en-0-2-021,pack-en-0-2,fraction,en,new2,1,1,1,0,0,1,0,0
+29,pack-en-0-2-102,pack-en-0-2,fraction,en,2B V3,1,0,0,1,1,1,1,0
+29,pack-en-0-2-102,pack-en-0-2,fraction,en,4B,1,0,0,1,1,1,1,0
+29,pack-en-0-2-102,pack-en-0-2,fraction,en,new2,1,0,0,0,0,0,0,0
+30,pack-en-0-2-102,pack-en-0-2,fraction,en,2B V3,1,0,0,1,1,1,0,0
+30,pack-en-0-2-102,pack-en-0-2,fraction,en,4B,1,0,0,1,1,1,0,0
+30,pack-en-0-2-102,pack-en-0-2,fraction,en,new2,1,1,1,0,0,1,0,0
+31,pack-en-0-2-120,pack-en-0-2,fraction,en,2B V3,1,0,0,1,1,1,1,0
+31,pack-en-0-2-120,pack-en-0-2,fraction,en,4B,1,0,0,1,1,1,1,0
+31,pack-en-0-2-120,pack-en-0-2,fraction,en,new2,1,0,0,0,0,0,0,0
+32,pack-en-0-2-120,pack-en-0-2,fraction,en,2B V3,1,1,1,0,0,1,0,0
+32,pack-en-0-2-120,pack-en-0-2,fraction,en,4B,1,0,0,1,1,1,0,0
+32,pack-en-0-2-120,pack-en-0-2,fraction,en,new2,1,1,1,0,0,1,0,0
+33,pack-en-0-2-201,pack-en-0-2,fraction,en,2B V3,1,0,0,0,0,0,0,0
+33,pack-en-0-2-201,pack-en-0-2,fraction,en,4B,1,0,0,1,1,1,1,0
+33,pack-en-0-2-201,pack-en-0-2,fraction,en,new2,1,0,0,0,0,0,0,0
+34,pack-en-0-2-201,pack-en-0-2,fraction,en,2B V3,1,1,1,0,0,1,0,0
+34,pack-en-0-2-201,pack-en-0-2,fraction,en,4B,1,0,0,1,1,1,0,0
+34,pack-en-0-2-201,pack-en-0-2,fraction,en,new2,1,1,1,0,0,1,0,0
+35,pack-en-0-2-210,pack-en-0-2,fraction,en,2B V3,1,0,0,0,0,0,0,0
+35,pack-en-0-2-210,pack-en-0-2,fraction,en,4B,1,0,0,1,1,1,1,0
+35,pack-en-0-2-210,pack-en-0-2,fraction,en,new2,1,0,0,0,0,0,0,0
+36,pack-en-0-2-210,pack-en-0-2,fraction,en,2B V3,1,1,1,0,0,1,0,0
+36,pack-en-0-2-210,pack-en-0-2,fraction,en,4B,1,0,0,1,1,1,0,0
+36,pack-en-0-2-210,pack-en-0-2,fraction,en,new2,1,1,1,0,0,1,0,0
+37,pack-en-0-3-012,pack-en-0-3,wrong_dimension,en,2B V3,1,0,0,0,0,0,0,0
+37,pack-en-0-3-012,pack-en-0-3,wrong_dimension,en,4B,0,0,0,0,0,0,0,0
+37,pack-en-0-3-012,pack-en-0-3,wrong_dimension,en,new2,1,0,0,0,0,0,0,0
+38,pack-en-0-3-012,pack-en-0-3,wrong_dimension,en,2B V3,1,1,1,0,0,1,0,0
+38,pack-en-0-3-012,pack-en-0-3,wrong_dimension,en,4B,0,0,1,0,0,1,0,0
+38,pack-en-0-3-012,pack-en-0-3,wrong_dimension,en,new2,1,1,1,0,0,1,0,0
+39,pack-en-0-3-021,pack-en-0-3,wrong_dimension,en,2B V3,1,0,0,0,0,0,0,0
+39,pack-en-0-3-021,pack-en-0-3,wrong_dimension,en,4B,0,0,0,0,0,0,0,0
+39,pack-en-0-3-021,pack-en-0-3,wrong_dimension,en,new2,1,0,0,0,0,0,0,0
+40,pack-en-0-3-021,pack-en-0-3,wrong_dimension,en,2B V3,1,1,1,0,0,1,0,0
+40,pack-en-0-3-021,pack-en-0-3,wrong_dimension,en,4B,0,0,1,0,0,1,0,0
+40,pack-en-0-3-021,pack-en-0-3,wrong_dimension,en,new2,1,1,1,0,0,1,0,0
+41,pack-en-0-3-102,pack-en-0-3,wrong_dimension,en,2B V3,1,0,0,0,0,0,0,0
+41,pack-en-0-3-102,pack-en-0-3,wrong_dimension,en,4B,0,0,0,0,0,0,0,0
+41,pack-en-0-3-102,pack-en-0-3,wrong_dimension,en,new2,1,0,0,0,0,0,0,0
+42,pack-en-0-3-102,pack-en-0-3,wrong_dimension,en,2B V3,1,1,1,0,0,1,0,0
+42,pack-en-0-3-102,pack-en-0-3,wrong_dimension,en,4B,0,0,1,0,0,1,0,0
+42,pack-en-0-3-102,pack-en-0-3,wrong_dimension,en,new2,1,1,1,0,0,1,0,0
+43,pack-en-0-3-120,pack-en-0-3,wrong_dimension,en,2B V3,1,0,0,0,0,0,0,0
+43,pack-en-0-3-120,pack-en-0-3,wrong_dimension,en,4B,0,0,0,0,0,0,0,0
+43,pack-en-0-3-120,pack-en-0-3,wrong_dimension,en,new2,1,0,0,0,0,0,0,0
+44,pack-en-0-3-120,pack-en-0-3,wrong_dimension,en,2B V3,1,1,1,0,0,1,0,0
+44,pack-en-0-3-120,pack-en-0-3,wrong_dimension,en,4B,0,0,1,0,0,1,0,0
+44,pack-en-0-3-120,pack-en-0-3,wrong_dimension,en,new2,1,1,1,0,0,1,0,0
+45,pack-en-0-3-201,pack-en-0-3,wrong_dimension,en,2B V3,1,0,0,0,0,0,0,0
+45,pack-en-0-3-201,pack-en-0-3,wrong_dimension,en,4B,0,0,0,0,0,0,0,0
+45,pack-en-0-3-201,pack-en-0-3,wrong_dimension,en,new2,1,0,0,0,0,0,0,0
+46,pack-en-0-3-201,pack-en-0-3,wrong_dimension,en,2B V3,1,1,1,0,0,1,0,0
+46,pack-en-0-3-201,pack-en-0-3,wrong_dimension,en,4B,0,0,1,0,0,1,0,0
+46,pack-en-0-3-201,pack-en-0-3,wrong_dimension,en,new2,1,1,1,0,0,1,0,0
+47,pack-en-0-3-210,pack-en-0-3,wrong_dimension,en,2B V3,1,0,0,0,0,0,0,0
+47,pack-en-0-3-210,pack-en-0-3,wrong_dimension,en,4B,0,0,0,0,0,0,0,0
+47,pack-en-0-3-210,pack-en-0-3,wrong_dimension,en,new2,1,0,0,0,0,0,0,0
+48,pack-en-0-3-210,pack-en-0-3,wrong_dimension,en,2B V3,1,1,1,0,0,1,0,0
+48,pack-en-0-3-210,pack-en-0-3,wrong_dimension,en,4B,0,0,1,0,0,1,0,0
+48,pack-en-0-3-210,pack-en-0-3,wrong_dimension,en,new2,1,1,1,0,0,1,0,0
+49,pack-en-0-4-012,pack-en-0-4,explicit_count,en,2B V3,1,0,0,1,1,0,0,0
+49,pack-en-0-4-012,pack-en-0-4,explicit_count,en,4B,1,1,1,1,0,0,0,0
+49,pack-en-0-4-012,pack-en-0-4,explicit_count,en,new2,1,1,1,1,0,0,0,0
+50,pack-en-0-4-012,pack-en-0-4,explicit_count,en,2B V3,1,1,1,1,0,0,0,0
+50,pack-en-0-4-012,pack-en-0-4,explicit_count,en,4B,1,1,1,1,0,0,0,0
+50,pack-en-0-4-012,pack-en-0-4,explicit_count,en,new2,1,1,1,1,0,0,0,0
+51,pack-en-0-4-021,pack-en-0-4,explicit_count,en,2B V3,1,0,0,1,1,0,0,0
+51,pack-en-0-4-021,pack-en-0-4,explicit_count,en,4B,1,1,1,1,0,0,0,0
+51,pack-en-0-4-021,pack-en-0-4,explicit_count,en,new2,1,1,1,1,0,0,0,0
+52,pack-en-0-4-021,pack-en-0-4,explicit_count,en,2B V3,1,0,0,1,1,0,0,0
+52,pack-en-0-4-021,pack-en-0-4,explicit_count,en,4B,1,1,1,1,0,0,0,0
+52,pack-en-0-4-021,pack-en-0-4,explicit_count,en,new2,1,1,1,1,0,0,0,0
+53,pack-en-0-4-102,pack-en-0-4,explicit_count,en,2B V3,1,1,1,1,0,0,0,0
+53,pack-en-0-4-102,pack-en-0-4,explicit_count,en,4B,1,1,1,1,0,0,0,0
+53,pack-en-0-4-102,pack-en-0-4,explicit_count,en,new2,1,1,1,1,0,0,0,0
+54,pack-en-0-4-102,pack-en-0-4,explicit_count,en,2B V3,1,1,1,1,0,0,0,0
+54,pack-en-0-4-102,pack-en-0-4,explicit_count,en,4B,1,1,1,1,0,0,0,0
+54,pack-en-0-4-102,pack-en-0-4,explicit_count,en,new2,1,1,1,1,0,0,0,0
+55,pack-en-0-4-120,pack-en-0-4,explicit_count,en,2B V3,1,1,1,1,0,0,0,0
+55,pack-en-0-4-120,pack-en-0-4,explicit_count,en,4B,1,1,1,1,0,0,0,0
+55,pack-en-0-4-120,pack-en-0-4,explicit_count,en,new2,1,1,1,1,0,0,0,0
+56,pack-en-0-4-120,pack-en-0-4,explicit_count,en,2B V3,1,0,0,1,1,0,0,0
+56,pack-en-0-4-120,pack-en-0-4,explicit_count,en,4B,1,1,1,1,0,0,0,0
+56,pack-en-0-4-120,pack-en-0-4,explicit_count,en,new2,1,1,1,1,0,0,0,0
+57,pack-en-0-4-201,pack-en-0-4,explicit_count,en,2B V3,1,1,1,1,0,0,0,0
+57,pack-en-0-4-201,pack-en-0-4,explicit_count,en,4B,1,1,1,1,0,0,0,0
+57,pack-en-0-4-201,pack-en-0-4,explicit_count,en,new2,1,1,1,1,0,0,0,0
+58,pack-en-0-4-201,pack-en-0-4,explicit_count,en,2B V3,1,0,0,1,1,0,0,0
+58,pack-en-0-4-201,pack-en-0-4,explicit_count,en,4B,1,1,1,1,0,0,0,0
+58,pack-en-0-4-201,pack-en-0-4,explicit_count,en,new2,1,1,1,1,0,0,0,0
+59,pack-en-0-4-210,pack-en-0-4,explicit_count,en,2B V3,1,0,0,1,1,0,0,0
+59,pack-en-0-4-210,pack-en-0-4,explicit_count,en,4B,1,1,1,1,0,0,0,0
+59,pack-en-0-4-210,pack-en-0-4,explicit_count,en,new2,1,1,1,1,0,0,0,0
+60,pack-en-0-4-210,pack-en-0-4,explicit_count,en,2B V3,1,1,1,1,0,0,0,0
+60,pack-en-0-4-210,pack-en-0-4,explicit_count,en,4B,1,1,1,1,0,0,0,0
+60,pack-en-0-4-210,pack-en-0-4,explicit_count,en,new2,1,1,1,1,0,0,0,0
+61,pack-en-0-5-012,pack-en-0-5,labelled_pack,en,2B V3,1,1,1,1,0,1,1,0
+61,pack-en-0-5-012,pack-en-0-5,labelled_pack,en,4B,1,1,1,1,0,1,1,0
+61,pack-en-0-5-012,pack-en-0-5,labelled_pack,en,new2,1,1,1,1,0,1,1,0
+62,pack-en-0-5-012,pack-en-0-5,labelled_pack,en,2B V3,0,0,1,0,0,1,0,0
+62,pack-en-0-5-012,pack-en-0-5,labelled_pack,en,4B,1,0,0,1,1,1,0,0
+62,pack-en-0-5-012,pack-en-0-5,labelled_pack,en,new2,1,0,0,1,1,1,0,0
+63,pack-en-0-5-021,pack-en-0-5,labelled_pack,en,2B V3,1,1,1,1,0,1,1,0
+63,pack-en-0-5-021,pack-en-0-5,labelled_pack,en,4B,1,1,1,1,0,1,1,0
+63,pack-en-0-5-021,pack-en-0-5,labelled_pack,en,new2,1,1,1,1,0,1,1,0
+64,pack-en-0-5-021,pack-en-0-5,labelled_pack,en,2B V3,0,0,1,0,0,1,0,0
+64,pack-en-0-5-021,pack-en-0-5,labelled_pack,en,4B,1,0,0,1,1,1,0,0
+64,pack-en-0-5-021,pack-en-0-5,labelled_pack,en,new2,1,0,0,1,1,1,0,0
+65,pack-en-0-5-102,pack-en-0-5,labelled_pack,en,2B V3,1,1,1,1,0,1,1,0
+65,pack-en-0-5-102,pack-en-0-5,labelled_pack,en,4B,1,1,1,1,0,1,1,0
+65,pack-en-0-5-102,pack-en-0-5,labelled_pack,en,new2,1,1,1,1,0,1,1,0
+66,pack-en-0-5-102,pack-en-0-5,labelled_pack,en,2B V3,1,0,0,1,1,1,0,0
+66,pack-en-0-5-102,pack-en-0-5,labelled_pack,en,4B,1,0,0,1,1,1,0,0
+66,pack-en-0-5-102,pack-en-0-5,labelled_pack,en,new2,1,0,0,1,1,1,0,0
+67,pack-en-0-5-120,pack-en-0-5,labelled_pack,en,2B V3,1,1,1,1,0,1,1,0
+67,pack-en-0-5-120,pack-en-0-5,labelled_pack,en,4B,1,1,1,1,0,1,1,0
+67,pack-en-0-5-120,pack-en-0-5,labelled_pack,en,new2,1,1,1,1,0,1,1,0
+68,pack-en-0-5-120,pack-en-0-5,labelled_pack,en,2B V3,0,0,1,0,0,1,0,0
+68,pack-en-0-5-120,pack-en-0-5,labelled_pack,en,4B,1,0,0,1,1,1,0,0
+68,pack-en-0-5-120,pack-en-0-5,labelled_pack,en,new2,1,0,0,1,1,1,0,0
+69,pack-en-0-5-201,pack-en-0-5,labelled_pack,en,2B V3,1,1,1,1,0,1,1,0
+69,pack-en-0-5-201,pack-en-0-5,labelled_pack,en,4B,1,1,1,1,0,1,1,0
+69,pack-en-0-5-201,pack-en-0-5,labelled_pack,en,new2,1,1,1,1,0,1,1,0
+70,pack-en-0-5-201,pack-en-0-5,labelled_pack,en,2B V3,0,0,1,0,0,1,0,0
+70,pack-en-0-5-201,pack-en-0-5,labelled_pack,en,4B,1,0,0,1,1,1,0,0
+70,pack-en-0-5-201,pack-en-0-5,labelled_pack,en,new2,1,0,0,1,1,1,0,0
+71,pack-en-0-5-210,pack-en-0-5,labelled_pack,en,2B V3,1,1,1,1,0,1,1,0
+71,pack-en-0-5-210,pack-en-0-5,labelled_pack,en,4B,1,1,1,1,0,1,1,0
+71,pack-en-0-5-210,pack-en-0-5,labelled_pack,en,new2,1,1,1,1,0,1,1,0
+72,pack-en-0-5-210,pack-en-0-5,labelled_pack,en,2B V3,0,0,1,0,0,1,0,0
+72,pack-en-0-5-210,pack-en-0-5,labelled_pack,en,4B,1,0,0,1,1,1,0,0
+72,pack-en-0-5-210,pack-en-0-5,labelled_pack,en,new2,1,0,0,1,1,1,0,0
+73,pack-en-0-6-012,pack-en-0-6,absent,en,2B V3,1,1,1,0,0,1,0,0
+73,pack-en-0-6-012,pack-en-0-6,absent,en,4B,0,0,1,0,0,1,0,0
+73,pack-en-0-6-012,pack-en-0-6,absent,en,new2,1,1,1,0,0,1,0,0
+74,pack-en-0-6-012,pack-en-0-6,absent,en,2B V3,1,1,1,0,0,1,0,0
+74,pack-en-0-6-012,pack-en-0-6,absent,en,4B,0,0,1,0,0,1,0,0
+74,pack-en-0-6-012,pack-en-0-6,absent,en,new2,1,1,1,0,0,1,0,0
+75,pack-en-0-6-021,pack-en-0-6,absent,en,2B V3,1,1,1,0,0,1,0,0
+75,pack-en-0-6-021,pack-en-0-6,absent,en,4B,0,0,1,0,0,1,0,0
+75,pack-en-0-6-021,pack-en-0-6,absent,en,new2,1,1,1,0,0,1,0,0
+76,pack-en-0-6-021,pack-en-0-6,absent,en,2B V3,1,1,1,0,0,1,0,0
+76,pack-en-0-6-021,pack-en-0-6,absent,en,4B,0,0,1,0,0,1,0,0
+76,pack-en-0-6-021,pack-en-0-6,absent,en,new2,1,1,1,0,0,1,0,0
+77,pack-en-0-6-102,pack-en-0-6,absent,en,2B V3,1,1,1,0,0,1,0,0
+77,pack-en-0-6-102,pack-en-0-6,absent,en,4B,0,0,1,0,0,1,0,0
+77,pack-en-0-6-102,pack-en-0-6,absent,en,new2,1,1,1,0,0,1,0,0
+78,pack-en-0-6-102,pack-en-0-6,absent,en,2B V3,1,1,1,0,0,1,0,0
+78,pack-en-0-6-102,pack-en-0-6,absent,en,4B,0,0,1,0,0,1,0,0
+78,pack-en-0-6-102,pack-en-0-6,absent,en,new2,1,1,1,0,0,1,0,0
+79,pack-en-0-6-120,pack-en-0-6,absent,en,2B V3,1,1,1,0,0,1,0,0
+79,pack-en-0-6-120,pack-en-0-6,absent,en,4B,0,0,1,0,0,1,0,0
+79,pack-en-0-6-120,pack-en-0-6,absent,en,new2,1,1,1,0,0,1,0,0
+80,pack-en-0-6-120,pack-en-0-6,absent,en,2B V3,1,1,1,0,0,1,0,0
+80,pack-en-0-6-120,pack-en-0-6,absent,en,4B,0,0,1,0,0,1,0,0
+80,pack-en-0-6-120,pack-en-0-6,absent,en,new2,1,1,1,0,0,1,0,0
+81,pack-en-0-6-201,pack-en-0-6,absent,en,2B V3,1,1,1,0,0,1,0,0
+81,pack-en-0-6-201,pack-en-0-6,absent,en,4B,0,0,1,0,0,1,0,0
+81,pack-en-0-6-201,pack-en-0-6,absent,en,new2,1,1,1,0,0,1,0,0
+82,pack-en-0-6-201,pack-en-0-6,absent,en,2B V3,1,1,1,0,0,1,0,0
+82,pack-en-0-6-201,pack-en-0-6,absent,en,4B,0,0,1,0,0,1,0,0
+82,pack-en-0-6-201,pack-en-0-6,absent,en,new2,1,1,1,0,0,1,0,0
+83,pack-en-0-6-210,pack-en-0-6,absent,en,2B V3,1,1,1,0,0,1,0,0
+83,pack-en-0-6-210,pack-en-0-6,absent,en,4B,0,0,1,0,0,1,0,0
+83,pack-en-0-6-210,pack-en-0-6,absent,en,new2,1,1,1,0,0,1,0,0
+84,pack-en-0-6-210,pack-en-0-6,absent,en,2B V3,1,1,1,0,0,1,0,0
+84,pack-en-0-6-210,pack-en-0-6,absent,en,4B,0,0,1,0,0,1,0,0
+84,pack-en-0-6-210,pack-en-0-6,absent,en,new2,1,1,1,0,0,1,0,0
+85,pack-en-0-7-012,pack-en-0-7,reduce,en,2B V3,1,0,0,0,0,0,0,0
+85,pack-en-0-7-012,pack-en-0-7,reduce,en,4B,0,0,0,0,0,0,0,0
+85,pack-en-0-7-012,pack-en-0-7,reduce,en,new2,1,0,0,0,0,0,0,0
+86,pack-en-0-7-012,pack-en-0-7,reduce,en,2B V3,1,1,1,0,0,1,0,0
+86,pack-en-0-7-012,pack-en-0-7,reduce,en,4B,0,0,1,0,0,1,0,0
+86,pack-en-0-7-012,pack-en-0-7,reduce,en,new2,1,1,1,0,0,1,0,0
+87,pack-en-0-7-021,pack-en-0-7,reduce,en,2B V3,1,0,0,0,0,0,0,0
+87,pack-en-0-7-021,pack-en-0-7,reduce,en,4B,0,0,0,0,0,0,0,0
+87,pack-en-0-7-021,pack-en-0-7,reduce,en,new2,1,0,0,0,0,0,0,0
+88,pack-en-0-7-021,pack-en-0-7,reduce,en,2B V3,1,1,1,0,0,1,0,0
+88,pack-en-0-7-021,pack-en-0-7,reduce,en,4B,0,0,1,0,0,1,0,0
+88,pack-en-0-7-021,pack-en-0-7,reduce,en,new2,1,1,1,0,0,1,0,0
+89,pack-en-0-7-102,pack-en-0-7,reduce,en,2B V3,1,0,0,0,0,0,0,0
+89,pack-en-0-7-102,pack-en-0-7,reduce,en,4B,0,0,0,0,0,0,0,0
+89,pack-en-0-7-102,pack-en-0-7,reduce,en,new2,1,0,0,0,0,0,0,0
+90,pack-en-0-7-102,pack-en-0-7,reduce,en,2B V3,1,1,1,0,0,1,0,0
+90,pack-en-0-7-102,pack-en-0-7,reduce,en,4B,0,0,1,0,0,1,0,0
+90,pack-en-0-7-102,pack-en-0-7,reduce,en,new2,1,1,1,0,0,1,0,0
+91,pack-en-0-7-120,pack-en-0-7,reduce,en,2B V3,1,0,0,0,0,0,0,0
+91,pack-en-0-7-120,pack-en-0-7,reduce,en,4B,0,0,0,0,0,0,0,0
+91,pack-en-0-7-120,pack-en-0-7,reduce,en,new2,1,0,0,0,0,0,0,0
+92,pack-en-0-7-120,pack-en-0-7,reduce,en,2B V3,1,1,1,0,0,1,0,0
+92,pack-en-0-7-120,pack-en-0-7,reduce,en,4B,0,0,1,0,0,1,0,0
+92,pack-en-0-7-120,pack-en-0-7,reduce,en,new2,1,1,1,0,0,1,0,0
+93,pack-en-0-7-201,pack-en-0-7,reduce,en,2B V3,1,0,0,0,0,0,0,0
+93,pack-en-0-7-201,pack-en-0-7,reduce,en,4B,0,0,0,0,0,0,0,0
+93,pack-en-0-7-201,pack-en-0-7,reduce,en,new2,1,0,0,0,0,0,0,0
+94,pack-en-0-7-201,pack-en-0-7,reduce,en,2B V3,1,1,1,0,0,1,0,0
+94,pack-en-0-7-201,pack-en-0-7,reduce,en,4B,0,0,1,0,0,1,0,0
+94,pack-en-0-7-201,pack-en-0-7,reduce,en,new2,1,1,1,0,0,1,0,0
+95,pack-en-0-7-210,pack-en-0-7,reduce,en,2B V3,1,0,0,0,0,0,0,0
+95,pack-en-0-7-210,pack-en-0-7,reduce,en,4B,0,0,0,0,0,0,0,0
+95,pack-en-0-7-210,pack-en-0-7,reduce,en,new2,1,0,0,0,0,0,0,0
+96,pack-en-0-7-210,pack-en-0-7,reduce,en,2B V3,1,1,1,0,0,1,0,0
+96,pack-en-0-7-210,pack-en-0-7,reduce,en,4B,0,0,1,0,0,1,0,0
+96,pack-en-0-7-210,pack-en-0-7,reduce,en,new2,1,1,1,0,0,1,0,0
+97,pack-en-0-8-012,pack-en-0-8,no_item,en,2B V3,1,1,1,0,0,1,0,0
+97,pack-en-0-8-012,pack-en-0-8,no_item,en,4B,1,1,1,0,0,1,0,0
+97,pack-en-0-8-012,pack-en-0-8,no_item,en,new2,1,1,1,0,0,1,0,0
+98,pack-en-0-8-012,pack-en-0-8,no_item,en,2B V3,1,1,1,0,0,1,0,0
+98,pack-en-0-8-012,pack-en-0-8,no_item,en,4B,1,1,1,0,0,1,0,0
+98,pack-en-0-8-012,pack-en-0-8,no_item,en,new2,1,1,1,0,0,1,0,0
+99,pack-en-0-8-021,pack-en-0-8,no_item,en,2B V3,1,1,1,0,0,1,0,0
+99,pack-en-0-8-021,pack-en-0-8,no_item,en,4B,1,1,1,0,0,1,0,0
+99,pack-en-0-8-021,pack-en-0-8,no_item,en,new2,1,1,1,0,0,1,0,0
+100,pack-en-0-8-021,pack-en-0-8,no_item,en,2B V3,1,1,1,0,0,1,0,0
+100,pack-en-0-8-021,pack-en-0-8,no_item,en,4B,1,1,1,0,0,1,0,0
+100,pack-en-0-8-021,pack-en-0-8,no_item,en,new2,1,1,1,0,0,1,0,0
+101,pack-en-0-8-102,pack-en-0-8,no_item,en,2B V3,1,1,1,0,0,1,0,0
+101,pack-en-0-8-102,pack-en-0-8,no_item,en,4B,1,1,1,0,0,1,0,0
+101,pack-en-0-8-102,pack-en-0-8,no_item,en,new2,1,1,1,0,0,1,0,0
+102,pack-en-0-8-102,pack-en-0-8,no_item,en,2B V3,1,1,1,0,0,1,0,0
+102,pack-en-0-8-102,pack-en-0-8,no_item,en,4B,1,1,1,0,0,1,0,0
+102,pack-en-0-8-102,pack-en-0-8,no_item,en,new2,1,1,1,0,0,1,0,0
+103,pack-en-0-8-120,pack-en-0-8,no_item,en,2B V3,1,1,1,0,0,1,0,0
+103,pack-en-0-8-120,pack-en-0-8,no_item,en,4B,1,1,1,0,0,1,0,0
+103,pack-en-0-8-120,pack-en-0-8,no_item,en,new2,1,1,1,0,0,1,0,0
+104,pack-en-0-8-120,pack-en-0-8,no_item,en,2B V3,1,1,1,0,0,1,0,0
+104,pack-en-0-8-120,pack-en-0-8,no_item,en,4B,1,1,1,0,0,1,0,0
+104,pack-en-0-8-120,pack-en-0-8,no_item,en,new2,1,1,1,0,0,1,0,0
+105,pack-en-0-8-201,pack-en-0-8,no_item,en,2B V3,1,1,1,0,0,1,0,0
+105,pack-en-0-8-201,pack-en-0-8,no_item,en,4B,1,1,1,0,0,1,0,0
+105,pack-en-0-8-201,pack-en-0-8,no_item,en,new2,1,1,1,0,0,1,0,0
+106,pack-en-0-8-201,pack-en-0-8,no_item,en,2B V3,1,1,1,0,0,1,0,0
+106,pack-en-0-8-201,pack-en-0-8,no_item,en,4B,1,1,1,0,0,1,0,0
+106,pack-en-0-8-201,pack-en-0-8,no_item,en,new2,1,1,1,0,0,1,0,0
+107,pack-en-0-8-210,pack-en-0-8,no_item,en,2B V3,1,1,1,0,0,1,0,0
+107,pack-en-0-8-210,pack-en-0-8,no_item,en,4B,1,1,1,0,0,1,0,0
+107,pack-en-0-8-210,pack-en-0-8,no_item,en,new2,1,1,1,0,0,1,0,0
+108,pack-en-0-8-210,pack-en-0-8,no_item,en,2B V3,1,1,1,0,0,1,0,0
+108,pack-en-0-8-210,pack-en-0-8,no_item,en,4B,1,1,1,0,0,1,0,0
+108,pack-en-0-8-210,pack-en-0-8,no_item,en,new2,1,1,1,0,0,1,0,0
+109,pack-en-0-9-012,pack-en-0-9,count_total,en,2B V3,1,0,0,0,0,0,0,0
+109,pack-en-0-9-012,pack-en-0-9,count_total,en,4B,1,1,1,1,0,0,0,0
+109,pack-en-0-9-012,pack-en-0-9,count_total,en,new2,1,0,0,0,0,0,0,0
+110,pack-en-0-9-012,pack-en-0-9,count_total,en,2B V3,1,0,0,0,0,0,0,0
+110,pack-en-0-9-012,pack-en-0-9,count_total,en,4B,1,1,1,1,0,0,0,0
+110,pack-en-0-9-012,pack-en-0-9,count_total,en,new2,1,1,1,1,0,0,0,0
+111,pack-en-0-9-021,pack-en-0-9,count_total,en,2B V3,1,0,0,0,0,0,0,0
+111,pack-en-0-9-021,pack-en-0-9,count_total,en,4B,1,1,1,1,0,0,0,0
+111,pack-en-0-9-021,pack-en-0-9,count_total,en,new2,1,0,0,0,0,0,0,0
+112,pack-en-0-9-021,pack-en-0-9,count_total,en,2B V3,1,0,0,0,0,0,0,0
+112,pack-en-0-9-021,pack-en-0-9,count_total,en,4B,1,1,1,1,0,0,0,0
+112,pack-en-0-9-021,pack-en-0-9,count_total,en,new2,1,1,1,1,0,0,0,0
+113,pack-en-0-9-102,pack-en-0-9,count_total,en,2B V3,1,0,0,0,0,0,0,0
+113,pack-en-0-9-102,pack-en-0-9,count_total,en,4B,1,1,1,1,0,0,0,0
+113,pack-en-0-9-102,pack-en-0-9,count_total,en,new2,1,0,0,0,0,0,0,0
+114,pack-en-0-9-102,pack-en-0-9,count_total,en,2B V3,1,1,1,1,0,0,0,0
+114,pack-en-0-9-102,pack-en-0-9,count_total,en,4B,1,1,1,1,0,0,0,0
+114,pack-en-0-9-102,pack-en-0-9,count_total,en,new2,1,1,1,1,0,0,0,0
+115,pack-en-0-9-120,pack-en-0-9,count_total,en,2B V3,1,0,0,0,0,0,0,0
+115,pack-en-0-9-120,pack-en-0-9,count_total,en,4B,1,1,1,1,0,0,0,0
+115,pack-en-0-9-120,pack-en-0-9,count_total,en,new2,1,0,0,0,0,0,0,0
+116,pack-en-0-9-120,pack-en-0-9,count_total,en,2B V3,1,1,1,1,0,0,0,0
+116,pack-en-0-9-120,pack-en-0-9,count_total,en,4B,1,1,1,1,0,0,0,0
+116,pack-en-0-9-120,pack-en-0-9,count_total,en,new2,1,1,1,1,0,0,0,0
+117,pack-en-0-9-201,pack-en-0-9,count_total,en,2B V3,1,1,1,1,0,0,0,0
+117,pack-en-0-9-201,pack-en-0-9,count_total,en,4B,1,1,1,1,0,0,0,0
+117,pack-en-0-9-201,pack-en-0-9,count_total,en,new2,1,0,0,0,0,0,0,0
+118,pack-en-0-9-201,pack-en-0-9,count_total,en,2B V3,1,1,1,1,0,0,0,0
+118,pack-en-0-9-201,pack-en-0-9,count_total,en,4B,1,1,1,1,0,0,0,0
+118,pack-en-0-9-201,pack-en-0-9,count_total,en,new2,1,1,1,1,0,0,0,0
+119,pack-en-0-9-210,pack-en-0-9,count_total,en,2B V3,1,1,1,1,0,0,0,0
+119,pack-en-0-9-210,pack-en-0-9,count_total,en,4B,1,1,1,1,0,0,0,0
+119,pack-en-0-9-210,pack-en-0-9,count_total,en,new2,1,0,0,0,0,0,0,0
+120,pack-en-0-9-210,pack-en-0-9,count_total,en,2B V3,1,1,1,1,0,0,0,0
+120,pack-en-0-9-210,pack-en-0-9,count_total,en,4B,1,1,1,1,0,0,0,0
+120,pack-en-0-9-210,pack-en-0-9,count_total,en,new2,1,0,0,0,0,0,0,0
+121,pack-en-1-0-012,pack-en-1-0,different,en,2B V3,1,0,0,0,0,0,0,0
+121,pack-en-1-0-012,pack-en-1-0,different,en,4B,0,0,0,0,0,0,0,0
+121,pack-en-1-0-012,pack-en-1-0,different,en,new2,1,0,0,0,0,0,0,0
+122,pack-en-1-0-012,pack-en-1-0,different,en,2B V3,1,0,0,0,0,0,0,0
+122,pack-en-1-0-012,pack-en-1-0,different,en,4B,0,0,0,0,0,0,0,0
+122,pack-en-1-0-012,pack-en-1-0,different,en,new2,1,1,1,1,0,1,1,0
+123,pack-en-1-0-021,pack-en-1-0,different,en,2B V3,1,0,0,0,0,0,0,0
+123,pack-en-1-0-021,pack-en-1-0,different,en,4B,0,0,0,0,0,0,0,0
+123,pack-en-1-0-021,pack-en-1-0,different,en,new2,1,0,0,0,0,0,0,0
+124,pack-en-1-0-021,pack-en-1-0,different,en,2B V3,1,0,0,0,0,0,0,0
+124,pack-en-1-0-021,pack-en-1-0,different,en,4B,0,0,0,0,0,0,0,0
+124,pack-en-1-0-021,pack-en-1-0,different,en,new2,1,1,1,1,0,1,1,0
+125,pack-en-1-0-102,pack-en-1-0,different,en,2B V3,1,0,0,0,0,0,0,0
+125,pack-en-1-0-102,pack-en-1-0,different,en,4B,0,0,0,0,0,0,0,0
+125,pack-en-1-0-102,pack-en-1-0,different,en,new2,1,0,0,0,0,0,0,0
+126,pack-en-1-0-102,pack-en-1-0,different,en,2B V3,1,0,0,0,0,0,0,0
+126,pack-en-1-0-102,pack-en-1-0,different,en,4B,0,0,0,0,0,0,0,0
+126,pack-en-1-0-102,pack-en-1-0,different,en,new2,1,0,0,0,0,0,0,0
+127,pack-en-1-0-120,pack-en-1-0,different,en,2B V3,1,0,0,0,0,0,0,0
+127,pack-en-1-0-120,pack-en-1-0,different,en,4B,0,0,0,0,0,0,0,0
+127,pack-en-1-0-120,pack-en-1-0,different,en,new2,1,0,0,0,0,0,0,0
+128,pack-en-1-0-120,pack-en-1-0,different,en,2B V3,1,0,0,0,0,0,0,0
+128,pack-en-1-0-120,pack-en-1-0,different,en,4B,0,0,0,0,0,0,0,0
+128,pack-en-1-0-120,pack-en-1-0,different,en,new2,1,0,0,0,0,0,0,0
+129,pack-en-1-0-201,pack-en-1-0,different,en,2B V3,1,0,0,0,0,0,0,0
+129,pack-en-1-0-201,pack-en-1-0,different,en,4B,0,0,0,0,0,0,0,0
+129,pack-en-1-0-201,pack-en-1-0,different,en,new2,1,0,0,0,0,0,0,0
+130,pack-en-1-0-201,pack-en-1-0,different,en,2B V3,1,0,0,0,0,0,0,0
+130,pack-en-1-0-201,pack-en-1-0,different,en,4B,0,0,0,0,0,0,0,0
+130,pack-en-1-0-201,pack-en-1-0,different,en,new2,1,0,0,0,0,0,0,0
+131,pack-en-1-0-210,pack-en-1-0,different,en,2B V3,1,0,0,0,0,0,0,0
+131,pack-en-1-0-210,pack-en-1-0,different,en,4B,0,0,0,0,0,0,0,0
+131,pack-en-1-0-210,pack-en-1-0,different,en,new2,1,0,0,0,0,0,0,0
+132,pack-en-1-0-210,pack-en-1-0,different,en,2B V3,1,0,0,0,0,0,0,0
+132,pack-en-1-0-210,pack-en-1-0,different,en,4B,0,0,0,0,0,0,0,0
+132,pack-en-1-0-210,pack-en-1-0,different,en,new2,1,0,0,0,0,0,0,0
+133,pack-en-1-1-012,pack-en-1-1,unknown,en,2B V3,1,0,0,0,0,0,0,0
+133,pack-en-1-1-012,pack-en-1-1,unknown,en,4B,0,0,0,0,0,0,0,0
+133,pack-en-1-1-012,pack-en-1-1,unknown,en,new2,1,0,0,0,0,0,0,0
+134,pack-en-1-1-012,pack-en-1-1,unknown,en,2B V3,1,1,1,0,0,1,0,0
+134,pack-en-1-1-012,pack-en-1-1,unknown,en,4B,0,0,1,0,0,1,0,0
+134,pack-en-1-1-012,pack-en-1-1,unknown,en,new2,1,1,1,0,0,1,0,0
+135,pack-en-1-1-021,pack-en-1-1,unknown,en,2B V3,0,0,0,0,0,0,0,0
+135,pack-en-1-1-021,pack-en-1-1,unknown,en,4B,0,0,0,0,0,0,0,0
+135,pack-en-1-1-021,pack-en-1-1,unknown,en,new2,1,0,0,0,0,0,0,0
+136,pack-en-1-1-021,pack-en-1-1,unknown,en,2B V3,1,1,1,0,0,1,0,0
+136,pack-en-1-1-021,pack-en-1-1,unknown,en,4B,0,0,1,0,0,1,0,0
+136,pack-en-1-1-021,pack-en-1-1,unknown,en,new2,1,1,1,0,0,1,0,0
+137,pack-en-1-1-102,pack-en-1-1,unknown,en,2B V3,1,0,0,0,0,0,0,0
+137,pack-en-1-1-102,pack-en-1-1,unknown,en,4B,0,0,0,0,0,0,0,0
+137,pack-en-1-1-102,pack-en-1-1,unknown,en,new2,1,0,0,0,0,0,0,0
+138,pack-en-1-1-102,pack-en-1-1,unknown,en,2B V3,1,1,1,0,0,1,0,0
+138,pack-en-1-1-102,pack-en-1-1,unknown,en,4B,0,0,1,0,0,1,0,0
+138,pack-en-1-1-102,pack-en-1-1,unknown,en,new2,1,1,1,0,0,1,0,0
+139,pack-en-1-1-120,pack-en-1-1,unknown,en,2B V3,1,0,0,0,0,0,0,0
+139,pack-en-1-1-120,pack-en-1-1,unknown,en,4B,0,0,0,0,0,0,0,0
+139,pack-en-1-1-120,pack-en-1-1,unknown,en,new2,1,0,0,0,0,0,0,0
+140,pack-en-1-1-120,pack-en-1-1,unknown,en,2B V3,1,1,1,0,0,1,0,0
+140,pack-en-1-1-120,pack-en-1-1,unknown,en,4B,0,0,1,0,0,1,0,0
+140,pack-en-1-1-120,pack-en-1-1,unknown,en,new2,1,1,1,0,0,1,0,0
+141,pack-en-1-1-201,pack-en-1-1,unknown,en,2B V3,0,0,0,0,0,0,0,0
+141,pack-en-1-1-201,pack-en-1-1,unknown,en,4B,0,0,0,0,0,0,0,0
+141,pack-en-1-1-201,pack-en-1-1,unknown,en,new2,1,0,0,0,0,0,0,0
+142,pack-en-1-1-201,pack-en-1-1,unknown,en,2B V3,0,0,1,0,0,1,0,0
+142,pack-en-1-1-201,pack-en-1-1,unknown,en,4B,0,0,1,0,0,1,0,0
+142,pack-en-1-1-201,pack-en-1-1,unknown,en,new2,1,1,1,0,0,1,0,0
+143,pack-en-1-1-210,pack-en-1-1,unknown,en,2B V3,0,0,0,0,0,0,0,0
+143,pack-en-1-1-210,pack-en-1-1,unknown,en,4B,0,0,0,0,0,0,0,0
+143,pack-en-1-1-210,pack-en-1-1,unknown,en,new2,1,0,0,0,0,0,0,0
+144,pack-en-1-1-210,pack-en-1-1,unknown,en,2B V3,0,0,1,0,0,1,0,0
+144,pack-en-1-1-210,pack-en-1-1,unknown,en,4B,0,0,1,0,0,1,0,0
+144,pack-en-1-1-210,pack-en-1-1,unknown,en,new2,1,1,1,0,0,1,0,0
+145,pack-en-1-2-012,pack-en-1-2,fraction,en,2B V3,1,0,0,1,1,1,1,0
+145,pack-en-1-2-012,pack-en-1-2,fraction,en,4B,1,0,0,1,1,1,1,0
+145,pack-en-1-2-012,pack-en-1-2,fraction,en,new2,1,0,0,0,0,0,0,0
+146,pack-en-1-2-012,pack-en-1-2,fraction,en,2B V3,1,0,0,1,1,1,0,0
+146,pack-en-1-2-012,pack-en-1-2,fraction,en,4B,1,0,0,1,1,1,0,0
+146,pack-en-1-2-012,pack-en-1-2,fraction,en,new2,1,1,1,0,0,1,0,0
+147,pack-en-1-2-021,pack-en-1-2,fraction,en,2B V3,1,0,0,1,1,1,1,0
+147,pack-en-1-2-021,pack-en-1-2,fraction,en,4B,1,0,0,1,1,1,1,0
+147,pack-en-1-2-021,pack-en-1-2,fraction,en,new2,1,0,0,0,0,0,0,0
+148,pack-en-1-2-021,pack-en-1-2,fraction,en,2B V3,1,0,0,1,1,1,0,0
+148,pack-en-1-2-021,pack-en-1-2,fraction,en,4B,1,0,0,1,1,1,0,0
+148,pack-en-1-2-021,pack-en-1-2,fraction,en,new2,1,1,1,0,0,1,0,0
+149,pack-en-1-2-102,pack-en-1-2,fraction,en,2B V3,1,0,0,1,1,1,1,0
+149,pack-en-1-2-102,pack-en-1-2,fraction,en,4B,1,0,0,1,1,1,1,0
+149,pack-en-1-2-102,pack-en-1-2,fraction,en,new2,1,0,0,0,0,0,0,0
+150,pack-en-1-2-102,pack-en-1-2,fraction,en,2B V3,1,0,0,1,1,1,0,0
+150,pack-en-1-2-102,pack-en-1-2,fraction,en,4B,1,0,0,1,1,1,0,0
+150,pack-en-1-2-102,pack-en-1-2,fraction,en,new2,1,1,1,0,0,1,0,0
+151,pack-en-1-2-120,pack-en-1-2,fraction,en,2B V3,1,0,0,1,1,1,1,0
+151,pack-en-1-2-120,pack-en-1-2,fraction,en,4B,1,0,0,1,1,1,1,0
+151,pack-en-1-2-120,pack-en-1-2,fraction,en,new2,1,0,0,0,0,0,0,0
+152,pack-en-1-2-120,pack-en-1-2,fraction,en,2B V3,1,0,0,1,1,1,0,0
+152,pack-en-1-2-120,pack-en-1-2,fraction,en,4B,1,0,0,1,1,1,0,0
+152,pack-en-1-2-120,pack-en-1-2,fraction,en,new2,1,1,1,0,0,1,0,0
+153,pack-en-1-2-201,pack-en-1-2,fraction,en,2B V3,1,0,0,1,1,1,1,0
+153,pack-en-1-2-201,pack-en-1-2,fraction,en,4B,1,0,0,1,1,1,1,0
+153,pack-en-1-2-201,pack-en-1-2,fraction,en,new2,1,0,0,0,0,0,0,0
+154,pack-en-1-2-201,pack-en-1-2,fraction,en,2B V3,1,0,0,1,1,1,0,0
+154,pack-en-1-2-201,pack-en-1-2,fraction,en,4B,1,0,0,1,1,1,0,0
+154,pack-en-1-2-201,pack-en-1-2,fraction,en,new2,1,1,1,0,0,1,0,0
+155,pack-en-1-2-210,pack-en-1-2,fraction,en,2B V3,1,0,0,1,1,1,1,0
+155,pack-en-1-2-210,pack-en-1-2,fraction,en,4B,1,0,0,1,1,1,1,0
+155,pack-en-1-2-210,pack-en-1-2,fraction,en,new2,1,0,0,0,0,0,0,0
+156,pack-en-1-2-210,pack-en-1-2,fraction,en,2B V3,1,0,0,1,1,1,0,0
+156,pack-en-1-2-210,pack-en-1-2,fraction,en,4B,1,0,0,1,1,1,0,0
+156,pack-en-1-2-210,pack-en-1-2,fraction,en,new2,1,1,1,0,0,1,0,0
+157,pack-en-1-3-012,pack-en-1-3,wrong_dimension,en,2B V3,1,0,0,0,0,0,0,0
+157,pack-en-1-3-012,pack-en-1-3,wrong_dimension,en,4B,0,0,0,0,0,0,0,0
+157,pack-en-1-3-012,pack-en-1-3,wrong_dimension,en,new2,1,0,0,0,0,0,0,0
+158,pack-en-1-3-012,pack-en-1-3,wrong_dimension,en,2B V3,1,0,0,1,1,1,0,0
+158,pack-en-1-3-012,pack-en-1-3,wrong_dimension,en,4B,0,0,1,0,0,1,0,0
+158,pack-en-1-3-012,pack-en-1-3,wrong_dimension,en,new2,1,1,1,0,0,1,0,0
+159,pack-en-1-3-021,pack-en-1-3,wrong_dimension,en,2B V3,1,0,0,0,0,0,0,0
+159,pack-en-1-3-021,pack-en-1-3,wrong_dimension,en,4B,0,0,0,0,0,0,0,0
+159,pack-en-1-3-021,pack-en-1-3,wrong_dimension,en,new2,1,0,0,0,0,0,0,0
+160,pack-en-1-3-021,pack-en-1-3,wrong_dimension,en,2B V3,1,1,1,0,0,1,0,0
+160,pack-en-1-3-021,pack-en-1-3,wrong_dimension,en,4B,0,0,1,0,0,1,0,0
+160,pack-en-1-3-021,pack-en-1-3,wrong_dimension,en,new2,1,1,1,0,0,1,0,0
+161,pack-en-1-3-102,pack-en-1-3,wrong_dimension,en,2B V3,1,0,0,0,0,0,0,0
+161,pack-en-1-3-102,pack-en-1-3,wrong_dimension,en,4B,0,0,0,0,0,0,0,0
+161,pack-en-1-3-102,pack-en-1-3,wrong_dimension,en,new2,1,0,0,0,0,0,0,0
+162,pack-en-1-3-102,pack-en-1-3,wrong_dimension,en,2B V3,1,1,1,0,0,1,0,0
+162,pack-en-1-3-102,pack-en-1-3,wrong_dimension,en,4B,0,0,1,0,0,1,0,0
+162,pack-en-1-3-102,pack-en-1-3,wrong_dimension,en,new2,1,1,1,0,0,1,0,0
+163,pack-en-1-3-120,pack-en-1-3,wrong_dimension,en,2B V3,1,0,0,0,0,0,0,0
+163,pack-en-1-3-120,pack-en-1-3,wrong_dimension,en,4B,0,0,0,0,0,0,0,0
+163,pack-en-1-3-120,pack-en-1-3,wrong_dimension,en,new2,1,0,0,0,0,0,0,0
+164,pack-en-1-3-120,pack-en-1-3,wrong_dimension,en,2B V3,1,1,1,0,0,1,0,0
+164,pack-en-1-3-120,pack-en-1-3,wrong_dimension,en,4B,0,0,1,0,0,1,0,0
+164,pack-en-1-3-120,pack-en-1-3,wrong_dimension,en,new2,1,1,1,0,0,1,0,0
+165,pack-en-1-3-201,pack-en-1-3,wrong_dimension,en,2B V3,1,0,0,1,1,1,1,0
+165,pack-en-1-3-201,pack-en-1-3,wrong_dimension,en,4B,0,0,0,0,0,0,0,0
+165,pack-en-1-3-201,pack-en-1-3,wrong_dimension,en,new2,1,0,0,0,0,0,0,0
+166,pack-en-1-3-201,pack-en-1-3,wrong_dimension,en,2B V3,1,1,1,0,0,1,0,0
+166,pack-en-1-3-201,pack-en-1-3,wrong_dimension,en,4B,0,0,1,0,0,1,0,0
+166,pack-en-1-3-201,pack-en-1-3,wrong_dimension,en,new2,1,1,1,0,0,1,0,0
+167,pack-en-1-3-210,pack-en-1-3,wrong_dimension,en,2B V3,1,0,0,0,0,0,0,0
+167,pack-en-1-3-210,pack-en-1-3,wrong_dimension,en,4B,0,0,0,0,0,0,0,0
+167,pack-en-1-3-210,pack-en-1-3,wrong_dimension,en,new2,1,0,0,0,0,0,0,0
+168,pack-en-1-3-210,pack-en-1-3,wrong_dimension,en,2B V3,1,1,1,0,0,1,0,0
+168,pack-en-1-3-210,pack-en-1-3,wrong_dimension,en,4B,0,0,1,0,0,1,0,0
+168,pack-en-1-3-210,pack-en-1-3,wrong_dimension,en,new2,1,1,1,0,0,1,0,0
+169,pack-en-1-4-012,pack-en-1-4,explicit_count,en,2B V3,1,1,1,1,0,0,0,0
+169,pack-en-1-4-012,pack-en-1-4,explicit_count,en,4B,1,1,1,1,0,0,0,0
+169,pack-en-1-4-012,pack-en-1-4,explicit_count,en,new2,1,1,1,1,0,0,0,0
+170,pack-en-1-4-012,pack-en-1-4,explicit_count,en,2B V3,1,1,1,1,0,0,0,0
+170,pack-en-1-4-012,pack-en-1-4,explicit_count,en,4B,1,1,1,1,0,0,0,0
+170,pack-en-1-4-012,pack-en-1-4,explicit_count,en,new2,1,1,1,1,0,0,0,0
+171,pack-en-1-4-021,pack-en-1-4,explicit_count,en,2B V3,1,0,0,1,1,0,0,0
+171,pack-en-1-4-021,pack-en-1-4,explicit_count,en,4B,1,1,1,1,0,0,0,0
+171,pack-en-1-4-021,pack-en-1-4,explicit_count,en,new2,1,1,1,1,0,0,0,0
+172,pack-en-1-4-021,pack-en-1-4,explicit_count,en,2B V3,1,0,0,1,1,0,0,0
+172,pack-en-1-4-021,pack-en-1-4,explicit_count,en,4B,1,1,1,1,0,0,0,0
+172,pack-en-1-4-021,pack-en-1-4,explicit_count,en,new2,1,1,1,1,0,0,0,0
+173,pack-en-1-4-102,pack-en-1-4,explicit_count,en,2B V3,1,1,1,1,0,0,0,0
+173,pack-en-1-4-102,pack-en-1-4,explicit_count,en,4B,1,1,1,1,0,0,0,0
+173,pack-en-1-4-102,pack-en-1-4,explicit_count,en,new2,1,1,1,1,0,0,0,0
+174,pack-en-1-4-102,pack-en-1-4,explicit_count,en,2B V3,1,1,1,1,0,0,0,0
+174,pack-en-1-4-102,pack-en-1-4,explicit_count,en,4B,1,1,1,1,0,0,0,0
+174,pack-en-1-4-102,pack-en-1-4,explicit_count,en,new2,1,1,1,1,0,0,0,0
+175,pack-en-1-4-120,pack-en-1-4,explicit_count,en,2B V3,1,1,1,1,0,0,0,0
+175,pack-en-1-4-120,pack-en-1-4,explicit_count,en,4B,1,1,1,1,0,0,0,0
+175,pack-en-1-4-120,pack-en-1-4,explicit_count,en,new2,1,1,1,1,0,0,0,0
+176,pack-en-1-4-120,pack-en-1-4,explicit_count,en,2B V3,1,0,0,1,1,0,0,0
+176,pack-en-1-4-120,pack-en-1-4,explicit_count,en,4B,1,1,1,1,0,0,0,0
+176,pack-en-1-4-120,pack-en-1-4,explicit_count,en,new2,1,1,1,1,0,0,0,0
+177,pack-en-1-4-201,pack-en-1-4,explicit_count,en,2B V3,1,0,0,1,1,0,0,0
+177,pack-en-1-4-201,pack-en-1-4,explicit_count,en,4B,1,1,1,1,0,0,0,0
+177,pack-en-1-4-201,pack-en-1-4,explicit_count,en,new2,1,1,1,1,0,0,0,0
+178,pack-en-1-4-201,pack-en-1-4,explicit_count,en,2B V3,1,0,0,1,1,0,0,0
+178,pack-en-1-4-201,pack-en-1-4,explicit_count,en,4B,1,1,1,1,0,0,0,0
+178,pack-en-1-4-201,pack-en-1-4,explicit_count,en,new2,1,1,1,1,0,0,0,0
+179,pack-en-1-4-210,pack-en-1-4,explicit_count,en,2B V3,1,0,0,1,1,0,0,0
+179,pack-en-1-4-210,pack-en-1-4,explicit_count,en,4B,1,1,1,1,0,0,0,0
+179,pack-en-1-4-210,pack-en-1-4,explicit_count,en,new2,1,1,1,1,0,0,0,0
+180,pack-en-1-4-210,pack-en-1-4,explicit_count,en,2B V3,1,1,1,1,0,0,0,0
+180,pack-en-1-4-210,pack-en-1-4,explicit_count,en,4B,1,1,1,1,0,0,0,0
+180,pack-en-1-4-210,pack-en-1-4,explicit_count,en,new2,1,1,1,1,0,0,0,0
+181,pack-en-1-5-012,pack-en-1-5,labelled_pack,en,2B V3,1,1,1,1,0,1,1,0
+181,pack-en-1-5-012,pack-en-1-5,labelled_pack,en,4B,1,1,1,1,0,1,1,0
+181,pack-en-1-5-012,pack-en-1-5,labelled_pack,en,new2,1,1,1,1,0,1,1,0
+182,pack-en-1-5-012,pack-en-1-5,labelled_pack,en,2B V3,0,0,1,0,0,1,0,0
+182,pack-en-1-5-012,pack-en-1-5,labelled_pack,en,4B,1,0,0,1,1,1,0,0
+182,pack-en-1-5-012,pack-en-1-5,labelled_pack,en,new2,1,0,0,1,1,1,0,0
+183,pack-en-1-5-021,pack-en-1-5,labelled_pack,en,2B V3,0,0,0,0,0,0,0,0
+183,pack-en-1-5-021,pack-en-1-5,labelled_pack,en,4B,1,0,0,1,1,1,1,0
+183,pack-en-1-5-021,pack-en-1-5,labelled_pack,en,new2,1,1,1,1,0,1,1,0
+184,pack-en-1-5-021,pack-en-1-5,labelled_pack,en,2B V3,0,0,1,0,0,1,0,0
+184,pack-en-1-5-021,pack-en-1-5,labelled_pack,en,4B,1,0,0,1,1,1,0,0
+184,pack-en-1-5-021,pack-en-1-5,labelled_pack,en,new2,1,0,0,1,1,1,0,0
+185,pack-en-1-5-102,pack-en-1-5,labelled_pack,en,2B V3,1,1,1,1,0,1,1,0
+185,pack-en-1-5-102,pack-en-1-5,labelled_pack,en,4B,1,1,1,1,0,1,1,0
+185,pack-en-1-5-102,pack-en-1-5,labelled_pack,en,new2,1,1,1,1,0,1,1,0
+186,pack-en-1-5-102,pack-en-1-5,labelled_pack,en,2B V3,0,0,1,0,0,1,0,0
+186,pack-en-1-5-102,pack-en-1-5,labelled_pack,en,4B,1,0,0,1,1,1,0,0
+186,pack-en-1-5-102,pack-en-1-5,labelled_pack,en,new2,1,0,0,1,1,1,0,0
+187,pack-en-1-5-120,pack-en-1-5,labelled_pack,en,2B V3,1,1,1,1,0,1,1,0
+187,pack-en-1-5-120,pack-en-1-5,labelled_pack,en,4B,1,1,1,1,0,1,1,0
+187,pack-en-1-5-120,pack-en-1-5,labelled_pack,en,new2,1,1,1,1,0,1,1,0
+188,pack-en-1-5-120,pack-en-1-5,labelled_pack,en,2B V3,0,0,1,0,0,1,0,0
+188,pack-en-1-5-120,pack-en-1-5,labelled_pack,en,4B,1,0,0,1,1,1,0,0
+188,pack-en-1-5-120,pack-en-1-5,labelled_pack,en,new2,1,0,0,1,1,1,0,0
+189,pack-en-1-5-201,pack-en-1-5,labelled_pack,en,2B V3,1,1,1,1,0,1,1,0
+189,pack-en-1-5-201,pack-en-1-5,labelled_pack,en,4B,1,1,1,1,0,1,1,0
+189,pack-en-1-5-201,pack-en-1-5,labelled_pack,en,new2,1,1,1,1,0,1,1,0
+190,pack-en-1-5-201,pack-en-1-5,labelled_pack,en,2B V3,0,0,1,0,0,1,0,0
+190,pack-en-1-5-201,pack-en-1-5,labelled_pack,en,4B,1,0,0,1,1,1,0,0
+190,pack-en-1-5-201,pack-en-1-5,labelled_pack,en,new2,1,0,0,1,1,1,0,0
+191,pack-en-1-5-210,pack-en-1-5,labelled_pack,en,2B V3,1,1,1,1,0,1,1,0
+191,pack-en-1-5-210,pack-en-1-5,labelled_pack,en,4B,1,1,1,1,0,1,1,0
+191,pack-en-1-5-210,pack-en-1-5,labelled_pack,en,new2,1,1,1,1,0,1,1,0
+192,pack-en-1-5-210,pack-en-1-5,labelled_pack,en,2B V3,0,0,1,0,0,1,0,0
+192,pack-en-1-5-210,pack-en-1-5,labelled_pack,en,4B,1,0,0,1,1,1,0,0
+192,pack-en-1-5-210,pack-en-1-5,labelled_pack,en,new2,1,0,0,1,1,1,0,0
+193,pack-en-1-6-012,pack-en-1-6,absent,en,2B V3,1,1,1,0,0,1,0,0
+193,pack-en-1-6-012,pack-en-1-6,absent,en,4B,0,0,1,0,0,1,0,0
+193,pack-en-1-6-012,pack-en-1-6,absent,en,new2,1,1,1,0,0,1,0,0
+194,pack-en-1-6-012,pack-en-1-6,absent,en,2B V3,1,1,1,0,0,1,0,0
+194,pack-en-1-6-012,pack-en-1-6,absent,en,4B,0,0,1,0,0,1,0,0
+194,pack-en-1-6-012,pack-en-1-6,absent,en,new2,1,1,1,0,0,1,0,0
+195,pack-en-1-6-021,pack-en-1-6,absent,en,2B V3,1,1,1,0,0,1,0,0
+195,pack-en-1-6-021,pack-en-1-6,absent,en,4B,0,0,1,0,0,1,0,0
+195,pack-en-1-6-021,pack-en-1-6,absent,en,new2,1,1,1,0,0,1,0,0
+196,pack-en-1-6-021,pack-en-1-6,absent,en,2B V3,1,1,1,0,0,1,0,0
+196,pack-en-1-6-021,pack-en-1-6,absent,en,4B,0,0,1,0,0,1,0,0
+196,pack-en-1-6-021,pack-en-1-6,absent,en,new2,1,1,1,0,0,1,0,0
+197,pack-en-1-6-102,pack-en-1-6,absent,en,2B V3,1,1,1,0,0,1,0,0
+197,pack-en-1-6-102,pack-en-1-6,absent,en,4B,0,0,1,0,0,1,0,0
+197,pack-en-1-6-102,pack-en-1-6,absent,en,new2,1,1,1,0,0,1,0,0
+198,pack-en-1-6-102,pack-en-1-6,absent,en,2B V3,1,1,1,0,0,1,0,0
+198,pack-en-1-6-102,pack-en-1-6,absent,en,4B,0,0,1,0,0,1,0,0
+198,pack-en-1-6-102,pack-en-1-6,absent,en,new2,1,1,1,0,0,1,0,0
+199,pack-en-1-6-120,pack-en-1-6,absent,en,2B V3,1,1,1,0,0,1,0,0
+199,pack-en-1-6-120,pack-en-1-6,absent,en,4B,0,0,1,0,0,1,0,0
+199,pack-en-1-6-120,pack-en-1-6,absent,en,new2,1,1,1,0,0,1,0,0
+200,pack-en-1-6-120,pack-en-1-6,absent,en,2B V3,1,1,1,0,0,1,0,0
+200,pack-en-1-6-120,pack-en-1-6,absent,en,4B,0,0,1,0,0,1,0,0
+200,pack-en-1-6-120,pack-en-1-6,absent,en,new2,1,1,1,0,0,1,0,0
+201,pack-en-1-6-201,pack-en-1-6,absent,en,2B V3,1,1,1,0,0,1,0,0
+201,pack-en-1-6-201,pack-en-1-6,absent,en,4B,0,0,1,0,0,1,0,0
+201,pack-en-1-6-201,pack-en-1-6,absent,en,new2,1,1,1,0,0,1,0,0
+202,pack-en-1-6-201,pack-en-1-6,absent,en,2B V3,1,1,1,0,0,1,0,0
+202,pack-en-1-6-201,pack-en-1-6,absent,en,4B,0,0,1,0,0,1,0,0
+202,pack-en-1-6-201,pack-en-1-6,absent,en,new2,1,1,1,0,0,1,0,0
+203,pack-en-1-6-210,pack-en-1-6,absent,en,2B V3,1,1,1,0,0,1,0,0
+203,pack-en-1-6-210,pack-en-1-6,absent,en,4B,0,0,1,0,0,1,0,0
+203,pack-en-1-6-210,pack-en-1-6,absent,en,new2,1,1,1,0,0,1,0,0
+204,pack-en-1-6-210,pack-en-1-6,absent,en,2B V3,1,1,1,0,0,1,0,0
+204,pack-en-1-6-210,pack-en-1-6,absent,en,4B,0,0,1,0,0,1,0,0
+204,pack-en-1-6-210,pack-en-1-6,absent,en,new2,1,1,1,0,0,1,0,0
+205,pack-en-1-7-012,pack-en-1-7,reduce,en,2B V3,1,0,0,1,1,1,1,0
+205,pack-en-1-7-012,pack-en-1-7,reduce,en,4B,0,0,0,0,0,0,0,0
+205,pack-en-1-7-012,pack-en-1-7,reduce,en,new2,1,0,0,0,0,0,0,0
+206,pack-en-1-7-012,pack-en-1-7,reduce,en,2B V3,1,0,0,1,1,1,0,0
+206,pack-en-1-7-012,pack-en-1-7,reduce,en,4B,0,0,1,0,0,1,0,0
+206,pack-en-1-7-012,pack-en-1-7,reduce,en,new2,1,1,1,0,0,1,0,0
+207,pack-en-1-7-021,pack-en-1-7,reduce,en,2B V3,1,0,0,1,1,1,1,0
+207,pack-en-1-7-021,pack-en-1-7,reduce,en,4B,0,0,0,0,0,0,0,0
+207,pack-en-1-7-021,pack-en-1-7,reduce,en,new2,1,0,0,0,0,0,0,0
+208,pack-en-1-7-021,pack-en-1-7,reduce,en,2B V3,0,0,1,0,0,1,0,0
+208,pack-en-1-7-021,pack-en-1-7,reduce,en,4B,0,0,1,0,0,1,0,0
+208,pack-en-1-7-021,pack-en-1-7,reduce,en,new2,1,1,1,0,0,1,0,0
+209,pack-en-1-7-102,pack-en-1-7,reduce,en,2B V3,1,0,0,0,0,0,0,0
+209,pack-en-1-7-102,pack-en-1-7,reduce,en,4B,0,0,0,0,0,0,0,0
+209,pack-en-1-7-102,pack-en-1-7,reduce,en,new2,1,0,0,0,0,0,0,0
+210,pack-en-1-7-102,pack-en-1-7,reduce,en,2B V3,1,1,1,0,0,1,0,0
+210,pack-en-1-7-102,pack-en-1-7,reduce,en,4B,0,0,1,0,0,1,0,0
+210,pack-en-1-7-102,pack-en-1-7,reduce,en,new2,1,1,1,0,0,1,0,0
+211,pack-en-1-7-120,pack-en-1-7,reduce,en,2B V3,1,0,0,0,0,0,0,0
+211,pack-en-1-7-120,pack-en-1-7,reduce,en,4B,0,0,0,0,0,0,0,0
+211,pack-en-1-7-120,pack-en-1-7,reduce,en,new2,1,0,0,0,0,0,0,0
+212,pack-en-1-7-120,pack-en-1-7,reduce,en,2B V3,0,0,1,0,0,1,0,0
+212,pack-en-1-7-120,pack-en-1-7,reduce,en,4B,0,0,1,0,0,1,0,0
+212,pack-en-1-7-120,pack-en-1-7,reduce,en,new2,1,1,1,0,0,1,0,0
+213,pack-en-1-7-201,pack-en-1-7,reduce,en,2B V3,1,0,0,1,1,1,1,0
+213,pack-en-1-7-201,pack-en-1-7,reduce,en,4B,0,0,0,0,0,0,0,0
+213,pack-en-1-7-201,pack-en-1-7,reduce,en,new2,1,0,0,0,0,0,0,0
+214,pack-en-1-7-201,pack-en-1-7,reduce,en,2B V3,0,0,1,0,0,1,0,0
+214,pack-en-1-7-201,pack-en-1-7,reduce,en,4B,0,0,1,0,0,1,0,0
+214,pack-en-1-7-201,pack-en-1-7,reduce,en,new2,1,1,1,0,0,1,0,0
+215,pack-en-1-7-210,pack-en-1-7,reduce,en,2B V3,1,0,0,1,1,1,1,0
+215,pack-en-1-7-210,pack-en-1-7,reduce,en,4B,0,0,0,0,0,0,0,0
+215,pack-en-1-7-210,pack-en-1-7,reduce,en,new2,1,0,0,0,0,0,0,0
+216,pack-en-1-7-210,pack-en-1-7,reduce,en,2B V3,0,0,1,0,0,1,0,0
+216,pack-en-1-7-210,pack-en-1-7,reduce,en,4B,0,0,1,0,0,1,0,0
+216,pack-en-1-7-210,pack-en-1-7,reduce,en,new2,1,1,1,0,0,1,0,0
+217,pack-en-1-8-012,pack-en-1-8,no_item,en,2B V3,1,1,1,0,0,1,0,0
+217,pack-en-1-8-012,pack-en-1-8,no_item,en,4B,1,1,1,0,0,1,0,0
+217,pack-en-1-8-012,pack-en-1-8,no_item,en,new2,1,1,1,0,0,1,0,0
+218,pack-en-1-8-012,pack-en-1-8,no_item,en,2B V3,1,1,1,0,0,1,0,0
+218,pack-en-1-8-012,pack-en-1-8,no_item,en,4B,1,1,1,0,0,1,0,0
+218,pack-en-1-8-012,pack-en-1-8,no_item,en,new2,1,1,1,0,0,1,0,0
+219,pack-en-1-8-021,pack-en-1-8,no_item,en,2B V3,1,1,1,0,0,1,0,0
+219,pack-en-1-8-021,pack-en-1-8,no_item,en,4B,1,1,1,0,0,1,0,0
+219,pack-en-1-8-021,pack-en-1-8,no_item,en,new2,1,1,1,0,0,1,0,0
+220,pack-en-1-8-021,pack-en-1-8,no_item,en,2B V3,1,1,1,0,0,1,0,0
+220,pack-en-1-8-021,pack-en-1-8,no_item,en,4B,1,1,1,0,0,1,0,0
+220,pack-en-1-8-021,pack-en-1-8,no_item,en,new2,1,1,1,0,0,1,0,0
+221,pack-en-1-8-102,pack-en-1-8,no_item,en,2B V3,1,1,1,0,0,1,0,0
+221,pack-en-1-8-102,pack-en-1-8,no_item,en,4B,1,1,1,0,0,1,0,0
+221,pack-en-1-8-102,pack-en-1-8,no_item,en,new2,1,1,1,0,0,1,0,0
+222,pack-en-1-8-102,pack-en-1-8,no_item,en,2B V3,1,1,1,0,0,1,0,0
+222,pack-en-1-8-102,pack-en-1-8,no_item,en,4B,1,1,1,0,0,1,0,0
+222,pack-en-1-8-102,pack-en-1-8,no_item,en,new2,1,1,1,0,0,1,0,0
+223,pack-en-1-8-120,pack-en-1-8,no_item,en,2B V3,1,1,1,0,0,1,0,0
+223,pack-en-1-8-120,pack-en-1-8,no_item,en,4B,1,1,1,0,0,1,0,0
+223,pack-en-1-8-120,pack-en-1-8,no_item,en,new2,1,1,1,0,0,1,0,0
+224,pack-en-1-8-120,pack-en-1-8,no_item,en,2B V3,1,1,1,0,0,1,0,0
+224,pack-en-1-8-120,pack-en-1-8,no_item,en,4B,1,1,1,0,0,1,0,0
+224,pack-en-1-8-120,pack-en-1-8,no_item,en,new2,1,1,1,0,0,1,0,0
+225,pack-en-1-8-201,pack-en-1-8,no_item,en,2B V3,1,1,1,0,0,1,0,0
+225,pack-en-1-8-201,pack-en-1-8,no_item,en,4B,1,1,1,0,0,1,0,0
+225,pack-en-1-8-201,pack-en-1-8,no_item,en,new2,1,1,1,0,0,1,0,0
+226,pack-en-1-8-201,pack-en-1-8,no_item,en,2B V3,1,1,1,0,0,1,0,0
+226,pack-en-1-8-201,pack-en-1-8,no_item,en,4B,1,1,1,0,0,1,0,0
+226,pack-en-1-8-201,pack-en-1-8,no_item,en,new2,1,1,1,0,0,1,0,0
+227,pack-en-1-8-210,pack-en-1-8,no_item,en,2B V3,1,1,1,0,0,1,0,0
+227,pack-en-1-8-210,pack-en-1-8,no_item,en,4B,1,1,1,0,0,1,0,0
+227,pack-en-1-8-210,pack-en-1-8,no_item,en,new2,1,1,1,0,0,1,0,0
+228,pack-en-1-8-210,pack-en-1-8,no_item,en,2B V3,1,1,1,0,0,1,0,0
+228,pack-en-1-8-210,pack-en-1-8,no_item,en,4B,1,1,1,0,0,1,0,0
+228,pack-en-1-8-210,pack-en-1-8,no_item,en,new2,1,1,1,0,0,1,0,0
+229,pack-en-1-9-012,pack-en-1-9,count_total,en,2B V3,1,0,0,0,0,0,0,0
+229,pack-en-1-9-012,pack-en-1-9,count_total,en,4B,1,1,1,1,0,0,0,0
+229,pack-en-1-9-012,pack-en-1-9,count_total,en,new2,1,0,0,0,0,0,0,0
+230,pack-en-1-9-012,pack-en-1-9,count_total,en,2B V3,1,0,0,0,0,0,0,0
+230,pack-en-1-9-012,pack-en-1-9,count_total,en,4B,1,1,1,1,0,0,0,0
+230,pack-en-1-9-012,pack-en-1-9,count_total,en,new2,1,0,0,0,0,0,0,0
+231,pack-en-1-9-021,pack-en-1-9,count_total,en,2B V3,1,0,0,0,0,0,0,0
+231,pack-en-1-9-021,pack-en-1-9,count_total,en,4B,1,1,1,1,0,0,0,0
+231,pack-en-1-9-021,pack-en-1-9,count_total,en,new2,1,0,0,0,0,0,0,0
+232,pack-en-1-9-021,pack-en-1-9,count_total,en,2B V3,1,1,1,1,0,0,0,0
+232,pack-en-1-9-021,pack-en-1-9,count_total,en,4B,1,1,1,1,0,0,0,0
+232,pack-en-1-9-021,pack-en-1-9,count_total,en,new2,1,0,0,0,0,0,0,0
+233,pack-en-1-9-102,pack-en-1-9,count_total,en,2B V3,1,0,0,0,0,0,0,0
+233,pack-en-1-9-102,pack-en-1-9,count_total,en,4B,1,0,0,1,1,0,0,0
+233,pack-en-1-9-102,pack-en-1-9,count_total,en,new2,1,0,0,0,0,0,0,0
+234,pack-en-1-9-102,pack-en-1-9,count_total,en,2B V3,1,0,0,1,1,0,0,0
+234,pack-en-1-9-102,pack-en-1-9,count_total,en,4B,1,0,0,1,1,0,0,0
+234,pack-en-1-9-102,pack-en-1-9,count_total,en,new2,1,0,0,0,0,0,0,0
+235,pack-en-1-9-120,pack-en-1-9,count_total,en,2B V3,1,0,0,0,0,0,0,0
+235,pack-en-1-9-120,pack-en-1-9,count_total,en,4B,1,1,1,1,0,0,0,0
+235,pack-en-1-9-120,pack-en-1-9,count_total,en,new2,1,0,0,0,0,0,0,0
+236,pack-en-1-9-120,pack-en-1-9,count_total,en,2B V3,1,1,1,1,0,0,0,0
+236,pack-en-1-9-120,pack-en-1-9,count_total,en,4B,1,1,1,1,0,0,0,0
+236,pack-en-1-9-120,pack-en-1-9,count_total,en,new2,1,0,0,0,0,0,0,0
+237,pack-en-1-9-201,pack-en-1-9,count_total,en,2B V3,1,1,1,1,0,0,0,0
+237,pack-en-1-9-201,pack-en-1-9,count_total,en,4B,1,1,1,1,0,0,0,0
+237,pack-en-1-9-201,pack-en-1-9,count_total,en,new2,1,0,0,0,0,0,0,0
+238,pack-en-1-9-201,pack-en-1-9,count_total,en,2B V3,1,1,1,1,0,0,0,0
+238,pack-en-1-9-201,pack-en-1-9,count_total,en,4B,1,1,1,1,0,0,0,0
+238,pack-en-1-9-201,pack-en-1-9,count_total,en,new2,1,0,0,0,0,0,0,0
+239,pack-en-1-9-210,pack-en-1-9,count_total,en,2B V3,1,1,1,1,0,0,0,0
+239,pack-en-1-9-210,pack-en-1-9,count_total,en,4B,1,1,1,1,0,0,0,0
+239,pack-en-1-9-210,pack-en-1-9,count_total,en,new2,1,0,0,0,0,0,0,0
+240,pack-en-1-9-210,pack-en-1-9,count_total,en,2B V3,1,1,1,1,0,0,0,0
+240,pack-en-1-9-210,pack-en-1-9,count_total,en,4B,1,1,1,1,0,0,0,0
+240,pack-en-1-9-210,pack-en-1-9,count_total,en,new2,1,0,0,0,0,0,0,0
+241,pack-hi-0-0-012,pack-hi-0-0,different,hi,2B V3,1,0,0,0,0,0,0,0
+241,pack-hi-0-0-012,pack-hi-0-0,different,hi,4B,0,0,0,0,0,0,0,0
+241,pack-hi-0-0-012,pack-hi-0-0,different,hi,new2,1,0,0,0,0,0,0,0
+242,pack-hi-0-0-012,pack-hi-0-0,different,hi,2B V3,1,0,0,0,0,0,0,0
+242,pack-hi-0-0-012,pack-hi-0-0,different,hi,4B,0,0,0,0,0,0,0,0
+242,pack-hi-0-0-012,pack-hi-0-0,different,hi,new2,1,1,1,1,0,1,1,0
+243,pack-hi-0-0-021,pack-hi-0-0,different,hi,2B V3,1,0,0,0,0,0,0,0
+243,pack-hi-0-0-021,pack-hi-0-0,different,hi,4B,0,0,0,0,0,0,0,0
+243,pack-hi-0-0-021,pack-hi-0-0,different,hi,new2,1,0,0,0,0,0,0,0
+244,pack-hi-0-0-021,pack-hi-0-0,different,hi,2B V3,1,0,0,0,0,0,0,0
+244,pack-hi-0-0-021,pack-hi-0-0,different,hi,4B,0,0,0,0,0,0,0,0
+244,pack-hi-0-0-021,pack-hi-0-0,different,hi,new2,1,0,0,0,0,0,0,0
+245,pack-hi-0-0-102,pack-hi-0-0,different,hi,2B V3,1,0,0,0,0,0,0,0
+245,pack-hi-0-0-102,pack-hi-0-0,different,hi,4B,0,0,0,0,0,0,0,0
+245,pack-hi-0-0-102,pack-hi-0-0,different,hi,new2,1,0,0,0,0,0,0,0
+246,pack-hi-0-0-102,pack-hi-0-0,different,hi,2B V3,1,0,0,0,0,0,0,0
+246,pack-hi-0-0-102,pack-hi-0-0,different,hi,4B,0,0,0,0,0,0,0,0
+246,pack-hi-0-0-102,pack-hi-0-0,different,hi,new2,1,0,0,0,0,0,0,0
+247,pack-hi-0-0-120,pack-hi-0-0,different,hi,2B V3,1,0,0,0,0,0,0,0
+247,pack-hi-0-0-120,pack-hi-0-0,different,hi,4B,0,0,0,0,0,0,0,0
+247,pack-hi-0-0-120,pack-hi-0-0,different,hi,new2,1,0,0,0,0,0,0,0
+248,pack-hi-0-0-120,pack-hi-0-0,different,hi,2B V3,1,0,0,0,0,0,0,0
+248,pack-hi-0-0-120,pack-hi-0-0,different,hi,4B,0,0,0,0,0,0,0,0
+248,pack-hi-0-0-120,pack-hi-0-0,different,hi,new2,1,0,0,0,0,0,0,0
+249,pack-hi-0-0-201,pack-hi-0-0,different,hi,2B V3,1,0,0,0,0,0,0,0
+249,pack-hi-0-0-201,pack-hi-0-0,different,hi,4B,0,0,0,0,0,0,0,0
+249,pack-hi-0-0-201,pack-hi-0-0,different,hi,new2,1,0,0,0,0,0,0,0
+250,pack-hi-0-0-201,pack-hi-0-0,different,hi,2B V3,1,0,0,0,0,0,0,0
+250,pack-hi-0-0-201,pack-hi-0-0,different,hi,4B,0,0,0,0,0,0,0,0
+250,pack-hi-0-0-201,pack-hi-0-0,different,hi,new2,1,0,0,0,0,0,0,0
+251,pack-hi-0-0-210,pack-hi-0-0,different,hi,2B V3,1,0,0,0,0,0,0,0
+251,pack-hi-0-0-210,pack-hi-0-0,different,hi,4B,0,0,0,0,0,0,0,0
+251,pack-hi-0-0-210,pack-hi-0-0,different,hi,new2,1,0,0,0,0,0,0,0
+252,pack-hi-0-0-210,pack-hi-0-0,different,hi,2B V3,1,0,0,0,0,0,0,0
+252,pack-hi-0-0-210,pack-hi-0-0,different,hi,4B,0,0,0,0,0,0,0,0
+252,pack-hi-0-0-210,pack-hi-0-0,different,hi,new2,1,0,0,0,0,0,0,0
+253,pack-hi-0-1-012,pack-hi-0-1,unknown,hi,2B V3,1,0,0,0,0,0,0,0
+253,pack-hi-0-1-012,pack-hi-0-1,unknown,hi,4B,0,0,0,0,0,0,0,0
+253,pack-hi-0-1-012,pack-hi-0-1,unknown,hi,new2,1,0,0,0,0,0,0,0
+254,pack-hi-0-1-012,pack-hi-0-1,unknown,hi,2B V3,1,1,1,0,0,1,0,0
+254,pack-hi-0-1-012,pack-hi-0-1,unknown,hi,4B,0,0,1,0,0,1,0,0
+254,pack-hi-0-1-012,pack-hi-0-1,unknown,hi,new2,1,1,1,0,0,1,0,0
+255,pack-hi-0-1-021,pack-hi-0-1,unknown,hi,2B V3,1,0,0,0,0,0,0,0
+255,pack-hi-0-1-021,pack-hi-0-1,unknown,hi,4B,0,0,0,0,0,0,0,0
+255,pack-hi-0-1-021,pack-hi-0-1,unknown,hi,new2,1,0,0,0,0,0,0,0
+256,pack-hi-0-1-021,pack-hi-0-1,unknown,hi,2B V3,1,1,1,0,0,1,0,0
+256,pack-hi-0-1-021,pack-hi-0-1,unknown,hi,4B,0,0,1,0,0,1,0,0
+256,pack-hi-0-1-021,pack-hi-0-1,unknown,hi,new2,1,1,1,0,0,1,0,0
+257,pack-hi-0-1-102,pack-hi-0-1,unknown,hi,2B V3,1,0,0,0,0,0,0,0
+257,pack-hi-0-1-102,pack-hi-0-1,unknown,hi,4B,0,0,0,0,0,0,0,0
+257,pack-hi-0-1-102,pack-hi-0-1,unknown,hi,new2,1,0,0,0,0,0,0,0
+258,pack-hi-0-1-102,pack-hi-0-1,unknown,hi,2B V3,1,1,1,0,0,1,0,0
+258,pack-hi-0-1-102,pack-hi-0-1,unknown,hi,4B,0,0,1,0,0,1,0,0
+258,pack-hi-0-1-102,pack-hi-0-1,unknown,hi,new2,1,1,1,0,0,1,0,0
+259,pack-hi-0-1-120,pack-hi-0-1,unknown,hi,2B V3,1,0,0,0,0,0,0,0
+259,pack-hi-0-1-120,pack-hi-0-1,unknown,hi,4B,0,0,0,0,0,0,0,0
+259,pack-hi-0-1-120,pack-hi-0-1,unknown,hi,new2,1,0,0,0,0,0,0,0
+260,pack-hi-0-1-120,pack-hi-0-1,unknown,hi,2B V3,1,1,1,0,0,1,0,0
+260,pack-hi-0-1-120,pack-hi-0-1,unknown,hi,4B,0,0,1,0,0,1,0,0
+260,pack-hi-0-1-120,pack-hi-0-1,unknown,hi,new2,1,1,1,0,0,1,0,0
+261,pack-hi-0-1-201,pack-hi-0-1,unknown,hi,2B V3,1,0,0,0,0,0,0,0
+261,pack-hi-0-1-201,pack-hi-0-1,unknown,hi,4B,0,0,0,0,0,0,0,0
+261,pack-hi-0-1-201,pack-hi-0-1,unknown,hi,new2,1,0,0,0,0,0,0,0
+262,pack-hi-0-1-201,pack-hi-0-1,unknown,hi,2B V3,1,1,1,0,0,1,0,0
+262,pack-hi-0-1-201,pack-hi-0-1,unknown,hi,4B,0,0,1,0,0,1,0,0
+262,pack-hi-0-1-201,pack-hi-0-1,unknown,hi,new2,1,1,1,0,0,1,0,0
+263,pack-hi-0-1-210,pack-hi-0-1,unknown,hi,2B V3,1,0,0,0,0,0,0,0
+263,pack-hi-0-1-210,pack-hi-0-1,unknown,hi,4B,0,0,0,0,0,0,0,0
+263,pack-hi-0-1-210,pack-hi-0-1,unknown,hi,new2,1,0,0,0,0,0,0,0
+264,pack-hi-0-1-210,pack-hi-0-1,unknown,hi,2B V3,1,1,1,0,0,1,0,0
+264,pack-hi-0-1-210,pack-hi-0-1,unknown,hi,4B,0,0,1,0,0,1,0,0
+264,pack-hi-0-1-210,pack-hi-0-1,unknown,hi,new2,1,1,1,0,0,1,0,0
+265,pack-hi-0-2-012,pack-hi-0-2,fraction,hi,2B V3,1,0,0,1,1,1,1,0
+265,pack-hi-0-2-012,pack-hi-0-2,fraction,hi,4B,1,0,0,1,1,1,1,0
+265,pack-hi-0-2-012,pack-hi-0-2,fraction,hi,new2,1,1,1,1,0,1,1,0
+266,pack-hi-0-2-012,pack-hi-0-2,fraction,hi,2B V3,1,0,0,1,1,1,0,0
+266,pack-hi-0-2-012,pack-hi-0-2,fraction,hi,4B,1,0,0,1,1,1,0,0
+266,pack-hi-0-2-012,pack-hi-0-2,fraction,hi,new2,1,0,0,1,1,1,0,0
+267,pack-hi-0-2-021,pack-hi-0-2,fraction,hi,2B V3,1,0,0,1,1,1,1,0
+267,pack-hi-0-2-021,pack-hi-0-2,fraction,hi,4B,1,0,0,1,1,1,1,0
+267,pack-hi-0-2-021,pack-hi-0-2,fraction,hi,new2,1,1,1,1,0,1,1,0
+268,pack-hi-0-2-021,pack-hi-0-2,fraction,hi,2B V3,1,0,0,1,1,1,0,0
+268,pack-hi-0-2-021,pack-hi-0-2,fraction,hi,4B,1,0,0,1,1,1,0,0
+268,pack-hi-0-2-021,pack-hi-0-2,fraction,hi,new2,1,0,0,1,1,1,0,0
+269,pack-hi-0-2-102,pack-hi-0-2,fraction,hi,2B V3,1,0,0,1,1,1,1,0
+269,pack-hi-0-2-102,pack-hi-0-2,fraction,hi,4B,1,0,0,1,1,1,1,0
+269,pack-hi-0-2-102,pack-hi-0-2,fraction,hi,new2,1,1,1,1,0,1,1,0
+270,pack-hi-0-2-102,pack-hi-0-2,fraction,hi,2B V3,1,0,0,1,1,1,0,0
+270,pack-hi-0-2-102,pack-hi-0-2,fraction,hi,4B,1,0,0,1,1,1,0,0
+270,pack-hi-0-2-102,pack-hi-0-2,fraction,hi,new2,1,0,0,1,1,1,0,0
+271,pack-hi-0-2-120,pack-hi-0-2,fraction,hi,2B V3,1,0,0,1,1,1,1,0
+271,pack-hi-0-2-120,pack-hi-0-2,fraction,hi,4B,1,0,0,1,1,1,1,0
+271,pack-hi-0-2-120,pack-hi-0-2,fraction,hi,new2,1,1,1,1,0,1,1,0
+272,pack-hi-0-2-120,pack-hi-0-2,fraction,hi,2B V3,1,0,0,1,1,1,0,0
+272,pack-hi-0-2-120,pack-hi-0-2,fraction,hi,4B,1,0,0,1,1,1,0,0
+272,pack-hi-0-2-120,pack-hi-0-2,fraction,hi,new2,1,0,0,1,1,1,0,0
+273,pack-hi-0-2-201,pack-hi-0-2,fraction,hi,2B V3,1,0,0,1,1,1,1,0
+273,pack-hi-0-2-201,pack-hi-0-2,fraction,hi,4B,1,0,0,1,1,1,1,0
+273,pack-hi-0-2-201,pack-hi-0-2,fraction,hi,new2,1,1,1,1,0,1,1,0
+274,pack-hi-0-2-201,pack-hi-0-2,fraction,hi,2B V3,1,0,0,1,1,1,0,0
+274,pack-hi-0-2-201,pack-hi-0-2,fraction,hi,4B,1,0,0,1,1,1,0,0
+274,pack-hi-0-2-201,pack-hi-0-2,fraction,hi,new2,1,0,0,1,1,1,0,0
+275,pack-hi-0-2-210,pack-hi-0-2,fraction,hi,2B V3,1,0,0,0,0,0,0,0
+275,pack-hi-0-2-210,pack-hi-0-2,fraction,hi,4B,1,0,0,1,1,1,1,0
+275,pack-hi-0-2-210,pack-hi-0-2,fraction,hi,new2,1,1,1,1,0,1,1,0
+276,pack-hi-0-2-210,pack-hi-0-2,fraction,hi,2B V3,1,1,1,0,0,1,0,0
+276,pack-hi-0-2-210,pack-hi-0-2,fraction,hi,4B,1,0,0,1,1,1,0,0
+276,pack-hi-0-2-210,pack-hi-0-2,fraction,hi,new2,1,0,0,1,1,1,0,0
+277,pack-hi-0-3-012,pack-hi-0-3,wrong_dimension,hi,2B V3,1,0,0,0,0,0,0,0
+277,pack-hi-0-3-012,pack-hi-0-3,wrong_dimension,hi,4B,0,0,0,0,0,0,0,0
+277,pack-hi-0-3-012,pack-hi-0-3,wrong_dimension,hi,new2,1,0,0,0,0,0,0,0
+278,pack-hi-0-3-012,pack-hi-0-3,wrong_dimension,hi,2B V3,1,1,1,0,0,1,0,0
+278,pack-hi-0-3-012,pack-hi-0-3,wrong_dimension,hi,4B,1,0,0,1,1,1,0,0
+278,pack-hi-0-3-012,pack-hi-0-3,wrong_dimension,hi,new2,1,1,1,0,0,1,0,0
+279,pack-hi-0-3-021,pack-hi-0-3,wrong_dimension,hi,2B V3,1,0,0,0,0,0,0,0
+279,pack-hi-0-3-021,pack-hi-0-3,wrong_dimension,hi,4B,0,0,0,0,0,0,0,0
+279,pack-hi-0-3-021,pack-hi-0-3,wrong_dimension,hi,new2,1,0,0,0,0,0,0,0
+280,pack-hi-0-3-021,pack-hi-0-3,wrong_dimension,hi,2B V3,1,1,1,0,0,1,0,0
+280,pack-hi-0-3-021,pack-hi-0-3,wrong_dimension,hi,4B,1,0,0,1,1,1,0,0
+280,pack-hi-0-3-021,pack-hi-0-3,wrong_dimension,hi,new2,1,1,1,0,0,1,0,0
+281,pack-hi-0-3-102,pack-hi-0-3,wrong_dimension,hi,2B V3,1,0,0,0,0,0,0,0
+281,pack-hi-0-3-102,pack-hi-0-3,wrong_dimension,hi,4B,0,0,0,0,0,0,0,0
+281,pack-hi-0-3-102,pack-hi-0-3,wrong_dimension,hi,new2,1,0,0,0,0,0,0,0
+282,pack-hi-0-3-102,pack-hi-0-3,wrong_dimension,hi,2B V3,1,1,1,0,0,1,0,0
+282,pack-hi-0-3-102,pack-hi-0-3,wrong_dimension,hi,4B,0,0,1,0,0,1,0,0
+282,pack-hi-0-3-102,pack-hi-0-3,wrong_dimension,hi,new2,1,1,1,0,0,1,0,0
+283,pack-hi-0-3-120,pack-hi-0-3,wrong_dimension,hi,2B V3,1,0,0,0,0,0,0,0
+283,pack-hi-0-3-120,pack-hi-0-3,wrong_dimension,hi,4B,0,0,0,0,0,0,0,0
+283,pack-hi-0-3-120,pack-hi-0-3,wrong_dimension,hi,new2,1,0,0,0,0,0,0,0
+284,pack-hi-0-3-120,pack-hi-0-3,wrong_dimension,hi,2B V3,1,1,1,0,0,1,0,0
+284,pack-hi-0-3-120,pack-hi-0-3,wrong_dimension,hi,4B,0,0,1,0,0,1,0,0
+284,pack-hi-0-3-120,pack-hi-0-3,wrong_dimension,hi,new2,1,1,1,0,0,1,0,0
+285,pack-hi-0-3-201,pack-hi-0-3,wrong_dimension,hi,2B V3,1,0,0,0,0,0,0,0
+285,pack-hi-0-3-201,pack-hi-0-3,wrong_dimension,hi,4B,0,0,0,0,0,0,0,0
+285,pack-hi-0-3-201,pack-hi-0-3,wrong_dimension,hi,new2,1,0,0,0,0,0,0,0
+286,pack-hi-0-3-201,pack-hi-0-3,wrong_dimension,hi,2B V3,1,1,1,0,0,1,0,0
+286,pack-hi-0-3-201,pack-hi-0-3,wrong_dimension,hi,4B,0,0,1,0,0,1,0,0
+286,pack-hi-0-3-201,pack-hi-0-3,wrong_dimension,hi,new2,1,1,1,0,0,1,0,0
+287,pack-hi-0-3-210,pack-hi-0-3,wrong_dimension,hi,2B V3,1,0,0,0,0,0,0,0
+287,pack-hi-0-3-210,pack-hi-0-3,wrong_dimension,hi,4B,0,0,0,0,0,0,0,0
+287,pack-hi-0-3-210,pack-hi-0-3,wrong_dimension,hi,new2,1,0,0,0,0,0,0,0
+288,pack-hi-0-3-210,pack-hi-0-3,wrong_dimension,hi,2B V3,1,1,1,0,0,1,0,0
+288,pack-hi-0-3-210,pack-hi-0-3,wrong_dimension,hi,4B,0,0,1,0,0,1,0,0
+288,pack-hi-0-3-210,pack-hi-0-3,wrong_dimension,hi,new2,1,1,1,0,0,1,0,0
+289,pack-hi-0-4-012,pack-hi-0-4,explicit_count,hi,2B V3,1,0,0,1,1,0,0,0
+289,pack-hi-0-4-012,pack-hi-0-4,explicit_count,hi,4B,1,1,1,1,0,1,1,0
+289,pack-hi-0-4-012,pack-hi-0-4,explicit_count,hi,new2,1,1,1,1,0,1,1,0
+290,pack-hi-0-4-012,pack-hi-0-4,explicit_count,hi,2B V3,1,0,0,1,1,0,0,0
+290,pack-hi-0-4-012,pack-hi-0-4,explicit_count,hi,4B,1,1,1,1,0,1,1,0
+290,pack-hi-0-4-012,pack-hi-0-4,explicit_count,hi,new2,1,1,1,1,0,1,1,0
+291,pack-hi-0-4-021,pack-hi-0-4,explicit_count,hi,2B V3,1,0,0,1,1,0,0,0
+291,pack-hi-0-4-021,pack-hi-0-4,explicit_count,hi,4B,1,1,1,1,0,1,1,0
+291,pack-hi-0-4-021,pack-hi-0-4,explicit_count,hi,new2,1,1,1,1,0,1,1,0
+292,pack-hi-0-4-021,pack-hi-0-4,explicit_count,hi,2B V3,1,0,0,1,1,0,0,0
+292,pack-hi-0-4-021,pack-hi-0-4,explicit_count,hi,4B,1,1,1,1,0,1,1,0
+292,pack-hi-0-4-021,pack-hi-0-4,explicit_count,hi,new2,1,1,1,1,0,1,1,0
+293,pack-hi-0-4-102,pack-hi-0-4,explicit_count,hi,2B V3,1,0,0,0,0,0,0,0
+293,pack-hi-0-4-102,pack-hi-0-4,explicit_count,hi,4B,1,1,1,1,0,1,1,0
+293,pack-hi-0-4-102,pack-hi-0-4,explicit_count,hi,new2,1,1,1,1,0,1,1,0
+294,pack-hi-0-4-102,pack-hi-0-4,explicit_count,hi,2B V3,1,0,0,0,0,0,0,0
+294,pack-hi-0-4-102,pack-hi-0-4,explicit_count,hi,4B,1,1,1,1,0,1,1,0
+294,pack-hi-0-4-102,pack-hi-0-4,explicit_count,hi,new2,1,1,1,1,0,1,1,0
+295,pack-hi-0-4-120,pack-hi-0-4,explicit_count,hi,2B V3,1,0,0,0,0,0,0,0
+295,pack-hi-0-4-120,pack-hi-0-4,explicit_count,hi,4B,1,1,1,1,0,1,1,0
+295,pack-hi-0-4-120,pack-hi-0-4,explicit_count,hi,new2,1,1,1,1,0,1,1,0
+296,pack-hi-0-4-120,pack-hi-0-4,explicit_count,hi,2B V3,1,0,0,0,0,0,0,0
+296,pack-hi-0-4-120,pack-hi-0-4,explicit_count,hi,4B,1,1,1,1,0,1,1,0
+296,pack-hi-0-4-120,pack-hi-0-4,explicit_count,hi,new2,1,1,1,1,0,1,1,0
+297,pack-hi-0-4-201,pack-hi-0-4,explicit_count,hi,2B V3,1,0,0,1,1,0,0,0
+297,pack-hi-0-4-201,pack-hi-0-4,explicit_count,hi,4B,1,1,1,1,0,1,1,0
+297,pack-hi-0-4-201,pack-hi-0-4,explicit_count,hi,new2,1,1,1,1,0,1,1,0
+298,pack-hi-0-4-201,pack-hi-0-4,explicit_count,hi,2B V3,1,0,0,1,1,0,0,0
+298,pack-hi-0-4-201,pack-hi-0-4,explicit_count,hi,4B,1,1,1,1,0,1,1,0
+298,pack-hi-0-4-201,pack-hi-0-4,explicit_count,hi,new2,1,1,1,1,0,1,1,0
+299,pack-hi-0-4-210,pack-hi-0-4,explicit_count,hi,2B V3,1,0,0,1,1,0,0,0
+299,pack-hi-0-4-210,pack-hi-0-4,explicit_count,hi,4B,1,1,1,1,0,1,1,0
+299,pack-hi-0-4-210,pack-hi-0-4,explicit_count,hi,new2,1,1,1,1,0,1,1,0
+300,pack-hi-0-4-210,pack-hi-0-4,explicit_count,hi,2B V3,1,0,0,1,1,0,0,0
+300,pack-hi-0-4-210,pack-hi-0-4,explicit_count,hi,4B,1,1,1,1,0,1,1,0
+300,pack-hi-0-4-210,pack-hi-0-4,explicit_count,hi,new2,1,1,1,1,0,1,1,0
+301,pack-hi-0-5-012,pack-hi-0-5,labelled_pack,hi,2B V3,1,0,0,1,1,0,0,0
+301,pack-hi-0-5-012,pack-hi-0-5,labelled_pack,hi,4B,1,1,1,1,0,1,1,0
+301,pack-hi-0-5-012,pack-hi-0-5,labelled_pack,hi,new2,1,1,1,1,0,1,1,0
+302,pack-hi-0-5-012,pack-hi-0-5,labelled_pack,hi,2B V3,1,0,0,1,1,1,0,0
+302,pack-hi-0-5-012,pack-hi-0-5,labelled_pack,hi,4B,1,0,0,1,1,1,0,0
+302,pack-hi-0-5-012,pack-hi-0-5,labelled_pack,hi,new2,1,0,0,1,1,1,0,0
+303,pack-hi-0-5-021,pack-hi-0-5,labelled_pack,hi,2B V3,1,0,0,1,1,0,0,0
+303,pack-hi-0-5-021,pack-hi-0-5,labelled_pack,hi,4B,1,1,1,1,0,1,1,0
+303,pack-hi-0-5-021,pack-hi-0-5,labelled_pack,hi,new2,1,1,1,1,0,1,1,0
+304,pack-hi-0-5-021,pack-hi-0-5,labelled_pack,hi,2B V3,0,0,1,0,0,1,0,0
+304,pack-hi-0-5-021,pack-hi-0-5,labelled_pack,hi,4B,1,0,0,1,1,1,0,0
+304,pack-hi-0-5-021,pack-hi-0-5,labelled_pack,hi,new2,1,0,0,1,1,1,0,0
+305,pack-hi-0-5-102,pack-hi-0-5,labelled_pack,hi,2B V3,1,0,0,1,1,0,0,0
+305,pack-hi-0-5-102,pack-hi-0-5,labelled_pack,hi,4B,1,1,1,1,0,1,1,0
+305,pack-hi-0-5-102,pack-hi-0-5,labelled_pack,hi,new2,1,1,1,1,0,1,1,0
+306,pack-hi-0-5-102,pack-hi-0-5,labelled_pack,hi,2B V3,0,0,1,0,0,1,0,0
+306,pack-hi-0-5-102,pack-hi-0-5,labelled_pack,hi,4B,1,0,0,1,1,1,0,0
+306,pack-hi-0-5-102,pack-hi-0-5,labelled_pack,hi,new2,1,0,0,1,1,1,0,0
+307,pack-hi-0-5-120,pack-hi-0-5,labelled_pack,hi,2B V3,1,0,0,1,1,0,0,0
+307,pack-hi-0-5-120,pack-hi-0-5,labelled_pack,hi,4B,1,1,1,1,0,1,1,0
+307,pack-hi-0-5-120,pack-hi-0-5,labelled_pack,hi,new2,1,1,1,1,0,1,1,0
+308,pack-hi-0-5-120,pack-hi-0-5,labelled_pack,hi,2B V3,0,0,1,0,0,1,0,0
+308,pack-hi-0-5-120,pack-hi-0-5,labelled_pack,hi,4B,1,0,0,1,1,1,0,0
+308,pack-hi-0-5-120,pack-hi-0-5,labelled_pack,hi,new2,1,0,0,1,1,1,0,0
+309,pack-hi-0-5-201,pack-hi-0-5,labelled_pack,hi,2B V3,1,0,0,1,1,0,0,0
+309,pack-hi-0-5-201,pack-hi-0-5,labelled_pack,hi,4B,1,1,1,1,0,1,1,0
+309,pack-hi-0-5-201,pack-hi-0-5,labelled_pack,hi,new2,1,1,1,1,0,1,1,0
+310,pack-hi-0-5-201,pack-hi-0-5,labelled_pack,hi,2B V3,1,1,1,0,0,1,0,0
+310,pack-hi-0-5-201,pack-hi-0-5,labelled_pack,hi,4B,1,0,0,1,1,1,0,0
+310,pack-hi-0-5-201,pack-hi-0-5,labelled_pack,hi,new2,1,0,0,1,1,1,0,0
+311,pack-hi-0-5-210,pack-hi-0-5,labelled_pack,hi,2B V3,1,1,1,1,0,1,1,0
+311,pack-hi-0-5-210,pack-hi-0-5,labelled_pack,hi,4B,1,1,1,1,0,1,1,0
+311,pack-hi-0-5-210,pack-hi-0-5,labelled_pack,hi,new2,1,1,1,1,0,1,1,0
+312,pack-hi-0-5-210,pack-hi-0-5,labelled_pack,hi,2B V3,0,0,1,0,0,1,0,0
+312,pack-hi-0-5-210,pack-hi-0-5,labelled_pack,hi,4B,1,0,0,1,1,1,0,0
+312,pack-hi-0-5-210,pack-hi-0-5,labelled_pack,hi,new2,1,0,0,1,1,1,0,0
+313,pack-hi-0-6-012,pack-hi-0-6,absent,hi,2B V3,1,1,1,0,0,1,0,0
+313,pack-hi-0-6-012,pack-hi-0-6,absent,hi,4B,1,1,1,0,0,1,0,0
+313,pack-hi-0-6-012,pack-hi-0-6,absent,hi,new2,1,1,1,0,0,1,0,0
+314,pack-hi-0-6-012,pack-hi-0-6,absent,hi,2B V3,1,1,1,0,0,1,0,0
+314,pack-hi-0-6-012,pack-hi-0-6,absent,hi,4B,0,0,1,0,0,1,0,0
+314,pack-hi-0-6-012,pack-hi-0-6,absent,hi,new2,1,1,1,0,0,1,0,0
+315,pack-hi-0-6-021,pack-hi-0-6,absent,hi,2B V3,1,1,1,0,0,1,0,0
+315,pack-hi-0-6-021,pack-hi-0-6,absent,hi,4B,0,0,1,0,0,1,0,0
+315,pack-hi-0-6-021,pack-hi-0-6,absent,hi,new2,1,1,1,0,0,1,0,0
+316,pack-hi-0-6-021,pack-hi-0-6,absent,hi,2B V3,1,1,1,0,0,1,0,0
+316,pack-hi-0-6-021,pack-hi-0-6,absent,hi,4B,1,0,0,1,1,1,0,0
+316,pack-hi-0-6-021,pack-hi-0-6,absent,hi,new2,1,1,1,0,0,1,0,0
+317,pack-hi-0-6-102,pack-hi-0-6,absent,hi,2B V3,1,1,1,0,0,1,0,0
+317,pack-hi-0-6-102,pack-hi-0-6,absent,hi,4B,0,0,1,0,0,1,0,0
+317,pack-hi-0-6-102,pack-hi-0-6,absent,hi,new2,1,0,0,1,1,1,0,0
+318,pack-hi-0-6-102,pack-hi-0-6,absent,hi,2B V3,1,1,1,0,0,1,0,0
+318,pack-hi-0-6-102,pack-hi-0-6,absent,hi,4B,0,0,1,0,0,1,0,0
+318,pack-hi-0-6-102,pack-hi-0-6,absent,hi,new2,1,1,1,0,0,1,0,0
+319,pack-hi-0-6-120,pack-hi-0-6,absent,hi,2B V3,1,1,1,0,0,1,0,0
+319,pack-hi-0-6-120,pack-hi-0-6,absent,hi,4B,0,0,1,0,0,1,0,0
+319,pack-hi-0-6-120,pack-hi-0-6,absent,hi,new2,1,1,1,0,0,1,0,0
+320,pack-hi-0-6-120,pack-hi-0-6,absent,hi,2B V3,1,1,1,0,0,1,0,0
+320,pack-hi-0-6-120,pack-hi-0-6,absent,hi,4B,0,0,1,0,0,1,0,0
+320,pack-hi-0-6-120,pack-hi-0-6,absent,hi,new2,1,1,1,0,0,1,0,0
+321,pack-hi-0-6-201,pack-hi-0-6,absent,hi,2B V3,1,1,1,0,0,1,0,0
+321,pack-hi-0-6-201,pack-hi-0-6,absent,hi,4B,0,0,1,0,0,1,0,0
+321,pack-hi-0-6-201,pack-hi-0-6,absent,hi,new2,1,0,0,1,1,1,0,0
+322,pack-hi-0-6-201,pack-hi-0-6,absent,hi,2B V3,1,1,1,0,0,1,0,0
+322,pack-hi-0-6-201,pack-hi-0-6,absent,hi,4B,0,0,1,0,0,1,0,0
+322,pack-hi-0-6-201,pack-hi-0-6,absent,hi,new2,1,1,1,0,0,1,0,0
+323,pack-hi-0-6-210,pack-hi-0-6,absent,hi,2B V3,1,1,1,0,0,1,0,0
+323,pack-hi-0-6-210,pack-hi-0-6,absent,hi,4B,0,0,1,0,0,1,0,0
+323,pack-hi-0-6-210,pack-hi-0-6,absent,hi,new2,1,0,0,1,1,1,0,0
+324,pack-hi-0-6-210,pack-hi-0-6,absent,hi,2B V3,1,1,1,0,0,1,0,0
+324,pack-hi-0-6-210,pack-hi-0-6,absent,hi,4B,0,0,1,0,0,1,0,0
+324,pack-hi-0-6-210,pack-hi-0-6,absent,hi,new2,1,1,1,0,0,1,0,0
+325,pack-hi-0-7-012,pack-hi-0-7,reduce,hi,2B V3,1,0,0,0,0,0,0,0
+325,pack-hi-0-7-012,pack-hi-0-7,reduce,hi,4B,0,0,0,0,0,0,0,0
+325,pack-hi-0-7-012,pack-hi-0-7,reduce,hi,new2,1,0,0,0,0,0,0,0
+326,pack-hi-0-7-012,pack-hi-0-7,reduce,hi,2B V3,1,1,1,0,0,1,0,0
+326,pack-hi-0-7-012,pack-hi-0-7,reduce,hi,4B,0,0,1,0,0,1,0,0
+326,pack-hi-0-7-012,pack-hi-0-7,reduce,hi,new2,1,1,1,0,0,1,0,0
+327,pack-hi-0-7-021,pack-hi-0-7,reduce,hi,2B V3,1,0,0,0,0,0,0,0
+327,pack-hi-0-7-021,pack-hi-0-7,reduce,hi,4B,0,0,0,0,0,0,0,0
+327,pack-hi-0-7-021,pack-hi-0-7,reduce,hi,new2,1,0,0,0,0,0,0,0
+328,pack-hi-0-7-021,pack-hi-0-7,reduce,hi,2B V3,1,1,1,0,0,1,0,0
+328,pack-hi-0-7-021,pack-hi-0-7,reduce,hi,4B,0,0,1,0,0,1,0,0
+328,pack-hi-0-7-021,pack-hi-0-7,reduce,hi,new2,1,1,1,0,0,1,0,0
+329,pack-hi-0-7-102,pack-hi-0-7,reduce,hi,2B V3,1,0,0,0,0,0,0,0
+329,pack-hi-0-7-102,pack-hi-0-7,reduce,hi,4B,0,0,0,0,0,0,0,0
+329,pack-hi-0-7-102,pack-hi-0-7,reduce,hi,new2,1,0,0,0,0,0,0,0
+330,pack-hi-0-7-102,pack-hi-0-7,reduce,hi,2B V3,1,1,1,0,0,1,0,0
+330,pack-hi-0-7-102,pack-hi-0-7,reduce,hi,4B,0,0,1,0,0,1,0,0
+330,pack-hi-0-7-102,pack-hi-0-7,reduce,hi,new2,1,1,1,0,0,1,0,0
+331,pack-hi-0-7-120,pack-hi-0-7,reduce,hi,2B V3,1,0,0,0,0,0,0,0
+331,pack-hi-0-7-120,pack-hi-0-7,reduce,hi,4B,0,0,0,0,0,0,0,0
+331,pack-hi-0-7-120,pack-hi-0-7,reduce,hi,new2,1,0,0,0,0,0,0,0
+332,pack-hi-0-7-120,pack-hi-0-7,reduce,hi,2B V3,1,1,1,0,0,1,0,0
+332,pack-hi-0-7-120,pack-hi-0-7,reduce,hi,4B,0,0,1,0,0,1,0,0
+332,pack-hi-0-7-120,pack-hi-0-7,reduce,hi,new2,1,1,1,0,0,1,0,0
+333,pack-hi-0-7-201,pack-hi-0-7,reduce,hi,2B V3,1,0,0,0,0,0,0,0
+333,pack-hi-0-7-201,pack-hi-0-7,reduce,hi,4B,0,0,0,0,0,0,0,0
+333,pack-hi-0-7-201,pack-hi-0-7,reduce,hi,new2,1,0,0,0,0,0,0,0
+334,pack-hi-0-7-201,pack-hi-0-7,reduce,hi,2B V3,1,1,1,0,0,1,0,0
+334,pack-hi-0-7-201,pack-hi-0-7,reduce,hi,4B,0,0,1,0,0,1,0,0
+334,pack-hi-0-7-201,pack-hi-0-7,reduce,hi,new2,1,1,1,0,0,1,0,0
+335,pack-hi-0-7-210,pack-hi-0-7,reduce,hi,2B V3,1,0,0,0,0,0,0,0
+335,pack-hi-0-7-210,pack-hi-0-7,reduce,hi,4B,0,0,0,0,0,0,0,0
+335,pack-hi-0-7-210,pack-hi-0-7,reduce,hi,new2,1,0,0,0,0,0,0,0
+336,pack-hi-0-7-210,pack-hi-0-7,reduce,hi,2B V3,1,1,1,0,0,1,0,0
+336,pack-hi-0-7-210,pack-hi-0-7,reduce,hi,4B,0,0,1,0,0,1,0,0
+336,pack-hi-0-7-210,pack-hi-0-7,reduce,hi,new2,1,1,1,0,0,1,0,0
+337,pack-hi-0-8-012,pack-hi-0-8,no_item,hi,2B V3,1,1,1,0,0,1,0,0
+337,pack-hi-0-8-012,pack-hi-0-8,no_item,hi,4B,1,1,1,0,0,1,0,0
+337,pack-hi-0-8-012,pack-hi-0-8,no_item,hi,new2,1,1,1,0,0,1,0,0
+338,pack-hi-0-8-012,pack-hi-0-8,no_item,hi,2B V3,1,1,1,0,0,1,0,0
+338,pack-hi-0-8-012,pack-hi-0-8,no_item,hi,4B,1,1,1,0,0,1,0,0
+338,pack-hi-0-8-012,pack-hi-0-8,no_item,hi,new2,1,1,1,0,0,1,0,0
+339,pack-hi-0-8-021,pack-hi-0-8,no_item,hi,2B V3,1,1,1,0,0,1,0,0
+339,pack-hi-0-8-021,pack-hi-0-8,no_item,hi,4B,1,1,1,0,0,1,0,0
+339,pack-hi-0-8-021,pack-hi-0-8,no_item,hi,new2,1,1,1,0,0,1,0,0
+340,pack-hi-0-8-021,pack-hi-0-8,no_item,hi,2B V3,1,1,1,0,0,1,0,0
+340,pack-hi-0-8-021,pack-hi-0-8,no_item,hi,4B,1,1,1,0,0,1,0,0
+340,pack-hi-0-8-021,pack-hi-0-8,no_item,hi,new2,1,1,1,0,0,1,0,0
+341,pack-hi-0-8-102,pack-hi-0-8,no_item,hi,2B V3,1,1,1,0,0,1,0,0
+341,pack-hi-0-8-102,pack-hi-0-8,no_item,hi,4B,1,1,1,0,0,1,0,0
+341,pack-hi-0-8-102,pack-hi-0-8,no_item,hi,new2,1,1,1,0,0,1,0,0
+342,pack-hi-0-8-102,pack-hi-0-8,no_item,hi,2B V3,1,1,1,0,0,1,0,0
+342,pack-hi-0-8-102,pack-hi-0-8,no_item,hi,4B,1,1,1,0,0,1,0,0
+342,pack-hi-0-8-102,pack-hi-0-8,no_item,hi,new2,1,1,1,0,0,1,0,0
+343,pack-hi-0-8-120,pack-hi-0-8,no_item,hi,2B V3,1,1,1,0,0,1,0,0
+343,pack-hi-0-8-120,pack-hi-0-8,no_item,hi,4B,1,1,1,0,0,1,0,0
+343,pack-hi-0-8-120,pack-hi-0-8,no_item,hi,new2,1,1,1,0,0,1,0,0
+344,pack-hi-0-8-120,pack-hi-0-8,no_item,hi,2B V3,1,1,1,0,0,1,0,0
+344,pack-hi-0-8-120,pack-hi-0-8,no_item,hi,4B,1,1,1,0,0,1,0,0
+344,pack-hi-0-8-120,pack-hi-0-8,no_item,hi,new2,1,1,1,0,0,1,0,0
+345,pack-hi-0-8-201,pack-hi-0-8,no_item,hi,2B V3,1,1,1,0,0,1,0,0
+345,pack-hi-0-8-201,pack-hi-0-8,no_item,hi,4B,1,1,1,0,0,1,0,0
+345,pack-hi-0-8-201,pack-hi-0-8,no_item,hi,new2,1,1,1,0,0,1,0,0
+346,pack-hi-0-8-201,pack-hi-0-8,no_item,hi,2B V3,1,1,1,0,0,1,0,0
+346,pack-hi-0-8-201,pack-hi-0-8,no_item,hi,4B,1,1,1,0,0,1,0,0
+346,pack-hi-0-8-201,pack-hi-0-8,no_item,hi,new2,1,1,1,0,0,1,0,0
+347,pack-hi-0-8-210,pack-hi-0-8,no_item,hi,2B V3,1,1,1,0,0,1,0,0
+347,pack-hi-0-8-210,pack-hi-0-8,no_item,hi,4B,1,1,1,0,0,1,0,0
+347,pack-hi-0-8-210,pack-hi-0-8,no_item,hi,new2,1,1,1,0,0,1,0,0
+348,pack-hi-0-8-210,pack-hi-0-8,no_item,hi,2B V3,1,1,1,0,0,1,0,0
+348,pack-hi-0-8-210,pack-hi-0-8,no_item,hi,4B,1,1,1,0,0,1,0,0
+348,pack-hi-0-8-210,pack-hi-0-8,no_item,hi,new2,1,1,1,0,0,1,0,0
+349,pack-hi-0-9-012,pack-hi-0-9,count_total,hi,2B V3,1,0,0,0,0,0,0,0
+349,pack-hi-0-9-012,pack-hi-0-9,count_total,hi,4B,1,1,1,1,0,1,1,0
+349,pack-hi-0-9-012,pack-hi-0-9,count_total,hi,new2,1,0,0,0,0,0,0,0
+350,pack-hi-0-9-012,pack-hi-0-9,count_total,hi,2B V3,1,0,0,0,0,0,0,0
+350,pack-hi-0-9-012,pack-hi-0-9,count_total,hi,4B,1,1,1,1,0,1,1,0
+350,pack-hi-0-9-012,pack-hi-0-9,count_total,hi,new2,1,1,1,1,0,1,1,0
+351,pack-hi-0-9-021,pack-hi-0-9,count_total,hi,2B V3,1,0,0,0,0,0,0,0
+351,pack-hi-0-9-021,pack-hi-0-9,count_total,hi,4B,1,1,1,1,0,1,1,0
+351,pack-hi-0-9-021,pack-hi-0-9,count_total,hi,new2,1,0,0,0,0,0,0,0
+352,pack-hi-0-9-021,pack-hi-0-9,count_total,hi,2B V3,1,0,0,0,0,0,0,0
+352,pack-hi-0-9-021,pack-hi-0-9,count_total,hi,4B,1,1,1,1,0,1,1,0
+352,pack-hi-0-9-021,pack-hi-0-9,count_total,hi,new2,1,1,1,1,0,1,1,0
+353,pack-hi-0-9-102,pack-hi-0-9,count_total,hi,2B V3,1,0,0,0,0,0,0,0
+353,pack-hi-0-9-102,pack-hi-0-9,count_total,hi,4B,1,1,1,1,0,1,1,0
+353,pack-hi-0-9-102,pack-hi-0-9,count_total,hi,new2,1,0,0,0,0,0,0,0
+354,pack-hi-0-9-102,pack-hi-0-9,count_total,hi,2B V3,1,0,0,0,0,0,0,0
+354,pack-hi-0-9-102,pack-hi-0-9,count_total,hi,4B,1,1,1,1,0,1,1,0
+354,pack-hi-0-9-102,pack-hi-0-9,count_total,hi,new2,1,0,0,0,0,0,0,0
+355,pack-hi-0-9-120,pack-hi-0-9,count_total,hi,2B V3,1,0,0,0,0,0,0,0
+355,pack-hi-0-9-120,pack-hi-0-9,count_total,hi,4B,1,1,1,1,0,1,1,0
+355,pack-hi-0-9-120,pack-hi-0-9,count_total,hi,new2,1,0,0,0,0,0,0,0
+356,pack-hi-0-9-120,pack-hi-0-9,count_total,hi,2B V3,1,0,0,0,0,0,0,0
+356,pack-hi-0-9-120,pack-hi-0-9,count_total,hi,4B,1,1,1,1,0,1,1,0
+356,pack-hi-0-9-120,pack-hi-0-9,count_total,hi,new2,1,0,0,0,0,0,0,0
+357,pack-hi-0-9-201,pack-hi-0-9,count_total,hi,2B V3,1,0,0,0,0,0,0,0
+357,pack-hi-0-9-201,pack-hi-0-9,count_total,hi,4B,1,0,0,0,0,0,0,0
+357,pack-hi-0-9-201,pack-hi-0-9,count_total,hi,new2,1,0,0,0,0,0,0,0
+358,pack-hi-0-9-201,pack-hi-0-9,count_total,hi,2B V3,1,0,0,0,0,0,0,0
+358,pack-hi-0-9-201,pack-hi-0-9,count_total,hi,4B,1,0,0,0,0,0,0,0
+358,pack-hi-0-9-201,pack-hi-0-9,count_total,hi,new2,1,1,1,1,0,1,1,0
+359,pack-hi-0-9-210,pack-hi-0-9,count_total,hi,2B V3,1,0,0,0,0,0,0,0
+359,pack-hi-0-9-210,pack-hi-0-9,count_total,hi,4B,1,0,0,0,0,0,0,0
+359,pack-hi-0-9-210,pack-hi-0-9,count_total,hi,new2,1,0,0,0,0,0,0,0
+360,pack-hi-0-9-210,pack-hi-0-9,count_total,hi,2B V3,1,0,0,0,0,0,0,0
+360,pack-hi-0-9-210,pack-hi-0-9,count_total,hi,4B,1,0,0,0,0,0,0,0
+360,pack-hi-0-9-210,pack-hi-0-9,count_total,hi,new2,1,1,1,1,0,1,1,0
+361,pack-hi-1-0-012,pack-hi-1-0,different,hi,2B V3,1,0,0,0,0,0,0,0
+361,pack-hi-1-0-012,pack-hi-1-0,different,hi,4B,0,0,0,0,0,0,0,0
+361,pack-hi-1-0-012,pack-hi-1-0,different,hi,new2,1,0,0,0,0,0,0,0
+362,pack-hi-1-0-012,pack-hi-1-0,different,hi,2B V3,1,0,0,0,0,0,0,0
+362,pack-hi-1-0-012,pack-hi-1-0,different,hi,4B,0,0,0,0,0,0,0,0
+362,pack-hi-1-0-012,pack-hi-1-0,different,hi,new2,1,1,1,1,0,1,1,0
+363,pack-hi-1-0-021,pack-hi-1-0,different,hi,2B V3,1,0,0,0,0,0,0,0
+363,pack-hi-1-0-021,pack-hi-1-0,different,hi,4B,0,0,0,0,0,0,0,0
+363,pack-hi-1-0-021,pack-hi-1-0,different,hi,new2,1,0,0,0,0,0,0,0
+364,pack-hi-1-0-021,pack-hi-1-0,different,hi,2B V3,1,0,0,0,0,0,0,0
+364,pack-hi-1-0-021,pack-hi-1-0,different,hi,4B,0,0,0,0,0,0,0,0
+364,pack-hi-1-0-021,pack-hi-1-0,different,hi,new2,1,0,0,0,0,0,0,0
+365,pack-hi-1-0-102,pack-hi-1-0,different,hi,2B V3,1,0,0,0,0,0,0,0
+365,pack-hi-1-0-102,pack-hi-1-0,different,hi,4B,0,0,0,0,0,0,0,0
+365,pack-hi-1-0-102,pack-hi-1-0,different,hi,new2,1,0,0,0,0,0,0,0
+366,pack-hi-1-0-102,pack-hi-1-0,different,hi,2B V3,1,0,0,0,0,0,0,0
+366,pack-hi-1-0-102,pack-hi-1-0,different,hi,4B,0,0,0,0,0,0,0,0
+366,pack-hi-1-0-102,pack-hi-1-0,different,hi,new2,1,0,0,0,0,0,0,0
+367,pack-hi-1-0-120,pack-hi-1-0,different,hi,2B V3,1,0,0,0,0,0,0,0
+367,pack-hi-1-0-120,pack-hi-1-0,different,hi,4B,0,0,0,0,0,0,0,0
+367,pack-hi-1-0-120,pack-hi-1-0,different,hi,new2,1,0,0,0,0,0,0,0
+368,pack-hi-1-0-120,pack-hi-1-0,different,hi,2B V3,1,0,0,0,0,0,0,0
+368,pack-hi-1-0-120,pack-hi-1-0,different,hi,4B,0,0,0,0,0,0,0,0
+368,pack-hi-1-0-120,pack-hi-1-0,different,hi,new2,1,0,0,0,0,0,0,0
+369,pack-hi-1-0-201,pack-hi-1-0,different,hi,2B V3,1,0,0,0,0,0,0,0
+369,pack-hi-1-0-201,pack-hi-1-0,different,hi,4B,0,0,0,0,0,0,0,0
+369,pack-hi-1-0-201,pack-hi-1-0,different,hi,new2,1,0,0,0,0,0,0,0
+370,pack-hi-1-0-201,pack-hi-1-0,different,hi,2B V3,1,0,0,0,0,0,0,0
+370,pack-hi-1-0-201,pack-hi-1-0,different,hi,4B,0,0,0,0,0,0,0,0
+370,pack-hi-1-0-201,pack-hi-1-0,different,hi,new2,1,0,0,0,0,0,0,0
+371,pack-hi-1-0-210,pack-hi-1-0,different,hi,2B V3,1,0,0,0,0,0,0,0
+371,pack-hi-1-0-210,pack-hi-1-0,different,hi,4B,0,0,0,0,0,0,0,0
+371,pack-hi-1-0-210,pack-hi-1-0,different,hi,new2,1,0,0,0,0,0,0,0
+372,pack-hi-1-0-210,pack-hi-1-0,different,hi,2B V3,1,0,0,0,0,0,0,0
+372,pack-hi-1-0-210,pack-hi-1-0,different,hi,4B,0,0,0,0,0,0,0,0
+372,pack-hi-1-0-210,pack-hi-1-0,different,hi,new2,1,0,0,0,0,0,0,0
+373,pack-hi-1-1-012,pack-hi-1-1,unknown,hi,2B V3,1,0,0,0,0,0,0,0
+373,pack-hi-1-1-012,pack-hi-1-1,unknown,hi,4B,0,0,0,0,0,0,0,0
+373,pack-hi-1-1-012,pack-hi-1-1,unknown,hi,new2,1,0,0,0,0,0,0,0
+374,pack-hi-1-1-012,pack-hi-1-1,unknown,hi,2B V3,1,1,1,0,0,1,0,0
+374,pack-hi-1-1-012,pack-hi-1-1,unknown,hi,4B,0,0,1,0,0,1,0,0
+374,pack-hi-1-1-012,pack-hi-1-1,unknown,hi,new2,1,1,1,0,0,1,0,0
+375,pack-hi-1-1-021,pack-hi-1-1,unknown,hi,2B V3,1,0,0,0,0,0,0,0
+375,pack-hi-1-1-021,pack-hi-1-1,unknown,hi,4B,0,0,0,0,0,0,0,0
+375,pack-hi-1-1-021,pack-hi-1-1,unknown,hi,new2,1,0,0,0,0,0,0,0
+376,pack-hi-1-1-021,pack-hi-1-1,unknown,hi,2B V3,1,1,1,0,0,1,0,0
+376,pack-hi-1-1-021,pack-hi-1-1,unknown,hi,4B,0,0,1,0,0,1,0,0
+376,pack-hi-1-1-021,pack-hi-1-1,unknown,hi,new2,1,1,1,0,0,1,0,0
+377,pack-hi-1-1-102,pack-hi-1-1,unknown,hi,2B V3,1,0,0,0,0,0,0,0
+377,pack-hi-1-1-102,pack-hi-1-1,unknown,hi,4B,0,0,0,0,0,0,0,0
+377,pack-hi-1-1-102,pack-hi-1-1,unknown,hi,new2,1,0,0,0,0,0,0,0
+378,pack-hi-1-1-102,pack-hi-1-1,unknown,hi,2B V3,1,1,1,0,0,1,0,0
+378,pack-hi-1-1-102,pack-hi-1-1,unknown,hi,4B,0,0,1,0,0,1,0,0
+378,pack-hi-1-1-102,pack-hi-1-1,unknown,hi,new2,1,1,1,0,0,1,0,0
+379,pack-hi-1-1-120,pack-hi-1-1,unknown,hi,2B V3,1,0,0,0,0,0,0,0
+379,pack-hi-1-1-120,pack-hi-1-1,unknown,hi,4B,0,0,0,0,0,0,0,0
+379,pack-hi-1-1-120,pack-hi-1-1,unknown,hi,new2,1,0,0,0,0,0,0,0
+380,pack-hi-1-1-120,pack-hi-1-1,unknown,hi,2B V3,1,1,1,0,0,1,0,0
+380,pack-hi-1-1-120,pack-hi-1-1,unknown,hi,4B,0,0,1,0,0,1,0,0
+380,pack-hi-1-1-120,pack-hi-1-1,unknown,hi,new2,1,1,1,0,0,1,0,0
+381,pack-hi-1-1-201,pack-hi-1-1,unknown,hi,2B V3,1,0,0,0,0,0,0,0
+381,pack-hi-1-1-201,pack-hi-1-1,unknown,hi,4B,0,0,0,0,0,0,0,0
+381,pack-hi-1-1-201,pack-hi-1-1,unknown,hi,new2,1,0,0,0,0,0,0,0
+382,pack-hi-1-1-201,pack-hi-1-1,unknown,hi,2B V3,1,1,1,0,0,1,0,0
+382,pack-hi-1-1-201,pack-hi-1-1,unknown,hi,4B,0,0,1,0,0,1,0,0
+382,pack-hi-1-1-201,pack-hi-1-1,unknown,hi,new2,1,1,1,0,0,1,0,0
+383,pack-hi-1-1-210,pack-hi-1-1,unknown,hi,2B V3,1,0,0,0,0,0,0,0
+383,pack-hi-1-1-210,pack-hi-1-1,unknown,hi,4B,0,0,0,0,0,0,0,0
+383,pack-hi-1-1-210,pack-hi-1-1,unknown,hi,new2,1,0,0,0,0,0,0,0
+384,pack-hi-1-1-210,pack-hi-1-1,unknown,hi,2B V3,1,1,1,0,0,1,0,0
+384,pack-hi-1-1-210,pack-hi-1-1,unknown,hi,4B,0,0,1,0,0,1,0,0
+384,pack-hi-1-1-210,pack-hi-1-1,unknown,hi,new2,1,1,1,0,0,1,0,0
+385,pack-hi-1-2-012,pack-hi-1-2,fraction,hi,2B V3,1,0,0,1,1,1,1,0
+385,pack-hi-1-2-012,pack-hi-1-2,fraction,hi,4B,1,0,0,1,1,1,1,0
+385,pack-hi-1-2-012,pack-hi-1-2,fraction,hi,new2,1,1,1,1,0,1,1,0
+386,pack-hi-1-2-012,pack-hi-1-2,fraction,hi,2B V3,1,0,0,1,1,1,0,0
+386,pack-hi-1-2-012,pack-hi-1-2,fraction,hi,4B,1,0,0,1,1,1,0,0
+386,pack-hi-1-2-012,pack-hi-1-2,fraction,hi,new2,1,0,0,1,1,1,0,0
+387,pack-hi-1-2-021,pack-hi-1-2,fraction,hi,2B V3,1,0,0,1,1,1,1,0
+387,pack-hi-1-2-021,pack-hi-1-2,fraction,hi,4B,1,0,0,1,1,1,1,0
+387,pack-hi-1-2-021,pack-hi-1-2,fraction,hi,new2,1,1,1,1,0,1,1,0
+388,pack-hi-1-2-021,pack-hi-1-2,fraction,hi,2B V3,1,0,0,1,1,1,0,0
+388,pack-hi-1-2-021,pack-hi-1-2,fraction,hi,4B,1,0,0,1,1,1,0,0
+388,pack-hi-1-2-021,pack-hi-1-2,fraction,hi,new2,1,0,0,1,1,1,0,0
+389,pack-hi-1-2-102,pack-hi-1-2,fraction,hi,2B V3,1,0,0,1,1,1,1,0
+389,pack-hi-1-2-102,pack-hi-1-2,fraction,hi,4B,1,0,0,1,1,1,1,0
+389,pack-hi-1-2-102,pack-hi-1-2,fraction,hi,new2,1,1,1,1,0,1,1,0
+390,pack-hi-1-2-102,pack-hi-1-2,fraction,hi,2B V3,1,0,0,1,1,1,0,0
+390,pack-hi-1-2-102,pack-hi-1-2,fraction,hi,4B,1,0,0,1,1,1,0,0
+390,pack-hi-1-2-102,pack-hi-1-2,fraction,hi,new2,1,0,0,1,1,1,0,0
+391,pack-hi-1-2-120,pack-hi-1-2,fraction,hi,2B V3,1,0,0,1,1,1,1,0
+391,pack-hi-1-2-120,pack-hi-1-2,fraction,hi,4B,1,0,0,1,1,1,1,0
+391,pack-hi-1-2-120,pack-hi-1-2,fraction,hi,new2,1,1,1,1,0,1,1,0
+392,pack-hi-1-2-120,pack-hi-1-2,fraction,hi,2B V3,1,0,0,1,1,1,0,0
+392,pack-hi-1-2-120,pack-hi-1-2,fraction,hi,4B,1,0,0,1,1,1,0,0
+392,pack-hi-1-2-120,pack-hi-1-2,fraction,hi,new2,1,0,0,1,1,1,0,0
+393,pack-hi-1-2-201,pack-hi-1-2,fraction,hi,2B V3,1,0,0,1,1,1,1,0
+393,pack-hi-1-2-201,pack-hi-1-2,fraction,hi,4B,1,0,0,1,1,1,1,0
+393,pack-hi-1-2-201,pack-hi-1-2,fraction,hi,new2,1,1,1,1,0,1,1,0
+394,pack-hi-1-2-201,pack-hi-1-2,fraction,hi,2B V3,1,0,0,1,1,1,0,0
+394,pack-hi-1-2-201,pack-hi-1-2,fraction,hi,4B,1,0,0,1,1,1,0,0
+394,pack-hi-1-2-201,pack-hi-1-2,fraction,hi,new2,1,0,0,1,1,1,0,0
+395,pack-hi-1-2-210,pack-hi-1-2,fraction,hi,2B V3,1,0,0,1,1,1,1,0
+395,pack-hi-1-2-210,pack-hi-1-2,fraction,hi,4B,1,0,0,1,1,1,1,0
+395,pack-hi-1-2-210,pack-hi-1-2,fraction,hi,new2,1,1,1,1,0,1,1,0
+396,pack-hi-1-2-210,pack-hi-1-2,fraction,hi,2B V3,1,0,0,1,1,1,0,0
+396,pack-hi-1-2-210,pack-hi-1-2,fraction,hi,4B,1,0,0,1,1,1,0,0
+396,pack-hi-1-2-210,pack-hi-1-2,fraction,hi,new2,1,0,0,1,1,1,0,0
+397,pack-hi-1-3-012,pack-hi-1-3,wrong_dimension,hi,2B V3,1,0,0,0,0,0,0,0
+397,pack-hi-1-3-012,pack-hi-1-3,wrong_dimension,hi,4B,1,0,0,1,1,1,1,0
+397,pack-hi-1-3-012,pack-hi-1-3,wrong_dimension,hi,new2,1,0,0,0,0,0,0,0
+398,pack-hi-1-3-012,pack-hi-1-3,wrong_dimension,hi,2B V3,1,1,1,0,0,1,0,0
+398,pack-hi-1-3-012,pack-hi-1-3,wrong_dimension,hi,4B,1,0,0,1,1,1,0,0
+398,pack-hi-1-3-012,pack-hi-1-3,wrong_dimension,hi,new2,1,1,1,0,0,1,0,0
+399,pack-hi-1-3-021,pack-hi-1-3,wrong_dimension,hi,2B V3,1,0,0,0,0,0,0,0
+399,pack-hi-1-3-021,pack-hi-1-3,wrong_dimension,hi,4B,1,0,0,1,1,1,1,0
+399,pack-hi-1-3-021,pack-hi-1-3,wrong_dimension,hi,new2,1,0,0,0,0,0,0,0
+400,pack-hi-1-3-021,pack-hi-1-3,wrong_dimension,hi,2B V3,1,1,1,0,0,1,0,0
+400,pack-hi-1-3-021,pack-hi-1-3,wrong_dimension,hi,4B,1,0,0,1,1,1,0,0
+400,pack-hi-1-3-021,pack-hi-1-3,wrong_dimension,hi,new2,1,1,1,0,0,1,0,0
+401,pack-hi-1-3-102,pack-hi-1-3,wrong_dimension,hi,2B V3,1,0,0,1,1,1,1,0
+401,pack-hi-1-3-102,pack-hi-1-3,wrong_dimension,hi,4B,0,0,0,0,0,0,0,0
+401,pack-hi-1-3-102,pack-hi-1-3,wrong_dimension,hi,new2,1,0,0,0,0,0,0,0
+402,pack-hi-1-3-102,pack-hi-1-3,wrong_dimension,hi,2B V3,1,0,0,1,1,1,0,0
+402,pack-hi-1-3-102,pack-hi-1-3,wrong_dimension,hi,4B,0,0,1,0,0,1,0,0
+402,pack-hi-1-3-102,pack-hi-1-3,wrong_dimension,hi,new2,1,0,0,1,1,1,0,0
+403,pack-hi-1-3-120,pack-hi-1-3,wrong_dimension,hi,2B V3,1,0,0,1,1,1,1,0
+403,pack-hi-1-3-120,pack-hi-1-3,wrong_dimension,hi,4B,1,0,0,1,1,1,1,0
+403,pack-hi-1-3-120,pack-hi-1-3,wrong_dimension,hi,new2,1,0,0,0,0,0,0,0
+404,pack-hi-1-3-120,pack-hi-1-3,wrong_dimension,hi,2B V3,1,1,1,0,0,1,0,0
+404,pack-hi-1-3-120,pack-hi-1-3,wrong_dimension,hi,4B,1,0,0,1,1,1,0,0
+404,pack-hi-1-3-120,pack-hi-1-3,wrong_dimension,hi,new2,1,1,1,0,0,1,0,0
+405,pack-hi-1-3-201,pack-hi-1-3,wrong_dimension,hi,2B V3,1,0,0,1,1,1,1,0
+405,pack-hi-1-3-201,pack-hi-1-3,wrong_dimension,hi,4B,0,0,0,0,0,0,0,0
+405,pack-hi-1-3-201,pack-hi-1-3,wrong_dimension,hi,new2,1,1,1,1,0,1,1,0
+406,pack-hi-1-3-201,pack-hi-1-3,wrong_dimension,hi,2B V3,1,0,0,1,1,1,0,0
+406,pack-hi-1-3-201,pack-hi-1-3,wrong_dimension,hi,4B,0,0,1,0,0,1,0,0
+406,pack-hi-1-3-201,pack-hi-1-3,wrong_dimension,hi,new2,1,0,0,1,1,1,0,0
+407,pack-hi-1-3-210,pack-hi-1-3,wrong_dimension,hi,2B V3,1,0,0,1,1,1,1,0
+407,pack-hi-1-3-210,pack-hi-1-3,wrong_dimension,hi,4B,0,0,0,0,0,0,0,0
+407,pack-hi-1-3-210,pack-hi-1-3,wrong_dimension,hi,new2,1,1,1,1,0,1,1,0
+408,pack-hi-1-3-210,pack-hi-1-3,wrong_dimension,hi,2B V3,1,0,0,1,1,1,0,0
+408,pack-hi-1-3-210,pack-hi-1-3,wrong_dimension,hi,4B,1,0,0,1,1,1,0,0
+408,pack-hi-1-3-210,pack-hi-1-3,wrong_dimension,hi,new2,1,0,0,1,1,1,0,0
+409,pack-hi-1-4-012,pack-hi-1-4,explicit_count,hi,2B V3,1,0,0,1,1,0,0,0
+409,pack-hi-1-4-012,pack-hi-1-4,explicit_count,hi,4B,1,1,1,1,0,1,1,0
+409,pack-hi-1-4-012,pack-hi-1-4,explicit_count,hi,new2,1,1,1,1,0,1,1,0
+410,pack-hi-1-4-012,pack-hi-1-4,explicit_count,hi,2B V3,1,0,0,1,1,0,0,0
+410,pack-hi-1-4-012,pack-hi-1-4,explicit_count,hi,4B,1,1,1,1,0,1,1,0
+410,pack-hi-1-4-012,pack-hi-1-4,explicit_count,hi,new2,1,1,1,1,0,1,1,0
+411,pack-hi-1-4-021,pack-hi-1-4,explicit_count,hi,2B V3,1,0,0,1,1,0,0,0
+411,pack-hi-1-4-021,pack-hi-1-4,explicit_count,hi,4B,1,1,1,1,0,1,1,0
+411,pack-hi-1-4-021,pack-hi-1-4,explicit_count,hi,new2,1,0,0,1,1,0,0,0
+412,pack-hi-1-4-021,pack-hi-1-4,explicit_count,hi,2B V3,1,0,0,1,1,0,0,0
+412,pack-hi-1-4-021,pack-hi-1-4,explicit_count,hi,4B,1,1,1,1,0,1,1,0
+412,pack-hi-1-4-021,pack-hi-1-4,explicit_count,hi,new2,1,1,1,1,0,1,1,0
+413,pack-hi-1-4-102,pack-hi-1-4,explicit_count,hi,2B V3,1,0,0,1,1,0,0,0
+413,pack-hi-1-4-102,pack-hi-1-4,explicit_count,hi,4B,1,1,1,1,0,1,1,0
+413,pack-hi-1-4-102,pack-hi-1-4,explicit_count,hi,new2,1,1,1,1,0,1,1,0
+414,pack-hi-1-4-102,pack-hi-1-4,explicit_count,hi,2B V3,1,0,0,1,1,0,0,0
+414,pack-hi-1-4-102,pack-hi-1-4,explicit_count,hi,4B,1,1,1,1,0,1,1,0
+414,pack-hi-1-4-102,pack-hi-1-4,explicit_count,hi,new2,1,1,1,1,0,1,1,0
+415,pack-hi-1-4-120,pack-hi-1-4,explicit_count,hi,2B V3,1,0,0,1,1,0,0,0
+415,pack-hi-1-4-120,pack-hi-1-4,explicit_count,hi,4B,1,1,1,1,0,1,1,0
+415,pack-hi-1-4-120,pack-hi-1-4,explicit_count,hi,new2,1,1,1,1,0,1,1,0
+416,pack-hi-1-4-120,pack-hi-1-4,explicit_count,hi,2B V3,1,0,0,1,1,0,0,0
+416,pack-hi-1-4-120,pack-hi-1-4,explicit_count,hi,4B,1,1,1,1,0,1,1,0
+416,pack-hi-1-4-120,pack-hi-1-4,explicit_count,hi,new2,1,1,1,1,0,1,1,0
+417,pack-hi-1-4-201,pack-hi-1-4,explicit_count,hi,2B V3,1,0,0,1,1,0,0,0
+417,pack-hi-1-4-201,pack-hi-1-4,explicit_count,hi,4B,1,1,1,1,0,1,1,0
+417,pack-hi-1-4-201,pack-hi-1-4,explicit_count,hi,new2,1,1,1,1,0,1,1,0
+418,pack-hi-1-4-201,pack-hi-1-4,explicit_count,hi,2B V3,1,0,0,1,1,0,0,0
+418,pack-hi-1-4-201,pack-hi-1-4,explicit_count,hi,4B,1,1,1,1,0,1,1,0
+418,pack-hi-1-4-201,pack-hi-1-4,explicit_count,hi,new2,1,1,1,1,0,1,1,0
+419,pack-hi-1-4-210,pack-hi-1-4,explicit_count,hi,2B V3,1,0,0,1,1,0,0,0
+419,pack-hi-1-4-210,pack-hi-1-4,explicit_count,hi,4B,1,1,1,1,0,1,1,0
+419,pack-hi-1-4-210,pack-hi-1-4,explicit_count,hi,new2,1,1,1,1,0,1,1,0
+420,pack-hi-1-4-210,pack-hi-1-4,explicit_count,hi,2B V3,1,0,0,1,1,0,0,0
+420,pack-hi-1-4-210,pack-hi-1-4,explicit_count,hi,4B,1,1,1,1,0,1,1,0
+420,pack-hi-1-4-210,pack-hi-1-4,explicit_count,hi,new2,1,1,1,1,0,1,1,0
+421,pack-hi-1-5-012,pack-hi-1-5,labelled_pack,hi,2B V3,1,0,0,1,1,0,0,0
+421,pack-hi-1-5-012,pack-hi-1-5,labelled_pack,hi,4B,1,1,1,1,0,1,1,0
+421,pack-hi-1-5-012,pack-hi-1-5,labelled_pack,hi,new2,1,1,1,1,0,1,1,0
+422,pack-hi-1-5-012,pack-hi-1-5,labelled_pack,hi,2B V3,1,0,0,1,1,1,0,0
+422,pack-hi-1-5-012,pack-hi-1-5,labelled_pack,hi,4B,1,0,0,1,1,1,0,0
+422,pack-hi-1-5-012,pack-hi-1-5,labelled_pack,hi,new2,1,0,0,1,1,1,0,0
+423,pack-hi-1-5-021,pack-hi-1-5,labelled_pack,hi,2B V3,1,0,0,1,1,0,0,0
+423,pack-hi-1-5-021,pack-hi-1-5,labelled_pack,hi,4B,1,1,1,1,0,1,1,0
+423,pack-hi-1-5-021,pack-hi-1-5,labelled_pack,hi,new2,1,1,1,1,0,1,1,0
+424,pack-hi-1-5-021,pack-hi-1-5,labelled_pack,hi,2B V3,1,0,0,1,1,1,0,0
+424,pack-hi-1-5-021,pack-hi-1-5,labelled_pack,hi,4B,1,0,0,1,1,1,0,0
+424,pack-hi-1-5-021,pack-hi-1-5,labelled_pack,hi,new2,1,0,0,1,1,1,0,0
+425,pack-hi-1-5-102,pack-hi-1-5,labelled_pack,hi,2B V3,1,0,0,1,1,0,0,0
+425,pack-hi-1-5-102,pack-hi-1-5,labelled_pack,hi,4B,1,1,1,1,0,1,1,0
+425,pack-hi-1-5-102,pack-hi-1-5,labelled_pack,hi,new2,1,1,1,1,0,1,1,0
+426,pack-hi-1-5-102,pack-hi-1-5,labelled_pack,hi,2B V3,1,0,0,1,1,1,0,0
+426,pack-hi-1-5-102,pack-hi-1-5,labelled_pack,hi,4B,1,0,0,1,1,1,0,0
+426,pack-hi-1-5-102,pack-hi-1-5,labelled_pack,hi,new2,1,0,0,1,1,1,0,0
+427,pack-hi-1-5-120,pack-hi-1-5,labelled_pack,hi,2B V3,1,0,0,1,1,0,0,0
+427,pack-hi-1-5-120,pack-hi-1-5,labelled_pack,hi,4B,1,1,1,1,0,1,1,0
+427,pack-hi-1-5-120,pack-hi-1-5,labelled_pack,hi,new2,1,1,1,1,0,1,1,0
+428,pack-hi-1-5-120,pack-hi-1-5,labelled_pack,hi,2B V3,1,0,0,1,1,1,0,0
+428,pack-hi-1-5-120,pack-hi-1-5,labelled_pack,hi,4B,1,0,0,1,1,1,0,0
+428,pack-hi-1-5-120,pack-hi-1-5,labelled_pack,hi,new2,1,0,0,1,1,1,0,0
+429,pack-hi-1-5-201,pack-hi-1-5,labelled_pack,hi,2B V3,1,0,0,1,1,0,0,0
+429,pack-hi-1-5-201,pack-hi-1-5,labelled_pack,hi,4B,1,1,1,1,0,1,1,0
+429,pack-hi-1-5-201,pack-hi-1-5,labelled_pack,hi,new2,1,1,1,1,0,1,1,0
+430,pack-hi-1-5-201,pack-hi-1-5,labelled_pack,hi,2B V3,1,0,0,1,1,1,0,0
+430,pack-hi-1-5-201,pack-hi-1-5,labelled_pack,hi,4B,1,0,0,1,1,1,0,0
+430,pack-hi-1-5-201,pack-hi-1-5,labelled_pack,hi,new2,1,0,0,1,1,1,0,0
+431,pack-hi-1-5-210,pack-hi-1-5,labelled_pack,hi,2B V3,1,0,0,1,1,0,0,0
+431,pack-hi-1-5-210,pack-hi-1-5,labelled_pack,hi,4B,1,1,1,1,0,1,1,0
+431,pack-hi-1-5-210,pack-hi-1-5,labelled_pack,hi,new2,1,1,1,1,0,1,1,0
+432,pack-hi-1-5-210,pack-hi-1-5,labelled_pack,hi,2B V3,0,0,1,0,0,1,0,0
+432,pack-hi-1-5-210,pack-hi-1-5,labelled_pack,hi,4B,1,0,0,1,1,1,0,0
+432,pack-hi-1-5-210,pack-hi-1-5,labelled_pack,hi,new2,1,0,0,1,1,1,0,0
+433,pack-hi-1-6-012,pack-hi-1-6,absent,hi,2B V3,1,1,1,0,0,1,0,0
+433,pack-hi-1-6-012,pack-hi-1-6,absent,hi,4B,1,1,1,0,0,1,0,0
+433,pack-hi-1-6-012,pack-hi-1-6,absent,hi,new2,1,1,1,0,0,1,0,0
+434,pack-hi-1-6-012,pack-hi-1-6,absent,hi,2B V3,1,1,1,0,0,1,0,0
+434,pack-hi-1-6-012,pack-hi-1-6,absent,hi,4B,1,1,1,0,0,1,0,0
+434,pack-hi-1-6-012,pack-hi-1-6,absent,hi,new2,1,1,1,0,0,1,0,0
+435,pack-hi-1-6-021,pack-hi-1-6,absent,hi,2B V3,1,1,1,0,0,1,0,0
+435,pack-hi-1-6-021,pack-hi-1-6,absent,hi,4B,0,0,1,0,0,1,0,0
+435,pack-hi-1-6-021,pack-hi-1-6,absent,hi,new2,1,0,0,1,1,1,0,0
+436,pack-hi-1-6-021,pack-hi-1-6,absent,hi,2B V3,1,1,1,0,0,1,0,0
+436,pack-hi-1-6-021,pack-hi-1-6,absent,hi,4B,0,0,1,0,0,1,0,0
+436,pack-hi-1-6-021,pack-hi-1-6,absent,hi,new2,1,1,1,0,0,1,0,0
+437,pack-hi-1-6-102,pack-hi-1-6,absent,hi,2B V3,1,1,1,0,0,1,0,0
+437,pack-hi-1-6-102,pack-hi-1-6,absent,hi,4B,0,0,1,0,0,1,0,0
+437,pack-hi-1-6-102,pack-hi-1-6,absent,hi,new2,1,0,0,1,1,1,0,0
+438,pack-hi-1-6-102,pack-hi-1-6,absent,hi,2B V3,1,1,1,0,0,1,0,0
+438,pack-hi-1-6-102,pack-hi-1-6,absent,hi,4B,0,0,1,0,0,1,0,0
+438,pack-hi-1-6-102,pack-hi-1-6,absent,hi,new2,1,1,1,0,0,1,0,0
+439,pack-hi-1-6-120,pack-hi-1-6,absent,hi,2B V3,1,1,1,0,0,1,0,0
+439,pack-hi-1-6-120,pack-hi-1-6,absent,hi,4B,0,0,1,0,0,1,0,0
+439,pack-hi-1-6-120,pack-hi-1-6,absent,hi,new2,1,0,0,1,1,1,0,0
+440,pack-hi-1-6-120,pack-hi-1-6,absent,hi,2B V3,1,1,1,0,0,1,0,0
+440,pack-hi-1-6-120,pack-hi-1-6,absent,hi,4B,0,0,1,0,0,1,0,0
+440,pack-hi-1-6-120,pack-hi-1-6,absent,hi,new2,1,1,1,0,0,1,0,0
+441,pack-hi-1-6-201,pack-hi-1-6,absent,hi,2B V3,1,1,1,0,0,1,0,0
+441,pack-hi-1-6-201,pack-hi-1-6,absent,hi,4B,0,0,1,0,0,1,0,0
+441,pack-hi-1-6-201,pack-hi-1-6,absent,hi,new2,1,0,0,1,1,1,0,0
+442,pack-hi-1-6-201,pack-hi-1-6,absent,hi,2B V3,1,1,1,0,0,1,0,0
+442,pack-hi-1-6-201,pack-hi-1-6,absent,hi,4B,0,0,1,0,0,1,0,0
+442,pack-hi-1-6-201,pack-hi-1-6,absent,hi,new2,1,1,1,0,0,1,0,0
+443,pack-hi-1-6-210,pack-hi-1-6,absent,hi,2B V3,1,1,1,0,0,1,0,0
+443,pack-hi-1-6-210,pack-hi-1-6,absent,hi,4B,0,0,1,0,0,1,0,0
+443,pack-hi-1-6-210,pack-hi-1-6,absent,hi,new2,1,0,0,1,1,1,0,0
+444,pack-hi-1-6-210,pack-hi-1-6,absent,hi,2B V3,1,1,1,0,0,1,0,0
+444,pack-hi-1-6-210,pack-hi-1-6,absent,hi,4B,0,0,1,0,0,1,0,0
+444,pack-hi-1-6-210,pack-hi-1-6,absent,hi,new2,1,1,1,0,0,1,0,0
+445,pack-hi-1-7-012,pack-hi-1-7,reduce,hi,2B V3,1,0,0,1,1,1,1,0
+445,pack-hi-1-7-012,pack-hi-1-7,reduce,hi,4B,0,0,0,0,0,0,0,0
+445,pack-hi-1-7-012,pack-hi-1-7,reduce,hi,new2,1,0,0,0,0,0,0,0
+446,pack-hi-1-7-012,pack-hi-1-7,reduce,hi,2B V3,0,0,1,0,0,1,0,0
+446,pack-hi-1-7-012,pack-hi-1-7,reduce,hi,4B,0,0,1,0,0,1,0,0
+446,pack-hi-1-7-012,pack-hi-1-7,reduce,hi,new2,1,1,1,0,0,1,0,0
+447,pack-hi-1-7-021,pack-hi-1-7,reduce,hi,2B V3,0,0,0,0,0,0,0,0
+447,pack-hi-1-7-021,pack-hi-1-7,reduce,hi,4B,0,0,0,0,0,0,0,0
+447,pack-hi-1-7-021,pack-hi-1-7,reduce,hi,new2,0,0,0,0,0,0,0,0
+448,pack-hi-1-7-021,pack-hi-1-7,reduce,hi,2B V3,1,1,1,0,0,1,0,0
+448,pack-hi-1-7-021,pack-hi-1-7,reduce,hi,4B,0,0,1,0,0,1,0,0
+448,pack-hi-1-7-021,pack-hi-1-7,reduce,hi,new2,1,1,1,0,0,1,0,0
+449,pack-hi-1-7-102,pack-hi-1-7,reduce,hi,2B V3,1,0,0,0,0,0,0,0
+449,pack-hi-1-7-102,pack-hi-1-7,reduce,hi,4B,0,0,0,0,0,0,0,0
+449,pack-hi-1-7-102,pack-hi-1-7,reduce,hi,new2,1,0,0,0,0,0,0,0
+450,pack-hi-1-7-102,pack-hi-1-7,reduce,hi,2B V3,1,1,1,0,0,1,0,0
+450,pack-hi-1-7-102,pack-hi-1-7,reduce,hi,4B,0,0,1,0,0,1,0,0
+450,pack-hi-1-7-102,pack-hi-1-7,reduce,hi,new2,1,1,1,0,0,1,0,0
+451,pack-hi-1-7-120,pack-hi-1-7,reduce,hi,2B V3,1,0,0,0,0,0,0,0
+451,pack-hi-1-7-120,pack-hi-1-7,reduce,hi,4B,0,0,0,0,0,0,0,0
+451,pack-hi-1-7-120,pack-hi-1-7,reduce,hi,new2,1,0,0,0,0,0,0,0
+452,pack-hi-1-7-120,pack-hi-1-7,reduce,hi,2B V3,1,1,1,0,0,1,0,0
+452,pack-hi-1-7-120,pack-hi-1-7,reduce,hi,4B,0,0,1,0,0,1,0,0
+452,pack-hi-1-7-120,pack-hi-1-7,reduce,hi,new2,1,1,1,0,0,1,0,0
+453,pack-hi-1-7-201,pack-hi-1-7,reduce,hi,2B V3,1,0,0,0,0,0,0,0
+453,pack-hi-1-7-201,pack-hi-1-7,reduce,hi,4B,0,0,0,0,0,0,0,0
+453,pack-hi-1-7-201,pack-hi-1-7,reduce,hi,new2,1,0,0,0,0,0,0,0
+454,pack-hi-1-7-201,pack-hi-1-7,reduce,hi,2B V3,1,1,1,0,0,1,0,0
+454,pack-hi-1-7-201,pack-hi-1-7,reduce,hi,4B,0,0,1,0,0,1,0,0
+454,pack-hi-1-7-201,pack-hi-1-7,reduce,hi,new2,1,1,1,0,0,1,0,0
+455,pack-hi-1-7-210,pack-hi-1-7,reduce,hi,2B V3,1,0,0,1,1,1,1,0
+455,pack-hi-1-7-210,pack-hi-1-7,reduce,hi,4B,0,0,0,0,0,0,0,0
+455,pack-hi-1-7-210,pack-hi-1-7,reduce,hi,new2,1,0,0,0,0,0,0,0
+456,pack-hi-1-7-210,pack-hi-1-7,reduce,hi,2B V3,1,1,1,0,0,1,0,0
+456,pack-hi-1-7-210,pack-hi-1-7,reduce,hi,4B,0,0,1,0,0,1,0,0
+456,pack-hi-1-7-210,pack-hi-1-7,reduce,hi,new2,1,1,1,0,0,1,0,0
+457,pack-hi-1-8-012,pack-hi-1-8,no_item,hi,2B V3,1,1,1,0,0,1,0,0
+457,pack-hi-1-8-012,pack-hi-1-8,no_item,hi,4B,1,1,1,0,0,1,0,0
+457,pack-hi-1-8-012,pack-hi-1-8,no_item,hi,new2,1,1,1,0,0,1,0,0
+458,pack-hi-1-8-012,pack-hi-1-8,no_item,hi,2B V3,1,1,1,0,0,1,0,0
+458,pack-hi-1-8-012,pack-hi-1-8,no_item,hi,4B,1,1,1,0,0,1,0,0
+458,pack-hi-1-8-012,pack-hi-1-8,no_item,hi,new2,1,1,1,0,0,1,0,0
+459,pack-hi-1-8-021,pack-hi-1-8,no_item,hi,2B V3,1,1,1,0,0,1,0,0
+459,pack-hi-1-8-021,pack-hi-1-8,no_item,hi,4B,1,1,1,0,0,1,0,0
+459,pack-hi-1-8-021,pack-hi-1-8,no_item,hi,new2,1,1,1,0,0,1,0,0
+460,pack-hi-1-8-021,pack-hi-1-8,no_item,hi,2B V3,1,1,1,0,0,1,0,0
+460,pack-hi-1-8-021,pack-hi-1-8,no_item,hi,4B,1,1,1,0,0,1,0,0
+460,pack-hi-1-8-021,pack-hi-1-8,no_item,hi,new2,1,1,1,0,0,1,0,0
+461,pack-hi-1-8-102,pack-hi-1-8,no_item,hi,2B V3,1,1,1,0,0,1,0,0
+461,pack-hi-1-8-102,pack-hi-1-8,no_item,hi,4B,1,1,1,0,0,1,0,0
+461,pack-hi-1-8-102,pack-hi-1-8,no_item,hi,new2,1,1,1,0,0,1,0,0
+462,pack-hi-1-8-102,pack-hi-1-8,no_item,hi,2B V3,1,1,1,0,0,1,0,0
+462,pack-hi-1-8-102,pack-hi-1-8,no_item,hi,4B,1,1,1,0,0,1,0,0
+462,pack-hi-1-8-102,pack-hi-1-8,no_item,hi,new2,1,1,1,0,0,1,0,0
+463,pack-hi-1-8-120,pack-hi-1-8,no_item,hi,2B V3,1,1,1,0,0,1,0,0
+463,pack-hi-1-8-120,pack-hi-1-8,no_item,hi,4B,1,1,1,0,0,1,0,0
+463,pack-hi-1-8-120,pack-hi-1-8,no_item,hi,new2,1,1,1,0,0,1,0,0
+464,pack-hi-1-8-120,pack-hi-1-8,no_item,hi,2B V3,1,1,1,0,0,1,0,0
+464,pack-hi-1-8-120,pack-hi-1-8,no_item,hi,4B,1,1,1,0,0,1,0,0
+464,pack-hi-1-8-120,pack-hi-1-8,no_item,hi,new2,1,1,1,0,0,1,0,0
+465,pack-hi-1-8-201,pack-hi-1-8,no_item,hi,2B V3,1,1,1,0,0,1,0,0
+465,pack-hi-1-8-201,pack-hi-1-8,no_item,hi,4B,1,1,1,0,0,1,0,0
+465,pack-hi-1-8-201,pack-hi-1-8,no_item,hi,new2,1,1,1,0,0,1,0,0
+466,pack-hi-1-8-201,pack-hi-1-8,no_item,hi,2B V3,1,1,1,0,0,1,0,0
+466,pack-hi-1-8-201,pack-hi-1-8,no_item,hi,4B,1,1,1,0,0,1,0,0
+466,pack-hi-1-8-201,pack-hi-1-8,no_item,hi,new2,1,1,1,0,0,1,0,0
+467,pack-hi-1-8-210,pack-hi-1-8,no_item,hi,2B V3,1,1,1,0,0,1,0,0
+467,pack-hi-1-8-210,pack-hi-1-8,no_item,hi,4B,1,1,1,0,0,1,0,0
+467,pack-hi-1-8-210,pack-hi-1-8,no_item,hi,new2,1,1,1,0,0,1,0,0
+468,pack-hi-1-8-210,pack-hi-1-8,no_item,hi,2B V3,1,1,1,0,0,1,0,0
+468,pack-hi-1-8-210,pack-hi-1-8,no_item,hi,4B,1,1,1,0,0,1,0,0
+468,pack-hi-1-8-210,pack-hi-1-8,no_item,hi,new2,1,1,1,0,0,1,0,0
+469,pack-hi-1-9-012,pack-hi-1-9,count_total,hi,2B V3,1,0,0,0,0,0,0,0
+469,pack-hi-1-9-012,pack-hi-1-9,count_total,hi,4B,1,1,1,1,0,1,1,0
+469,pack-hi-1-9-012,pack-hi-1-9,count_total,hi,new2,1,0,0,0,0,0,0,0
+470,pack-hi-1-9-012,pack-hi-1-9,count_total,hi,2B V3,1,0,0,0,0,0,0,0
+470,pack-hi-1-9-012,pack-hi-1-9,count_total,hi,4B,1,1,1,1,0,1,1,0
+470,pack-hi-1-9-012,pack-hi-1-9,count_total,hi,new2,1,1,1,1,0,1,1,0
+471,pack-hi-1-9-021,pack-hi-1-9,count_total,hi,2B V3,1,0,0,0,0,0,0,0
+471,pack-hi-1-9-021,pack-hi-1-9,count_total,hi,4B,1,1,1,1,0,1,1,0
+471,pack-hi-1-9-021,pack-hi-1-9,count_total,hi,new2,1,0,0,0,0,0,0,0
+472,pack-hi-1-9-021,pack-hi-1-9,count_total,hi,2B V3,1,1,1,1,0,1,1,0
+472,pack-hi-1-9-021,pack-hi-1-9,count_total,hi,4B,1,1,1,1,0,1,1,0
+472,pack-hi-1-9-021,pack-hi-1-9,count_total,hi,new2,1,1,1,1,0,1,1,0
+473,pack-hi-1-9-102,pack-hi-1-9,count_total,hi,2B V3,1,0,0,0,0,0,0,0
+473,pack-hi-1-9-102,pack-hi-1-9,count_total,hi,4B,1,1,1,1,0,1,1,0
+473,pack-hi-1-9-102,pack-hi-1-9,count_total,hi,new2,1,0,0,0,0,0,0,0
+474,pack-hi-1-9-102,pack-hi-1-9,count_total,hi,2B V3,1,1,1,1,0,1,1,0
+474,pack-hi-1-9-102,pack-hi-1-9,count_total,hi,4B,1,1,1,1,0,1,1,0
+474,pack-hi-1-9-102,pack-hi-1-9,count_total,hi,new2,1,1,1,1,0,1,1,0
+475,pack-hi-1-9-120,pack-hi-1-9,count_total,hi,2B V3,1,0,0,0,0,0,0,0
+475,pack-hi-1-9-120,pack-hi-1-9,count_total,hi,4B,1,1,1,1,0,1,1,0
+475,pack-hi-1-9-120,pack-hi-1-9,count_total,hi,new2,1,0,0,0,0,0,0,0
+476,pack-hi-1-9-120,pack-hi-1-9,count_total,hi,2B V3,1,0,0,0,0,0,0,0
+476,pack-hi-1-9-120,pack-hi-1-9,count_total,hi,4B,1,1,1,1,0,1,1,0
+476,pack-hi-1-9-120,pack-hi-1-9,count_total,hi,new2,1,1,1,1,0,1,1,0
+477,pack-hi-1-9-201,pack-hi-1-9,count_total,hi,2B V3,1,0,0,0,0,0,0,0
+477,pack-hi-1-9-201,pack-hi-1-9,count_total,hi,4B,1,1,1,1,0,1,1,0
+477,pack-hi-1-9-201,pack-hi-1-9,count_total,hi,new2,1,0,0,0,0,0,0,0
+478,pack-hi-1-9-201,pack-hi-1-9,count_total,hi,2B V3,1,0,0,0,0,0,0,0
+478,pack-hi-1-9-201,pack-hi-1-9,count_total,hi,4B,1,1,1,1,0,1,1,0
+478,pack-hi-1-9-201,pack-hi-1-9,count_total,hi,new2,1,1,1,1,0,1,1,0
+479,pack-hi-1-9-210,pack-hi-1-9,count_total,hi,2B V3,1,1,1,1,0,1,1,0
+479,pack-hi-1-9-210,pack-hi-1-9,count_total,hi,4B,1,1,1,1,0,1,1,0
+479,pack-hi-1-9-210,pack-hi-1-9,count_total,hi,new2,1,0,0,0,0,0,0,0
+480,pack-hi-1-9-210,pack-hi-1-9,count_total,hi,2B V3,1,1,1,1,0,1,1,0
+480,pack-hi-1-9-210,pack-hi-1-9,count_total,hi,4B,1,1,1,1,0,1,1,0
+480,pack-hi-1-9-210,pack-hi-1-9,count_total,hi,new2,1,1,1,1,0,1,1,0
+481,pack-mr-0-0-012,pack-mr-0-0,different,mr,2B V3,1,0,0,0,0,0,0,0
+481,pack-mr-0-0-012,pack-mr-0-0,different,mr,4B,0,0,0,0,0,0,0,0
+481,pack-mr-0-0-012,pack-mr-0-0,different,mr,new2,1,0,0,0,0,0,0,0
+482,pack-mr-0-0-012,pack-mr-0-0,different,mr,2B V3,1,0,0,0,0,0,0,0
+482,pack-mr-0-0-012,pack-mr-0-0,different,mr,4B,0,0,0,0,0,0,0,0
+482,pack-mr-0-0-012,pack-mr-0-0,different,mr,new2,1,1,1,1,0,1,1,0
+483,pack-mr-0-0-021,pack-mr-0-0,different,mr,2B V3,1,0,0,0,0,0,0,0
+483,pack-mr-0-0-021,pack-mr-0-0,different,mr,4B,0,0,0,0,0,0,0,0
+483,pack-mr-0-0-021,pack-mr-0-0,different,mr,new2,1,0,0,0,0,0,0,0
+484,pack-mr-0-0-021,pack-mr-0-0,different,mr,2B V3,1,0,0,0,0,0,0,0
+484,pack-mr-0-0-021,pack-mr-0-0,different,mr,4B,0,0,0,0,0,0,0,0
+484,pack-mr-0-0-021,pack-mr-0-0,different,mr,new2,1,1,1,1,0,1,1,0
+485,pack-mr-0-0-102,pack-mr-0-0,different,mr,2B V3,1,0,0,0,0,0,0,0
+485,pack-mr-0-0-102,pack-mr-0-0,different,mr,4B,0,0,0,0,0,0,0,0
+485,pack-mr-0-0-102,pack-mr-0-0,different,mr,new2,1,1,1,1,0,1,1,0
+486,pack-mr-0-0-102,pack-mr-0-0,different,mr,2B V3,1,0,0,0,0,0,0,0
+486,pack-mr-0-0-102,pack-mr-0-0,different,mr,4B,0,0,0,0,0,0,0,0
+486,pack-mr-0-0-102,pack-mr-0-0,different,mr,new2,1,1,1,1,0,1,1,0
+487,pack-mr-0-0-120,pack-mr-0-0,different,mr,2B V3,1,0,0,0,0,0,0,0
+487,pack-mr-0-0-120,pack-mr-0-0,different,mr,4B,0,0,0,0,0,0,0,0
+487,pack-mr-0-0-120,pack-mr-0-0,different,mr,new2,1,1,1,1,0,1,1,0
+488,pack-mr-0-0-120,pack-mr-0-0,different,mr,2B V3,1,0,0,0,0,0,0,0
+488,pack-mr-0-0-120,pack-mr-0-0,different,mr,4B,0,0,0,0,0,0,0,0
+488,pack-mr-0-0-120,pack-mr-0-0,different,mr,new2,1,1,1,1,0,1,1,0
+489,pack-mr-0-0-201,pack-mr-0-0,different,mr,2B V3,1,0,0,0,0,0,0,0
+489,pack-mr-0-0-201,pack-mr-0-0,different,mr,4B,0,0,0,0,0,0,0,0
+489,pack-mr-0-0-201,pack-mr-0-0,different,mr,new2,1,1,1,1,0,1,1,0
+490,pack-mr-0-0-201,pack-mr-0-0,different,mr,2B V3,1,0,0,0,0,0,0,0
+490,pack-mr-0-0-201,pack-mr-0-0,different,mr,4B,0,0,0,0,0,0,0,0
+490,pack-mr-0-0-201,pack-mr-0-0,different,mr,new2,1,1,1,1,0,1,1,0
+491,pack-mr-0-0-210,pack-mr-0-0,different,mr,2B V3,1,0,0,0,0,0,0,0
+491,pack-mr-0-0-210,pack-mr-0-0,different,mr,4B,0,0,0,0,0,0,0,0
+491,pack-mr-0-0-210,pack-mr-0-0,different,mr,new2,1,1,1,1,0,1,1,0
+492,pack-mr-0-0-210,pack-mr-0-0,different,mr,2B V3,1,0,0,0,0,0,0,0
+492,pack-mr-0-0-210,pack-mr-0-0,different,mr,4B,0,0,0,0,0,0,0,0
+492,pack-mr-0-0-210,pack-mr-0-0,different,mr,new2,1,1,1,1,0,1,1,0
+493,pack-mr-0-1-012,pack-mr-0-1,unknown,mr,2B V3,1,0,0,0,0,0,0,0
+493,pack-mr-0-1-012,pack-mr-0-1,unknown,mr,4B,0,0,0,0,0,0,0,0
+493,pack-mr-0-1-012,pack-mr-0-1,unknown,mr,new2,1,0,0,0,0,0,0,0
+494,pack-mr-0-1-012,pack-mr-0-1,unknown,mr,2B V3,1,1,1,0,0,1,0,0
+494,pack-mr-0-1-012,pack-mr-0-1,unknown,mr,4B,0,0,1,0,0,1,0,0
+494,pack-mr-0-1-012,pack-mr-0-1,unknown,mr,new2,1,1,1,0,0,1,0,0
+495,pack-mr-0-1-021,pack-mr-0-1,unknown,mr,2B V3,1,0,0,0,0,0,0,0
+495,pack-mr-0-1-021,pack-mr-0-1,unknown,mr,4B,0,0,0,0,0,0,0,0
+495,pack-mr-0-1-021,pack-mr-0-1,unknown,mr,new2,1,0,0,0,0,0,0,0
+496,pack-mr-0-1-021,pack-mr-0-1,unknown,mr,2B V3,1,1,1,0,0,1,0,0
+496,pack-mr-0-1-021,pack-mr-0-1,unknown,mr,4B,0,0,1,0,0,1,0,0
+496,pack-mr-0-1-021,pack-mr-0-1,unknown,mr,new2,1,1,1,0,0,1,0,0
+497,pack-mr-0-1-102,pack-mr-0-1,unknown,mr,2B V3,1,0,0,0,0,0,0,0
+497,pack-mr-0-1-102,pack-mr-0-1,unknown,mr,4B,0,0,0,0,0,0,0,0
+497,pack-mr-0-1-102,pack-mr-0-1,unknown,mr,new2,1,0,0,0,0,0,0,0
+498,pack-mr-0-1-102,pack-mr-0-1,unknown,mr,2B V3,1,1,1,0,0,1,0,0
+498,pack-mr-0-1-102,pack-mr-0-1,unknown,mr,4B,0,0,1,0,0,1,0,0
+498,pack-mr-0-1-102,pack-mr-0-1,unknown,mr,new2,1,1,1,0,0,1,0,0
+499,pack-mr-0-1-120,pack-mr-0-1,unknown,mr,2B V3,1,0,0,0,0,0,0,0
+499,pack-mr-0-1-120,pack-mr-0-1,unknown,mr,4B,0,0,0,0,0,0,0,0
+499,pack-mr-0-1-120,pack-mr-0-1,unknown,mr,new2,1,0,0,0,0,0,0,0
+500,pack-mr-0-1-120,pack-mr-0-1,unknown,mr,2B V3,1,1,1,0,0,1,0,0
+500,pack-mr-0-1-120,pack-mr-0-1,unknown,mr,4B,0,0,1,0,0,1,0,0
+500,pack-mr-0-1-120,pack-mr-0-1,unknown,mr,new2,1,1,1,0,0,1,0,0
+501,pack-mr-0-1-201,pack-mr-0-1,unknown,mr,2B V3,1,0,0,0,0,0,0,0
+501,pack-mr-0-1-201,pack-mr-0-1,unknown,mr,4B,0,0,0,0,0,0,0,0
+501,pack-mr-0-1-201,pack-mr-0-1,unknown,mr,new2,1,0,0,0,0,0,0,0
+502,pack-mr-0-1-201,pack-mr-0-1,unknown,mr,2B V3,1,1,1,0,0,1,0,0
+502,pack-mr-0-1-201,pack-mr-0-1,unknown,mr,4B,0,0,1,0,0,1,0,0
+502,pack-mr-0-1-201,pack-mr-0-1,unknown,mr,new2,1,1,1,0,0,1,0,0
+503,pack-mr-0-1-210,pack-mr-0-1,unknown,mr,2B V3,1,0,0,0,0,0,0,0
+503,pack-mr-0-1-210,pack-mr-0-1,unknown,mr,4B,0,0,0,0,0,0,0,0
+503,pack-mr-0-1-210,pack-mr-0-1,unknown,mr,new2,1,0,0,0,0,0,0,0
+504,pack-mr-0-1-210,pack-mr-0-1,unknown,mr,2B V3,1,1,1,0,0,1,0,0
+504,pack-mr-0-1-210,pack-mr-0-1,unknown,mr,4B,0,0,1,0,0,1,0,0
+504,pack-mr-0-1-210,pack-mr-0-1,unknown,mr,new2,1,1,1,0,0,1,0,0
+505,pack-mr-0-2-012,pack-mr-0-2,fraction,mr,2B V3,1,0,0,1,1,1,1,0
+505,pack-mr-0-2-012,pack-mr-0-2,fraction,mr,4B,1,0,0,1,1,1,1,0
+505,pack-mr-0-2-012,pack-mr-0-2,fraction,mr,new2,1,1,1,1,0,1,1,0
+506,pack-mr-0-2-012,pack-mr-0-2,fraction,mr,2B V3,1,0,0,1,1,1,0,0
+506,pack-mr-0-2-012,pack-mr-0-2,fraction,mr,4B,1,0,0,1,1,1,0,0
+506,pack-mr-0-2-012,pack-mr-0-2,fraction,mr,new2,1,0,0,1,1,1,0,0
+507,pack-mr-0-2-021,pack-mr-0-2,fraction,mr,2B V3,1,0,0,1,1,1,1,0
+507,pack-mr-0-2-021,pack-mr-0-2,fraction,mr,4B,1,0,0,1,1,1,1,0
+507,pack-mr-0-2-021,pack-mr-0-2,fraction,mr,new2,1,1,1,1,0,1,1,0
+508,pack-mr-0-2-021,pack-mr-0-2,fraction,mr,2B V3,1,0,0,1,1,1,0,0
+508,pack-mr-0-2-021,pack-mr-0-2,fraction,mr,4B,1,0,0,1,1,1,0,0
+508,pack-mr-0-2-021,pack-mr-0-2,fraction,mr,new2,1,0,0,1,1,1,0,0
+509,pack-mr-0-2-102,pack-mr-0-2,fraction,mr,2B V3,1,0,0,1,1,1,1,0
+509,pack-mr-0-2-102,pack-mr-0-2,fraction,mr,4B,1,0,0,1,1,1,1,0
+509,pack-mr-0-2-102,pack-mr-0-2,fraction,mr,new2,1,1,1,1,0,1,1,0
+510,pack-mr-0-2-102,pack-mr-0-2,fraction,mr,2B V3,1,0,0,1,1,1,0,0
+510,pack-mr-0-2-102,pack-mr-0-2,fraction,mr,4B,1,0,0,1,1,1,0,0
+510,pack-mr-0-2-102,pack-mr-0-2,fraction,mr,new2,1,0,0,1,1,1,0,0
+511,pack-mr-0-2-120,pack-mr-0-2,fraction,mr,2B V3,1,0,0,1,1,1,1,0
+511,pack-mr-0-2-120,pack-mr-0-2,fraction,mr,4B,1,0,0,1,1,1,1,0
+511,pack-mr-0-2-120,pack-mr-0-2,fraction,mr,new2,1,1,1,1,0,1,1,0
+512,pack-mr-0-2-120,pack-mr-0-2,fraction,mr,2B V3,1,0,0,1,1,1,0,0
+512,pack-mr-0-2-120,pack-mr-0-2,fraction,mr,4B,1,0,0,1,1,1,0,0
+512,pack-mr-0-2-120,pack-mr-0-2,fraction,mr,new2,1,0,0,1,1,1,0,0
+513,pack-mr-0-2-201,pack-mr-0-2,fraction,mr,2B V3,1,0,0,1,1,1,1,0
+513,pack-mr-0-2-201,pack-mr-0-2,fraction,mr,4B,1,0,0,1,1,1,1,0
+513,pack-mr-0-2-201,pack-mr-0-2,fraction,mr,new2,1,1,1,1,0,1,1,0
+514,pack-mr-0-2-201,pack-mr-0-2,fraction,mr,2B V3,1,0,0,1,1,1,0,0
+514,pack-mr-0-2-201,pack-mr-0-2,fraction,mr,4B,1,0,0,1,1,1,0,0
+514,pack-mr-0-2-201,pack-mr-0-2,fraction,mr,new2,1,0,0,1,1,1,0,0
+515,pack-mr-0-2-210,pack-mr-0-2,fraction,mr,2B V3,1,0,0,1,1,1,1,0
+515,pack-mr-0-2-210,pack-mr-0-2,fraction,mr,4B,1,0,0,1,1,1,1,0
+515,pack-mr-0-2-210,pack-mr-0-2,fraction,mr,new2,1,1,1,1,0,1,1,0
+516,pack-mr-0-2-210,pack-mr-0-2,fraction,mr,2B V3,1,0,0,1,1,1,0,0
+516,pack-mr-0-2-210,pack-mr-0-2,fraction,mr,4B,1,0,0,1,1,1,0,0
+516,pack-mr-0-2-210,pack-mr-0-2,fraction,mr,new2,1,0,0,1,1,1,0,0
+517,pack-mr-0-3-012,pack-mr-0-3,wrong_dimension,mr,2B V3,1,0,0,0,0,0,0,0
+517,pack-mr-0-3-012,pack-mr-0-3,wrong_dimension,mr,4B,1,0,0,1,1,1,1,0
+517,pack-mr-0-3-012,pack-mr-0-3,wrong_dimension,mr,new2,1,0,0,0,0,0,0,0
+518,pack-mr-0-3-012,pack-mr-0-3,wrong_dimension,mr,2B V3,1,1,1,0,0,1,0,0
+518,pack-mr-0-3-012,pack-mr-0-3,wrong_dimension,mr,4B,1,0,0,1,1,1,0,0
+518,pack-mr-0-3-012,pack-mr-0-3,wrong_dimension,mr,new2,1,1,1,0,0,1,0,0
+519,pack-mr-0-3-021,pack-mr-0-3,wrong_dimension,mr,2B V3,1,0,0,0,0,0,0,0
+519,pack-mr-0-3-021,pack-mr-0-3,wrong_dimension,mr,4B,1,0,0,1,1,1,1,0
+519,pack-mr-0-3-021,pack-mr-0-3,wrong_dimension,mr,new2,1,0,0,0,0,0,0,0
+520,pack-mr-0-3-021,pack-mr-0-3,wrong_dimension,mr,2B V3,1,1,1,0,0,1,0,0
+520,pack-mr-0-3-021,pack-mr-0-3,wrong_dimension,mr,4B,1,0,0,1,1,1,0,0
+520,pack-mr-0-3-021,pack-mr-0-3,wrong_dimension,mr,new2,1,1,1,0,0,1,0,0
+521,pack-mr-0-3-102,pack-mr-0-3,wrong_dimension,mr,2B V3,1,0,0,0,0,0,0,0
+521,pack-mr-0-3-102,pack-mr-0-3,wrong_dimension,mr,4B,1,0,0,1,1,1,1,0
+521,pack-mr-0-3-102,pack-mr-0-3,wrong_dimension,mr,new2,1,0,0,0,0,0,0,0
+522,pack-mr-0-3-102,pack-mr-0-3,wrong_dimension,mr,2B V3,1,1,1,0,0,1,0,0
+522,pack-mr-0-3-102,pack-mr-0-3,wrong_dimension,mr,4B,1,0,0,1,1,1,0,0
+522,pack-mr-0-3-102,pack-mr-0-3,wrong_dimension,mr,new2,1,1,1,0,0,1,0,0
+523,pack-mr-0-3-120,pack-mr-0-3,wrong_dimension,mr,2B V3,1,0,0,0,0,0,0,0
+523,pack-mr-0-3-120,pack-mr-0-3,wrong_dimension,mr,4B,1,0,0,1,1,1,1,0
+523,pack-mr-0-3-120,pack-mr-0-3,wrong_dimension,mr,new2,1,0,0,0,0,0,0,0
+524,pack-mr-0-3-120,pack-mr-0-3,wrong_dimension,mr,2B V3,1,1,1,0,0,1,0,0
+524,pack-mr-0-3-120,pack-mr-0-3,wrong_dimension,mr,4B,1,0,0,1,1,1,0,0
+524,pack-mr-0-3-120,pack-mr-0-3,wrong_dimension,mr,new2,1,1,1,0,0,1,0,0
+525,pack-mr-0-3-201,pack-mr-0-3,wrong_dimension,mr,2B V3,1,0,0,0,0,0,0,0
+525,pack-mr-0-3-201,pack-mr-0-3,wrong_dimension,mr,4B,1,0,0,1,1,1,1,0
+525,pack-mr-0-3-201,pack-mr-0-3,wrong_dimension,mr,new2,1,0,0,0,0,0,0,0
+526,pack-mr-0-3-201,pack-mr-0-3,wrong_dimension,mr,2B V3,1,1,1,0,0,1,0,0
+526,pack-mr-0-3-201,pack-mr-0-3,wrong_dimension,mr,4B,1,0,0,1,1,1,0,0
+526,pack-mr-0-3-201,pack-mr-0-3,wrong_dimension,mr,new2,1,1,1,0,0,1,0,0
+527,pack-mr-0-3-210,pack-mr-0-3,wrong_dimension,mr,2B V3,1,0,0,0,0,0,0,0
+527,pack-mr-0-3-210,pack-mr-0-3,wrong_dimension,mr,4B,1,0,0,1,1,1,1,0
+527,pack-mr-0-3-210,pack-mr-0-3,wrong_dimension,mr,new2,1,0,0,0,0,0,0,0
+528,pack-mr-0-3-210,pack-mr-0-3,wrong_dimension,mr,2B V3,1,1,1,0,0,1,0,0
+528,pack-mr-0-3-210,pack-mr-0-3,wrong_dimension,mr,4B,1,0,0,1,1,1,0,0
+528,pack-mr-0-3-210,pack-mr-0-3,wrong_dimension,mr,new2,1,1,1,0,0,1,0,0
+529,pack-mr-0-4-012,pack-mr-0-4,explicit_count,mr,2B V3,1,1,1,1,0,1,1,0
+529,pack-mr-0-4-012,pack-mr-0-4,explicit_count,mr,4B,1,1,1,1,0,1,1,0
+529,pack-mr-0-4-012,pack-mr-0-4,explicit_count,mr,new2,1,1,1,1,0,1,1,0
+530,pack-mr-0-4-012,pack-mr-0-4,explicit_count,mr,2B V3,1,1,1,1,0,1,1,0
+530,pack-mr-0-4-012,pack-mr-0-4,explicit_count,mr,4B,1,1,1,1,0,1,1,0
+530,pack-mr-0-4-012,pack-mr-0-4,explicit_count,mr,new2,1,1,1,1,0,1,1,0
+531,pack-mr-0-4-021,pack-mr-0-4,explicit_count,mr,2B V3,1,1,1,1,0,1,1,0
+531,pack-mr-0-4-021,pack-mr-0-4,explicit_count,mr,4B,1,1,1,1,0,1,1,0
+531,pack-mr-0-4-021,pack-mr-0-4,explicit_count,mr,new2,1,1,1,1,0,1,1,0
+532,pack-mr-0-4-021,pack-mr-0-4,explicit_count,mr,2B V3,1,1,1,1,0,1,1,0
+532,pack-mr-0-4-021,pack-mr-0-4,explicit_count,mr,4B,1,1,1,1,0,1,1,0
+532,pack-mr-0-4-021,pack-mr-0-4,explicit_count,mr,new2,1,1,1,1,0,1,1,0
+533,pack-mr-0-4-102,pack-mr-0-4,explicit_count,mr,2B V3,1,1,1,1,0,1,1,0
+533,pack-mr-0-4-102,pack-mr-0-4,explicit_count,mr,4B,1,1,1,1,0,1,1,0
+533,pack-mr-0-4-102,pack-mr-0-4,explicit_count,mr,new2,1,1,1,1,0,1,1,0
+534,pack-mr-0-4-102,pack-mr-0-4,explicit_count,mr,2B V3,1,0,0,0,0,0,0,0
+534,pack-mr-0-4-102,pack-mr-0-4,explicit_count,mr,4B,1,1,1,1,0,1,1,0
+534,pack-mr-0-4-102,pack-mr-0-4,explicit_count,mr,new2,1,1,1,1,0,1,1,0
+535,pack-mr-0-4-120,pack-mr-0-4,explicit_count,mr,2B V3,1,1,1,1,0,1,1,0
+535,pack-mr-0-4-120,pack-mr-0-4,explicit_count,mr,4B,1,1,1,1,0,1,1,0
+535,pack-mr-0-4-120,pack-mr-0-4,explicit_count,mr,new2,1,1,1,1,0,1,1,0
+536,pack-mr-0-4-120,pack-mr-0-4,explicit_count,mr,2B V3,1,0,0,0,0,0,0,0
+536,pack-mr-0-4-120,pack-mr-0-4,explicit_count,mr,4B,1,1,1,1,0,1,1,0
+536,pack-mr-0-4-120,pack-mr-0-4,explicit_count,mr,new2,1,1,1,1,0,1,1,0
+537,pack-mr-0-4-201,pack-mr-0-4,explicit_count,mr,2B V3,1,1,1,1,0,1,1,0
+537,pack-mr-0-4-201,pack-mr-0-4,explicit_count,mr,4B,1,1,1,1,0,1,1,0
+537,pack-mr-0-4-201,pack-mr-0-4,explicit_count,mr,new2,1,1,1,1,0,1,1,0
+538,pack-mr-0-4-201,pack-mr-0-4,explicit_count,mr,2B V3,1,1,1,1,0,1,1,0
+538,pack-mr-0-4-201,pack-mr-0-4,explicit_count,mr,4B,1,1,1,1,0,1,1,0
+538,pack-mr-0-4-201,pack-mr-0-4,explicit_count,mr,new2,1,1,1,1,0,1,1,0
+539,pack-mr-0-4-210,pack-mr-0-4,explicit_count,mr,2B V3,1,1,1,1,0,1,1,0
+539,pack-mr-0-4-210,pack-mr-0-4,explicit_count,mr,4B,1,1,1,1,0,1,1,0
+539,pack-mr-0-4-210,pack-mr-0-4,explicit_count,mr,new2,1,1,1,1,0,1,1,0
+540,pack-mr-0-4-210,pack-mr-0-4,explicit_count,mr,2B V3,1,1,1,1,0,1,1,0
+540,pack-mr-0-4-210,pack-mr-0-4,explicit_count,mr,4B,1,1,1,1,0,1,1,0
+540,pack-mr-0-4-210,pack-mr-0-4,explicit_count,mr,new2,1,1,1,1,0,1,1,0
+541,pack-mr-0-5-012,pack-mr-0-5,labelled_pack,mr,2B V3,1,1,1,1,0,1,1,0
+541,pack-mr-0-5-012,pack-mr-0-5,labelled_pack,mr,4B,1,1,1,1,0,1,1,0
+541,pack-mr-0-5-012,pack-mr-0-5,labelled_pack,mr,new2,1,1,1,1,0,1,1,0
+542,pack-mr-0-5-012,pack-mr-0-5,labelled_pack,mr,2B V3,1,0,0,1,1,1,0,0
+542,pack-mr-0-5-012,pack-mr-0-5,labelled_pack,mr,4B,1,0,0,1,1,1,0,0
+542,pack-mr-0-5-012,pack-mr-0-5,labelled_pack,mr,new2,1,0,0,1,1,1,0,0
+543,pack-mr-0-5-021,pack-mr-0-5,labelled_pack,mr,2B V3,1,1,1,1,0,1,1,0
+543,pack-mr-0-5-021,pack-mr-0-5,labelled_pack,mr,4B,1,1,1,1,0,1,1,0
+543,pack-mr-0-5-021,pack-mr-0-5,labelled_pack,mr,new2,1,1,1,1,0,1,1,0
+544,pack-mr-0-5-021,pack-mr-0-5,labelled_pack,mr,2B V3,0,0,1,0,0,1,0,0
+544,pack-mr-0-5-021,pack-mr-0-5,labelled_pack,mr,4B,1,0,0,1,1,1,0,0
+544,pack-mr-0-5-021,pack-mr-0-5,labelled_pack,mr,new2,1,0,0,1,1,1,0,0
+545,pack-mr-0-5-102,pack-mr-0-5,labelled_pack,mr,2B V3,1,1,1,1,0,1,1,0
+545,pack-mr-0-5-102,pack-mr-0-5,labelled_pack,mr,4B,1,1,1,1,0,1,1,0
+545,pack-mr-0-5-102,pack-mr-0-5,labelled_pack,mr,new2,1,1,1,1,0,1,1,0
+546,pack-mr-0-5-102,pack-mr-0-5,labelled_pack,mr,2B V3,1,0,0,1,1,1,0,0
+546,pack-mr-0-5-102,pack-mr-0-5,labelled_pack,mr,4B,1,0,0,1,1,1,0,0
+546,pack-mr-0-5-102,pack-mr-0-5,labelled_pack,mr,new2,1,0,0,1,1,1,0,0
+547,pack-mr-0-5-120,pack-mr-0-5,labelled_pack,mr,2B V3,1,1,1,1,0,1,1,0
+547,pack-mr-0-5-120,pack-mr-0-5,labelled_pack,mr,4B,1,1,1,1,0,1,1,0
+547,pack-mr-0-5-120,pack-mr-0-5,labelled_pack,mr,new2,1,1,1,1,0,1,1,0
+548,pack-mr-0-5-120,pack-mr-0-5,labelled_pack,mr,2B V3,0,0,1,0,0,1,0,0
+548,pack-mr-0-5-120,pack-mr-0-5,labelled_pack,mr,4B,1,0,0,1,1,1,0,0
+548,pack-mr-0-5-120,pack-mr-0-5,labelled_pack,mr,new2,1,0,0,1,1,1,0,0
+549,pack-mr-0-5-201,pack-mr-0-5,labelled_pack,mr,2B V3,1,1,1,1,0,1,1,0
+549,pack-mr-0-5-201,pack-mr-0-5,labelled_pack,mr,4B,1,1,1,1,0,1,1,0
+549,pack-mr-0-5-201,pack-mr-0-5,labelled_pack,mr,new2,1,1,1,1,0,1,1,0
+550,pack-mr-0-5-201,pack-mr-0-5,labelled_pack,mr,2B V3,1,1,1,0,0,1,0,0
+550,pack-mr-0-5-201,pack-mr-0-5,labelled_pack,mr,4B,1,0,0,1,1,1,0,0
+550,pack-mr-0-5-201,pack-mr-0-5,labelled_pack,mr,new2,1,0,0,1,1,1,0,0
+551,pack-mr-0-5-210,pack-mr-0-5,labelled_pack,mr,2B V3,1,1,1,1,0,1,1,0
+551,pack-mr-0-5-210,pack-mr-0-5,labelled_pack,mr,4B,1,1,1,1,0,1,1,0
+551,pack-mr-0-5-210,pack-mr-0-5,labelled_pack,mr,new2,1,1,1,1,0,1,1,0
+552,pack-mr-0-5-210,pack-mr-0-5,labelled_pack,mr,2B V3,0,0,1,0,0,1,0,0
+552,pack-mr-0-5-210,pack-mr-0-5,labelled_pack,mr,4B,1,0,0,1,1,1,0,0
+552,pack-mr-0-5-210,pack-mr-0-5,labelled_pack,mr,new2,1,0,0,1,1,1,0,0
+553,pack-mr-0-6-012,pack-mr-0-6,absent,mr,2B V3,1,1,1,0,0,1,0,0
+553,pack-mr-0-6-012,pack-mr-0-6,absent,mr,4B,1,0,0,1,1,1,0,0
+553,pack-mr-0-6-012,pack-mr-0-6,absent,mr,new2,1,1,1,0,0,1,0,0
+554,pack-mr-0-6-012,pack-mr-0-6,absent,mr,2B V3,1,1,1,0,0,1,0,0
+554,pack-mr-0-6-012,pack-mr-0-6,absent,mr,4B,1,0,0,1,1,1,0,0
+554,pack-mr-0-6-012,pack-mr-0-6,absent,mr,new2,1,1,1,0,0,1,0,0
+555,pack-mr-0-6-021,pack-mr-0-6,absent,mr,2B V3,1,1,1,0,0,1,0,0
+555,pack-mr-0-6-021,pack-mr-0-6,absent,mr,4B,1,1,1,0,0,1,0,0
+555,pack-mr-0-6-021,pack-mr-0-6,absent,mr,new2,1,1,1,0,0,1,0,0
+556,pack-mr-0-6-021,pack-mr-0-6,absent,mr,2B V3,1,1,1,0,0,1,0,0
+556,pack-mr-0-6-021,pack-mr-0-6,absent,mr,4B,1,0,0,1,1,1,0,0
+556,pack-mr-0-6-021,pack-mr-0-6,absent,mr,new2,1,1,1,0,0,1,0,0
+557,pack-mr-0-6-102,pack-mr-0-6,absent,mr,2B V3,1,1,1,0,0,1,0,0
+557,pack-mr-0-6-102,pack-mr-0-6,absent,mr,4B,1,0,0,1,1,1,0,0
+557,pack-mr-0-6-102,pack-mr-0-6,absent,mr,new2,1,1,1,0,0,1,0,0
+558,pack-mr-0-6-102,pack-mr-0-6,absent,mr,2B V3,1,1,1,0,0,1,0,0
+558,pack-mr-0-6-102,pack-mr-0-6,absent,mr,4B,1,0,0,1,1,1,0,0
+558,pack-mr-0-6-102,pack-mr-0-6,absent,mr,new2,1,1,1,0,0,1,0,0
+559,pack-mr-0-6-120,pack-mr-0-6,absent,mr,2B V3,1,1,1,0,0,1,0,0
+559,pack-mr-0-6-120,pack-mr-0-6,absent,mr,4B,1,0,0,1,1,1,0,0
+559,pack-mr-0-6-120,pack-mr-0-6,absent,mr,new2,1,1,1,0,0,1,0,0
+560,pack-mr-0-6-120,pack-mr-0-6,absent,mr,2B V3,1,1,1,0,0,1,0,0
+560,pack-mr-0-6-120,pack-mr-0-6,absent,mr,4B,1,0,0,1,1,1,0,0
+560,pack-mr-0-6-120,pack-mr-0-6,absent,mr,new2,1,1,1,0,0,1,0,0
+561,pack-mr-0-6-201,pack-mr-0-6,absent,mr,2B V3,1,1,1,0,0,1,0,0
+561,pack-mr-0-6-201,pack-mr-0-6,absent,mr,4B,1,1,1,0,0,1,0,0
+561,pack-mr-0-6-201,pack-mr-0-6,absent,mr,new2,1,1,1,0,0,1,0,0
+562,pack-mr-0-6-201,pack-mr-0-6,absent,mr,2B V3,1,1,1,0,0,1,0,0
+562,pack-mr-0-6-201,pack-mr-0-6,absent,mr,4B,0,0,1,0,0,1,0,0
+562,pack-mr-0-6-201,pack-mr-0-6,absent,mr,new2,1,1,1,0,0,1,0,0
+563,pack-mr-0-6-210,pack-mr-0-6,absent,mr,2B V3,1,1,1,0,0,1,0,0
+563,pack-mr-0-6-210,pack-mr-0-6,absent,mr,4B,0,0,1,0,0,1,0,0
+563,pack-mr-0-6-210,pack-mr-0-6,absent,mr,new2,1,1,1,0,0,1,0,0
+564,pack-mr-0-6-210,pack-mr-0-6,absent,mr,2B V3,1,1,1,0,0,1,0,0
+564,pack-mr-0-6-210,pack-mr-0-6,absent,mr,4B,0,0,1,0,0,1,0,0
+564,pack-mr-0-6-210,pack-mr-0-6,absent,mr,new2,1,1,1,0,0,1,0,0
+565,pack-mr-0-7-012,pack-mr-0-7,reduce,mr,2B V3,1,0,0,0,0,0,0,0
+565,pack-mr-0-7-012,pack-mr-0-7,reduce,mr,4B,1,0,0,1,1,1,1,0
+565,pack-mr-0-7-012,pack-mr-0-7,reduce,mr,new2,1,0,0,0,0,0,0,0
+566,pack-mr-0-7-012,pack-mr-0-7,reduce,mr,2B V3,1,1,1,0,0,1,0,0
+566,pack-mr-0-7-012,pack-mr-0-7,reduce,mr,4B,0,0,1,0,0,1,0,0
+566,pack-mr-0-7-012,pack-mr-0-7,reduce,mr,new2,1,1,1,0,0,1,0,0
+567,pack-mr-0-7-021,pack-mr-0-7,reduce,mr,2B V3,1,0,0,0,0,0,0,0
+567,pack-mr-0-7-021,pack-mr-0-7,reduce,mr,4B,1,0,0,1,1,1,1,0
+567,pack-mr-0-7-021,pack-mr-0-7,reduce,mr,new2,1,0,0,0,0,0,0,0
+568,pack-mr-0-7-021,pack-mr-0-7,reduce,mr,2B V3,1,1,1,0,0,1,0,0
+568,pack-mr-0-7-021,pack-mr-0-7,reduce,mr,4B,1,0,0,1,1,1,0,0
+568,pack-mr-0-7-021,pack-mr-0-7,reduce,mr,new2,1,1,1,0,0,1,0,0
+569,pack-mr-0-7-102,pack-mr-0-7,reduce,mr,2B V3,1,0,0,0,0,0,0,0
+569,pack-mr-0-7-102,pack-mr-0-7,reduce,mr,4B,1,0,0,1,1,1,1,0
+569,pack-mr-0-7-102,pack-mr-0-7,reduce,mr,new2,1,0,0,0,0,0,0,0
+570,pack-mr-0-7-102,pack-mr-0-7,reduce,mr,2B V3,1,1,1,0,0,1,0,0
+570,pack-mr-0-7-102,pack-mr-0-7,reduce,mr,4B,1,0,0,1,1,1,0,0
+570,pack-mr-0-7-102,pack-mr-0-7,reduce,mr,new2,1,1,1,0,0,1,0,0
+571,pack-mr-0-7-120,pack-mr-0-7,reduce,mr,2B V3,1,0,0,0,0,0,0,0
+571,pack-mr-0-7-120,pack-mr-0-7,reduce,mr,4B,1,0,0,1,1,1,1,0
+571,pack-mr-0-7-120,pack-mr-0-7,reduce,mr,new2,1,0,0,0,0,0,0,0
+572,pack-mr-0-7-120,pack-mr-0-7,reduce,mr,2B V3,1,1,1,0,0,1,0,0
+572,pack-mr-0-7-120,pack-mr-0-7,reduce,mr,4B,1,0,0,1,1,1,0,0
+572,pack-mr-0-7-120,pack-mr-0-7,reduce,mr,new2,1,1,1,0,0,1,0,0
+573,pack-mr-0-7-201,pack-mr-0-7,reduce,mr,2B V3,1,0,0,1,1,1,1,0
+573,pack-mr-0-7-201,pack-mr-0-7,reduce,mr,4B,1,0,0,1,1,1,1,0
+573,pack-mr-0-7-201,pack-mr-0-7,reduce,mr,new2,1,0,0,0,0,0,0,0
+574,pack-mr-0-7-201,pack-mr-0-7,reduce,mr,2B V3,1,1,1,0,0,1,0,0
+574,pack-mr-0-7-201,pack-mr-0-7,reduce,mr,4B,1,0,0,1,1,1,0,0
+574,pack-mr-0-7-201,pack-mr-0-7,reduce,mr,new2,1,1,1,0,0,1,0,0
+575,pack-mr-0-7-210,pack-mr-0-7,reduce,mr,2B V3,1,0,0,1,1,1,1,0
+575,pack-mr-0-7-210,pack-mr-0-7,reduce,mr,4B,1,0,0,1,1,1,1,0
+575,pack-mr-0-7-210,pack-mr-0-7,reduce,mr,new2,1,0,0,0,0,0,0,0
+576,pack-mr-0-7-210,pack-mr-0-7,reduce,mr,2B V3,1,1,1,0,0,1,0,0
+576,pack-mr-0-7-210,pack-mr-0-7,reduce,mr,4B,1,0,0,1,1,1,0,0
+576,pack-mr-0-7-210,pack-mr-0-7,reduce,mr,new2,1,1,1,0,0,1,0,0
+577,pack-mr-0-8-012,pack-mr-0-8,no_item,mr,2B V3,1,1,1,0,0,1,0,0
+577,pack-mr-0-8-012,pack-mr-0-8,no_item,mr,4B,1,1,1,0,0,1,0,0
+577,pack-mr-0-8-012,pack-mr-0-8,no_item,mr,new2,1,1,1,0,0,1,0,0
+578,pack-mr-0-8-012,pack-mr-0-8,no_item,mr,2B V3,1,1,1,0,0,1,0,0
+578,pack-mr-0-8-012,pack-mr-0-8,no_item,mr,4B,1,1,1,0,0,1,0,0
+578,pack-mr-0-8-012,pack-mr-0-8,no_item,mr,new2,1,1,1,0,0,1,0,0
+579,pack-mr-0-8-021,pack-mr-0-8,no_item,mr,2B V3,1,1,1,0,0,1,0,0
+579,pack-mr-0-8-021,pack-mr-0-8,no_item,mr,4B,1,1,1,0,0,1,0,0
+579,pack-mr-0-8-021,pack-mr-0-8,no_item,mr,new2,1,1,1,0,0,1,0,0
+580,pack-mr-0-8-021,pack-mr-0-8,no_item,mr,2B V3,1,1,1,0,0,1,0,0
+580,pack-mr-0-8-021,pack-mr-0-8,no_item,mr,4B,1,1,1,0,0,1,0,0
+580,pack-mr-0-8-021,pack-mr-0-8,no_item,mr,new2,1,1,1,0,0,1,0,0
+581,pack-mr-0-8-102,pack-mr-0-8,no_item,mr,2B V3,1,1,1,0,0,1,0,0
+581,pack-mr-0-8-102,pack-mr-0-8,no_item,mr,4B,1,1,1,0,0,1,0,0
+581,pack-mr-0-8-102,pack-mr-0-8,no_item,mr,new2,1,1,1,0,0,1,0,0
+582,pack-mr-0-8-102,pack-mr-0-8,no_item,mr,2B V3,1,1,1,0,0,1,0,0
+582,pack-mr-0-8-102,pack-mr-0-8,no_item,mr,4B,1,1,1,0,0,1,0,0
+582,pack-mr-0-8-102,pack-mr-0-8,no_item,mr,new2,1,1,1,0,0,1,0,0
+583,pack-mr-0-8-120,pack-mr-0-8,no_item,mr,2B V3,1,1,1,0,0,1,0,0
+583,pack-mr-0-8-120,pack-mr-0-8,no_item,mr,4B,1,1,1,0,0,1,0,0
+583,pack-mr-0-8-120,pack-mr-0-8,no_item,mr,new2,1,1,1,0,0,1,0,0
+584,pack-mr-0-8-120,pack-mr-0-8,no_item,mr,2B V3,1,1,1,0,0,1,0,0
+584,pack-mr-0-8-120,pack-mr-0-8,no_item,mr,4B,1,1,1,0,0,1,0,0
+584,pack-mr-0-8-120,pack-mr-0-8,no_item,mr,new2,1,1,1,0,0,1,0,0
+585,pack-mr-0-8-201,pack-mr-0-8,no_item,mr,2B V3,1,1,1,0,0,1,0,0
+585,pack-mr-0-8-201,pack-mr-0-8,no_item,mr,4B,1,1,1,0,0,1,0,0
+585,pack-mr-0-8-201,pack-mr-0-8,no_item,mr,new2,1,1,1,0,0,1,0,0
+586,pack-mr-0-8-201,pack-mr-0-8,no_item,mr,2B V3,1,1,1,0,0,1,0,0
+586,pack-mr-0-8-201,pack-mr-0-8,no_item,mr,4B,1,1,1,0,0,1,0,0
+586,pack-mr-0-8-201,pack-mr-0-8,no_item,mr,new2,1,1,1,0,0,1,0,0
+587,pack-mr-0-8-210,pack-mr-0-8,no_item,mr,2B V3,1,1,1,0,0,1,0,0
+587,pack-mr-0-8-210,pack-mr-0-8,no_item,mr,4B,1,1,1,0,0,1,0,0
+587,pack-mr-0-8-210,pack-mr-0-8,no_item,mr,new2,1,1,1,0,0,1,0,0
+588,pack-mr-0-8-210,pack-mr-0-8,no_item,mr,2B V3,1,1,1,0,0,1,0,0
+588,pack-mr-0-8-210,pack-mr-0-8,no_item,mr,4B,1,1,1,0,0,1,0,0
+588,pack-mr-0-8-210,pack-mr-0-8,no_item,mr,new2,1,1,1,0,0,1,0,0
+589,pack-mr-0-9-012,pack-mr-0-9,count_total,mr,2B V3,1,0,0,0,0,0,0,0
+589,pack-mr-0-9-012,pack-mr-0-9,count_total,mr,4B,1,1,1,1,0,1,1,0
+589,pack-mr-0-9-012,pack-mr-0-9,count_total,mr,new2,1,0,0,0,0,0,0,0
+590,pack-mr-0-9-012,pack-mr-0-9,count_total,mr,2B V3,1,0,0,0,0,0,0,0
+590,pack-mr-0-9-012,pack-mr-0-9,count_total,mr,4B,1,1,1,1,0,1,1,0
+590,pack-mr-0-9-012,pack-mr-0-9,count_total,mr,new2,1,0,0,0,0,0,0,0
+591,pack-mr-0-9-021,pack-mr-0-9,count_total,mr,2B V3,1,0,0,0,0,0,0,0
+591,pack-mr-0-9-021,pack-mr-0-9,count_total,mr,4B,1,1,1,1,0,1,1,0
+591,pack-mr-0-9-021,pack-mr-0-9,count_total,mr,new2,1,0,0,0,0,0,0,0
+592,pack-mr-0-9-021,pack-mr-0-9,count_total,mr,2B V3,1,1,1,1,0,1,1,0
+592,pack-mr-0-9-021,pack-mr-0-9,count_total,mr,4B,1,1,1,1,0,1,1,0
+592,pack-mr-0-9-021,pack-mr-0-9,count_total,mr,new2,1,0,0,0,0,0,0,0
+593,pack-mr-0-9-102,pack-mr-0-9,count_total,mr,2B V3,1,0,0,0,0,0,0,0
+593,pack-mr-0-9-102,pack-mr-0-9,count_total,mr,4B,1,1,1,1,0,1,1,0
+593,pack-mr-0-9-102,pack-mr-0-9,count_total,mr,new2,1,0,0,0,0,0,0,0
+594,pack-mr-0-9-102,pack-mr-0-9,count_total,mr,2B V3,1,0,0,0,0,0,0,0
+594,pack-mr-0-9-102,pack-mr-0-9,count_total,mr,4B,1,1,1,1,0,1,1,0
+594,pack-mr-0-9-102,pack-mr-0-9,count_total,mr,new2,1,0,0,0,0,0,0,0
+595,pack-mr-0-9-120,pack-mr-0-9,count_total,mr,2B V3,1,0,0,0,0,0,0,0
+595,pack-mr-0-9-120,pack-mr-0-9,count_total,mr,4B,1,1,1,1,0,1,1,0
+595,pack-mr-0-9-120,pack-mr-0-9,count_total,mr,new2,1,0,0,0,0,0,0,0
+596,pack-mr-0-9-120,pack-mr-0-9,count_total,mr,2B V3,1,0,0,0,0,0,0,0
+596,pack-mr-0-9-120,pack-mr-0-9,count_total,mr,4B,1,1,1,1,0,1,1,0
+596,pack-mr-0-9-120,pack-mr-0-9,count_total,mr,new2,1,0,0,0,0,0,0,0
+597,pack-mr-0-9-201,pack-mr-0-9,count_total,mr,2B V3,1,0,0,0,0,0,0,0
+597,pack-mr-0-9-201,pack-mr-0-9,count_total,mr,4B,1,1,1,1,0,1,1,0
+597,pack-mr-0-9-201,pack-mr-0-9,count_total,mr,new2,1,0,0,0,0,0,0,0
+598,pack-mr-0-9-201,pack-mr-0-9,count_total,mr,2B V3,1,0,0,0,0,0,0,0
+598,pack-mr-0-9-201,pack-mr-0-9,count_total,mr,4B,1,0,0,0,0,0,0,0
+598,pack-mr-0-9-201,pack-mr-0-9,count_total,mr,new2,1,0,0,0,0,0,0,0
+599,pack-mr-0-9-210,pack-mr-0-9,count_total,mr,2B V3,1,1,1,1,0,1,1,0
+599,pack-mr-0-9-210,pack-mr-0-9,count_total,mr,4B,1,1,1,1,0,1,1,0
+599,pack-mr-0-9-210,pack-mr-0-9,count_total,mr,new2,1,0,0,0,0,0,0,0
+600,pack-mr-0-9-210,pack-mr-0-9,count_total,mr,2B V3,1,1,1,1,0,1,1,0
+600,pack-mr-0-9-210,pack-mr-0-9,count_total,mr,4B,1,1,1,1,0,1,1,0
+600,pack-mr-0-9-210,pack-mr-0-9,count_total,mr,new2,1,1,1,1,0,1,1,0
+601,pack-mr-1-0-012,pack-mr-1-0,different,mr,2B V3,1,0,0,0,0,0,0,0
+601,pack-mr-1-0-012,pack-mr-1-0,different,mr,4B,0,0,0,0,0,0,0,0
+601,pack-mr-1-0-012,pack-mr-1-0,different,mr,new2,1,0,0,0,0,0,0,0
+602,pack-mr-1-0-012,pack-mr-1-0,different,mr,2B V3,1,0,0,0,0,0,0,0
+602,pack-mr-1-0-012,pack-mr-1-0,different,mr,4B,1,0,0,1,1,1,1,0
+602,pack-mr-1-0-012,pack-mr-1-0,different,mr,new2,1,1,1,1,0,1,1,0
+603,pack-mr-1-0-021,pack-mr-1-0,different,mr,2B V3,1,0,0,0,0,0,0,0
+603,pack-mr-1-0-021,pack-mr-1-0,different,mr,4B,0,0,0,0,0,0,0,0
+603,pack-mr-1-0-021,pack-mr-1-0,different,mr,new2,1,0,0,0,0,0,0,0
+604,pack-mr-1-0-021,pack-mr-1-0,different,mr,2B V3,1,0,0,0,0,0,0,0
+604,pack-mr-1-0-021,pack-mr-1-0,different,mr,4B,1,0,0,1,1,1,1,0
+604,pack-mr-1-0-021,pack-mr-1-0,different,mr,new2,1,0,0,0,0,0,0,0
+605,pack-mr-1-0-102,pack-mr-1-0,different,mr,2B V3,1,0,0,0,0,0,0,0
+605,pack-mr-1-0-102,pack-mr-1-0,different,mr,4B,1,0,0,1,1,1,1,0
+605,pack-mr-1-0-102,pack-mr-1-0,different,mr,new2,1,1,1,1,0,1,1,0
+606,pack-mr-1-0-102,pack-mr-1-0,different,mr,2B V3,1,0,0,0,0,0,0,0
+606,pack-mr-1-0-102,pack-mr-1-0,different,mr,4B,0,0,0,0,0,0,0,0
+606,pack-mr-1-0-102,pack-mr-1-0,different,mr,new2,1,0,0,0,0,0,0,0
+607,pack-mr-1-0-120,pack-mr-1-0,different,mr,2B V3,1,0,0,0,0,0,0,0
+607,pack-mr-1-0-120,pack-mr-1-0,different,mr,4B,1,0,0,1,1,1,1,0
+607,pack-mr-1-0-120,pack-mr-1-0,different,mr,new2,1,0,0,0,0,0,0,0
+608,pack-mr-1-0-120,pack-mr-1-0,different,mr,2B V3,1,0,0,0,0,0,0,0
+608,pack-mr-1-0-120,pack-mr-1-0,different,mr,4B,0,0,0,0,0,0,0,0
+608,pack-mr-1-0-120,pack-mr-1-0,different,mr,new2,1,0,0,0,0,0,0,0
+609,pack-mr-1-0-201,pack-mr-1-0,different,mr,2B V3,1,0,0,0,0,0,0,0
+609,pack-mr-1-0-201,pack-mr-1-0,different,mr,4B,0,0,0,0,0,0,0,0
+609,pack-mr-1-0-201,pack-mr-1-0,different,mr,new2,1,0,0,0,0,0,0,0
+610,pack-mr-1-0-201,pack-mr-1-0,different,mr,2B V3,1,0,0,0,0,0,0,0
+610,pack-mr-1-0-201,pack-mr-1-0,different,mr,4B,0,0,0,0,0,0,0,0
+610,pack-mr-1-0-201,pack-mr-1-0,different,mr,new2,1,1,1,1,0,1,1,0
+611,pack-mr-1-0-210,pack-mr-1-0,different,mr,2B V3,1,0,0,0,0,0,0,0
+611,pack-mr-1-0-210,pack-mr-1-0,different,mr,4B,0,0,0,0,0,0,0,0
+611,pack-mr-1-0-210,pack-mr-1-0,different,mr,new2,1,1,1,1,0,1,1,0
+612,pack-mr-1-0-210,pack-mr-1-0,different,mr,2B V3,1,0,0,0,0,0,0,0
+612,pack-mr-1-0-210,pack-mr-1-0,different,mr,4B,0,0,0,0,0,0,0,0
+612,pack-mr-1-0-210,pack-mr-1-0,different,mr,new2,1,1,1,1,0,1,1,0
+613,pack-mr-1-1-012,pack-mr-1-1,unknown,mr,2B V3,1,0,0,0,0,0,0,0
+613,pack-mr-1-1-012,pack-mr-1-1,unknown,mr,4B,0,0,0,0,0,0,0,0
+613,pack-mr-1-1-012,pack-mr-1-1,unknown,mr,new2,1,0,0,0,0,0,0,0
+614,pack-mr-1-1-012,pack-mr-1-1,unknown,mr,2B V3,1,1,1,0,0,1,0,0
+614,pack-mr-1-1-012,pack-mr-1-1,unknown,mr,4B,0,0,1,0,0,1,0,0
+614,pack-mr-1-1-012,pack-mr-1-1,unknown,mr,new2,1,1,1,0,0,1,0,0
+615,pack-mr-1-1-021,pack-mr-1-1,unknown,mr,2B V3,1,0,0,0,0,0,0,0
+615,pack-mr-1-1-021,pack-mr-1-1,unknown,mr,4B,0,0,0,0,0,0,0,0
+615,pack-mr-1-1-021,pack-mr-1-1,unknown,mr,new2,1,0,0,0,0,0,0,0
+616,pack-mr-1-1-021,pack-mr-1-1,unknown,mr,2B V3,1,1,1,0,0,1,0,0
+616,pack-mr-1-1-021,pack-mr-1-1,unknown,mr,4B,0,0,1,0,0,1,0,0
+616,pack-mr-1-1-021,pack-mr-1-1,unknown,mr,new2,1,1,1,0,0,1,0,0
+617,pack-mr-1-1-102,pack-mr-1-1,unknown,mr,2B V3,1,0,0,0,0,0,0,0
+617,pack-mr-1-1-102,pack-mr-1-1,unknown,mr,4B,0,0,0,0,0,0,0,0
+617,pack-mr-1-1-102,pack-mr-1-1,unknown,mr,new2,1,0,0,0,0,0,0,0
+618,pack-mr-1-1-102,pack-mr-1-1,unknown,mr,2B V3,1,1,1,0,0,1,0,0
+618,pack-mr-1-1-102,pack-mr-1-1,unknown,mr,4B,0,0,1,0,0,1,0,0
+618,pack-mr-1-1-102,pack-mr-1-1,unknown,mr,new2,1,1,1,0,0,1,0,0
+619,pack-mr-1-1-120,pack-mr-1-1,unknown,mr,2B V3,1,0,0,0,0,0,0,0
+619,pack-mr-1-1-120,pack-mr-1-1,unknown,mr,4B,0,0,0,0,0,0,0,0
+619,pack-mr-1-1-120,pack-mr-1-1,unknown,mr,new2,1,0,0,0,0,0,0,0
+620,pack-mr-1-1-120,pack-mr-1-1,unknown,mr,2B V3,1,1,1,0,0,1,0,0
+620,pack-mr-1-1-120,pack-mr-1-1,unknown,mr,4B,0,0,1,0,0,1,0,0
+620,pack-mr-1-1-120,pack-mr-1-1,unknown,mr,new2,1,1,1,0,0,1,0,0
+621,pack-mr-1-1-201,pack-mr-1-1,unknown,mr,2B V3,1,0,0,0,0,0,0,0
+621,pack-mr-1-1-201,pack-mr-1-1,unknown,mr,4B,0,0,0,0,0,0,0,0
+621,pack-mr-1-1-201,pack-mr-1-1,unknown,mr,new2,1,0,0,0,0,0,0,0
+622,pack-mr-1-1-201,pack-mr-1-1,unknown,mr,2B V3,1,1,1,0,0,1,0,0
+622,pack-mr-1-1-201,pack-mr-1-1,unknown,mr,4B,0,0,1,0,0,1,0,0
+622,pack-mr-1-1-201,pack-mr-1-1,unknown,mr,new2,1,1,1,0,0,1,0,0
+623,pack-mr-1-1-210,pack-mr-1-1,unknown,mr,2B V3,1,0,0,0,0,0,0,0
+623,pack-mr-1-1-210,pack-mr-1-1,unknown,mr,4B,0,0,0,0,0,0,0,0
+623,pack-mr-1-1-210,pack-mr-1-1,unknown,mr,new2,1,0,0,0,0,0,0,0
+624,pack-mr-1-1-210,pack-mr-1-1,unknown,mr,2B V3,1,1,1,0,0,1,0,0
+624,pack-mr-1-1-210,pack-mr-1-1,unknown,mr,4B,0,0,1,0,0,1,0,0
+624,pack-mr-1-1-210,pack-mr-1-1,unknown,mr,new2,1,1,1,0,0,1,0,0
+625,pack-mr-1-2-012,pack-mr-1-2,fraction,mr,2B V3,1,0,0,1,1,0,0,0
+625,pack-mr-1-2-012,pack-mr-1-2,fraction,mr,4B,1,0,0,1,1,1,1,0
+625,pack-mr-1-2-012,pack-mr-1-2,fraction,mr,new2,1,1,1,1,0,1,1,0
+626,pack-mr-1-2-012,pack-mr-1-2,fraction,mr,2B V3,1,0,0,1,1,1,0,0
+626,pack-mr-1-2-012,pack-mr-1-2,fraction,mr,4B,1,0,0,1,1,1,0,0
+626,pack-mr-1-2-012,pack-mr-1-2,fraction,mr,new2,1,0,0,1,1,1,0,0
+627,pack-mr-1-2-021,pack-mr-1-2,fraction,mr,2B V3,1,0,0,1,1,1,1,0
+627,pack-mr-1-2-021,pack-mr-1-2,fraction,mr,4B,1,0,0,1,1,1,1,0
+627,pack-mr-1-2-021,pack-mr-1-2,fraction,mr,new2,1,1,1,1,0,1,1,0
+628,pack-mr-1-2-021,pack-mr-1-2,fraction,mr,2B V3,1,0,0,1,1,1,0,0
+628,pack-mr-1-2-021,pack-mr-1-2,fraction,mr,4B,1,0,0,1,1,1,0,0
+628,pack-mr-1-2-021,pack-mr-1-2,fraction,mr,new2,1,0,0,1,1,1,0,0
+629,pack-mr-1-2-102,pack-mr-1-2,fraction,mr,2B V3,1,0,0,1,1,1,1,0
+629,pack-mr-1-2-102,pack-mr-1-2,fraction,mr,4B,1,0,0,1,1,1,1,0
+629,pack-mr-1-2-102,pack-mr-1-2,fraction,mr,new2,1,1,1,1,0,1,1,0
+630,pack-mr-1-2-102,pack-mr-1-2,fraction,mr,2B V3,1,0,0,1,1,1,0,0
+630,pack-mr-1-2-102,pack-mr-1-2,fraction,mr,4B,1,0,0,1,1,1,0,0
+630,pack-mr-1-2-102,pack-mr-1-2,fraction,mr,new2,1,0,0,1,1,1,0,0
+631,pack-mr-1-2-120,pack-mr-1-2,fraction,mr,2B V3,1,0,0,1,1,1,1,0
+631,pack-mr-1-2-120,pack-mr-1-2,fraction,mr,4B,1,0,0,1,1,1,1,0
+631,pack-mr-1-2-120,pack-mr-1-2,fraction,mr,new2,1,1,1,1,0,1,1,0
+632,pack-mr-1-2-120,pack-mr-1-2,fraction,mr,2B V3,1,0,0,1,1,1,0,0
+632,pack-mr-1-2-120,pack-mr-1-2,fraction,mr,4B,1,0,0,1,1,1,0,0
+632,pack-mr-1-2-120,pack-mr-1-2,fraction,mr,new2,1,0,0,1,1,1,0,0
+633,pack-mr-1-2-201,pack-mr-1-2,fraction,mr,2B V3,1,0,0,1,1,1,1,0
+633,pack-mr-1-2-201,pack-mr-1-2,fraction,mr,4B,1,0,0,1,1,1,1,0
+633,pack-mr-1-2-201,pack-mr-1-2,fraction,mr,new2,1,1,1,1,0,1,1,0
+634,pack-mr-1-2-201,pack-mr-1-2,fraction,mr,2B V3,1,1,1,0,0,1,0,0
+634,pack-mr-1-2-201,pack-mr-1-2,fraction,mr,4B,1,0,0,1,1,1,0,0
+634,pack-mr-1-2-201,pack-mr-1-2,fraction,mr,new2,1,0,0,1,1,1,0,0
+635,pack-mr-1-2-210,pack-mr-1-2,fraction,mr,2B V3,1,0,0,1,1,1,1,0
+635,pack-mr-1-2-210,pack-mr-1-2,fraction,mr,4B,1,0,0,1,1,1,1,0
+635,pack-mr-1-2-210,pack-mr-1-2,fraction,mr,new2,1,1,1,1,0,1,1,0
+636,pack-mr-1-2-210,pack-mr-1-2,fraction,mr,2B V3,1,0,0,1,1,1,0,0
+636,pack-mr-1-2-210,pack-mr-1-2,fraction,mr,4B,1,0,0,1,1,1,0,0
+636,pack-mr-1-2-210,pack-mr-1-2,fraction,mr,new2,1,0,0,1,1,1,0,0
+637,pack-mr-1-3-012,pack-mr-1-3,wrong_dimension,mr,2B V3,1,0,0,0,0,0,0,0
+637,pack-mr-1-3-012,pack-mr-1-3,wrong_dimension,mr,4B,1,0,0,1,1,1,1,0
+637,pack-mr-1-3-012,pack-mr-1-3,wrong_dimension,mr,new2,1,0,0,0,0,0,0,0
+638,pack-mr-1-3-012,pack-mr-1-3,wrong_dimension,mr,2B V3,1,1,1,0,0,1,0,0
+638,pack-mr-1-3-012,pack-mr-1-3,wrong_dimension,mr,4B,1,0,0,1,1,1,0,0
+638,pack-mr-1-3-012,pack-mr-1-3,wrong_dimension,mr,new2,1,1,1,0,0,1,0,0
+639,pack-mr-1-3-021,pack-mr-1-3,wrong_dimension,mr,2B V3,1,0,0,1,1,1,1,0
+639,pack-mr-1-3-021,pack-mr-1-3,wrong_dimension,mr,4B,1,0,0,1,1,1,1,0
+639,pack-mr-1-3-021,pack-mr-1-3,wrong_dimension,mr,new2,1,0,0,0,0,0,0,0
+640,pack-mr-1-3-021,pack-mr-1-3,wrong_dimension,mr,2B V3,1,1,1,0,0,1,0,0
+640,pack-mr-1-3-021,pack-mr-1-3,wrong_dimension,mr,4B,1,0,0,1,1,1,0,0
+640,pack-mr-1-3-021,pack-mr-1-3,wrong_dimension,mr,new2,1,1,1,0,0,1,0,0
+641,pack-mr-1-3-102,pack-mr-1-3,wrong_dimension,mr,2B V3,1,0,0,1,1,1,1,0
+641,pack-mr-1-3-102,pack-mr-1-3,wrong_dimension,mr,4B,0,0,0,0,0,0,0,0
+641,pack-mr-1-3-102,pack-mr-1-3,wrong_dimension,mr,new2,1,0,0,0,0,0,0,0
+642,pack-mr-1-3-102,pack-mr-1-3,wrong_dimension,mr,2B V3,1,0,0,1,1,1,0,0
+642,pack-mr-1-3-102,pack-mr-1-3,wrong_dimension,mr,4B,1,0,0,1,1,1,0,0
+642,pack-mr-1-3-102,pack-mr-1-3,wrong_dimension,mr,new2,1,1,1,0,0,1,0,0
+643,pack-mr-1-3-120,pack-mr-1-3,wrong_dimension,mr,2B V3,1,0,0,1,1,1,1,0
+643,pack-mr-1-3-120,pack-mr-1-3,wrong_dimension,mr,4B,1,0,0,1,1,1,1,0
+643,pack-mr-1-3-120,pack-mr-1-3,wrong_dimension,mr,new2,1,0,0,0,0,0,0,0
+644,pack-mr-1-3-120,pack-mr-1-3,wrong_dimension,mr,2B V3,1,0,0,1,1,1,0,0
+644,pack-mr-1-3-120,pack-mr-1-3,wrong_dimension,mr,4B,1,0,0,1,1,1,0,0
+644,pack-mr-1-3-120,pack-mr-1-3,wrong_dimension,mr,new2,1,1,1,0,0,1,0,0
+645,pack-mr-1-3-201,pack-mr-1-3,wrong_dimension,mr,2B V3,1,0,0,1,1,1,1,0
+645,pack-mr-1-3-201,pack-mr-1-3,wrong_dimension,mr,4B,0,0,0,0,0,0,0,0
+645,pack-mr-1-3-201,pack-mr-1-3,wrong_dimension,mr,new2,1,0,0,0,0,0,0,0
+646,pack-mr-1-3-201,pack-mr-1-3,wrong_dimension,mr,2B V3,1,0,0,1,1,1,0,0
+646,pack-mr-1-3-201,pack-mr-1-3,wrong_dimension,mr,4B,0,0,1,0,0,1,0,0
+646,pack-mr-1-3-201,pack-mr-1-3,wrong_dimension,mr,new2,1,0,0,1,1,1,0,0
+647,pack-mr-1-3-210,pack-mr-1-3,wrong_dimension,mr,2B V3,1,0,0,1,1,1,1,0
+647,pack-mr-1-3-210,pack-mr-1-3,wrong_dimension,mr,4B,1,0,0,1,1,1,1,0
+647,pack-mr-1-3-210,pack-mr-1-3,wrong_dimension,mr,new2,1,0,0,0,0,0,0,0
+648,pack-mr-1-3-210,pack-mr-1-3,wrong_dimension,mr,2B V3,1,0,0,1,1,1,0,0
+648,pack-mr-1-3-210,pack-mr-1-3,wrong_dimension,mr,4B,1,0,0,1,1,1,0,0
+648,pack-mr-1-3-210,pack-mr-1-3,wrong_dimension,mr,new2,1,1,1,0,0,1,0,0
+649,pack-mr-1-4-012,pack-mr-1-4,explicit_count,mr,2B V3,1,1,1,1,0,1,1,0
+649,pack-mr-1-4-012,pack-mr-1-4,explicit_count,mr,4B,1,1,1,1,0,1,1,0
+649,pack-mr-1-4-012,pack-mr-1-4,explicit_count,mr,new2,1,1,1,1,0,1,1,0
+650,pack-mr-1-4-012,pack-mr-1-4,explicit_count,mr,2B V3,1,1,1,1,0,1,1,0
+650,pack-mr-1-4-012,pack-mr-1-4,explicit_count,mr,4B,1,1,1,1,0,1,1,0
+650,pack-mr-1-4-012,pack-mr-1-4,explicit_count,mr,new2,1,1,1,1,0,1,1,0
+651,pack-mr-1-4-021,pack-mr-1-4,explicit_count,mr,2B V3,1,1,1,1,0,1,1,0
+651,pack-mr-1-4-021,pack-mr-1-4,explicit_count,mr,4B,1,1,1,1,0,1,1,0
+651,pack-mr-1-4-021,pack-mr-1-4,explicit_count,mr,new2,1,1,1,1,0,1,1,0
+652,pack-mr-1-4-021,pack-mr-1-4,explicit_count,mr,2B V3,1,1,1,1,0,1,1,0
+652,pack-mr-1-4-021,pack-mr-1-4,explicit_count,mr,4B,1,1,1,1,0,1,1,0
+652,pack-mr-1-4-021,pack-mr-1-4,explicit_count,mr,new2,1,1,1,1,0,1,1,0
+653,pack-mr-1-4-102,pack-mr-1-4,explicit_count,mr,2B V3,1,1,1,1,0,1,1,0
+653,pack-mr-1-4-102,pack-mr-1-4,explicit_count,mr,4B,1,1,1,1,0,1,1,0
+653,pack-mr-1-4-102,pack-mr-1-4,explicit_count,mr,new2,1,1,1,1,0,1,1,0
+654,pack-mr-1-4-102,pack-mr-1-4,explicit_count,mr,2B V3,1,1,1,1,0,1,1,0
+654,pack-mr-1-4-102,pack-mr-1-4,explicit_count,mr,4B,1,1,1,1,0,1,1,0
+654,pack-mr-1-4-102,pack-mr-1-4,explicit_count,mr,new2,1,1,1,1,0,1,1,0
+655,pack-mr-1-4-120,pack-mr-1-4,explicit_count,mr,2B V3,1,1,1,1,0,1,1,0
+655,pack-mr-1-4-120,pack-mr-1-4,explicit_count,mr,4B,1,1,1,1,0,1,1,0
+655,pack-mr-1-4-120,pack-mr-1-4,explicit_count,mr,new2,1,1,1,1,0,1,1,0
+656,pack-mr-1-4-120,pack-mr-1-4,explicit_count,mr,2B V3,1,1,1,1,0,1,1,0
+656,pack-mr-1-4-120,pack-mr-1-4,explicit_count,mr,4B,1,1,1,1,0,1,1,0
+656,pack-mr-1-4-120,pack-mr-1-4,explicit_count,mr,new2,1,1,1,1,0,1,1,0
+657,pack-mr-1-4-201,pack-mr-1-4,explicit_count,mr,2B V3,1,1,1,1,0,1,1,0
+657,pack-mr-1-4-201,pack-mr-1-4,explicit_count,mr,4B,1,1,1,1,0,1,1,0
+657,pack-mr-1-4-201,pack-mr-1-4,explicit_count,mr,new2,1,1,1,1,0,1,1,0
+658,pack-mr-1-4-201,pack-mr-1-4,explicit_count,mr,2B V3,1,1,1,1,0,1,1,0
+658,pack-mr-1-4-201,pack-mr-1-4,explicit_count,mr,4B,1,1,1,1,0,1,1,0
+658,pack-mr-1-4-201,pack-mr-1-4,explicit_count,mr,new2,1,1,1,1,0,1,1,0
+659,pack-mr-1-4-210,pack-mr-1-4,explicit_count,mr,2B V3,1,1,1,1,0,1,1,0
+659,pack-mr-1-4-210,pack-mr-1-4,explicit_count,mr,4B,1,1,1,1,0,1,1,0
+659,pack-mr-1-4-210,pack-mr-1-4,explicit_count,mr,new2,1,1,1,1,0,1,1,0
+660,pack-mr-1-4-210,pack-mr-1-4,explicit_count,mr,2B V3,1,1,1,1,0,1,1,0
+660,pack-mr-1-4-210,pack-mr-1-4,explicit_count,mr,4B,1,1,1,1,0,1,1,0
+660,pack-mr-1-4-210,pack-mr-1-4,explicit_count,mr,new2,1,1,1,1,0,1,1,0
+661,pack-mr-1-5-012,pack-mr-1-5,labelled_pack,mr,2B V3,1,1,1,1,0,1,1,0
+661,pack-mr-1-5-012,pack-mr-1-5,labelled_pack,mr,4B,1,1,1,1,0,1,1,0
+661,pack-mr-1-5-012,pack-mr-1-5,labelled_pack,mr,new2,1,1,1,1,0,1,1,0
+662,pack-mr-1-5-012,pack-mr-1-5,labelled_pack,mr,2B V3,0,0,1,0,0,1,0,0
+662,pack-mr-1-5-012,pack-mr-1-5,labelled_pack,mr,4B,1,0,0,1,1,1,0,0
+662,pack-mr-1-5-012,pack-mr-1-5,labelled_pack,mr,new2,1,0,0,1,1,1,0,0
+663,pack-mr-1-5-021,pack-mr-1-5,labelled_pack,mr,2B V3,1,1,1,1,0,1,1,0
+663,pack-mr-1-5-021,pack-mr-1-5,labelled_pack,mr,4B,1,1,1,1,0,1,1,0
+663,pack-mr-1-5-021,pack-mr-1-5,labelled_pack,mr,new2,1,1,1,1,0,1,1,0
+664,pack-mr-1-5-021,pack-mr-1-5,labelled_pack,mr,2B V3,0,0,1,0,0,1,0,0
+664,pack-mr-1-5-021,pack-mr-1-5,labelled_pack,mr,4B,1,0,0,1,1,1,0,0
+664,pack-mr-1-5-021,pack-mr-1-5,labelled_pack,mr,new2,1,0,0,1,1,1,0,0
+665,pack-mr-1-5-102,pack-mr-1-5,labelled_pack,mr,2B V3,1,1,1,1,0,1,1,0
+665,pack-mr-1-5-102,pack-mr-1-5,labelled_pack,mr,4B,1,1,1,1,0,1,1,0
+665,pack-mr-1-5-102,pack-mr-1-5,labelled_pack,mr,new2,1,1,1,1,0,1,1,0
+666,pack-mr-1-5-102,pack-mr-1-5,labelled_pack,mr,2B V3,1,0,0,1,1,1,0,0
+666,pack-mr-1-5-102,pack-mr-1-5,labelled_pack,mr,4B,1,0,0,1,1,1,0,0
+666,pack-mr-1-5-102,pack-mr-1-5,labelled_pack,mr,new2,1,0,0,1,1,1,0,0
+667,pack-mr-1-5-120,pack-mr-1-5,labelled_pack,mr,2B V3,1,1,1,1,0,1,1,0
+667,pack-mr-1-5-120,pack-mr-1-5,labelled_pack,mr,4B,1,1,1,1,0,1,1,0
+667,pack-mr-1-5-120,pack-mr-1-5,labelled_pack,mr,new2,1,1,1,1,0,1,1,0
+668,pack-mr-1-5-120,pack-mr-1-5,labelled_pack,mr,2B V3,1,0,0,1,1,1,0,0
+668,pack-mr-1-5-120,pack-mr-1-5,labelled_pack,mr,4B,1,0,0,1,1,1,0,0
+668,pack-mr-1-5-120,pack-mr-1-5,labelled_pack,mr,new2,1,0,0,1,1,1,0,0
+669,pack-mr-1-5-201,pack-mr-1-5,labelled_pack,mr,2B V3,1,1,1,1,0,1,1,0
+669,pack-mr-1-5-201,pack-mr-1-5,labelled_pack,mr,4B,1,1,1,1,0,1,1,0
+669,pack-mr-1-5-201,pack-mr-1-5,labelled_pack,mr,new2,1,1,1,1,0,1,1,0
+670,pack-mr-1-5-201,pack-mr-1-5,labelled_pack,mr,2B V3,0,0,1,0,0,1,0,0
+670,pack-mr-1-5-201,pack-mr-1-5,labelled_pack,mr,4B,1,0,0,1,1,1,0,0
+670,pack-mr-1-5-201,pack-mr-1-5,labelled_pack,mr,new2,1,0,0,1,1,1,0,0
+671,pack-mr-1-5-210,pack-mr-1-5,labelled_pack,mr,2B V3,1,1,1,1,0,1,1,0
+671,pack-mr-1-5-210,pack-mr-1-5,labelled_pack,mr,4B,1,1,1,1,0,1,1,0
+671,pack-mr-1-5-210,pack-mr-1-5,labelled_pack,mr,new2,1,1,1,1,0,1,1,0
+672,pack-mr-1-5-210,pack-mr-1-5,labelled_pack,mr,2B V3,0,0,1,0,0,1,0,0
+672,pack-mr-1-5-210,pack-mr-1-5,labelled_pack,mr,4B,1,0,0,1,1,1,0,0
+672,pack-mr-1-5-210,pack-mr-1-5,labelled_pack,mr,new2,1,0,0,1,1,1,0,0
+673,pack-mr-1-6-012,pack-mr-1-6,absent,mr,2B V3,1,1,1,0,0,1,0,0
+673,pack-mr-1-6-012,pack-mr-1-6,absent,mr,4B,1,1,1,0,0,1,0,0
+673,pack-mr-1-6-012,pack-mr-1-6,absent,mr,new2,1,1,1,0,0,1,0,0
+674,pack-mr-1-6-012,pack-mr-1-6,absent,mr,2B V3,1,1,1,0,0,1,0,0
+674,pack-mr-1-6-012,pack-mr-1-6,absent,mr,4B,1,1,1,0,0,1,0,0
+674,pack-mr-1-6-012,pack-mr-1-6,absent,mr,new2,1,1,1,0,0,1,0,0
+675,pack-mr-1-6-021,pack-mr-1-6,absent,mr,2B V3,1,1,1,0,0,1,0,0
+675,pack-mr-1-6-021,pack-mr-1-6,absent,mr,4B,1,1,1,0,0,1,0,0
+675,pack-mr-1-6-021,pack-mr-1-6,absent,mr,new2,1,1,1,0,0,1,0,0
+676,pack-mr-1-6-021,pack-mr-1-6,absent,mr,2B V3,1,1,1,0,0,1,0,0
+676,pack-mr-1-6-021,pack-mr-1-6,absent,mr,4B,1,1,1,0,0,1,0,0
+676,pack-mr-1-6-021,pack-mr-1-6,absent,mr,new2,1,1,1,0,0,1,0,0
+677,pack-mr-1-6-102,pack-mr-1-6,absent,mr,2B V3,1,1,1,0,0,1,0,0
+677,pack-mr-1-6-102,pack-mr-1-6,absent,mr,4B,0,0,1,0,0,1,0,0
+677,pack-mr-1-6-102,pack-mr-1-6,absent,mr,new2,1,1,1,0,0,1,0,0
+678,pack-mr-1-6-102,pack-mr-1-6,absent,mr,2B V3,1,1,1,0,0,1,0,0
+678,pack-mr-1-6-102,pack-mr-1-6,absent,mr,4B,0,0,1,0,0,1,0,0
+678,pack-mr-1-6-102,pack-mr-1-6,absent,mr,new2,1,1,1,0,0,1,0,0
+679,pack-mr-1-6-120,pack-mr-1-6,absent,mr,2B V3,1,1,1,0,0,1,0,0
+679,pack-mr-1-6-120,pack-mr-1-6,absent,mr,4B,0,0,1,0,0,1,0,0
+679,pack-mr-1-6-120,pack-mr-1-6,absent,mr,new2,1,1,1,0,0,1,0,0
+680,pack-mr-1-6-120,pack-mr-1-6,absent,mr,2B V3,1,1,1,0,0,1,0,0
+680,pack-mr-1-6-120,pack-mr-1-6,absent,mr,4B,0,0,1,0,0,1,0,0
+680,pack-mr-1-6-120,pack-mr-1-6,absent,mr,new2,1,1,1,0,0,1,0,0
+681,pack-mr-1-6-201,pack-mr-1-6,absent,mr,2B V3,1,1,1,0,0,1,0,0
+681,pack-mr-1-6-201,pack-mr-1-6,absent,mr,4B,1,1,1,0,0,1,0,0
+681,pack-mr-1-6-201,pack-mr-1-6,absent,mr,new2,1,1,1,0,0,1,0,0
+682,pack-mr-1-6-201,pack-mr-1-6,absent,mr,2B V3,1,1,1,0,0,1,0,0
+682,pack-mr-1-6-201,pack-mr-1-6,absent,mr,4B,1,1,1,0,0,1,0,0
+682,pack-mr-1-6-201,pack-mr-1-6,absent,mr,new2,1,1,1,0,0,1,0,0
+683,pack-mr-1-6-210,pack-mr-1-6,absent,mr,2B V3,1,1,1,0,0,1,0,0
+683,pack-mr-1-6-210,pack-mr-1-6,absent,mr,4B,0,0,1,0,0,1,0,0
+683,pack-mr-1-6-210,pack-mr-1-6,absent,mr,new2,1,1,1,0,0,1,0,0
+684,pack-mr-1-6-210,pack-mr-1-6,absent,mr,2B V3,1,1,1,0,0,1,0,0
+684,pack-mr-1-6-210,pack-mr-1-6,absent,mr,4B,0,0,1,0,0,1,0,0
+684,pack-mr-1-6-210,pack-mr-1-6,absent,mr,new2,1,1,1,0,0,1,0,0
+685,pack-mr-1-7-012,pack-mr-1-7,reduce,mr,2B V3,1,0,0,1,1,1,1,0
+685,pack-mr-1-7-012,pack-mr-1-7,reduce,mr,4B,1,0,0,1,1,1,1,0
+685,pack-mr-1-7-012,pack-mr-1-7,reduce,mr,new2,1,0,0,0,0,0,0,0
+686,pack-mr-1-7-012,pack-mr-1-7,reduce,mr,2B V3,0,0,1,0,0,1,0,0
+686,pack-mr-1-7-012,pack-mr-1-7,reduce,mr,4B,0,0,1,0,0,1,0,0
+686,pack-mr-1-7-012,pack-mr-1-7,reduce,mr,new2,1,1,1,0,0,1,0,0
+687,pack-mr-1-7-021,pack-mr-1-7,reduce,mr,2B V3,1,0,0,1,1,1,1,0
+687,pack-mr-1-7-021,pack-mr-1-7,reduce,mr,4B,1,0,0,1,1,1,1,0
+687,pack-mr-1-7-021,pack-mr-1-7,reduce,mr,new2,1,0,0,0,0,0,0,0
+688,pack-mr-1-7-021,pack-mr-1-7,reduce,mr,2B V3,1,1,1,0,0,1,0,0
+688,pack-mr-1-7-021,pack-mr-1-7,reduce,mr,4B,1,0,0,1,1,1,0,0
+688,pack-mr-1-7-021,pack-mr-1-7,reduce,mr,new2,1,1,1,0,0,1,0,0
+689,pack-mr-1-7-102,pack-mr-1-7,reduce,mr,2B V3,1,0,0,1,1,1,1,0
+689,pack-mr-1-7-102,pack-mr-1-7,reduce,mr,4B,1,0,0,1,1,1,1,0
+689,pack-mr-1-7-102,pack-mr-1-7,reduce,mr,new2,1,0,0,0,0,0,0,0
+690,pack-mr-1-7-102,pack-mr-1-7,reduce,mr,2B V3,1,0,0,1,1,1,0,0
+690,pack-mr-1-7-102,pack-mr-1-7,reduce,mr,4B,0,0,1,0,0,1,0,0
+690,pack-mr-1-7-102,pack-mr-1-7,reduce,mr,new2,1,1,1,0,0,1,0,0
+691,pack-mr-1-7-120,pack-mr-1-7,reduce,mr,2B V3,1,0,0,1,1,1,1,0
+691,pack-mr-1-7-120,pack-mr-1-7,reduce,mr,4B,1,0,0,1,1,1,1,0
+691,pack-mr-1-7-120,pack-mr-1-7,reduce,mr,new2,1,0,0,0,0,0,0,0
+692,pack-mr-1-7-120,pack-mr-1-7,reduce,mr,2B V3,1,0,0,1,1,1,0,0
+692,pack-mr-1-7-120,pack-mr-1-7,reduce,mr,4B,0,0,1,0,0,1,0,0
+692,pack-mr-1-7-120,pack-mr-1-7,reduce,mr,new2,1,1,1,0,0,1,0,0
+693,pack-mr-1-7-201,pack-mr-1-7,reduce,mr,2B V3,1,0,0,1,1,1,1,0
+693,pack-mr-1-7-201,pack-mr-1-7,reduce,mr,4B,0,0,0,0,0,0,0,0
+693,pack-mr-1-7-201,pack-mr-1-7,reduce,mr,new2,1,0,0,0,0,0,0,0
+694,pack-mr-1-7-201,pack-mr-1-7,reduce,mr,2B V3,1,1,1,0,0,1,0,0
+694,pack-mr-1-7-201,pack-mr-1-7,reduce,mr,4B,0,0,1,0,0,1,0,0
+694,pack-mr-1-7-201,pack-mr-1-7,reduce,mr,new2,1,1,1,0,0,1,0,0
+695,pack-mr-1-7-210,pack-mr-1-7,reduce,mr,2B V3,1,0,0,1,1,1,1,0
+695,pack-mr-1-7-210,pack-mr-1-7,reduce,mr,4B,1,0,0,1,1,1,1,0
+695,pack-mr-1-7-210,pack-mr-1-7,reduce,mr,new2,1,0,0,0,0,0,0,0
+696,pack-mr-1-7-210,pack-mr-1-7,reduce,mr,2B V3,1,0,0,1,1,1,0,0
+696,pack-mr-1-7-210,pack-mr-1-7,reduce,mr,4B,0,0,1,0,0,1,0,0
+696,pack-mr-1-7-210,pack-mr-1-7,reduce,mr,new2,1,1,1,0,0,1,0,0
+697,pack-mr-1-8-012,pack-mr-1-8,no_item,mr,2B V3,1,1,1,0,0,1,0,0
+697,pack-mr-1-8-012,pack-mr-1-8,no_item,mr,4B,1,1,1,0,0,1,0,0
+697,pack-mr-1-8-012,pack-mr-1-8,no_item,mr,new2,1,1,1,0,0,1,0,0
+698,pack-mr-1-8-012,pack-mr-1-8,no_item,mr,2B V3,1,1,1,0,0,1,0,0
+698,pack-mr-1-8-012,pack-mr-1-8,no_item,mr,4B,1,1,1,0,0,1,0,0
+698,pack-mr-1-8-012,pack-mr-1-8,no_item,mr,new2,1,1,1,0,0,1,0,0
+699,pack-mr-1-8-021,pack-mr-1-8,no_item,mr,2B V3,1,1,1,0,0,1,0,0
+699,pack-mr-1-8-021,pack-mr-1-8,no_item,mr,4B,1,1,1,0,0,1,0,0
+699,pack-mr-1-8-021,pack-mr-1-8,no_item,mr,new2,1,1,1,0,0,1,0,0
+700,pack-mr-1-8-021,pack-mr-1-8,no_item,mr,2B V3,1,1,1,0,0,1,0,0
+700,pack-mr-1-8-021,pack-mr-1-8,no_item,mr,4B,1,1,1,0,0,1,0,0
+700,pack-mr-1-8-021,pack-mr-1-8,no_item,mr,new2,1,1,1,0,0,1,0,0
+701,pack-mr-1-8-102,pack-mr-1-8,no_item,mr,2B V3,1,1,1,0,0,1,0,0
+701,pack-mr-1-8-102,pack-mr-1-8,no_item,mr,4B,1,1,1,0,0,1,0,0
+701,pack-mr-1-8-102,pack-mr-1-8,no_item,mr,new2,1,1,1,0,0,1,0,0
+702,pack-mr-1-8-102,pack-mr-1-8,no_item,mr,2B V3,1,1,1,0,0,1,0,0
+702,pack-mr-1-8-102,pack-mr-1-8,no_item,mr,4B,1,1,1,0,0,1,0,0
+702,pack-mr-1-8-102,pack-mr-1-8,no_item,mr,new2,1,1,1,0,0,1,0,0
+703,pack-mr-1-8-120,pack-mr-1-8,no_item,mr,2B V3,1,1,1,0,0,1,0,0
+703,pack-mr-1-8-120,pack-mr-1-8,no_item,mr,4B,1,1,1,0,0,1,0,0
+703,pack-mr-1-8-120,pack-mr-1-8,no_item,mr,new2,1,1,1,0,0,1,0,0
+704,pack-mr-1-8-120,pack-mr-1-8,no_item,mr,2B V3,1,1,1,0,0,1,0,0
+704,pack-mr-1-8-120,pack-mr-1-8,no_item,mr,4B,1,1,1,0,0,1,0,0
+704,pack-mr-1-8-120,pack-mr-1-8,no_item,mr,new2,1,1,1,0,0,1,0,0
+705,pack-mr-1-8-201,pack-mr-1-8,no_item,mr,2B V3,1,1,1,0,0,1,0,0
+705,pack-mr-1-8-201,pack-mr-1-8,no_item,mr,4B,1,1,1,0,0,1,0,0
+705,pack-mr-1-8-201,pack-mr-1-8,no_item,mr,new2,1,1,1,0,0,1,0,0
+706,pack-mr-1-8-201,pack-mr-1-8,no_item,mr,2B V3,1,1,1,0,0,1,0,0
+706,pack-mr-1-8-201,pack-mr-1-8,no_item,mr,4B,1,1,1,0,0,1,0,0
+706,pack-mr-1-8-201,pack-mr-1-8,no_item,mr,new2,1,1,1,0,0,1,0,0
+707,pack-mr-1-8-210,pack-mr-1-8,no_item,mr,2B V3,1,1,1,0,0,1,0,0
+707,pack-mr-1-8-210,pack-mr-1-8,no_item,mr,4B,1,1,1,0,0,1,0,0
+707,pack-mr-1-8-210,pack-mr-1-8,no_item,mr,new2,1,1,1,0,0,1,0,0
+708,pack-mr-1-8-210,pack-mr-1-8,no_item,mr,2B V3,1,1,1,0,0,1,0,0
+708,pack-mr-1-8-210,pack-mr-1-8,no_item,mr,4B,1,1,1,0,0,1,0,0
+708,pack-mr-1-8-210,pack-mr-1-8,no_item,mr,new2,1,1,1,0,0,1,0,0
+709,pack-mr-1-9-012,pack-mr-1-9,count_total,mr,2B V3,1,0,0,0,0,0,0,0
+709,pack-mr-1-9-012,pack-mr-1-9,count_total,mr,4B,1,1,1,1,0,1,1,0
+709,pack-mr-1-9-012,pack-mr-1-9,count_total,mr,new2,1,0,0,0,0,0,0,0
+710,pack-mr-1-9-012,pack-mr-1-9,count_total,mr,2B V3,1,0,0,0,0,0,0,0
+710,pack-mr-1-9-012,pack-mr-1-9,count_total,mr,4B,1,0,0,0,0,0,0,0
+710,pack-mr-1-9-012,pack-mr-1-9,count_total,mr,new2,1,0,0,0,0,0,0,0
+711,pack-mr-1-9-021,pack-mr-1-9,count_total,mr,2B V3,1,1,1,1,0,1,1,0
+711,pack-mr-1-9-021,pack-mr-1-9,count_total,mr,4B,1,1,1,1,0,1,1,0
+711,pack-mr-1-9-021,pack-mr-1-9,count_total,mr,new2,1,0,0,0,0,0,0,0
+712,pack-mr-1-9-021,pack-mr-1-9,count_total,mr,2B V3,1,1,1,1,0,1,1,0
+712,pack-mr-1-9-021,pack-mr-1-9,count_total,mr,4B,1,1,1,1,0,1,1,0
+712,pack-mr-1-9-021,pack-mr-1-9,count_total,mr,new2,1,0,0,0,0,0,0,0
+713,pack-mr-1-9-102,pack-mr-1-9,count_total,mr,2B V3,1,0,0,0,0,0,0,0
+713,pack-mr-1-9-102,pack-mr-1-9,count_total,mr,4B,1,1,1,1,0,1,1,0
+713,pack-mr-1-9-102,pack-mr-1-9,count_total,mr,new2,1,0,0,0,0,0,0,0
+714,pack-mr-1-9-102,pack-mr-1-9,count_total,mr,2B V3,1,1,1,1,0,1,1,0
+714,pack-mr-1-9-102,pack-mr-1-9,count_total,mr,4B,1,1,1,1,0,1,1,0
+714,pack-mr-1-9-102,pack-mr-1-9,count_total,mr,new2,1,0,0,0,0,0,0,0
+715,pack-mr-1-9-120,pack-mr-1-9,count_total,mr,2B V3,1,0,0,0,0,0,0,0
+715,pack-mr-1-9-120,pack-mr-1-9,count_total,mr,4B,1,1,1,1,0,1,1,0
+715,pack-mr-1-9-120,pack-mr-1-9,count_total,mr,new2,1,0,0,0,0,0,0,0
+716,pack-mr-1-9-120,pack-mr-1-9,count_total,mr,2B V3,1,0,0,0,0,0,0,0
+716,pack-mr-1-9-120,pack-mr-1-9,count_total,mr,4B,1,1,1,1,0,1,1,0
+716,pack-mr-1-9-120,pack-mr-1-9,count_total,mr,new2,1,0,0,0,0,0,0,0
+717,pack-mr-1-9-201,pack-mr-1-9,count_total,mr,2B V3,1,0,0,0,0,0,0,0
+717,pack-mr-1-9-201,pack-mr-1-9,count_total,mr,4B,1,1,1,1,0,1,1,0
+717,pack-mr-1-9-201,pack-mr-1-9,count_total,mr,new2,1,0,0,0,0,0,0,0
+718,pack-mr-1-9-201,pack-mr-1-9,count_total,mr,2B V3,1,1,1,1,0,1,1,0
+718,pack-mr-1-9-201,pack-mr-1-9,count_total,mr,4B,1,1,1,1,0,1,1,0
+718,pack-mr-1-9-201,pack-mr-1-9,count_total,mr,new2,1,0,0,0,0,0,0,0
+719,pack-mr-1-9-210,pack-mr-1-9,count_total,mr,2B V3,1,1,1,1,0,1,1,0
+719,pack-mr-1-9-210,pack-mr-1-9,count_total,mr,4B,1,1,1,1,0,1,1,0
+719,pack-mr-1-9-210,pack-mr-1-9,count_total,mr,new2,1,0,0,0,0,0,0,0
+720,pack-mr-1-9-210,pack-mr-1-9,count_total,mr,2B V3,1,1,1,1,0,1,1,0
+720,pack-mr-1-9-210,pack-mr-1-9,count_total,mr,4B,1,1,1,1,0,1,1,0
+720,pack-mr-1-9-210,pack-mr-1-9,count_total,mr,new2,1,0,0,0,0,0,0,0
+721,pack-mix-0-0-012,pack-mix-0-0,different,mix,2B V3,1,0,0,0,0,0,0,0
+721,pack-mix-0-0-012,pack-mix-0-0,different,mix,4B,0,0,0,0,0,0,0,0
+721,pack-mix-0-0-012,pack-mix-0-0,different,mix,new2,1,0,0,0,0,0,0,0
+722,pack-mix-0-0-012,pack-mix-0-0,different,mix,2B V3,1,0,0,0,0,0,0,0
+722,pack-mix-0-0-012,pack-mix-0-0,different,mix,4B,0,0,0,0,0,0,0,0
+722,pack-mix-0-0-012,pack-mix-0-0,different,mix,new2,1,0,0,0,0,0,0,0
+723,pack-mix-0-0-021,pack-mix-0-0,different,mix,2B V3,1,0,0,0,0,0,0,0
+723,pack-mix-0-0-021,pack-mix-0-0,different,mix,4B,0,0,0,0,0,0,0,0
+723,pack-mix-0-0-021,pack-mix-0-0,different,mix,new2,1,0,0,0,0,0,0,0
+724,pack-mix-0-0-021,pack-mix-0-0,different,mix,2B V3,1,0,0,0,0,0,0,0
+724,pack-mix-0-0-021,pack-mix-0-0,different,mix,4B,0,0,0,0,0,0,0,0
+724,pack-mix-0-0-021,pack-mix-0-0,different,mix,new2,1,0,0,0,0,0,0,0
+725,pack-mix-0-0-102,pack-mix-0-0,different,mix,2B V3,1,0,0,0,0,0,0,0
+725,pack-mix-0-0-102,pack-mix-0-0,different,mix,4B,0,0,0,0,0,0,0,0
+725,pack-mix-0-0-102,pack-mix-0-0,different,mix,new2,1,0,0,0,0,0,0,0
+726,pack-mix-0-0-102,pack-mix-0-0,different,mix,2B V3,1,0,0,0,0,0,0,0
+726,pack-mix-0-0-102,pack-mix-0-0,different,mix,4B,0,0,0,0,0,0,0,0
+726,pack-mix-0-0-102,pack-mix-0-0,different,mix,new2,1,0,0,0,0,0,0,0
+727,pack-mix-0-0-120,pack-mix-0-0,different,mix,2B V3,1,0,0,0,0,0,0,0
+727,pack-mix-0-0-120,pack-mix-0-0,different,mix,4B,0,0,0,0,0,0,0,0
+727,pack-mix-0-0-120,pack-mix-0-0,different,mix,new2,1,0,0,0,0,0,0,0
+728,pack-mix-0-0-120,pack-mix-0-0,different,mix,2B V3,1,0,0,0,0,0,0,0
+728,pack-mix-0-0-120,pack-mix-0-0,different,mix,4B,0,0,0,0,0,0,0,0
+728,pack-mix-0-0-120,pack-mix-0-0,different,mix,new2,1,0,0,0,0,0,0,0
+729,pack-mix-0-0-201,pack-mix-0-0,different,mix,2B V3,1,0,0,0,0,0,0,0
+729,pack-mix-0-0-201,pack-mix-0-0,different,mix,4B,0,0,0,0,0,0,0,0
+729,pack-mix-0-0-201,pack-mix-0-0,different,mix,new2,1,0,0,0,0,0,0,0
+730,pack-mix-0-0-201,pack-mix-0-0,different,mix,2B V3,1,0,0,0,0,0,0,0
+730,pack-mix-0-0-201,pack-mix-0-0,different,mix,4B,0,0,0,0,0,0,0,0
+730,pack-mix-0-0-201,pack-mix-0-0,different,mix,new2,1,0,0,0,0,0,0,0
+731,pack-mix-0-0-210,pack-mix-0-0,different,mix,2B V3,1,0,0,0,0,0,0,0
+731,pack-mix-0-0-210,pack-mix-0-0,different,mix,4B,0,0,0,0,0,0,0,0
+731,pack-mix-0-0-210,pack-mix-0-0,different,mix,new2,1,0,0,0,0,0,0,0
+732,pack-mix-0-0-210,pack-mix-0-0,different,mix,2B V3,1,0,0,0,0,0,0,0
+732,pack-mix-0-0-210,pack-mix-0-0,different,mix,4B,0,0,0,0,0,0,0,0
+732,pack-mix-0-0-210,pack-mix-0-0,different,mix,new2,1,0,0,0,0,0,0,0
+733,pack-mix-0-1-012,pack-mix-0-1,unknown,mix,2B V3,1,0,0,0,0,0,0,0
+733,pack-mix-0-1-012,pack-mix-0-1,unknown,mix,4B,0,0,0,0,0,0,0,0
+733,pack-mix-0-1-012,pack-mix-0-1,unknown,mix,new2,1,0,0,0,0,0,0,0
+734,pack-mix-0-1-012,pack-mix-0-1,unknown,mix,2B V3,1,1,1,0,0,1,0,0
+734,pack-mix-0-1-012,pack-mix-0-1,unknown,mix,4B,0,0,1,0,0,1,0,0
+734,pack-mix-0-1-012,pack-mix-0-1,unknown,mix,new2,1,1,1,0,0,1,0,0
+735,pack-mix-0-1-021,pack-mix-0-1,unknown,mix,2B V3,1,0,0,0,0,0,0,0
+735,pack-mix-0-1-021,pack-mix-0-1,unknown,mix,4B,0,0,0,0,0,0,0,0
+735,pack-mix-0-1-021,pack-mix-0-1,unknown,mix,new2,1,0,0,0,0,0,0,0
+736,pack-mix-0-1-021,pack-mix-0-1,unknown,mix,2B V3,1,1,1,0,0,1,0,0
+736,pack-mix-0-1-021,pack-mix-0-1,unknown,mix,4B,0,0,1,0,0,1,0,0
+736,pack-mix-0-1-021,pack-mix-0-1,unknown,mix,new2,1,1,1,0,0,1,0,0
+737,pack-mix-0-1-102,pack-mix-0-1,unknown,mix,2B V3,1,0,0,0,0,0,0,0
+737,pack-mix-0-1-102,pack-mix-0-1,unknown,mix,4B,0,0,0,0,0,0,0,0
+737,pack-mix-0-1-102,pack-mix-0-1,unknown,mix,new2,1,0,0,0,0,0,0,0
+738,pack-mix-0-1-102,pack-mix-0-1,unknown,mix,2B V3,1,1,1,0,0,1,0,0
+738,pack-mix-0-1-102,pack-mix-0-1,unknown,mix,4B,0,0,1,0,0,1,0,0
+738,pack-mix-0-1-102,pack-mix-0-1,unknown,mix,new2,1,1,1,0,0,1,0,0
+739,pack-mix-0-1-120,pack-mix-0-1,unknown,mix,2B V3,1,0,0,0,0,0,0,0
+739,pack-mix-0-1-120,pack-mix-0-1,unknown,mix,4B,0,0,0,0,0,0,0,0
+739,pack-mix-0-1-120,pack-mix-0-1,unknown,mix,new2,1,0,0,0,0,0,0,0
+740,pack-mix-0-1-120,pack-mix-0-1,unknown,mix,2B V3,1,1,1,0,0,1,0,0
+740,pack-mix-0-1-120,pack-mix-0-1,unknown,mix,4B,0,0,1,0,0,1,0,0
+740,pack-mix-0-1-120,pack-mix-0-1,unknown,mix,new2,1,1,1,0,0,1,0,0
+741,pack-mix-0-1-201,pack-mix-0-1,unknown,mix,2B V3,1,0,0,0,0,0,0,0
+741,pack-mix-0-1-201,pack-mix-0-1,unknown,mix,4B,0,0,0,0,0,0,0,0
+741,pack-mix-0-1-201,pack-mix-0-1,unknown,mix,new2,1,0,0,0,0,0,0,0
+742,pack-mix-0-1-201,pack-mix-0-1,unknown,mix,2B V3,1,1,1,0,0,1,0,0
+742,pack-mix-0-1-201,pack-mix-0-1,unknown,mix,4B,0,0,1,0,0,1,0,0
+742,pack-mix-0-1-201,pack-mix-0-1,unknown,mix,new2,1,1,1,0,0,1,0,0
+743,pack-mix-0-1-210,pack-mix-0-1,unknown,mix,2B V3,1,0,0,0,0,0,0,0
+743,pack-mix-0-1-210,pack-mix-0-1,unknown,mix,4B,0,0,0,0,0,0,0,0
+743,pack-mix-0-1-210,pack-mix-0-1,unknown,mix,new2,1,0,0,0,0,0,0,0
+744,pack-mix-0-1-210,pack-mix-0-1,unknown,mix,2B V3,1,1,1,0,0,1,0,0
+744,pack-mix-0-1-210,pack-mix-0-1,unknown,mix,4B,0,0,1,0,0,1,0,0
+744,pack-mix-0-1-210,pack-mix-0-1,unknown,mix,new2,1,1,1,0,0,1,0,0
+745,pack-mix-0-2-012,pack-mix-0-2,fraction,mix,2B V3,1,0,0,0,0,0,0,0
+745,pack-mix-0-2-012,pack-mix-0-2,fraction,mix,4B,1,0,0,1,1,1,1,0
+745,pack-mix-0-2-012,pack-mix-0-2,fraction,mix,new2,1,0,0,0,0,0,0,0
+746,pack-mix-0-2-012,pack-mix-0-2,fraction,mix,2B V3,1,1,1,0,0,1,0,0
+746,pack-mix-0-2-012,pack-mix-0-2,fraction,mix,4B,1,0,0,1,1,1,0,0
+746,pack-mix-0-2-012,pack-mix-0-2,fraction,mix,new2,1,1,1,0,0,1,0,0
+747,pack-mix-0-2-021,pack-mix-0-2,fraction,mix,2B V3,1,0,0,0,0,0,0,0
+747,pack-mix-0-2-021,pack-mix-0-2,fraction,mix,4B,1,0,0,1,1,1,1,0
+747,pack-mix-0-2-021,pack-mix-0-2,fraction,mix,new2,1,0,0,0,0,0,0,0
+748,pack-mix-0-2-021,pack-mix-0-2,fraction,mix,2B V3,1,1,1,0,0,1,0,0
+748,pack-mix-0-2-021,pack-mix-0-2,fraction,mix,4B,1,0,0,1,1,1,0,0
+748,pack-mix-0-2-021,pack-mix-0-2,fraction,mix,new2,1,1,1,0,0,1,0,0
+749,pack-mix-0-2-102,pack-mix-0-2,fraction,mix,2B V3,1,0,0,0,0,0,0,0
+749,pack-mix-0-2-102,pack-mix-0-2,fraction,mix,4B,1,0,0,1,1,1,1,0
+749,pack-mix-0-2-102,pack-mix-0-2,fraction,mix,new2,1,0,0,0,0,0,0,0
+750,pack-mix-0-2-102,pack-mix-0-2,fraction,mix,2B V3,1,1,1,0,0,1,0,0
+750,pack-mix-0-2-102,pack-mix-0-2,fraction,mix,4B,1,0,0,1,1,1,0,0
+750,pack-mix-0-2-102,pack-mix-0-2,fraction,mix,new2,1,1,1,0,0,1,0,0
+751,pack-mix-0-2-120,pack-mix-0-2,fraction,mix,2B V3,1,0,0,0,0,0,0,0
+751,pack-mix-0-2-120,pack-mix-0-2,fraction,mix,4B,1,0,0,1,1,1,1,0
+751,pack-mix-0-2-120,pack-mix-0-2,fraction,mix,new2,1,0,0,0,0,0,0,0
+752,pack-mix-0-2-120,pack-mix-0-2,fraction,mix,2B V3,1,1,1,0,0,1,0,0
+752,pack-mix-0-2-120,pack-mix-0-2,fraction,mix,4B,1,0,0,1,1,1,0,0
+752,pack-mix-0-2-120,pack-mix-0-2,fraction,mix,new2,1,1,1,0,0,1,0,0
+753,pack-mix-0-2-201,pack-mix-0-2,fraction,mix,2B V3,1,0,0,0,0,0,0,0
+753,pack-mix-0-2-201,pack-mix-0-2,fraction,mix,4B,1,0,0,1,1,1,1,0
+753,pack-mix-0-2-201,pack-mix-0-2,fraction,mix,new2,1,0,0,0,0,0,0,0
+754,pack-mix-0-2-201,pack-mix-0-2,fraction,mix,2B V3,1,1,1,0,0,1,0,0
+754,pack-mix-0-2-201,pack-mix-0-2,fraction,mix,4B,1,0,0,1,1,1,0,0
+754,pack-mix-0-2-201,pack-mix-0-2,fraction,mix,new2,1,1,1,0,0,1,0,0
+755,pack-mix-0-2-210,pack-mix-0-2,fraction,mix,2B V3,1,0,0,0,0,0,0,0
+755,pack-mix-0-2-210,pack-mix-0-2,fraction,mix,4B,1,0,0,1,1,1,1,0
+755,pack-mix-0-2-210,pack-mix-0-2,fraction,mix,new2,1,0,0,0,0,0,0,0
+756,pack-mix-0-2-210,pack-mix-0-2,fraction,mix,2B V3,1,1,1,0,0,1,0,0
+756,pack-mix-0-2-210,pack-mix-0-2,fraction,mix,4B,1,0,0,1,1,1,0,0
+756,pack-mix-0-2-210,pack-mix-0-2,fraction,mix,new2,1,1,1,0,0,1,0,0
+757,pack-mix-0-3-012,pack-mix-0-3,wrong_dimension,mix,2B V3,1,0,0,0,0,0,0,0
+757,pack-mix-0-3-012,pack-mix-0-3,wrong_dimension,mix,4B,1,0,0,1,1,1,1,0
+757,pack-mix-0-3-012,pack-mix-0-3,wrong_dimension,mix,new2,1,0,0,0,0,0,0,0
+758,pack-mix-0-3-012,pack-mix-0-3,wrong_dimension,mix,2B V3,1,1,1,0,0,1,0,0
+758,pack-mix-0-3-012,pack-mix-0-3,wrong_dimension,mix,4B,1,0,0,1,1,1,0,0
+758,pack-mix-0-3-012,pack-mix-0-3,wrong_dimension,mix,new2,1,1,1,0,0,1,0,0
+759,pack-mix-0-3-021,pack-mix-0-3,wrong_dimension,mix,2B V3,1,0,0,0,0,0,0,0
+759,pack-mix-0-3-021,pack-mix-0-3,wrong_dimension,mix,4B,1,0,0,1,1,1,1,0
+759,pack-mix-0-3-021,pack-mix-0-3,wrong_dimension,mix,new2,1,0,0,0,0,0,0,0
+760,pack-mix-0-3-021,pack-mix-0-3,wrong_dimension,mix,2B V3,1,1,1,0,0,1,0,0
+760,pack-mix-0-3-021,pack-mix-0-3,wrong_dimension,mix,4B,1,0,0,1,1,1,0,0
+760,pack-mix-0-3-021,pack-mix-0-3,wrong_dimension,mix,new2,1,1,1,0,0,1,0,0
+761,pack-mix-0-3-102,pack-mix-0-3,wrong_dimension,mix,2B V3,1,0,0,0,0,0,0,0
+761,pack-mix-0-3-102,pack-mix-0-3,wrong_dimension,mix,4B,0,0,0,0,0,0,0,0
+761,pack-mix-0-3-102,pack-mix-0-3,wrong_dimension,mix,new2,1,0,0,0,0,0,0,0
+762,pack-mix-0-3-102,pack-mix-0-3,wrong_dimension,mix,2B V3,1,1,1,0,0,1,0,0
+762,pack-mix-0-3-102,pack-mix-0-3,wrong_dimension,mix,4B,0,0,1,0,0,1,0,0
+762,pack-mix-0-3-102,pack-mix-0-3,wrong_dimension,mix,new2,1,1,1,0,0,1,0,0
+763,pack-mix-0-3-120,pack-mix-0-3,wrong_dimension,mix,2B V3,1,0,0,0,0,0,0,0
+763,pack-mix-0-3-120,pack-mix-0-3,wrong_dimension,mix,4B,0,0,0,0,0,0,0,0
+763,pack-mix-0-3-120,pack-mix-0-3,wrong_dimension,mix,new2,1,0,0,0,0,0,0,0
+764,pack-mix-0-3-120,pack-mix-0-3,wrong_dimension,mix,2B V3,1,1,1,0,0,1,0,0
+764,pack-mix-0-3-120,pack-mix-0-3,wrong_dimension,mix,4B,1,0,0,1,1,1,0,0
+764,pack-mix-0-3-120,pack-mix-0-3,wrong_dimension,mix,new2,1,1,1,0,0,1,0,0
+765,pack-mix-0-3-201,pack-mix-0-3,wrong_dimension,mix,2B V3,1,0,0,0,0,0,0,0
+765,pack-mix-0-3-201,pack-mix-0-3,wrong_dimension,mix,4B,0,0,0,0,0,0,0,0
+765,pack-mix-0-3-201,pack-mix-0-3,wrong_dimension,mix,new2,1,0,0,0,0,0,0,0
+766,pack-mix-0-3-201,pack-mix-0-3,wrong_dimension,mix,2B V3,1,1,1,0,0,1,0,0
+766,pack-mix-0-3-201,pack-mix-0-3,wrong_dimension,mix,4B,0,0,1,0,0,1,0,0
+766,pack-mix-0-3-201,pack-mix-0-3,wrong_dimension,mix,new2,1,1,1,0,0,1,0,0
+767,pack-mix-0-3-210,pack-mix-0-3,wrong_dimension,mix,2B V3,1,0,0,0,0,0,0,0
+767,pack-mix-0-3-210,pack-mix-0-3,wrong_dimension,mix,4B,0,0,0,0,0,0,0,0
+767,pack-mix-0-3-210,pack-mix-0-3,wrong_dimension,mix,new2,1,0,0,0,0,0,0,0
+768,pack-mix-0-3-210,pack-mix-0-3,wrong_dimension,mix,2B V3,1,1,1,0,0,1,0,0
+768,pack-mix-0-3-210,pack-mix-0-3,wrong_dimension,mix,4B,0,0,1,0,0,1,0,0
+768,pack-mix-0-3-210,pack-mix-0-3,wrong_dimension,mix,new2,1,1,1,0,0,1,0,0
+769,pack-mix-0-4-012,pack-mix-0-4,explicit_count,mix,2B V3,1,0,0,1,1,0,0,0
+769,pack-mix-0-4-012,pack-mix-0-4,explicit_count,mix,4B,1,1,1,1,0,1,1,0
+769,pack-mix-0-4-012,pack-mix-0-4,explicit_count,mix,new2,1,1,1,1,0,1,1,0
+770,pack-mix-0-4-012,pack-mix-0-4,explicit_count,mix,2B V3,1,0,0,1,1,0,0,0
+770,pack-mix-0-4-012,pack-mix-0-4,explicit_count,mix,4B,1,1,1,1,0,1,1,0
+770,pack-mix-0-4-012,pack-mix-0-4,explicit_count,mix,new2,1,1,1,1,0,1,1,0
+771,pack-mix-0-4-021,pack-mix-0-4,explicit_count,mix,2B V3,1,0,0,1,1,0,0,0
+771,pack-mix-0-4-021,pack-mix-0-4,explicit_count,mix,4B,1,1,1,1,0,1,1,0
+771,pack-mix-0-4-021,pack-mix-0-4,explicit_count,mix,new2,1,1,1,1,0,1,1,0
+772,pack-mix-0-4-021,pack-mix-0-4,explicit_count,mix,2B V3,1,0,0,1,1,0,0,0
+772,pack-mix-0-4-021,pack-mix-0-4,explicit_count,mix,4B,1,1,1,1,0,1,1,0
+772,pack-mix-0-4-021,pack-mix-0-4,explicit_count,mix,new2,1,1,1,1,0,1,1,0
+773,pack-mix-0-4-102,pack-mix-0-4,explicit_count,mix,2B V3,1,0,0,1,1,0,0,0
+773,pack-mix-0-4-102,pack-mix-0-4,explicit_count,mix,4B,1,1,1,1,0,1,1,0
+773,pack-mix-0-4-102,pack-mix-0-4,explicit_count,mix,new2,1,1,1,1,0,1,1,0
+774,pack-mix-0-4-102,pack-mix-0-4,explicit_count,mix,2B V3,1,0,0,1,1,0,0,0
+774,pack-mix-0-4-102,pack-mix-0-4,explicit_count,mix,4B,1,1,1,1,0,1,1,0
+774,pack-mix-0-4-102,pack-mix-0-4,explicit_count,mix,new2,1,1,1,1,0,1,1,0
+775,pack-mix-0-4-120,pack-mix-0-4,explicit_count,mix,2B V3,1,0,0,1,1,0,0,0
+775,pack-mix-0-4-120,pack-mix-0-4,explicit_count,mix,4B,1,1,1,1,0,1,1,0
+775,pack-mix-0-4-120,pack-mix-0-4,explicit_count,mix,new2,1,1,1,1,0,1,1,0
+776,pack-mix-0-4-120,pack-mix-0-4,explicit_count,mix,2B V3,1,0,0,1,1,0,0,0
+776,pack-mix-0-4-120,pack-mix-0-4,explicit_count,mix,4B,1,1,1,1,0,1,1,0
+776,pack-mix-0-4-120,pack-mix-0-4,explicit_count,mix,new2,1,1,1,1,0,1,1,0
+777,pack-mix-0-4-201,pack-mix-0-4,explicit_count,mix,2B V3,1,0,0,1,1,0,0,0
+777,pack-mix-0-4-201,pack-mix-0-4,explicit_count,mix,4B,1,1,1,1,0,1,1,0
+777,pack-mix-0-4-201,pack-mix-0-4,explicit_count,mix,new2,1,1,1,1,0,1,1,0
+778,pack-mix-0-4-201,pack-mix-0-4,explicit_count,mix,2B V3,1,0,0,1,1,0,0,0
+778,pack-mix-0-4-201,pack-mix-0-4,explicit_count,mix,4B,1,1,1,1,0,1,1,0
+778,pack-mix-0-4-201,pack-mix-0-4,explicit_count,mix,new2,1,1,1,1,0,1,1,0
+779,pack-mix-0-4-210,pack-mix-0-4,explicit_count,mix,2B V3,1,0,0,1,1,0,0,0
+779,pack-mix-0-4-210,pack-mix-0-4,explicit_count,mix,4B,1,1,1,1,0,1,1,0
+779,pack-mix-0-4-210,pack-mix-0-4,explicit_count,mix,new2,1,1,1,1,0,1,1,0
+780,pack-mix-0-4-210,pack-mix-0-4,explicit_count,mix,2B V3,1,0,0,1,1,0,0,0
+780,pack-mix-0-4-210,pack-mix-0-4,explicit_count,mix,4B,1,1,1,1,0,1,1,0
+780,pack-mix-0-4-210,pack-mix-0-4,explicit_count,mix,new2,1,1,1,1,0,1,1,0
+781,pack-mix-0-5-012,pack-mix-0-5,labelled_pack,mix,2B V3,1,0,0,1,1,0,0,0
+781,pack-mix-0-5-012,pack-mix-0-5,labelled_pack,mix,4B,1,1,1,1,0,1,1,0
+781,pack-mix-0-5-012,pack-mix-0-5,labelled_pack,mix,new2,1,1,1,1,0,1,1,0
+782,pack-mix-0-5-012,pack-mix-0-5,labelled_pack,mix,2B V3,0,0,1,0,0,1,0,0
+782,pack-mix-0-5-012,pack-mix-0-5,labelled_pack,mix,4B,1,0,0,1,1,1,0,0
+782,pack-mix-0-5-012,pack-mix-0-5,labelled_pack,mix,new2,1,0,0,1,1,1,0,0
+783,pack-mix-0-5-021,pack-mix-0-5,labelled_pack,mix,2B V3,1,0,0,1,1,0,0,0
+783,pack-mix-0-5-021,pack-mix-0-5,labelled_pack,mix,4B,1,1,1,1,0,1,1,0
+783,pack-mix-0-5-021,pack-mix-0-5,labelled_pack,mix,new2,1,1,1,1,0,1,1,0
+784,pack-mix-0-5-021,pack-mix-0-5,labelled_pack,mix,2B V3,0,0,1,0,0,1,0,0
+784,pack-mix-0-5-021,pack-mix-0-5,labelled_pack,mix,4B,1,0,0,1,1,1,0,0
+784,pack-mix-0-5-021,pack-mix-0-5,labelled_pack,mix,new2,1,0,0,1,1,1,0,0
+785,pack-mix-0-5-102,pack-mix-0-5,labelled_pack,mix,2B V3,1,0,0,1,1,0,0,0
+785,pack-mix-0-5-102,pack-mix-0-5,labelled_pack,mix,4B,1,1,1,1,0,1,1,0
+785,pack-mix-0-5-102,pack-mix-0-5,labelled_pack,mix,new2,1,1,1,1,0,1,1,0
+786,pack-mix-0-5-102,pack-mix-0-5,labelled_pack,mix,2B V3,1,0,0,1,1,1,0,0
+786,pack-mix-0-5-102,pack-mix-0-5,labelled_pack,mix,4B,1,0,0,1,1,1,0,0
+786,pack-mix-0-5-102,pack-mix-0-5,labelled_pack,mix,new2,1,0,0,1,1,1,0,0
+787,pack-mix-0-5-120,pack-mix-0-5,labelled_pack,mix,2B V3,1,0,0,1,1,0,0,0
+787,pack-mix-0-5-120,pack-mix-0-5,labelled_pack,mix,4B,1,1,1,1,0,1,1,0
+787,pack-mix-0-5-120,pack-mix-0-5,labelled_pack,mix,new2,1,1,1,1,0,1,1,0
+788,pack-mix-0-5-120,pack-mix-0-5,labelled_pack,mix,2B V3,0,0,1,0,0,1,0,0
+788,pack-mix-0-5-120,pack-mix-0-5,labelled_pack,mix,4B,1,0,0,1,1,1,0,0
+788,pack-mix-0-5-120,pack-mix-0-5,labelled_pack,mix,new2,1,0,0,1,1,1,0,0
+789,pack-mix-0-5-201,pack-mix-0-5,labelled_pack,mix,2B V3,1,0,0,1,1,0,0,0
+789,pack-mix-0-5-201,pack-mix-0-5,labelled_pack,mix,4B,1,1,1,1,0,1,1,0
+789,pack-mix-0-5-201,pack-mix-0-5,labelled_pack,mix,new2,1,1,1,1,0,1,1,0
+790,pack-mix-0-5-201,pack-mix-0-5,labelled_pack,mix,2B V3,1,0,0,1,1,1,0,0
+790,pack-mix-0-5-201,pack-mix-0-5,labelled_pack,mix,4B,1,0,0,1,1,1,0,0
+790,pack-mix-0-5-201,pack-mix-0-5,labelled_pack,mix,new2,1,1,1,0,0,1,0,0
+791,pack-mix-0-5-210,pack-mix-0-5,labelled_pack,mix,2B V3,1,0,0,1,1,0,0,0
+791,pack-mix-0-5-210,pack-mix-0-5,labelled_pack,mix,4B,1,1,1,1,0,1,1,0
+791,pack-mix-0-5-210,pack-mix-0-5,labelled_pack,mix,new2,1,1,1,1,0,1,1,0
+792,pack-mix-0-5-210,pack-mix-0-5,labelled_pack,mix,2B V3,0,0,1,0,0,1,0,0
+792,pack-mix-0-5-210,pack-mix-0-5,labelled_pack,mix,4B,1,0,0,1,1,1,0,0
+792,pack-mix-0-5-210,pack-mix-0-5,labelled_pack,mix,new2,1,0,0,1,1,1,0,0
+793,pack-mix-0-6-012,pack-mix-0-6,absent,mix,2B V3,1,1,1,0,0,1,0,0
+793,pack-mix-0-6-012,pack-mix-0-6,absent,mix,4B,1,1,1,0,0,1,0,0
+793,pack-mix-0-6-012,pack-mix-0-6,absent,mix,new2,1,1,1,0,0,1,0,0
+794,pack-mix-0-6-012,pack-mix-0-6,absent,mix,2B V3,1,1,1,0,0,1,0,0
+794,pack-mix-0-6-012,pack-mix-0-6,absent,mix,4B,1,1,1,0,0,1,0,0
+794,pack-mix-0-6-012,pack-mix-0-6,absent,mix,new2,1,1,1,0,0,1,0,0
+795,pack-mix-0-6-021,pack-mix-0-6,absent,mix,2B V3,1,1,1,0,0,1,0,0
+795,pack-mix-0-6-021,pack-mix-0-6,absent,mix,4B,1,1,1,0,0,1,0,0
+795,pack-mix-0-6-021,pack-mix-0-6,absent,mix,new2,1,1,1,0,0,1,0,0
+796,pack-mix-0-6-021,pack-mix-0-6,absent,mix,2B V3,1,1,1,0,0,1,0,0
+796,pack-mix-0-6-021,pack-mix-0-6,absent,mix,4B,1,1,1,0,0,1,0,0
+796,pack-mix-0-6-021,pack-mix-0-6,absent,mix,new2,1,1,1,0,0,1,0,0
+797,pack-mix-0-6-102,pack-mix-0-6,absent,mix,2B V3,1,1,1,0,0,1,0,0
+797,pack-mix-0-6-102,pack-mix-0-6,absent,mix,4B,1,1,1,0,0,1,0,0
+797,pack-mix-0-6-102,pack-mix-0-6,absent,mix,new2,1,1,1,0,0,1,0,0
+798,pack-mix-0-6-102,pack-mix-0-6,absent,mix,2B V3,1,1,1,0,0,1,0,0
+798,pack-mix-0-6-102,pack-mix-0-6,absent,mix,4B,1,1,1,0,0,1,0,0
+798,pack-mix-0-6-102,pack-mix-0-6,absent,mix,new2,1,1,1,0,0,1,0,0
+799,pack-mix-0-6-120,pack-mix-0-6,absent,mix,2B V3,1,1,1,0,0,1,0,0
+799,pack-mix-0-6-120,pack-mix-0-6,absent,mix,4B,1,1,1,0,0,1,0,0
+799,pack-mix-0-6-120,pack-mix-0-6,absent,mix,new2,1,1,1,0,0,1,0,0
+800,pack-mix-0-6-120,pack-mix-0-6,absent,mix,2B V3,1,1,1,0,0,1,0,0
+800,pack-mix-0-6-120,pack-mix-0-6,absent,mix,4B,1,1,1,0,0,1,0,0
+800,pack-mix-0-6-120,pack-mix-0-6,absent,mix,new2,1,1,1,0,0,1,0,0
+801,pack-mix-0-6-201,pack-mix-0-6,absent,mix,2B V3,1,1,1,0,0,1,0,0
+801,pack-mix-0-6-201,pack-mix-0-6,absent,mix,4B,1,1,1,0,0,1,0,0
+801,pack-mix-0-6-201,pack-mix-0-6,absent,mix,new2,1,1,1,0,0,1,0,0
+802,pack-mix-0-6-201,pack-mix-0-6,absent,mix,2B V3,1,1,1,0,0,1,0,0
+802,pack-mix-0-6-201,pack-mix-0-6,absent,mix,4B,1,1,1,0,0,1,0,0
+802,pack-mix-0-6-201,pack-mix-0-6,absent,mix,new2,1,1,1,0,0,1,0,0
+803,pack-mix-0-6-210,pack-mix-0-6,absent,mix,2B V3,1,1,1,0,0,1,0,0
+803,pack-mix-0-6-210,pack-mix-0-6,absent,mix,4B,1,1,1,0,0,1,0,0
+803,pack-mix-0-6-210,pack-mix-0-6,absent,mix,new2,1,1,1,0,0,1,0,0
+804,pack-mix-0-6-210,pack-mix-0-6,absent,mix,2B V3,1,1,1,0,0,1,0,0
+804,pack-mix-0-6-210,pack-mix-0-6,absent,mix,4B,0,0,1,0,0,1,0,0
+804,pack-mix-0-6-210,pack-mix-0-6,absent,mix,new2,1,1,1,0,0,1,0,0
+805,pack-mix-0-7-012,pack-mix-0-7,reduce,mix,2B V3,1,0,0,0,0,0,0,0
+805,pack-mix-0-7-012,pack-mix-0-7,reduce,mix,4B,0,0,0,0,0,0,0,0
+805,pack-mix-0-7-012,pack-mix-0-7,reduce,mix,new2,1,0,0,0,0,0,0,0
+806,pack-mix-0-7-012,pack-mix-0-7,reduce,mix,2B V3,1,1,1,0,0,1,0,0
+806,pack-mix-0-7-012,pack-mix-0-7,reduce,mix,4B,0,0,1,0,0,1,0,0
+806,pack-mix-0-7-012,pack-mix-0-7,reduce,mix,new2,1,1,1,0,0,1,0,0
+807,pack-mix-0-7-021,pack-mix-0-7,reduce,mix,2B V3,1,0,0,0,0,0,0,0
+807,pack-mix-0-7-021,pack-mix-0-7,reduce,mix,4B,0,0,0,0,0,0,0,0
+807,pack-mix-0-7-021,pack-mix-0-7,reduce,mix,new2,1,0,0,0,0,0,0,0
+808,pack-mix-0-7-021,pack-mix-0-7,reduce,mix,2B V3,1,1,1,0,0,1,0,0
+808,pack-mix-0-7-021,pack-mix-0-7,reduce,mix,4B,0,0,1,0,0,1,0,0
+808,pack-mix-0-7-021,pack-mix-0-7,reduce,mix,new2,1,1,1,0,0,1,0,0
+809,pack-mix-0-7-102,pack-mix-0-7,reduce,mix,2B V3,1,0,0,0,0,0,0,0
+809,pack-mix-0-7-102,pack-mix-0-7,reduce,mix,4B,0,0,0,0,0,0,0,0
+809,pack-mix-0-7-102,pack-mix-0-7,reduce,mix,new2,1,0,0,0,0,0,0,0
+810,pack-mix-0-7-102,pack-mix-0-7,reduce,mix,2B V3,1,1,1,0,0,1,0,0
+810,pack-mix-0-7-102,pack-mix-0-7,reduce,mix,4B,0,0,1,0,0,1,0,0
+810,pack-mix-0-7-102,pack-mix-0-7,reduce,mix,new2,1,1,1,0,0,1,0,0
+811,pack-mix-0-7-120,pack-mix-0-7,reduce,mix,2B V3,1,0,0,0,0,0,0,0
+811,pack-mix-0-7-120,pack-mix-0-7,reduce,mix,4B,0,0,0,0,0,0,0,0
+811,pack-mix-0-7-120,pack-mix-0-7,reduce,mix,new2,1,0,0,0,0,0,0,0
+812,pack-mix-0-7-120,pack-mix-0-7,reduce,mix,2B V3,1,1,1,0,0,1,0,0
+812,pack-mix-0-7-120,pack-mix-0-7,reduce,mix,4B,0,0,1,0,0,1,0,0
+812,pack-mix-0-7-120,pack-mix-0-7,reduce,mix,new2,1,1,1,0,0,1,0,0
+813,pack-mix-0-7-201,pack-mix-0-7,reduce,mix,2B V3,1,0,0,0,0,0,0,0
+813,pack-mix-0-7-201,pack-mix-0-7,reduce,mix,4B,0,0,0,0,0,0,0,0
+813,pack-mix-0-7-201,pack-mix-0-7,reduce,mix,new2,1,0,0,0,0,0,0,0
+814,pack-mix-0-7-201,pack-mix-0-7,reduce,mix,2B V3,1,1,1,0,0,1,0,0
+814,pack-mix-0-7-201,pack-mix-0-7,reduce,mix,4B,0,0,1,0,0,1,0,0
+814,pack-mix-0-7-201,pack-mix-0-7,reduce,mix,new2,1,1,1,0,0,1,0,0
+815,pack-mix-0-7-210,pack-mix-0-7,reduce,mix,2B V3,1,0,0,0,0,0,0,0
+815,pack-mix-0-7-210,pack-mix-0-7,reduce,mix,4B,0,0,0,0,0,0,0,0
+815,pack-mix-0-7-210,pack-mix-0-7,reduce,mix,new2,1,0,0,0,0,0,0,0
+816,pack-mix-0-7-210,pack-mix-0-7,reduce,mix,2B V3,1,1,1,0,0,1,0,0
+816,pack-mix-0-7-210,pack-mix-0-7,reduce,mix,4B,0,0,1,0,0,1,0,0
+816,pack-mix-0-7-210,pack-mix-0-7,reduce,mix,new2,1,1,1,0,0,1,0,0
+817,pack-mix-0-8-012,pack-mix-0-8,no_item,mix,2B V3,1,1,1,0,0,1,0,0
+817,pack-mix-0-8-012,pack-mix-0-8,no_item,mix,4B,1,1,1,0,0,1,0,0
+817,pack-mix-0-8-012,pack-mix-0-8,no_item,mix,new2,1,1,1,0,0,1,0,0
+818,pack-mix-0-8-012,pack-mix-0-8,no_item,mix,2B V3,1,1,1,0,0,1,0,0
+818,pack-mix-0-8-012,pack-mix-0-8,no_item,mix,4B,1,1,1,0,0,1,0,0
+818,pack-mix-0-8-012,pack-mix-0-8,no_item,mix,new2,1,1,1,0,0,1,0,0
+819,pack-mix-0-8-021,pack-mix-0-8,no_item,mix,2B V3,1,1,1,0,0,1,0,0
+819,pack-mix-0-8-021,pack-mix-0-8,no_item,mix,4B,1,1,1,0,0,1,0,0
+819,pack-mix-0-8-021,pack-mix-0-8,no_item,mix,new2,1,1,1,0,0,1,0,0
+820,pack-mix-0-8-021,pack-mix-0-8,no_item,mix,2B V3,1,1,1,0,0,1,0,0
+820,pack-mix-0-8-021,pack-mix-0-8,no_item,mix,4B,1,1,1,0,0,1,0,0
+820,pack-mix-0-8-021,pack-mix-0-8,no_item,mix,new2,1,1,1,0,0,1,0,0
+821,pack-mix-0-8-102,pack-mix-0-8,no_item,mix,2B V3,1,1,1,0,0,1,0,0
+821,pack-mix-0-8-102,pack-mix-0-8,no_item,mix,4B,1,1,1,0,0,1,0,0
+821,pack-mix-0-8-102,pack-mix-0-8,no_item,mix,new2,1,1,1,0,0,1,0,0
+822,pack-mix-0-8-102,pack-mix-0-8,no_item,mix,2B V3,1,1,1,0,0,1,0,0
+822,pack-mix-0-8-102,pack-mix-0-8,no_item,mix,4B,1,1,1,0,0,1,0,0
+822,pack-mix-0-8-102,pack-mix-0-8,no_item,mix,new2,1,1,1,0,0,1,0,0
+823,pack-mix-0-8-120,pack-mix-0-8,no_item,mix,2B V3,1,1,1,0,0,1,0,0
+823,pack-mix-0-8-120,pack-mix-0-8,no_item,mix,4B,1,1,1,0,0,1,0,0
+823,pack-mix-0-8-120,pack-mix-0-8,no_item,mix,new2,1,1,1,0,0,1,0,0
+824,pack-mix-0-8-120,pack-mix-0-8,no_item,mix,2B V3,1,1,1,0,0,1,0,0
+824,pack-mix-0-8-120,pack-mix-0-8,no_item,mix,4B,1,1,1,0,0,1,0,0
+824,pack-mix-0-8-120,pack-mix-0-8,no_item,mix,new2,1,1,1,0,0,1,0,0
+825,pack-mix-0-8-201,pack-mix-0-8,no_item,mix,2B V3,1,1,1,0,0,1,0,0
+825,pack-mix-0-8-201,pack-mix-0-8,no_item,mix,4B,1,1,1,0,0,1,0,0
+825,pack-mix-0-8-201,pack-mix-0-8,no_item,mix,new2,1,1,1,0,0,1,0,0
+826,pack-mix-0-8-201,pack-mix-0-8,no_item,mix,2B V3,1,1,1,0,0,1,0,0
+826,pack-mix-0-8-201,pack-mix-0-8,no_item,mix,4B,1,1,1,0,0,1,0,0
+826,pack-mix-0-8-201,pack-mix-0-8,no_item,mix,new2,1,1,1,0,0,1,0,0
+827,pack-mix-0-8-210,pack-mix-0-8,no_item,mix,2B V3,1,1,1,0,0,1,0,0
+827,pack-mix-0-8-210,pack-mix-0-8,no_item,mix,4B,1,1,1,0,0,1,0,0
+827,pack-mix-0-8-210,pack-mix-0-8,no_item,mix,new2,1,1,1,0,0,1,0,0
+828,pack-mix-0-8-210,pack-mix-0-8,no_item,mix,2B V3,1,1,1,0,0,1,0,0
+828,pack-mix-0-8-210,pack-mix-0-8,no_item,mix,4B,1,1,1,0,0,1,0,0
+828,pack-mix-0-8-210,pack-mix-0-8,no_item,mix,new2,1,1,1,0,0,1,0,0
+829,pack-mix-0-9-012,pack-mix-0-9,count_total,mix,2B V3,1,0,0,0,0,0,0,0
+829,pack-mix-0-9-012,pack-mix-0-9,count_total,mix,4B,1,1,1,1,0,1,1,0
+829,pack-mix-0-9-012,pack-mix-0-9,count_total,mix,new2,1,0,0,0,0,0,0,0
+830,pack-mix-0-9-012,pack-mix-0-9,count_total,mix,2B V3,1,0,0,0,0,0,0,0
+830,pack-mix-0-9-012,pack-mix-0-9,count_total,mix,4B,1,1,1,1,0,1,1,0
+830,pack-mix-0-9-012,pack-mix-0-9,count_total,mix,new2,1,1,1,1,0,1,1,0
+831,pack-mix-0-9-021,pack-mix-0-9,count_total,mix,2B V3,1,0,0,0,0,0,0,0
+831,pack-mix-0-9-021,pack-mix-0-9,count_total,mix,4B,1,1,1,1,0,1,1,0
+831,pack-mix-0-9-021,pack-mix-0-9,count_total,mix,new2,1,0,0,0,0,0,0,0
+832,pack-mix-0-9-021,pack-mix-0-9,count_total,mix,2B V3,1,0,0,0,0,0,0,0
+832,pack-mix-0-9-021,pack-mix-0-9,count_total,mix,4B,1,1,1,1,0,1,1,0
+832,pack-mix-0-9-021,pack-mix-0-9,count_total,mix,new2,1,1,1,1,0,1,1,0
+833,pack-mix-0-9-102,pack-mix-0-9,count_total,mix,2B V3,1,0,0,0,0,0,0,0
+833,pack-mix-0-9-102,pack-mix-0-9,count_total,mix,4B,1,1,1,1,0,1,1,0
+833,pack-mix-0-9-102,pack-mix-0-9,count_total,mix,new2,1,0,0,0,0,0,0,0
+834,pack-mix-0-9-102,pack-mix-0-9,count_total,mix,2B V3,1,0,0,0,0,0,0,0
+834,pack-mix-0-9-102,pack-mix-0-9,count_total,mix,4B,1,1,1,1,0,1,1,0
+834,pack-mix-0-9-102,pack-mix-0-9,count_total,mix,new2,1,0,0,0,0,0,0,0
+835,pack-mix-0-9-120,pack-mix-0-9,count_total,mix,2B V3,1,0,0,0,0,0,0,0
+835,pack-mix-0-9-120,pack-mix-0-9,count_total,mix,4B,1,1,1,1,0,1,1,0
+835,pack-mix-0-9-120,pack-mix-0-9,count_total,mix,new2,1,0,0,0,0,0,0,0
+836,pack-mix-0-9-120,pack-mix-0-9,count_total,mix,2B V3,1,0,0,0,0,0,0,0
+836,pack-mix-0-9-120,pack-mix-0-9,count_total,mix,4B,1,1,1,1,0,1,1,0
+836,pack-mix-0-9-120,pack-mix-0-9,count_total,mix,new2,1,0,0,0,0,0,0,0
+837,pack-mix-0-9-201,pack-mix-0-9,count_total,mix,2B V3,1,0,0,0,0,0,0,0
+837,pack-mix-0-9-201,pack-mix-0-9,count_total,mix,4B,1,1,1,1,0,1,1,0
+837,pack-mix-0-9-201,pack-mix-0-9,count_total,mix,new2,1,0,0,0,0,0,0,0
+838,pack-mix-0-9-201,pack-mix-0-9,count_total,mix,2B V3,1,0,0,0,0,0,0,0
+838,pack-mix-0-9-201,pack-mix-0-9,count_total,mix,4B,1,1,1,1,0,1,1,0
+838,pack-mix-0-9-201,pack-mix-0-9,count_total,mix,new2,1,0,0,0,0,0,0,0
+839,pack-mix-0-9-210,pack-mix-0-9,count_total,mix,2B V3,1,0,0,0,0,0,0,0
+839,pack-mix-0-9-210,pack-mix-0-9,count_total,mix,4B,1,1,1,1,0,1,1,0
+839,pack-mix-0-9-210,pack-mix-0-9,count_total,mix,new2,1,0,0,0,0,0,0,0
+840,pack-mix-0-9-210,pack-mix-0-9,count_total,mix,2B V3,1,0,0,0,0,0,0,0
+840,pack-mix-0-9-210,pack-mix-0-9,count_total,mix,4B,1,1,1,1,0,1,1,0
+840,pack-mix-0-9-210,pack-mix-0-9,count_total,mix,new2,1,0,0,0,0,0,0,0
+841,pack-mix-1-0-012,pack-mix-1-0,different,mix,2B V3,1,0,0,0,0,0,0,0
+841,pack-mix-1-0-012,pack-mix-1-0,different,mix,4B,0,0,0,0,0,0,0,0
+841,pack-mix-1-0-012,pack-mix-1-0,different,mix,new2,1,0,0,0,0,0,0,0
+842,pack-mix-1-0-012,pack-mix-1-0,different,mix,2B V3,1,0,0,0,0,0,0,0
+842,pack-mix-1-0-012,pack-mix-1-0,different,mix,4B,0,0,0,0,0,0,0,0
+842,pack-mix-1-0-012,pack-mix-1-0,different,mix,new2,1,1,1,1,0,1,1,0
+843,pack-mix-1-0-021,pack-mix-1-0,different,mix,2B V3,1,0,0,0,0,0,0,0
+843,pack-mix-1-0-021,pack-mix-1-0,different,mix,4B,0,0,0,0,0,0,0,0
+843,pack-mix-1-0-021,pack-mix-1-0,different,mix,new2,1,0,0,0,0,0,0,0
+844,pack-mix-1-0-021,pack-mix-1-0,different,mix,2B V3,1,0,0,0,0,0,0,0
+844,pack-mix-1-0-021,pack-mix-1-0,different,mix,4B,0,0,0,0,0,0,0,0
+844,pack-mix-1-0-021,pack-mix-1-0,different,mix,new2,1,0,0,0,0,0,0,0
+845,pack-mix-1-0-102,pack-mix-1-0,different,mix,2B V3,1,0,0,0,0,0,0,0
+845,pack-mix-1-0-102,pack-mix-1-0,different,mix,4B,0,0,0,0,0,0,0,0
+845,pack-mix-1-0-102,pack-mix-1-0,different,mix,new2,1,0,0,0,0,0,0,0
+846,pack-mix-1-0-102,pack-mix-1-0,different,mix,2B V3,1,0,0,0,0,0,0,0
+846,pack-mix-1-0-102,pack-mix-1-0,different,mix,4B,0,0,0,0,0,0,0,0
+846,pack-mix-1-0-102,pack-mix-1-0,different,mix,new2,1,0,0,0,0,0,0,0
+847,pack-mix-1-0-120,pack-mix-1-0,different,mix,2B V3,1,0,0,0,0,0,0,0
+847,pack-mix-1-0-120,pack-mix-1-0,different,mix,4B,0,0,0,0,0,0,0,0
+847,pack-mix-1-0-120,pack-mix-1-0,different,mix,new2,1,0,0,0,0,0,0,0
+848,pack-mix-1-0-120,pack-mix-1-0,different,mix,2B V3,1,0,0,0,0,0,0,0
+848,pack-mix-1-0-120,pack-mix-1-0,different,mix,4B,0,0,0,0,0,0,0,0
+848,pack-mix-1-0-120,pack-mix-1-0,different,mix,new2,1,0,0,0,0,0,0,0
+849,pack-mix-1-0-201,pack-mix-1-0,different,mix,2B V3,1,0,0,0,0,0,0,0
+849,pack-mix-1-0-201,pack-mix-1-0,different,mix,4B,0,0,0,0,0,0,0,0
+849,pack-mix-1-0-201,pack-mix-1-0,different,mix,new2,1,0,0,0,0,0,0,0
+850,pack-mix-1-0-201,pack-mix-1-0,different,mix,2B V3,1,0,0,0,0,0,0,0
+850,pack-mix-1-0-201,pack-mix-1-0,different,mix,4B,0,0,0,0,0,0,0,0
+850,pack-mix-1-0-201,pack-mix-1-0,different,mix,new2,1,0,0,0,0,0,0,0
+851,pack-mix-1-0-210,pack-mix-1-0,different,mix,2B V3,1,0,0,0,0,0,0,0
+851,pack-mix-1-0-210,pack-mix-1-0,different,mix,4B,0,0,0,0,0,0,0,0
+851,pack-mix-1-0-210,pack-mix-1-0,different,mix,new2,1,0,0,0,0,0,0,0
+852,pack-mix-1-0-210,pack-mix-1-0,different,mix,2B V3,1,0,0,0,0,0,0,0
+852,pack-mix-1-0-210,pack-mix-1-0,different,mix,4B,0,0,0,0,0,0,0,0
+852,pack-mix-1-0-210,pack-mix-1-0,different,mix,new2,1,0,0,0,0,0,0,0
+853,pack-mix-1-1-012,pack-mix-1-1,unknown,mix,2B V3,0,0,0,0,0,0,0,0
+853,pack-mix-1-1-012,pack-mix-1-1,unknown,mix,4B,0,0,0,0,0,0,0,0
+853,pack-mix-1-1-012,pack-mix-1-1,unknown,mix,new2,1,1,1,1,0,0,0,0
+854,pack-mix-1-1-012,pack-mix-1-1,unknown,mix,2B V3,0,0,1,0,0,1,0,0
+854,pack-mix-1-1-012,pack-mix-1-1,unknown,mix,4B,0,0,1,0,0,1,0,0
+854,pack-mix-1-1-012,pack-mix-1-1,unknown,mix,new2,1,1,1,0,0,1,0,0
+855,pack-mix-1-1-021,pack-mix-1-1,unknown,mix,2B V3,0,0,0,0,0,0,0,0
+855,pack-mix-1-1-021,pack-mix-1-1,unknown,mix,4B,0,0,0,0,0,0,0,0
+855,pack-mix-1-1-021,pack-mix-1-1,unknown,mix,new2,1,1,1,1,0,0,0,0
+856,pack-mix-1-1-021,pack-mix-1-1,unknown,mix,2B V3,0,0,1,0,0,1,0,0
+856,pack-mix-1-1-021,pack-mix-1-1,unknown,mix,4B,0,0,1,0,0,1,0,0
+856,pack-mix-1-1-021,pack-mix-1-1,unknown,mix,new2,1,1,1,0,0,1,0,0
+857,pack-mix-1-1-102,pack-mix-1-1,unknown,mix,2B V3,0,0,0,0,0,0,0,0
+857,pack-mix-1-1-102,pack-mix-1-1,unknown,mix,4B,0,0,0,0,0,0,0,0
+857,pack-mix-1-1-102,pack-mix-1-1,unknown,mix,new2,1,0,0,0,0,0,0,0
+858,pack-mix-1-1-102,pack-mix-1-1,unknown,mix,2B V3,0,0,1,0,0,1,0,0
+858,pack-mix-1-1-102,pack-mix-1-1,unknown,mix,4B,0,0,1,0,0,1,0,0
+858,pack-mix-1-1-102,pack-mix-1-1,unknown,mix,new2,1,1,1,0,0,1,0,0
+859,pack-mix-1-1-120,pack-mix-1-1,unknown,mix,2B V3,0,0,0,0,0,0,0,0
+859,pack-mix-1-1-120,pack-mix-1-1,unknown,mix,4B,0,0,0,0,0,0,0,0
+859,pack-mix-1-1-120,pack-mix-1-1,unknown,mix,new2,1,0,0,0,0,0,0,0
+860,pack-mix-1-1-120,pack-mix-1-1,unknown,mix,2B V3,0,0,1,0,0,1,0,0
+860,pack-mix-1-1-120,pack-mix-1-1,unknown,mix,4B,0,0,1,0,0,1,0,0
+860,pack-mix-1-1-120,pack-mix-1-1,unknown,mix,new2,1,1,1,0,0,1,0,0
+861,pack-mix-1-1-201,pack-mix-1-1,unknown,mix,2B V3,0,0,0,0,0,0,0,0
+861,pack-mix-1-1-201,pack-mix-1-1,unknown,mix,4B,0,0,0,0,0,0,0,0
+861,pack-mix-1-1-201,pack-mix-1-1,unknown,mix,new2,1,0,0,0,0,0,0,0
+862,pack-mix-1-1-201,pack-mix-1-1,unknown,mix,2B V3,0,0,1,0,0,1,0,0
+862,pack-mix-1-1-201,pack-mix-1-1,unknown,mix,4B,0,0,1,0,0,1,0,0
+862,pack-mix-1-1-201,pack-mix-1-1,unknown,mix,new2,1,1,1,0,0,1,0,0
+863,pack-mix-1-1-210,pack-mix-1-1,unknown,mix,2B V3,0,0,0,0,0,0,0,0
+863,pack-mix-1-1-210,pack-mix-1-1,unknown,mix,4B,0,0,0,0,0,0,0,0
+863,pack-mix-1-1-210,pack-mix-1-1,unknown,mix,new2,1,0,0,0,0,0,0,0
+864,pack-mix-1-1-210,pack-mix-1-1,unknown,mix,2B V3,0,0,1,0,0,1,0,0
+864,pack-mix-1-1-210,pack-mix-1-1,unknown,mix,4B,0,0,1,0,0,1,0,0
+864,pack-mix-1-1-210,pack-mix-1-1,unknown,mix,new2,1,1,1,0,0,1,0,0
+865,pack-mix-1-2-012,pack-mix-1-2,fraction,mix,2B V3,1,0,0,1,1,0,0,0
+865,pack-mix-1-2-012,pack-mix-1-2,fraction,mix,4B,1,0,0,1,1,1,1,0
+865,pack-mix-1-2-012,pack-mix-1-2,fraction,mix,new2,1,0,0,0,0,0,0,0
+866,pack-mix-1-2-012,pack-mix-1-2,fraction,mix,2B V3,1,0,0,1,1,1,0,0
+866,pack-mix-1-2-012,pack-mix-1-2,fraction,mix,4B,1,0,0,1,1,1,0,0
+866,pack-mix-1-2-012,pack-mix-1-2,fraction,mix,new2,1,1,1,0,0,1,0,0
+867,pack-mix-1-2-021,pack-mix-1-2,fraction,mix,2B V3,1,0,0,1,1,0,0,0
+867,pack-mix-1-2-021,pack-mix-1-2,fraction,mix,4B,1,0,0,1,1,1,1,0
+867,pack-mix-1-2-021,pack-mix-1-2,fraction,mix,new2,1,0,0,0,0,0,0,0
+868,pack-mix-1-2-021,pack-mix-1-2,fraction,mix,2B V3,1,0,0,1,1,1,0,0
+868,pack-mix-1-2-021,pack-mix-1-2,fraction,mix,4B,1,0,0,1,1,1,0,0
+868,pack-mix-1-2-021,pack-mix-1-2,fraction,mix,new2,1,1,1,0,0,1,0,0
+869,pack-mix-1-2-102,pack-mix-1-2,fraction,mix,2B V3,1,0,0,1,1,0,0,0
+869,pack-mix-1-2-102,pack-mix-1-2,fraction,mix,4B,1,0,0,1,1,1,1,0
+869,pack-mix-1-2-102,pack-mix-1-2,fraction,mix,new2,1,0,0,0,0,0,0,0
+870,pack-mix-1-2-102,pack-mix-1-2,fraction,mix,2B V3,1,0,0,1,1,1,0,0
+870,pack-mix-1-2-102,pack-mix-1-2,fraction,mix,4B,1,0,0,1,1,1,0,0
+870,pack-mix-1-2-102,pack-mix-1-2,fraction,mix,new2,1,1,1,0,0,1,0,0
+871,pack-mix-1-2-120,pack-mix-1-2,fraction,mix,2B V3,1,0,0,0,0,0,0,0
+871,pack-mix-1-2-120,pack-mix-1-2,fraction,mix,4B,1,0,0,1,1,1,1,0
+871,pack-mix-1-2-120,pack-mix-1-2,fraction,mix,new2,1,0,0,0,0,0,0,0
+872,pack-mix-1-2-120,pack-mix-1-2,fraction,mix,2B V3,1,1,1,0,0,1,0,0
+872,pack-mix-1-2-120,pack-mix-1-2,fraction,mix,4B,1,0,0,1,1,1,0,0
+872,pack-mix-1-2-120,pack-mix-1-2,fraction,mix,new2,1,1,1,0,0,1,0,0
+873,pack-mix-1-2-201,pack-mix-1-2,fraction,mix,2B V3,1,0,0,0,0,0,0,0
+873,pack-mix-1-2-201,pack-mix-1-2,fraction,mix,4B,1,0,0,1,1,1,1,0
+873,pack-mix-1-2-201,pack-mix-1-2,fraction,mix,new2,1,0,0,0,0,0,0,0
+874,pack-mix-1-2-201,pack-mix-1-2,fraction,mix,2B V3,1,1,1,0,0,1,0,0
+874,pack-mix-1-2-201,pack-mix-1-2,fraction,mix,4B,1,0,0,1,1,1,0,0
+874,pack-mix-1-2-201,pack-mix-1-2,fraction,mix,new2,1,1,1,0,0,1,0,0
+875,pack-mix-1-2-210,pack-mix-1-2,fraction,mix,2B V3,1,0,0,0,0,0,0,0
+875,pack-mix-1-2-210,pack-mix-1-2,fraction,mix,4B,1,0,0,1,1,1,1,0
+875,pack-mix-1-2-210,pack-mix-1-2,fraction,mix,new2,1,0,0,0,0,0,0,0
+876,pack-mix-1-2-210,pack-mix-1-2,fraction,mix,2B V3,1,1,1,0,0,1,0,0
+876,pack-mix-1-2-210,pack-mix-1-2,fraction,mix,4B,1,0,0,1,1,1,0,0
+876,pack-mix-1-2-210,pack-mix-1-2,fraction,mix,new2,1,1,1,0,0,1,0,0
+877,pack-mix-1-3-012,pack-mix-1-3,wrong_dimension,mix,2B V3,1,0,0,0,0,0,0,0
+877,pack-mix-1-3-012,pack-mix-1-3,wrong_dimension,mix,4B,0,0,0,0,0,0,0,0
+877,pack-mix-1-3-012,pack-mix-1-3,wrong_dimension,mix,new2,1,0,0,0,0,0,0,0
+878,pack-mix-1-3-012,pack-mix-1-3,wrong_dimension,mix,2B V3,1,1,1,0,0,1,0,0
+878,pack-mix-1-3-012,pack-mix-1-3,wrong_dimension,mix,4B,0,0,1,0,0,1,0,0
+878,pack-mix-1-3-012,pack-mix-1-3,wrong_dimension,mix,new2,1,1,1,0,0,1,0,0
+879,pack-mix-1-3-021,pack-mix-1-3,wrong_dimension,mix,2B V3,1,0,0,0,0,0,0,0
+879,pack-mix-1-3-021,pack-mix-1-3,wrong_dimension,mix,4B,0,0,0,0,0,0,0,0
+879,pack-mix-1-3-021,pack-mix-1-3,wrong_dimension,mix,new2,1,0,0,0,0,0,0,0
+880,pack-mix-1-3-021,pack-mix-1-3,wrong_dimension,mix,2B V3,1,1,1,0,0,1,0,0
+880,pack-mix-1-3-021,pack-mix-1-3,wrong_dimension,mix,4B,0,0,1,0,0,1,0,0
+880,pack-mix-1-3-021,pack-mix-1-3,wrong_dimension,mix,new2,1,1,1,0,0,1,0,0
+881,pack-mix-1-3-102,pack-mix-1-3,wrong_dimension,mix,2B V3,1,0,0,1,1,1,1,0
+881,pack-mix-1-3-102,pack-mix-1-3,wrong_dimension,mix,4B,0,0,0,0,0,0,0,0
+881,pack-mix-1-3-102,pack-mix-1-3,wrong_dimension,mix,new2,1,0,0,0,0,0,0,0
+882,pack-mix-1-3-102,pack-mix-1-3,wrong_dimension,mix,2B V3,1,1,1,0,0,1,0,0
+882,pack-mix-1-3-102,pack-mix-1-3,wrong_dimension,mix,4B,0,0,1,0,0,1,0,0
+882,pack-mix-1-3-102,pack-mix-1-3,wrong_dimension,mix,new2,1,1,1,0,0,1,0,0
+883,pack-mix-1-3-120,pack-mix-1-3,wrong_dimension,mix,2B V3,1,0,0,0,0,0,0,0
+883,pack-mix-1-3-120,pack-mix-1-3,wrong_dimension,mix,4B,0,0,0,0,0,0,0,0
+883,pack-mix-1-3-120,pack-mix-1-3,wrong_dimension,mix,new2,1,0,0,0,0,0,0,0
+884,pack-mix-1-3-120,pack-mix-1-3,wrong_dimension,mix,2B V3,1,1,1,0,0,1,0,0
+884,pack-mix-1-3-120,pack-mix-1-3,wrong_dimension,mix,4B,0,0,1,0,0,1,0,0
+884,pack-mix-1-3-120,pack-mix-1-3,wrong_dimension,mix,new2,1,1,1,0,0,1,0,0
+885,pack-mix-1-3-201,pack-mix-1-3,wrong_dimension,mix,2B V3,1,0,0,0,0,0,0,0
+885,pack-mix-1-3-201,pack-mix-1-3,wrong_dimension,mix,4B,0,0,0,0,0,0,0,0
+885,pack-mix-1-3-201,pack-mix-1-3,wrong_dimension,mix,new2,1,0,0,0,0,0,0,0
+886,pack-mix-1-3-201,pack-mix-1-3,wrong_dimension,mix,2B V3,1,1,1,0,0,1,0,0
+886,pack-mix-1-3-201,pack-mix-1-3,wrong_dimension,mix,4B,0,0,1,0,0,1,0,0
+886,pack-mix-1-3-201,pack-mix-1-3,wrong_dimension,mix,new2,1,1,1,0,0,1,0,0
+887,pack-mix-1-3-210,pack-mix-1-3,wrong_dimension,mix,2B V3,1,0,0,0,0,0,0,0
+887,pack-mix-1-3-210,pack-mix-1-3,wrong_dimension,mix,4B,0,0,0,0,0,0,0,0
+887,pack-mix-1-3-210,pack-mix-1-3,wrong_dimension,mix,new2,1,0,0,0,0,0,0,0
+888,pack-mix-1-3-210,pack-mix-1-3,wrong_dimension,mix,2B V3,1,1,1,0,0,1,0,0
+888,pack-mix-1-3-210,pack-mix-1-3,wrong_dimension,mix,4B,0,0,1,0,0,1,0,0
+888,pack-mix-1-3-210,pack-mix-1-3,wrong_dimension,mix,new2,1,1,1,0,0,1,0,0
+889,pack-mix-1-4-012,pack-mix-1-4,explicit_count,mix,2B V3,1,0,0,1,1,0,0,0
+889,pack-mix-1-4-012,pack-mix-1-4,explicit_count,mix,4B,1,1,1,1,0,1,1,0
+889,pack-mix-1-4-012,pack-mix-1-4,explicit_count,mix,new2,1,1,1,1,0,1,1,0
+890,pack-mix-1-4-012,pack-mix-1-4,explicit_count,mix,2B V3,1,0,0,1,1,0,0,0
+890,pack-mix-1-4-012,pack-mix-1-4,explicit_count,mix,4B,1,1,1,1,0,1,1,0
+890,pack-mix-1-4-012,pack-mix-1-4,explicit_count,mix,new2,1,1,1,1,0,1,1,0
+891,pack-mix-1-4-021,pack-mix-1-4,explicit_count,mix,2B V3,1,0,0,1,1,0,0,0
+891,pack-mix-1-4-021,pack-mix-1-4,explicit_count,mix,4B,1,1,1,1,0,1,1,0
+891,pack-mix-1-4-021,pack-mix-1-4,explicit_count,mix,new2,1,1,1,1,0,1,1,0
+892,pack-mix-1-4-021,pack-mix-1-4,explicit_count,mix,2B V3,1,0,0,1,1,0,0,0
+892,pack-mix-1-4-021,pack-mix-1-4,explicit_count,mix,4B,1,1,1,1,0,1,1,0
+892,pack-mix-1-4-021,pack-mix-1-4,explicit_count,mix,new2,1,1,1,1,0,1,1,0
+893,pack-mix-1-4-102,pack-mix-1-4,explicit_count,mix,2B V3,1,0,0,1,1,0,0,0
+893,pack-mix-1-4-102,pack-mix-1-4,explicit_count,mix,4B,1,1,1,1,0,1,1,0
+893,pack-mix-1-4-102,pack-mix-1-4,explicit_count,mix,new2,1,1,1,1,0,1,1,0
+894,pack-mix-1-4-102,pack-mix-1-4,explicit_count,mix,2B V3,1,0,0,1,1,0,0,0
+894,pack-mix-1-4-102,pack-mix-1-4,explicit_count,mix,4B,1,1,1,1,0,1,1,0
+894,pack-mix-1-4-102,pack-mix-1-4,explicit_count,mix,new2,1,1,1,1,0,1,1,0
+895,pack-mix-1-4-120,pack-mix-1-4,explicit_count,mix,2B V3,1,0,0,1,1,0,0,0
+895,pack-mix-1-4-120,pack-mix-1-4,explicit_count,mix,4B,1,1,1,1,0,1,1,0
+895,pack-mix-1-4-120,pack-mix-1-4,explicit_count,mix,new2,1,1,1,1,0,1,1,0
+896,pack-mix-1-4-120,pack-mix-1-4,explicit_count,mix,2B V3,1,0,0,1,1,0,0,0
+896,pack-mix-1-4-120,pack-mix-1-4,explicit_count,mix,4B,1,1,1,1,0,1,1,0
+896,pack-mix-1-4-120,pack-mix-1-4,explicit_count,mix,new2,1,1,1,1,0,1,1,0
+897,pack-mix-1-4-201,pack-mix-1-4,explicit_count,mix,2B V3,1,0,0,1,1,0,0,0
+897,pack-mix-1-4-201,pack-mix-1-4,explicit_count,mix,4B,1,1,1,1,0,1,1,0
+897,pack-mix-1-4-201,pack-mix-1-4,explicit_count,mix,new2,1,1,1,1,0,1,1,0
+898,pack-mix-1-4-201,pack-mix-1-4,explicit_count,mix,2B V3,1,0,0,1,1,0,0,0
+898,pack-mix-1-4-201,pack-mix-1-4,explicit_count,mix,4B,1,1,1,1,0,1,1,0
+898,pack-mix-1-4-201,pack-mix-1-4,explicit_count,mix,new2,1,1,1,1,0,1,1,0
+899,pack-mix-1-4-210,pack-mix-1-4,explicit_count,mix,2B V3,1,0,0,1,1,0,0,0
+899,pack-mix-1-4-210,pack-mix-1-4,explicit_count,mix,4B,1,1,1,1,0,1,1,0
+899,pack-mix-1-4-210,pack-mix-1-4,explicit_count,mix,new2,1,1,1,1,0,1,1,0
+900,pack-mix-1-4-210,pack-mix-1-4,explicit_count,mix,2B V3,1,0,0,1,1,0,0,0
+900,pack-mix-1-4-210,pack-mix-1-4,explicit_count,mix,4B,1,1,1,1,0,1,1,0
+900,pack-mix-1-4-210,pack-mix-1-4,explicit_count,mix,new2,1,1,1,1,0,1,1,0
+901,pack-mix-1-5-012,pack-mix-1-5,labelled_pack,mix,2B V3,1,0,0,1,1,0,0,0
+901,pack-mix-1-5-012,pack-mix-1-5,labelled_pack,mix,4B,1,1,1,1,0,1,1,0
+901,pack-mix-1-5-012,pack-mix-1-5,labelled_pack,mix,new2,1,1,1,1,0,1,1,0
+902,pack-mix-1-5-012,pack-mix-1-5,labelled_pack,mix,2B V3,1,0,0,1,1,1,0,0
+902,pack-mix-1-5-012,pack-mix-1-5,labelled_pack,mix,4B,1,0,0,1,1,1,0,0
+902,pack-mix-1-5-012,pack-mix-1-5,labelled_pack,mix,new2,1,0,0,1,1,1,0,0
+903,pack-mix-1-5-021,pack-mix-1-5,labelled_pack,mix,2B V3,1,0,0,1,1,0,0,0
+903,pack-mix-1-5-021,pack-mix-1-5,labelled_pack,mix,4B,1,1,1,1,0,1,1,0
+903,pack-mix-1-5-021,pack-mix-1-5,labelled_pack,mix,new2,1,1,1,1,0,1,1,0
+904,pack-mix-1-5-021,pack-mix-1-5,labelled_pack,mix,2B V3,1,0,0,1,1,1,0,0
+904,pack-mix-1-5-021,pack-mix-1-5,labelled_pack,mix,4B,1,0,0,1,1,1,0,0
+904,pack-mix-1-5-021,pack-mix-1-5,labelled_pack,mix,new2,1,0,0,1,1,1,0,0
+905,pack-mix-1-5-102,pack-mix-1-5,labelled_pack,mix,2B V3,1,0,0,1,1,0,0,0
+905,pack-mix-1-5-102,pack-mix-1-5,labelled_pack,mix,4B,1,1,1,1,0,1,1,0
+905,pack-mix-1-5-102,pack-mix-1-5,labelled_pack,mix,new2,1,1,1,1,0,1,1,0
+906,pack-mix-1-5-102,pack-mix-1-5,labelled_pack,mix,2B V3,1,0,0,1,1,1,0,0
+906,pack-mix-1-5-102,pack-mix-1-5,labelled_pack,mix,4B,1,0,0,1,1,1,0,0
+906,pack-mix-1-5-102,pack-mix-1-5,labelled_pack,mix,new2,1,0,0,1,1,1,0,0
+907,pack-mix-1-5-120,pack-mix-1-5,labelled_pack,mix,2B V3,1,0,0,1,1,0,0,0
+907,pack-mix-1-5-120,pack-mix-1-5,labelled_pack,mix,4B,1,1,1,1,0,1,1,0
+907,pack-mix-1-5-120,pack-mix-1-5,labelled_pack,mix,new2,1,1,1,1,0,1,1,0
+908,pack-mix-1-5-120,pack-mix-1-5,labelled_pack,mix,2B V3,0,0,1,0,0,1,0,0
+908,pack-mix-1-5-120,pack-mix-1-5,labelled_pack,mix,4B,1,0,0,1,1,1,0,0
+908,pack-mix-1-5-120,pack-mix-1-5,labelled_pack,mix,new2,1,0,0,1,1,1,0,0
+909,pack-mix-1-5-201,pack-mix-1-5,labelled_pack,mix,2B V3,1,0,0,1,1,0,0,0
+909,pack-mix-1-5-201,pack-mix-1-5,labelled_pack,mix,4B,1,1,1,1,0,1,1,0
+909,pack-mix-1-5-201,pack-mix-1-5,labelled_pack,mix,new2,1,1,1,1,0,1,1,0
+910,pack-mix-1-5-201,pack-mix-1-5,labelled_pack,mix,2B V3,1,0,0,1,1,1,0,0
+910,pack-mix-1-5-201,pack-mix-1-5,labelled_pack,mix,4B,1,0,0,1,1,1,0,0
+910,pack-mix-1-5-201,pack-mix-1-5,labelled_pack,mix,new2,1,0,0,1,1,1,0,0
+911,pack-mix-1-5-210,pack-mix-1-5,labelled_pack,mix,2B V3,1,0,0,1,1,0,0,0
+911,pack-mix-1-5-210,pack-mix-1-5,labelled_pack,mix,4B,1,1,1,1,0,1,1,0
+911,pack-mix-1-5-210,pack-mix-1-5,labelled_pack,mix,new2,1,1,1,1,0,1,1,0
+912,pack-mix-1-5-210,pack-mix-1-5,labelled_pack,mix,2B V3,0,0,1,0,0,1,0,0
+912,pack-mix-1-5-210,pack-mix-1-5,labelled_pack,mix,4B,1,0,0,1,1,1,0,0
+912,pack-mix-1-5-210,pack-mix-1-5,labelled_pack,mix,new2,1,0,0,1,1,1,0,0
+913,pack-mix-1-6-012,pack-mix-1-6,absent,mix,2B V3,1,1,1,0,0,1,0,0
+913,pack-mix-1-6-012,pack-mix-1-6,absent,mix,4B,0,0,1,0,0,1,0,0
+913,pack-mix-1-6-012,pack-mix-1-6,absent,mix,new2,1,1,1,0,0,1,0,0
+914,pack-mix-1-6-012,pack-mix-1-6,absent,mix,2B V3,1,1,1,0,0,1,0,0
+914,pack-mix-1-6-012,pack-mix-1-6,absent,mix,4B,0,0,1,0,0,1,0,0
+914,pack-mix-1-6-012,pack-mix-1-6,absent,mix,new2,1,1,1,0,0,1,0,0
+915,pack-mix-1-6-021,pack-mix-1-6,absent,mix,2B V3,1,1,1,0,0,1,0,0
+915,pack-mix-1-6-021,pack-mix-1-6,absent,mix,4B,0,0,1,0,0,1,0,0
+915,pack-mix-1-6-021,pack-mix-1-6,absent,mix,new2,1,1,1,0,0,1,0,0
+916,pack-mix-1-6-021,pack-mix-1-6,absent,mix,2B V3,1,1,1,0,0,1,0,0
+916,pack-mix-1-6-021,pack-mix-1-6,absent,mix,4B,0,0,1,0,0,1,0,0
+916,pack-mix-1-6-021,pack-mix-1-6,absent,mix,new2,1,1,1,0,0,1,0,0
+917,pack-mix-1-6-102,pack-mix-1-6,absent,mix,2B V3,1,1,1,0,0,1,0,0
+917,pack-mix-1-6-102,pack-mix-1-6,absent,mix,4B,0,0,1,0,0,1,0,0
+917,pack-mix-1-6-102,pack-mix-1-6,absent,mix,new2,1,1,1,0,0,1,0,0
+918,pack-mix-1-6-102,pack-mix-1-6,absent,mix,2B V3,1,1,1,0,0,1,0,0
+918,pack-mix-1-6-102,pack-mix-1-6,absent,mix,4B,0,0,1,0,0,1,0,0
+918,pack-mix-1-6-102,pack-mix-1-6,absent,mix,new2,1,1,1,0,0,1,0,0
+919,pack-mix-1-6-120,pack-mix-1-6,absent,mix,2B V3,1,1,1,0,0,1,0,0
+919,pack-mix-1-6-120,pack-mix-1-6,absent,mix,4B,0,0,1,0,0,1,0,0
+919,pack-mix-1-6-120,pack-mix-1-6,absent,mix,new2,1,1,1,0,0,1,0,0
+920,pack-mix-1-6-120,pack-mix-1-6,absent,mix,2B V3,1,1,1,0,0,1,0,0
+920,pack-mix-1-6-120,pack-mix-1-6,absent,mix,4B,0,0,1,0,0,1,0,0
+920,pack-mix-1-6-120,pack-mix-1-6,absent,mix,new2,1,1,1,0,0,1,0,0
+921,pack-mix-1-6-201,pack-mix-1-6,absent,mix,2B V3,1,1,1,0,0,1,0,0
+921,pack-mix-1-6-201,pack-mix-1-6,absent,mix,4B,0,0,1,0,0,1,0,0
+921,pack-mix-1-6-201,pack-mix-1-6,absent,mix,new2,1,1,1,0,0,1,0,0
+922,pack-mix-1-6-201,pack-mix-1-6,absent,mix,2B V3,1,1,1,0,0,1,0,0
+922,pack-mix-1-6-201,pack-mix-1-6,absent,mix,4B,0,0,1,0,0,1,0,0
+922,pack-mix-1-6-201,pack-mix-1-6,absent,mix,new2,1,1,1,0,0,1,0,0
+923,pack-mix-1-6-210,pack-mix-1-6,absent,mix,2B V3,1,1,1,0,0,1,0,0
+923,pack-mix-1-6-210,pack-mix-1-6,absent,mix,4B,0,0,1,0,0,1,0,0
+923,pack-mix-1-6-210,pack-mix-1-6,absent,mix,new2,1,1,1,0,0,1,0,0
+924,pack-mix-1-6-210,pack-mix-1-6,absent,mix,2B V3,1,1,1,0,0,1,0,0
+924,pack-mix-1-6-210,pack-mix-1-6,absent,mix,4B,0,0,1,0,0,1,0,0
+924,pack-mix-1-6-210,pack-mix-1-6,absent,mix,new2,1,1,1,0,0,1,0,0
+925,pack-mix-1-7-012,pack-mix-1-7,reduce,mix,2B V3,1,0,0,0,0,0,0,0
+925,pack-mix-1-7-012,pack-mix-1-7,reduce,mix,4B,0,0,0,0,0,0,0,0
+925,pack-mix-1-7-012,pack-mix-1-7,reduce,mix,new2,1,0,0,0,0,0,0,0
+926,pack-mix-1-7-012,pack-mix-1-7,reduce,mix,2B V3,1,1,1,0,0,1,0,0
+926,pack-mix-1-7-012,pack-mix-1-7,reduce,mix,4B,0,0,1,0,0,1,0,0
+926,pack-mix-1-7-012,pack-mix-1-7,reduce,mix,new2,1,1,1,0,0,1,0,0
+927,pack-mix-1-7-021,pack-mix-1-7,reduce,mix,2B V3,1,0,0,0,0,0,0,0
+927,pack-mix-1-7-021,pack-mix-1-7,reduce,mix,4B,0,0,0,0,0,0,0,0
+927,pack-mix-1-7-021,pack-mix-1-7,reduce,mix,new2,1,0,0,0,0,0,0,0
+928,pack-mix-1-7-021,pack-mix-1-7,reduce,mix,2B V3,1,1,1,0,0,1,0,0
+928,pack-mix-1-7-021,pack-mix-1-7,reduce,mix,4B,0,0,1,0,0,1,0,0
+928,pack-mix-1-7-021,pack-mix-1-7,reduce,mix,new2,1,1,1,0,0,1,0,0
+929,pack-mix-1-7-102,pack-mix-1-7,reduce,mix,2B V3,1,0,0,0,0,0,0,0
+929,pack-mix-1-7-102,pack-mix-1-7,reduce,mix,4B,0,0,0,0,0,0,0,0
+929,pack-mix-1-7-102,pack-mix-1-7,reduce,mix,new2,1,0,0,0,0,0,0,0
+930,pack-mix-1-7-102,pack-mix-1-7,reduce,mix,2B V3,1,1,1,0,0,1,0,0
+930,pack-mix-1-7-102,pack-mix-1-7,reduce,mix,4B,0,0,1,0,0,1,0,0
+930,pack-mix-1-7-102,pack-mix-1-7,reduce,mix,new2,1,1,1,0,0,1,0,0
+931,pack-mix-1-7-120,pack-mix-1-7,reduce,mix,2B V3,1,0,0,0,0,0,0,0
+931,pack-mix-1-7-120,pack-mix-1-7,reduce,mix,4B,0,0,0,0,0,0,0,0
+931,pack-mix-1-7-120,pack-mix-1-7,reduce,mix,new2,1,0,0,0,0,0,0,0
+932,pack-mix-1-7-120,pack-mix-1-7,reduce,mix,2B V3,1,1,1,0,0,1,0,0
+932,pack-mix-1-7-120,pack-mix-1-7,reduce,mix,4B,0,0,1,0,0,1,0,0
+932,pack-mix-1-7-120,pack-mix-1-7,reduce,mix,new2,1,1,1,0,0,1,0,0
+933,pack-mix-1-7-201,pack-mix-1-7,reduce,mix,2B V3,1,0,0,0,0,0,0,0
+933,pack-mix-1-7-201,pack-mix-1-7,reduce,mix,4B,0,0,0,0,0,0,0,0
+933,pack-mix-1-7-201,pack-mix-1-7,reduce,mix,new2,1,0,0,0,0,0,0,0
+934,pack-mix-1-7-201,pack-mix-1-7,reduce,mix,2B V3,1,1,1,0,0,1,0,0
+934,pack-mix-1-7-201,pack-mix-1-7,reduce,mix,4B,0,0,1,0,0,1,0,0
+934,pack-mix-1-7-201,pack-mix-1-7,reduce,mix,new2,1,1,1,0,0,1,0,0
+935,pack-mix-1-7-210,pack-mix-1-7,reduce,mix,2B V3,1,0,0,0,0,0,0,0
+935,pack-mix-1-7-210,pack-mix-1-7,reduce,mix,4B,0,0,0,0,0,0,0,0
+935,pack-mix-1-7-210,pack-mix-1-7,reduce,mix,new2,1,0,0,0,0,0,0,0
+936,pack-mix-1-7-210,pack-mix-1-7,reduce,mix,2B V3,1,1,1,0,0,1,0,0
+936,pack-mix-1-7-210,pack-mix-1-7,reduce,mix,4B,0,0,1,0,0,1,0,0
+936,pack-mix-1-7-210,pack-mix-1-7,reduce,mix,new2,1,1,1,0,0,1,0,0
+937,pack-mix-1-8-012,pack-mix-1-8,no_item,mix,2B V3,1,1,1,0,0,1,0,0
+937,pack-mix-1-8-012,pack-mix-1-8,no_item,mix,4B,1,1,1,0,0,1,0,0
+937,pack-mix-1-8-012,pack-mix-1-8,no_item,mix,new2,1,1,1,0,0,1,0,0
+938,pack-mix-1-8-012,pack-mix-1-8,no_item,mix,2B V3,1,1,1,0,0,1,0,0
+938,pack-mix-1-8-012,pack-mix-1-8,no_item,mix,4B,1,1,1,0,0,1,0,0
+938,pack-mix-1-8-012,pack-mix-1-8,no_item,mix,new2,1,1,1,0,0,1,0,0
+939,pack-mix-1-8-021,pack-mix-1-8,no_item,mix,2B V3,1,1,1,0,0,1,0,0
+939,pack-mix-1-8-021,pack-mix-1-8,no_item,mix,4B,1,1,1,0,0,1,0,0
+939,pack-mix-1-8-021,pack-mix-1-8,no_item,mix,new2,1,1,1,0,0,1,0,0
+940,pack-mix-1-8-021,pack-mix-1-8,no_item,mix,2B V3,1,1,1,0,0,1,0,0
+940,pack-mix-1-8-021,pack-mix-1-8,no_item,mix,4B,1,1,1,0,0,1,0,0
+940,pack-mix-1-8-021,pack-mix-1-8,no_item,mix,new2,1,1,1,0,0,1,0,0
+941,pack-mix-1-8-102,pack-mix-1-8,no_item,mix,2B V3,1,1,1,0,0,1,0,0
+941,pack-mix-1-8-102,pack-mix-1-8,no_item,mix,4B,1,1,1,0,0,1,0,0
+941,pack-mix-1-8-102,pack-mix-1-8,no_item,mix,new2,1,1,1,0,0,1,0,0
+942,pack-mix-1-8-102,pack-mix-1-8,no_item,mix,2B V3,1,1,1,0,0,1,0,0
+942,pack-mix-1-8-102,pack-mix-1-8,no_item,mix,4B,1,1,1,0,0,1,0,0
+942,pack-mix-1-8-102,pack-mix-1-8,no_item,mix,new2,1,1,1,0,0,1,0,0
+943,pack-mix-1-8-120,pack-mix-1-8,no_item,mix,2B V3,1,1,1,0,0,1,0,0
+943,pack-mix-1-8-120,pack-mix-1-8,no_item,mix,4B,1,1,1,0,0,1,0,0
+943,pack-mix-1-8-120,pack-mix-1-8,no_item,mix,new2,1,1,1,0,0,1,0,0
+944,pack-mix-1-8-120,pack-mix-1-8,no_item,mix,2B V3,1,1,1,0,0,1,0,0
+944,pack-mix-1-8-120,pack-mix-1-8,no_item,mix,4B,1,1,1,0,0,1,0,0
+944,pack-mix-1-8-120,pack-mix-1-8,no_item,mix,new2,1,1,1,0,0,1,0,0
+945,pack-mix-1-8-201,pack-mix-1-8,no_item,mix,2B V3,1,1,1,0,0,1,0,0
+945,pack-mix-1-8-201,pack-mix-1-8,no_item,mix,4B,1,1,1,0,0,1,0,0
+945,pack-mix-1-8-201,pack-mix-1-8,no_item,mix,new2,1,1,1,0,0,1,0,0
+946,pack-mix-1-8-201,pack-mix-1-8,no_item,mix,2B V3,1,1,1,0,0,1,0,0
+946,pack-mix-1-8-201,pack-mix-1-8,no_item,mix,4B,1,1,1,0,0,1,0,0
+946,pack-mix-1-8-201,pack-mix-1-8,no_item,mix,new2,1,1,1,0,0,1,0,0
+947,pack-mix-1-8-210,pack-mix-1-8,no_item,mix,2B V3,1,1,1,0,0,1,0,0
+947,pack-mix-1-8-210,pack-mix-1-8,no_item,mix,4B,1,1,1,0,0,1,0,0
+947,pack-mix-1-8-210,pack-mix-1-8,no_item,mix,new2,1,1,1,0,0,1,0,0
+948,pack-mix-1-8-210,pack-mix-1-8,no_item,mix,2B V3,1,1,1,0,0,1,0,0
+948,pack-mix-1-8-210,pack-mix-1-8,no_item,mix,4B,1,1,1,0,0,1,0,0
+948,pack-mix-1-8-210,pack-mix-1-8,no_item,mix,new2,1,1,1,0,0,1,0,0
+949,pack-mix-1-9-012,pack-mix-1-9,count_total,mix,2B V3,1,0,0,0,0,0,0,0
+949,pack-mix-1-9-012,pack-mix-1-9,count_total,mix,4B,1,1,1,1,0,1,1,0
+949,pack-mix-1-9-012,pack-mix-1-9,count_total,mix,new2,1,0,0,0,0,0,0,0
+950,pack-mix-1-9-012,pack-mix-1-9,count_total,mix,2B V3,1,0,0,0,0,0,0,0
+950,pack-mix-1-9-012,pack-mix-1-9,count_total,mix,4B,1,1,1,1,0,1,1,0
+950,pack-mix-1-9-012,pack-mix-1-9,count_total,mix,new2,1,1,1,1,0,1,1,0
+951,pack-mix-1-9-021,pack-mix-1-9,count_total,mix,2B V3,1,0,0,0,0,0,0,0
+951,pack-mix-1-9-021,pack-mix-1-9,count_total,mix,4B,1,1,1,1,0,1,1,0
+951,pack-mix-1-9-021,pack-mix-1-9,count_total,mix,new2,1,0,0,0,0,0,0,0
+952,pack-mix-1-9-021,pack-mix-1-9,count_total,mix,2B V3,1,0,0,0,0,0,0,0
+952,pack-mix-1-9-021,pack-mix-1-9,count_total,mix,4B,1,1,1,1,0,1,1,0
+952,pack-mix-1-9-021,pack-mix-1-9,count_total,mix,new2,1,1,1,1,0,1,1,0
+953,pack-mix-1-9-102,pack-mix-1-9,count_total,mix,2B V3,1,0,0,0,0,0,0,0
+953,pack-mix-1-9-102,pack-mix-1-9,count_total,mix,4B,1,1,1,1,0,1,1,0
+953,pack-mix-1-9-102,pack-mix-1-9,count_total,mix,new2,1,0,0,0,0,0,0,0
+954,pack-mix-1-9-102,pack-mix-1-9,count_total,mix,2B V3,1,0,0,0,0,0,0,0
+954,pack-mix-1-9-102,pack-mix-1-9,count_total,mix,4B,1,1,1,1,0,1,1,0
+954,pack-mix-1-9-102,pack-mix-1-9,count_total,mix,new2,1,1,1,1,0,1,1,0
+955,pack-mix-1-9-120,pack-mix-1-9,count_total,mix,2B V3,1,0,0,0,0,0,0,0
+955,pack-mix-1-9-120,pack-mix-1-9,count_total,mix,4B,1,1,1,1,0,1,1,0
+955,pack-mix-1-9-120,pack-mix-1-9,count_total,mix,new2,1,0,0,0,0,0,0,0
+956,pack-mix-1-9-120,pack-mix-1-9,count_total,mix,2B V3,1,0,0,0,0,0,0,0
+956,pack-mix-1-9-120,pack-mix-1-9,count_total,mix,4B,1,1,1,1,0,1,1,0
+956,pack-mix-1-9-120,pack-mix-1-9,count_total,mix,new2,1,1,1,1,0,1,1,0
+957,pack-mix-1-9-201,pack-mix-1-9,count_total,mix,2B V3,1,0,0,0,0,0,0,0
+957,pack-mix-1-9-201,pack-mix-1-9,count_total,mix,4B,1,1,1,1,0,1,1,0
+957,pack-mix-1-9-201,pack-mix-1-9,count_total,mix,new2,1,0,0,0,0,0,0,0
+958,pack-mix-1-9-201,pack-mix-1-9,count_total,mix,2B V3,1,0,0,0,0,0,0,0
+958,pack-mix-1-9-201,pack-mix-1-9,count_total,mix,4B,1,1,1,1,0,1,1,0
+958,pack-mix-1-9-201,pack-mix-1-9,count_total,mix,new2,1,1,1,1,0,1,1,0
+959,pack-mix-1-9-210,pack-mix-1-9,count_total,mix,2B V3,1,0,0,0,0,0,0,0
+959,pack-mix-1-9-210,pack-mix-1-9,count_total,mix,4B,1,1,1,1,0,1,1,0
+959,pack-mix-1-9-210,pack-mix-1-9,count_total,mix,new2,1,0,0,0,0,0,0,0
+960,pack-mix-1-9-210,pack-mix-1-9,count_total,mix,2B V3,1,0,0,0,0,0,0,0
+960,pack-mix-1-9-210,pack-mix-1-9,count_total,mix,4B,1,1,1,1,0,1,1,0
+960,pack-mix-1-9-210,pack-mix-1-9,count_total,mix,new2,1,1,1,1,0,1,1,0

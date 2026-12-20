@@ -29,8 +29,8 @@ meter{width:96px;accent-color:#17564c}footer{padding:18px 0 38px;color:#49635d}
 <label>Pack size<input id="size" type="number" min="1" step="1" value="300"></label>
 <label>Pack unit<select id="pdim"><option>ml</option><option>g</option><option>unknown</option></select></label>
 <button id="fraction">Try 400 mL</button></div><div id="lab" aria-live="polite"></div></section>
-<section><h2>All 960 synthetic requests</h2><div class="wrap"><table><thead><tr><th>Policy</th><th>Correct routes</th><th>Wrong / shown</th><th>Both sides / 480</th><th>All orders / 80</th></tr></thead><tbody id="results"></tbody></table></div>
-<p>A hold is correct when the reference requires clarification. Invalid outputs are held. Open the raw model outputs above to distinguish invalid programs from explicit questions.</p></section>
+<section><h2>All 960 synthetic requests · routing results</h2><div class="wrap"><table><thead><tr><th>Policy</th><th>Correct routes</th><th>Wrong / shown</th><th>Both sides / 480</th><th>All orders / 80</th></tr></thead><tbody id="results"></tbody></table></div>
+<p>Pack 2B is the new Season 4 adapter. A hold is correct when the reference requires clarification. Invalid outputs are held. Open the raw model outputs above to distinguish invalid programs from explicit questions.</p></section>
 <footer>Recorded evaluations · 80 scenarios × 2 catalogues × 6 item orders. No live inference or network requests. See paper.md for methods, prior work and limits.</footer></main>
 <script>
 const [report,cases]=/*DATA*/;
