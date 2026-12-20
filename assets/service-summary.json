@@ -1,0 +1,92 @@
+{
+  "replay": {
+    "span": {
+      "n": 641,
+      "eligible": 47,
+      "served": 42,
+      "held_valid": 5,
+      "wrong": 0,
+      "held_required": 594
+    },
+    "final": {
+      "n": 641,
+      "eligible": 47,
+      "served": 47,
+      "held_valid": 0,
+      "wrong": 0,
+      "held_required": 594
+    }
+  },
+  "last": {
+    "span": {
+      "n": 108,
+      "eligible": 8,
+      "served": 4,
+      "held_valid": 4,
+      "wrong": 0,
+      "held_required": 100
+    },
+    "final": {
+      "n": 108,
+      "eligible": 8,
+      "served": 4,
+      "held_valid": 4,
+      "wrong": 0,
+      "held_required": 100
+    }
+  },
+  "burger": {
+    "span": {
+      "n": 161,
+      "eligible": 0,
+      "served": 0,
+      "held_valid": 0,
+      "wrong": 0,
+      "held_required": 161
+    },
+    "final": {
+      "n": 161,
+      "eligible": 0,
+      "served": 0,
+      "held_valid": 0,
+      "wrong": 0,
+      "held_required": 161
+    }
+  },
+  "sub": {
+    "span": {
+      "n": 160,
+      "eligible": 0,
+      "served": 0,
+      "held_valid": 0,
+      "wrong": 0,
+      "held_required": 160
+    },
+    "final": {
+      "n": 160,
+      "eligible": 0,
+      "served": 0,
+      "held_valid": 0,
+      "wrong": 0,
+      "held_required": 160
+    }
+  },
+  "burrito": {
+    "span": {
+      "n": 190,
+      "eligible": 0,
+      "served": 0,
+      "held_valid": 0,
+      "wrong": 0,
+      "held_required": 190
+    },
+    "final": {
+      "n": 190,
+      "eligible": 0,
+      "served": 0,
+      "held_valid": 0,
+      "wrong": 0,
+      "held_required": 190
+    }
+  }
+}
