@@ -1,0 +1,34 @@
+{
+  "speech": {
+    "n": 160,
+    "eligible": 20,
+    "served": 12,
+    "held_valid": 8,
+    "wrong": 0,
+    "held_required": 140
+  },
+  "pizza": {
+    "n": 1357,
+    "eligible": 15,
+    "served": 4,
+    "held_valid": 11,
+    "wrong": 0,
+    "held_required": 1342
+  },
+  "old": {
+    "n": 321,
+    "eligible": 13,
+    "served": 4,
+    "held_valid": 9,
+    "wrong": 0,
+    "held_required": 308
+  },
+  "updated": {
+    "n": 321,
+    "eligible": 13,
+    "served": 13,
+    "held_valid": 0,
+    "wrong": 0,
+    "held_required": 308
+  }
+}
