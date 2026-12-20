@@ -1,0 +1,28 @@
+{
+  "development": {
+    "correct": 209,
+    "held": 77,
+    "rows": 286,
+    "target_in_choices": 69,
+    "target_in_variants": 15,
+    "variant_questions": 15
+  },
+  "mit_search": {
+    "held": 1518,
+    "matched": 3,
+    "rows": 1521
+  },
+  "pos_replay": {
+    "correct": 2335,
+    "held": 1
+  },
+  "restatement_replay": {
+    "correct": 27,
+    "held": 56,
+    "rows": 83,
+    "target_in_choices": 52,
+    "target_in_variants": 1,
+    "variant_questions": 1
+  },
+  "search_sha256": "09809dd126a3781c4205d06e721752054e51a10b1c98f3495ef17cd723f25ce2"
+}
