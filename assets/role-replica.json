@@ -1,0 +1,16 @@
+{
+  "roles": {
+    "valid": 2000,
+    "served": 1700,
+    "wrong": 0,
+    "missed": 300,
+    "held_required": 2000
+  },
+  "literal": {
+    "valid": 2000,
+    "served": 1996,
+    "wrong": 0,
+    "missed": 4,
+    "held_required": 2000
+  }
+}

@@ -1,0 +1,1 @@
+CartEdit local rank-8 MLX adapter trained on synthetic pairs over the merged Adaption Portions 2B model. Qwen3.5-2B base by the Qwen team. Base weights are excluded. See ../portions2/NOTICE and ../count-roles.md for provenance. Research diagnostic only.

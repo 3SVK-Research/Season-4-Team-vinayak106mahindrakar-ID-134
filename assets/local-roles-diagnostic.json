@@ -1,0 +1,56 @@
+{
+  "last": {
+    "n": 108,
+    "eligible": 8,
+    "outside": 0,
+    "served": 8,
+    "wrong": 11,
+    "invalid": 0,
+    "held": 89
+  },
+  "burger": {
+    "n": 161,
+    "eligible": 0,
+    "outside": 0,
+    "served": 0,
+    "wrong": 0,
+    "invalid": 0,
+    "held": 161
+  },
+  "sub": {
+    "n": 160,
+    "eligible": 0,
+    "outside": 0,
+    "served": 0,
+    "wrong": 0,
+    "invalid": 0,
+    "held": 160
+  },
+  "burrito": {
+    "n": 190,
+    "eligible": 0,
+    "outside": 0,
+    "served": 0,
+    "wrong": 0,
+    "invalid": 0,
+    "held": 190
+  },
+  "slurp": {
+    "n": 57,
+    "eligible": 0,
+    "outside": 0,
+    "served": 0,
+    "wrong": 1,
+    "invalid": 0,
+    "held": 56
+  },
+  "dash": {
+    "n": 286,
+    "eligible": 286,
+    "outside": 29,
+    "served": 50,
+    "wrong": 4,
+    "invalid": 1,
+    "held": 231
+  }
+}

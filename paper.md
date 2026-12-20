@@ -187,6 +187,12 @@ The earlier nine misses motivated a three-stage study of single-item intake. We 
 
 The 2B model produced eight correct valid actions and four incorrect additions on the final block. The 4B model produced six and fifteen respectively. Two wrong additions were identical across models. In a separate earlier block, one wrong action survived every permutation for both models. This counterexample extends the original agreement result from pack conversion to order intake. The interface therefore treats model votes as diagnostics. [Paired decisions](assets/order-comparison.csv) preserve the row evidence without source transcripts.
 
+## Follow-up on the four remaining holds
+
+Separating polite openings, request verbs and serving articles from party size recovered all four missed orders on replay. Across 1,260 development cases the interpreter served all 55 eligible requests and held all 1,205 controls. Reuse of these examples makes this a regression result.
+
+A separate test on five previously unused DoorDash shards found 93 correct base-item and quantity matches, 193 holds and zero wrong matches among 286 distinct single-item lines. All counts were one. Only four of 14 lines requiring no options were fully matched. This limits the evidence for full orders and multi-unit speech. All 57 SLURP takeaway controls were held. On a second block of 500 UCI products with constructed language, literal catalogue matching yielded 1,996 correct previews, four holds and no errors among previews. All 2,000 matched controls were held. [Protocol, sources, limitations and adapter comparison](assets/count-roles.md).
+
 ## Reproduction and references
 
 From src, run the commands in the [review guide](README.md). [Row-level decisions](assets/decisions.csv) map by one-based line to the [benchmark](src/data/pack.jsonl). [Detailed report](assets/report.json) includes language and scenario-type slices.

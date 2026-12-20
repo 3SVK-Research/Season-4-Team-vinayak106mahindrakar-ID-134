@@ -26,6 +26,7 @@ table{width:100%;border-collapse:collapse;text-align:left;font-size:14px}th,td{p
 footer{margin-top:22px;color:#526663;font-size:13px}
 @media(max-width:790px){main{grid-template-columns:1fr}header small{font-size:10px}.grid{grid-template-columns:1fr 65px 1.2fr}nav{gap:5px}nav button{font-size:13px;padding:7px}}
 .portion{margin:18px 0;background:linear-gradient(112deg,#fff,#edf7ef);border:1px solid #bdd6c9;padding:22px}
+.portion select{max-width:100%;padding:8px;border:1px solid #99b4ac;border-radius:8px;background:white;color:#153e35;margin-left:8px}
 .portion .buttons{justify-content:start;margin:12px 0}.portion h2{margin:10px 0;font:normal 29px Georgia}
 #portionResult{font:bold 21px Georgia;color:#11554d}#portionTrace{margin:6px 0;overflow-wrap:anywhere}
 </style>
@@ -36,8 +37,11 @@ footer{margin-top:22px;color:#526663;font-size:13px}
 <section class="portion" aria-label="Empty order preview">
 <div class="rail"><small>New order · empty cart</small><small>Preview only</small></div>
 <h2>How many pizzas for three people?</h2>
-<p>Order pizza, French fries or hot dogs. Each side of fries is one serving. Hot dogs are sold individually.</p>
+<p>Choose a menu. Each side of fries is one serving. Hot dogs are sold individually.</p>
 <div class="buttons"><button id="partyCase">Party of three</button><button id="sideCase">One side</button><button id="unsafeCase">Missing count</button><button id="eachCase">Per person</button></div>
+<label for="orderMenu">Menu</label>
+<select id="orderMenu"><option value="standard">Pizza · French fries · Hot dogs</option><option value="cafe">Brownie · Large pizza · Fettuccine Alfredo</option></select>
+<div class="buttons"><button id="addOne">Add a dessert</button><button id="twoOrders">Two orders</button><button id="wellCase">A polite request</button><button id="pastCase">Past tense</button><button id="partyOnly">Party size only</button><button id="speculate">Tentative</button></div>
 <label for="portionInput">Customer request</label>
 <input id="portionInput" maxlength="300" value="I'd like to order two pizzas for three people, please.">
 <div class="buttons"><button class="primary" id="portionRun">Preview order</button><button id="portionCheck">Compare six model readings</button></div>
@@ -171,19 +175,23 @@ async function showPortion(diagnose=false){
  el('portionTrace').textContent=''
  el('portionResult').textContent='Checking request…'
  try{
-  const response=await fetch('/preview',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({portions:true,text,diagnose})})
+  const response=await fetch('/preview',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({portions:true,text,diagnose,cafe:el('orderMenu').value==='cafe'})})
   const r=await response.json()
   if(id!==portionVersion)return
   if(!response.ok)throw Error('Enter a request of up to 300 characters.')
   el('portionResult').textContent=r.command?'Preview · '+r.command[2]+' × '+r.item:'Hold · '+r.reason
   const a=r.readings[0]
-  el('portionTrace').textContent=r.command?['Count “'+a.quantity+'”','Item “'+a.item+'”',a.unit?'Unit “'+a.unit+'”':'',a.party?'Recipient “'+a.party+'” does not multiply the order':''].filter(Boolean).join('  /  '):'Specify one menu item and its total count. No changes made.'
+  el('portionTrace').textContent=r.command?['Count “'+a.quantity+'”','Item “'+a.item+'”',a.unit?'Unit “'+a.unit+'”':'',a.party?'Recipient “'+a.party+'” does not multiply the order':''].filter(Boolean).join('  /  '):(r.choices?.length?'Did you mean '+r.choices.join(' or ')+', or something else? Specify the total count. No changes made.':'Specify one menu item and its total count. No changes made.')
   el('portionVote').textContent=diagnose?(r.available?r.agreement+'/6 local model readings agree with the decision. The model cannot authorize changes.':'Local weights are optional. Start with --portions to compare model readings.'):''
  }catch(e){if(id===portionVersion){el('portionResult').textContent=e.message;el('portionVote').textContent=''}}
 }
 for(const [key,example] of Object.entries({partyCase:"I'd like to order two pizzas for three people, please.",sideCase:'I want a side of French fries.',unsafeCase:'I want a side of hot dogs.',eachCase:'I want two pizzas for three people each.'})){
- el(key).onclick=()=>{el('portionInput').value=example;return showPortion()}
+ el(key).onclick=()=>{el('orderMenu').value='standard';el('portionInput').value=example;return showPortion()}
 }
+for(const [key,example] of Object.entries({addOne:"I would like to add one brownie.",twoOrders:'Two orders of the Fettuccine Alfredo.',wellCase:"Well, I'd like to get a large pizza.",pastCase:'Sure, I wanted to order a brownie.',partyOnly:'I want large pizza for three people.',speculate:'I was thinking two orders of Fettuccine Alfredo.'})){
+ el(key).onclick=()=>{el('orderMenu').value='cafe';el('portionInput').value=example;return showPortion()}
+}
+el('orderMenu').onchange=()=>el('portionInput').oninput()
 el('portionRun').onclick=()=>showPortion()
 el('portionCheck').onclick=()=>showPortion(true)
 el('portionInput').oninput=()=>{portionVersion++;for(const name of ['portionVote','portionResult','portionTrace'])el(name).textContent=''}

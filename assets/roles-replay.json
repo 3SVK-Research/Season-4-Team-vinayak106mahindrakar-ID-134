@@ -1,0 +1,18 @@
+{
+  "all": {
+    "n": 1260,
+    "eligible": 55,
+    "served": 55,
+    "held_valid": 0,
+    "wrong": 0,
+    "held_required": 1205
+  },
+  "last": {
+    "n": 108,
+    "eligible": 8,
+    "served": 8,
+    "held_valid": 0,
+    "wrong": 0,
+    "held_required": 100
+  }
+}

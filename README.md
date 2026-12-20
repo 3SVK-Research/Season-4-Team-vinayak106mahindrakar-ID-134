@@ -4,11 +4,17 @@
 
 [Research paper](paper.md) · [Adaption evidence](assets/models.md) · [Results](assets/report.json) · [Decisions](assets/decisions.csv)
 
-## How many pizzas for three people?
+## Which count should change the cart?
+
+The 2B model found eight valid orders but also proposed four incorrect additions. The updated New order panel recognizes explicit requests while keeping party size and tentative wording separate. **8/8 valid orders recovered, all 100 controls held** on the development replay. The model cannot override a hold.
+
+On five fresh DoorDash shards, a separate transcript test matched **93/286 base products and counts**, held 193 and made zero wrong base matches. Only 4 of 14 option-free lines were fully matched. For uncertain requests, the demo now asks a question with ranked choices. [Review what was measured, including the local training experiment](assets/count-roles.md).
+
+## Earlier release · How many pizzas for three people?
 
 Try the **New order** panel in Decision Lab. Change the party size, compare servings with individual items and inspect the exact count, menu span and recipient. Nothing leaves the local machine.
 
-**All nine known unnecessary holds recovered** on the earlier 321 requests. The system retained all 308 required holds. On the final disjoint block it served **4/8** eligible requests and held all 611 unsupported ones. The other four valid requests still need clarification. [Read the study and see every test stage](assets/order-study.md).
+**All nine known unnecessary holds recovered** on the earlier 321 requests. The system retained all 308 required holds. On the final disjoint block it served **4/8** eligible requests and held all 611 unsupported ones. Those four holds motivated the revision above. [Read the study and see every test stage](assets/order-study.md).
 
 **Both models can agree and still be wrong.** We trained 2B and 4B on the same 8,000 pairs. In one spoken case, all twelve model readings agreed on the same incorrect addition. On the final block, raw 2B got 8/8 but suggested four wrong additions. Run `python studio.py --portions checkpoints/p2-merged` from src for advisory votes. [Compare model decisions](assets/order-comparison.csv) · [Rebuild the adapters](assets/models.md)
 

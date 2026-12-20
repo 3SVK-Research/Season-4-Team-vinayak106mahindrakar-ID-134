@@ -25,9 +25,9 @@ def queries(rows):
         else:
             for q,_ in variants(t,l):yield q
 
-def generate(directory,items):
+def generate(directory,items,adapter=None):
     from mlx_lm import load,batch_generate
-    model,tok=load(directory)
+    model,tok=load(directory,adapter_path=adapter)
     items=list(dict.fromkeys(items))
     result={}
     for i in range(0,len(items),8):

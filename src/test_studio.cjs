@@ -41,6 +41,13 @@ async function main(){
  }
  el('portionInput').oninput()
  assert.equal(el('portionResult').textContent,'')
+ for(const [id,value] of Object.entries({addOne:'1 × brownie',twoOrders:'2 × fettuccine alfredo',wellCase:'1 × large pizza',pastCase:'1 × brownie',partyOnly:'Hold',speculate:'Hold'})){
+  await el(id).onclick()
+  assert(el('portionResult').textContent.includes(value),id)
+ }
+ el('orderMenu').onchange()
+ assert.equal(el('portionResult').textContent,'')
+ console.log('Verified four recovery forms and menu isolation')
  console.log('Verified party, serving, ambiguity and invalidation')
  console.log('Verified Bridge 4B panel')
  console.log('Passed live API, seven presets, branch selections, preview, apply, undo, negative and invalidation checks')
