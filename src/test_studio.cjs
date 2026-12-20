@@ -1,6 +1,6 @@
 const assert=require('assert'),vm=require('vm')
 const elements={}
-function node(){return {style:{},children:[],value:'',setAttribute(){},replaceChildren(...xs){this.children=xs;this.textContent=''},append(...xs){this.children.push(...xs)}}}
+function node(){return {style:{},children:[],value:'',setAttribute(){},focus(){},replaceChildren(...xs){this.children=xs;this.textContent=''},append(...xs){this.children.push(...xs)}}}
 function el(id){return elements[id]??=node()}
 const url=process.argv[2]||'http://127.0.0.1:8134'
 const ctx={document:{createElement:node,getElementById:el},fetch:(path,args)=>fetch(url+path,args)}
@@ -54,10 +54,28 @@ async function main(){
  assert(el('segVote').textContent.includes('Model audit only'))
  assert(el('segResult').textContent.includes('temperature'))
  assert.equal(el('segOptions').children.length,2)
+ const original=el('segInput').value
  el('segOptions').children[1].onclick()
+ assert.equal(el('segInput').value,original)
+ assert.equal(el('segName').textContent,'Latte (Iced)')
+ assert.equal(el('segDraft').hidden,false)
  assert.equal(el('segResult').textContent,'')
  await el('segRun').onclick()
  assert(el('segResult').textContent.includes('Restate'))
+ for(const bad of ['0','-1','2.5','02','1e2','1000']){
+  el('segQty').value=bad
+  el('segQty').oninput()
+  await el('segRun').onclick()
+  assert(el('segResult').textContent.includes('Restate'))
+ }
+ el('segQty').value='2'
+ el('segQty').oninput()
+ await el('segQty').onkeydown({key:'Enter',preventDefault(){}})
+ assert(el('segResult').textContent.includes('2 × Latte (Iced)'),el('segResult').textContent)
+ el('segReset').onclick()
+ assert.equal(el('segInput').value,original)
+ assert.equal(el('segDraft').hidden,true)
+ assert.equal(el('segQty').value,'')
  el('segInput').value='two iced lattes'
  el('segInput').oninput()
  await el('segRun').onclick()
@@ -70,10 +88,26 @@ async function main(){
  assert(el('segResult').textContent.startsWith('Hold'))
  await el('duplicateCase').onclick()
  assert(el('segResult').textContent.startsWith('Hold'))
+ assert(el('segResult').textContent.includes('read the same'))
+ assert.equal(el('segOptions').children.length,0)
  await el('spiceCase').onclick()
  assert(el('segResult').textContent.includes('spice level'))
+ el('segOptions').children[0].onclick()
+ el('segQty').value='4'
  el('segMenu').oninput()
+ assert.equal(el('segDraft').hidden,true)
+ assert.equal(el('segQty').value,'')
  assert.equal(el('segOptions').children.length,0)
+ const savedFetch=ctx.fetch
+ let finish
+ ctx.fetch=()=>new Promise(resolve=>{finish=resolve})
+ const pending=el('variantCase').onclick()
+ el('segInput').oninput()
+ finish({ok:true,json:async()=>({base:'Old item',count:5})})
+ await pending
+ assert.equal(el('segResult').textContent,'')
+ ctx.fetch=savedFetch
+ console.log('Verified explicit quantity, keyboard submission, reset and stale replies')
  console.log('Verified temperature choice, quantity, spelling, duplicate and spice controls')
  console.log('Verified four recovery forms and menu isolation')
  console.log('Verified party, serving, ambiguity and invalidation')

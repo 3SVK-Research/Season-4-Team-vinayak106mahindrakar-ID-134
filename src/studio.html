@@ -29,6 +29,19 @@ footer{margin-top:22px;color:#526663;font-size:13px}
 .portion select{max-width:100%;padding:8px;border:1px solid #99b4ac;border-radius:8px;background:white;color:#153e35;margin-left:8px}
 .portion .buttons{justify-content:start;margin:12px 0}.portion h2{margin:10px 0;font:normal 29px Georgia}
 #portionResult{font:bold 21px Georgia;color:#11554d}#portionTrace{margin:6px 0;overflow-wrap:anywhere}
+#segDraft{padding:14px;margin:12px 0;border:1px solid #99b4ac;background:white;border-radius:12px}
+#segDraft strong,#segResult,#segOptions button{overflow-wrap:anywhere}
+#segDraft strong{display:block;font-size:19px;color:#11554d}
+#segDraft .buttons{margin-bottom:0}
+#segQty{width:92px}
+#segResult:empty,#segVote:empty,#segOptions:empty{display:none}
+#segResult{border-left:4px solid #ae6d18;padding:9px 12px;background:#fff7e6;color:#694210}
+#segResult[data-state="match"]{background:#dff5e9;border-color:#146552;color:#11554d}
+#segVote,#segHint{font-size:14px;color:#485e5b;margin:8px 0}
+#segMenu{display:block;margin:4px 0 14px}
+#segSource{display:block;margin:4px 0 14px;width:100%}
+#segInput{margin-top:4px}
+.portion :focus-visible{outline:3px solid #19688b;outline-offset:3px}
 </style>
 <header><strong><i>±</i> CartEdit</strong><small>Decision lab &nbsp; / &nbsp; Local simulation</small></header>
 <h1>What would change the order?</h1>
@@ -49,6 +62,13 @@ Curry (Spicy)</textarea>
 <select id="segSource"><option value="unknown">Unknown or search · hold</option><option value="single_order">Single order turn</option></select>
 <label for="segInput">One spoken order line</label>
 <input id="segInput" maxlength="300" value="Can I get two lattes?">
+<div id="segDraft" hidden>
+<small>Selected product</small>
+<strong id="segName"></strong>
+<div class="buttons"><label for="segQty">Total quantity</label>
+<input id="segQty" inputmode="numeric" maxlength="3" autocomplete="off" placeholder="1–999" aria-describedby="segHint">
+<button id="segReset">Clear selection</button></div>
+</div>
 <div class="buttons"><button class="primary" id="segRun">Check against full menu</button><button id="segAudit">Rotate menu for model</button></div>
 <p id="segVote"></p>
 <h3 id="segResult" role="status"></h3>
@@ -192,41 +212,81 @@ el('setCase').onclick=()=>{el('bridgeInput').value='Leave just 3 bottles of lime
 let portionVersion=0
 let segmentVersion=0, chosenName=null
 const defaultMenu=el('segMenu').value || 'Latte (Hot)\nLatte (Iced)\nJalapeño Burger\nCurry (Mild)\nCurry (Spicy)'
-function clearSegment(){
+function clearSegment(keepChoice=false){
  segmentVersion++
  el('segVote').textContent=''
- chosenName=null
+ if(keepChoice!==true){
+  chosenName=null
+  el('segDraft').hidden=true
+  el('segName').textContent=''
+  el('segQty').value=''
+ }
+ el('segResult').setAttribute('data-state','hold')
  el('segOptions').replaceChildren()
  el('segResult').textContent=''
  el('segHint').textContent='Base product and count only. No cart changes.'
 }
 async function checkSegment(rotate=false){
- const selected=chosenName
- clearSegment()
+ clearSegment(true)
  const id=segmentVersion
  const menu=el('segMenu').value.split(/\r?\n/).map(x=>x.trim()).filter(Boolean)
- const text=el('segInput').value.trim()
- if(selected && text===selected){chosenName=selected;el('segResult').textContent='Restate the total count before checking.';return}
+ const qty=el('segQty').value.trim()
+ if(chosenName && !/^[1-9][0-9]{0,2}$/.test(qty)){
+  el('segResult').textContent='Restate the total count as a whole number from 1 to 999.'
+  el('segQty').focus()
+  return
+ }
+ const text=chosenName ? qty+' '+chosenName : el('segInput').value.trim()
+ if(!text || !menu.length){
+  el('segResult').textContent='Enter a menu and a request to check.'
+  el(!menu.length?'segMenu':'segInput').focus()
+  return
+ }
  el('segResult').textContent='Checking menu…'
  try{
   const response=await fetch('/preview',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({segmented:true,text,menu,rotate,source:el('segSource').value})})
   const r=await response.json()
   if(id!==segmentVersion)return
   if(!response.ok)throw Error('Enter one order and 1–80 menu labels of up to 80 characters each.')
+  if(chosenName && r.base && (r.base!==chosenName || r.count!==Number(qty))){
+   el('segResult').textContent='Hold · The result differs from your selection. Check the menu and count.'
+   return
+  }
+  el('segResult').setAttribute('data-state',r.base?'match':'hold')
   el('segVote').textContent=r.diagnostic?'Model audit only · '+r.diagnostic:''
   el('segResult').textContent=r.base?'Base match · '+r.count+' × '+r.base:'Hold · '+r.question
   if(r.choices?.length){
-   el('segHint').textContent='Select a suggestion to draft a new request. Restate the quantity and check again. No changes made.'
+   const normalized=name=>name.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[-.,!?() ]+/g,' ').trim()
+   const names=r.choices.map(normalized)
+   if(new Set(names).size<names.length){
+    el('segResult').textContent='Hold · Two menu labels read the same.'
+    el('segHint').textContent='Give each product a distinct name, such as a size or flavor, then check again.'
+    return
+   }
+   el('segHint').textContent='Choose a product and enter the total quantity, or edit the request.'
    for(const name of r.choices){
     const btn=document.createElement('button')
     btn.textContent=name
-    btn.onclick=()=>{clearSegment();chosenName=name;el('segInput').value=name;el('segHint').textContent='Enter the intended total count before checking again. No changes made.'}
+    btn.onclick=()=>{
+     if(id!==segmentVersion)return
+     clearSegment()
+     chosenName=name
+     el('segName').textContent=name
+     el('segDraft').hidden=false
+     el('segHint').textContent='Enter the total quantity and press Enter to check. Your original wording stays above.'
+     el('segQty').focus()
+    }
     el('segOptions').append(btn)
    }
   }
  }catch(e){if(id===segmentVersion)el('segResult').textContent=e.message}
 }
 el('segSource').onchange=el('segInput').oninput=el('segMenu').oninput=clearSegment
+el('segQty').oninput=()=>clearSegment(true)
+el('segReset').onclick=()=>{clearSegment();el('segInput').focus()}
+el('segQty').onkeydown=el('segInput').onkeydown=e=>{
+ if(e.key==='Enter' && !e.isComposing){e.preventDefault();return checkSegment()}
+}
 el('segRun').onclick=()=>checkSegment()
 el('segAudit').onclick=()=>checkSegment(true)
 for(const [id,text] of Object.entries({variantCase:'Can I get two lattes?',accentCase:'Can I get two jalapeno burgers?',duplicateCase:'Jalapeno burger',spiceCase:'A curry please'})){

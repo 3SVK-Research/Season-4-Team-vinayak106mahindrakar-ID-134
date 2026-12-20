@@ -52,7 +52,7 @@ with tempfile.TemporaryDirectory() as folder:
                   'planner_study.py','unseen.py','verify_extension.py',
                   'train_bridge.py','unpack_bridge.py','test_bridge.py','verify_bridge.py','bridge_external.py',
                   'train_portions.py','test_service.py','portions_score.py','alignment_score.py','service_score.py',
-                  'unpack_portions.py','portion_models.py','final_models.py','compare_portions.py','train_roles.py','role_retail.py','test_roles.py','test_turn_guard.py','train_variants.py','variant_report.py','test_variant_ui.py']:
+                  'unpack_portions.py','portion_models.py','final_models.py','compare_portions.py','train_roles.py','role_retail.py','test_roles.py','test_turn_guard.py','train_variants.py','variant_report.py','test_variant_ui.py','test_connections.py']:
         r=subprocess.run([sys.executable,'-B',*entry.split()],cwd=dest/'src',capture_output=True,text=True)
         if r.returncode:raise RuntimeError(entry+'\n'+r.stdout[-500:]+'\n'+r.stderr[-900:])
         print('OK',entry, len(r.stdout.splitlines()) if entry=='verify.py' else '')

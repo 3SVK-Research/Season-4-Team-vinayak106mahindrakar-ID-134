@@ -1,5 +1,6 @@
 """Local-only reversible preview lab. No persistence, payment or checkout."""
-from http.server import BaseHTTPRequestHandler,HTTPServer
+from http.server import BaseHTTPRequestHandler,ThreadingHTTPServer
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 import json,argparse
 from worlds import plan
@@ -43,7 +44,10 @@ def run(d):
         result['audit'].append(votes)
     return result
 
+# Read browser connections independently, but keep all model calls on one worker.
+worker=ThreadPoolExecutor(max_workers=1)
 class Handler(BaseHTTPRequestHandler):
+    timeout=10
     def reply(self,status,b,mime='application/json'):
         self.send_response(status)
         self.send_header('Content-Type',mime+'; charset=utf-8')
@@ -64,7 +68,7 @@ class Handler(BaseHTTPRequestHandler):
         try:
             size=int(self.headers['Content-Length'])
             if not 0<size<=16000:raise ValueError('Request too large')
-            data=run(json.loads(self.rfile.read(size)))
+            data=worker.submit(run,json.loads(self.rfile.read(size))).result()
         except (ValueError,TypeError,KeyError,AssertionError,IndexError,AttributeError,RecursionError):
             return self.reply(400,b'{"error":"Check the catalogue, request and basket."}')
         self.reply(200,json.dumps(data,ensure_ascii=False).encode())
@@ -79,6 +83,6 @@ if __name__=='__main__':
     VARIANTS=options.variants
     PORTIONS=options.portions
     BRIDGE=options.bridge
-    server=HTTPServer(('127.0.0.1',options.port),Handler)
+    server=ThreadingHTTPServer(('127.0.0.1',options.port),Handler)
     print('http://127.0.0.1:'+str(server.server_port),flush=True)
     server.serve_forever()

@@ -4,6 +4,15 @@
 
 [Research paper](paper.md) · [Adaption evidence](assets/models.md) · [Results](assets/report.json) · [Decisions](assets/decisions.csv)
 
+## Try the demo in 30 seconds
+
+Run `cd src && python3 studio.py` from the repository root and open Decision Lab at `http://127.0.0.1:8134/`. The guided example works without any model downloads.
+
+1. Choose **Missing temperature**. CartEdit asks which latte the customer wants.
+2. Select **Latte (Iced)**. The original request stays on screen.
+3. Enter **2** in **Total quantity** and press Enter. The result should read **2 × Latte (Iced)**. Nothing is added to a cart.
+4. Choose **Two matching products** to see why two nearly identical menu labels require clarification.
+
 ## Can a model tell when the menu changed?
 
 Choose **Missing temperature** and then **Rotate menu for model** in Decision Lab with the optional [Variants 4B checkpoint](assets/models.md). The model sees three orders of the same shortlist. Its answers are mapped back to products. The full menu controls the match, and unsupported model guesses stay hidden.
