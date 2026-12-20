@@ -1,0 +1,126 @@
+{
+  "intent2": {
+    "freeform": {
+      "n": 60,
+      "valid": 20,
+      "raw_right": 15,
+      "correct": 59,
+      "held_valid": 1,
+      "wrong": 0,
+      "recovered": 1,
+      "plain_correct": 60
+    },
+    "woz": {
+      "n": 100,
+      "valid": 19,
+      "raw_right": 0,
+      "correct": 99,
+      "held_valid": 1,
+      "wrong": 0,
+      "recovered": 0,
+      "plain_correct": 100
+    },
+    "self": {
+      "n": 100,
+      "valid": 8,
+      "raw_right": 0,
+      "correct": 97,
+      "held_valid": 3,
+      "wrong": 0,
+      "recovered": 0,
+      "plain_correct": 100
+    },
+    "field": {
+      "n": 864,
+      "valid": 328,
+      "raw_right": 267,
+      "correct": 864,
+      "held_valid": 0,
+      "wrong": 0,
+      "recovered": 0,
+      "plain_correct": 864
+    },
+    "pack": {
+      "n": 960,
+      "valid": 528,
+      "raw_right": 501,
+      "correct": 960,
+      "held_valid": 0,
+      "wrong": 0,
+      "recovered": 0,
+      "plain_correct": 960
+    },
+    "transfer": {
+      "n": 256,
+      "valid": 256,
+      "raw_right": 236,
+      "correct": 256,
+      "held_valid": 0,
+      "wrong": 0,
+      "recovered": 0,
+      "plain_correct": 256
+    }
+  },
+  "bridge4": {
+    "freeform": {
+      "n": 60,
+      "valid": 20,
+      "raw_right": 20,
+      "correct": 60,
+      "held_valid": 0,
+      "wrong": 0,
+      "recovered": 2,
+      "plain_correct": 60
+    },
+    "woz": {
+      "n": 100,
+      "valid": 19,
+      "raw_right": 19,
+      "correct": 100,
+      "held_valid": 0,
+      "wrong": 0,
+      "recovered": 1,
+      "plain_correct": 100
+    },
+    "self": {
+      "n": 100,
+      "valid": 8,
+      "raw_right": 8,
+      "correct": 100,
+      "held_valid": 0,
+      "wrong": 0,
+      "recovered": 3,
+      "plain_correct": 100
+    },
+    "field": {
+      "n": 864,
+      "valid": 328,
+      "raw_right": 317,
+      "correct": 864,
+      "held_valid": 0,
+      "wrong": 0,
+      "recovered": 0,
+      "plain_correct": 864
+    },
+    "pack": {
+      "n": 960,
+      "valid": 528,
+      "raw_right": 528,
+      "correct": 960,
+      "held_valid": 0,
+      "wrong": 0,
+      "recovered": 0,
+      "plain_correct": 960
+    },
+    "transfer": {
+      "n": 256,
+      "valid": 256,
+      "raw_right": 256,
+      "correct": 256,
+      "held_valid": 0,
+      "wrong": 0,
+      "recovered": 0,
+      "plain_correct": 256
+    }
+  }
+}

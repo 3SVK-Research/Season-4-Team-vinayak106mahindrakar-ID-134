@@ -9,7 +9,7 @@ MENU={'A':'coffee','B':'espresso','C':'cappuccino'}
 def data(folder):
     buf=(folder/'amazon-coffee.json').read_bytes()
     assert hashlib.sha256(buf).hexdigest()=='e8272ec4f91aff632b3b31acbc5014e9c887541839d8bd5698eb1cd5237f7b66'
-    return [x['SRC'] for x in json.loads(buf)]
+    return [x['SRC'] for x in map(json.loads,buf.splitlines())]
 def blind(folder,model,tag):
     texts=data(folder)
     cache=generate(model,(q for t in texts for q,_ in variants(t,MENU)))
