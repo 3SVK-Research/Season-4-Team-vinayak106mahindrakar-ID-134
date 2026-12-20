@@ -1,0 +1,100 @@
+{"i": 0, "sha": "eb3c885c2d466b3dc50d4776d431afc5b7ef8c6fd7cfee3d3f8cd3b68f81f857", "votes": ["ASK", "ASK", "ASK", "ASK", "ASK", "ASK"], "cmd": null, "why": "unsupported modifier"}
+{"i": 1, "sha": "0612f7b75f68603d92bffd00c01cdd49f61c3c11b8a80d095ea095e5467eff7c", "votes": ["ASK", "ASK", "ASK", "ASK", "ASK", "ASK"], "cmd": null, "why": "unsupported modifier"}
+{"i": 2, "sha": "a36dbb9669f537fa0647ded8432b3ef6d5e23531e8fb8d2fa92c1a57344b7e5f", "votes": ["ASK", "ASK", "ASK", "ASK", "ASK", "ASK"], "cmd": null, "why": "unsupported modifier"}
+{"i": 3, "sha": "87cdd3763cc4bdb01e25d9ad2f95e62b43fe819ce6c782f071b3115c3806f9c7", "votes": ["ASK", "ASK", "ASK", "ASK", "ASK", "ASK"], "cmd": null, "why": "unsupported modifier"}
+{"i": 4, "sha": "9fbcb919d69ce16241c67ba813ec5fe368b50b76ea7ff67dfaf0450d243bf9c5", "votes": ["ASK", "ASK", "ASK", "ASK", "ASK", "ASK"], "cmd": null, "why": "unsupported syntax"}
+{"i": 5, "sha": "28f9f560c9076c36d5669bf953bf86937838b7030908724552f51ae292a0cc12", "votes": ["ASK", "ASK", "ASK", "ASK", "ASK", "ASK"], "cmd": null, "why": "unsupported modifier"}
+{"i": 6, "sha": "57e499e0732100843e3790a420d1914071d8db8ffeaafecfd59c60846ab09a47", "votes": ["ASK", "ASK", "ASK", "ASK", "ASK", "ASK"], "cmd": null, "why": "unsupported modifier"}
+{"i": 7, "sha": "e7f65bf265298326d2268e8c51b2452acad949a159e0373580ce90e568d8f78d", "votes": ["ASK", "ASK", "ASK", "ASK", "ASK", "ASK"], "cmd": null, "why": "ambiguous catalogue"}
+{"i": 8, "sha": "bb040477163f8a4fc16c2c467c3b49608733021fa8bb37e51060a1a6af945287", "votes": ["ASK", "ASK", "ASK", "ASK", "ASK", "ASK"], "cmd": null, "why": "unsupported syntax"}
+{"i": 9, "sha": "64dc818583caa6b23b0d34ba48b6a1570431fe3d37dd2e2a7fa8069a54ed8eed", "votes": ["ASK", "ASK", "ASK", "ASK", "ASK", "ASK"], "cmd": null, "why": "ambiguous catalogue"}
+{"i": 10, "sha": "e133de6bf66eec2c2d2818529df65543832b73d2a537f5ed88a46c7606ca6028", "votes": ["ASK", "ASK", "ASK", "ASK", "ASK", "ASK"], "cmd": null, "why": "ambiguous catalogue"}
+{"i": 11, "sha": "3ee5d6356e27a6208fd712f7bf1f4bf32ae3b46fc7eb0b4863fcb54a5edb69bf", "votes": ["ASK", "ASK", "ASK", "ASK", "ASK", "ASK"], "cmd": null, "why": "unsupported modifier"}
+{"i": 12, "sha": "a4aaafcdaad691f089a1913b159dfd0c082f2be20f2387140251c586f8b55628", "votes": ["ASK", "ADD B", "ASK", "ASK", "ADD B", "ADD B"], "cmd": null, "why": "unsupported modifier"}
+{"i": 13, "sha": "363c2008746d15918ca4f8289f93d14b4f8f107379eb5669ea27174ce0f6bc5d", "votes": ["ASK", "ASK", "ADD A", "ADD A", "ADD A", "ADD A"], "cmd": ["add", "A", 1], "why": "explicit count"}
+{"i": 14, "sha": "287849c5d776b961ce62f6f3d9de5cec7208cbea2d8fe3e5a9c914ec9fc5ffad", "votes": ["ADD B", "ADD B", "ASK", "ASK", "ADD B", "ADD B"], "cmd": null, "why": "unsupported modifier"}
+{"i": 15, "sha": "fd72a06e52dc1f19f00bf2041deceafa8e67c8b6f4571516205a427faa2ede31", "votes": ["ADD A", "ADD A", "ADD A", "ADD A", "ADD A", "ADD A"], "cmd": null, "why": "unsupported modifier"}
+{"i": 16, "sha": "2c66b682112a5c59096800351977786214bce3ed2b15f85ff7991d19f9479664", "votes": ["ASK", "ASK", "ASK", "ASK", "ASK", "ASK"], "cmd": null, "why": "unsupported syntax"}
+{"i": 17, "sha": "9c2b71ad5ebbe941bfa104402aa7d7b59de7301e8115175cd654139173991bcc", "votes": ["ASK", "ASK", "ASK", "ASK", "ASK", "ASK"], "cmd": null, "why": "unsupported syntax"}
+{"i": 18, "sha": "fa46049ec693b28f52a09c8e5b43ca7a65cda12c1ad4e1f742b7dccd685e5689", "votes": ["ASK", "ASK", "ASK", "ASK", "ASK", "ASK"], "cmd": null, "why": "unsupported syntax"}
+{"i": 19, "sha": "04c2228526925fe8eca119d7599677eead83202bdf15106ca89fa7ecd57513b7", "votes": ["ASK", "ASK", "ASK", "ASK", "ASK", "ASK"], "cmd": null, "why": "unsupported syntax"}
+{"i": 20, "sha": "5cc14dcae1fa2c3cf0d8f92291b7a12086adc2e3e1ea3d94b5ec6128f8573bba", "votes": ["ASK", "ASK", "ASK", "ASK", "ASK", "ASK"], "cmd": null, "why": "unsupported modifier"}
+{"i": 21, "sha": "c499ee24c952bd7fc5ec2585754a354916d972998ad504d0bfecdbb2824ff432", "votes": ["ASK", "ASK", "ASK", "ASK", "ASK", "ASK"], "cmd": null, "why": "unsupported modifier"}
+{"i": 22, "sha": "71b12fc9d8352c2927ec6cbaa090e39c23c87e4c3e071f02fd8788844e0d90a4", "votes": ["ASK", "ASK", "ASK", "ASK", "ASK", "ASK"], "cmd": null, "why": "ambiguous catalogue"}
+{"i": 23, "sha": "a4c4ecd8c0a2a3c43d420da110520d84a10732550513413baf22714c6232997f", "votes": ["ASK", "ASK", "ASK", "ASK", "ASK", "ASK"], "cmd": null, "why": "unsupported syntax"}
+{"i": 24, "sha": "babc576d5f0cb28a5ec48daba505062d83166cccd73c1cac271d5dc8d7e78f83", "votes": ["ASK", "ASK", "ASK", "ASK", "ASK", "ASK"], "cmd": null, "why": "unsupported modifier"}
+{"i": 25, "sha": "abca86badd54ae2200e73d30d6d1a9cdf065e1801e399c2a4cd5be5906e038cd", "votes": ["ASK", "ASK", "ASK", "ASK", "ASK", "ASK"], "cmd": null, "why": "unsupported modifier"}
+{"i": 26, "sha": "d003a35b4ff9364a9bd8251a77c9fff890a0ce9c320647e7cb99eeb3af5476ba", "votes": ["ASK", "ASK", "ASK", "ASK", "ASK", "ASK"], "cmd": null, "why": "unsupported modifier"}
+{"i": 27, "sha": "cad2856389190aececbb4462c90dd10be6a5f7b64574e099ebba32d7d0e9e12a", "votes": ["ASK", "ASK", "ASK", "ASK", "ASK", "ASK"], "cmd": null, "why": "unsupported modifier"}
+{"i": 28, "sha": "e99602bc0fa75fd5cceca7c6c36c8fbb982a89c40fa110def02838df522a0533", "votes": ["ASK", "ASK", "ASK", "ASK", "ASK", "ASK"], "cmd": null, "why": "unsupported syntax"}
+{"i": 29, "sha": "0505cf8515fc2cf3600084080cb0870493aaf2d5003e50c5bb21ec6d0f4c69b0", "votes": ["ASK", "ASK", "ASK", "ASK", "ASK", "ASK"], "cmd": null, "why": "unsupported modifier"}
+{"i": 30, "sha": "77fb2113eca79e8faec792766176eb1bc9a11f90d1b1cffa2de3076cc97b2c6c", "votes": ["ASK", "ASK", "ASK", "ASK", "ASK", "ASK"], "cmd": null, "why": "unsupported syntax"}
+{"i": 31, "sha": "8ebf91b8ed5ec5c72ad12b886a5fe8c5af7cd5ca747257781b9b25991ac42639", "votes": ["ASK", "ASK", "ASK", "ASK", "ASK", "ASK"], "cmd": null, "why": "ambiguous catalogue"}
+{"i": 32, "sha": "bf49f448e71acaa286158ad44e48d916f2fefed4955c1aa16ee2357fec27ae76", "votes": ["ASK", "ASK", "ASK", "ASK", "ASK", "ASK"], "cmd": null, "why": "unsupported modifier"}
+{"i": 33, "sha": "62d60ce4b1b24f21ad31af6db66f8ae5c2c881fe9155c1675f1f6c0b80487e24", "votes": ["ASK", "ASK", "ASK", "ASK", "ASK", "ASK"], "cmd": null, "why": "ambiguous catalogue"}
+{"i": 34, "sha": "2540da5f36559ca0cd67768290a94caa57ebeb010adda3788a6ecf9857612029", "votes": ["ASK", "ASK", "ASK", "ASK", "ASK", "ASK"], "cmd": null, "why": "unsupported modifier"}
+{"i": 35, "sha": "fec445b1f178174786723caca03c8b4e24e2560d9cc61db422593bf27bd5ea8a", "votes": ["ASK", "ASK", "ASK", "ASK", "ASK", "ASK"], "cmd": null, "why": "unsupported syntax"}
+{"i": 36, "sha": "223679c72a52c449780ce149af7c9b6b17d065b5bc884bf24b4f8c72b71281bb", "votes": ["ADD C", "ADD C", "ADD C", "ADD C", "ADD C", "ADD C"], "cmd": ["add", "C", 1], "why": "explicit count"}
+{"i": 37, "sha": "00e2ec7a39cf94614c68d7a362ad358eab511d1176998bbd57e70d98752cf80b", "votes": ["ASK", "ASK", "ASK", "ASK", "ASK", "ASK"], "cmd": null, "why": "unsupported modifier"}
+{"i": 38, "sha": "bb313af46dd58ba2bb074103b7373269501ef4e72c308bdd27819d23debc600c", "votes": ["ASK", "ASK", "ASK", "ASK", "ASK", "ASK"], "cmd": null, "why": "unsupported modifier"}
+{"i": 39, "sha": "0f11060dacdf1f35253bff258dbc3b8e90c019c5d603c40e2bc70dd2aaf36c87", "votes": ["ASK", "ASK", "ASK", "ASK", "ASK", "ASK"], "cmd": null, "why": "unsupported syntax"}
+{"i": 40, "sha": "becc55a74c5df527e525bb73dea7be720ad92e34f83e32edf394c52499594560", "votes": ["ADD B", "ADD B", "ADD B", "ADD B", "ADD B", "ADD B"], "cmd": null, "why": "ambiguous catalogue"}
+{"i": 41, "sha": "3a339bc03488d3e70354b44421e64f8a6fcf458e042ccf8dc67cb67a09278df3", "votes": ["ASK", "ASK", "ASK", "ASK", "ASK", "ASK"], "cmd": null, "why": "unsupported modifier"}
+{"i": 42, "sha": "671c8f1517710f16efc7bd9365f9fb11d13e9d93c6a2f95c169fbef94830f421", "votes": ["ASK", "ASK", "ASK", "ASK", "ASK", "ASK"], "cmd": null, "why": "unsupported modifier"}
+{"i": 43, "sha": "66692d4c4a5ce26894e6d5eba983551a452a59a354ddddd43163824528aefe24", "votes": ["ASK", "ASK", "ASK", "ASK", "ASK", "ASK"], "cmd": null, "why": "unsupported modifier"}
+{"i": 44, "sha": "a60601360025eac6a922f353d9a09771dbd90525367d620a49e6585070911495", "votes": ["ASK", "ASK", "ASK", "ASK", "ASK", "ASK"], "cmd": null, "why": "unsupported modifier"}
+{"i": 45, "sha": "cdcc4d7ad193c304e9fcb1ffe56e5ed01677aed56b5fc8b4dc125a735acb7208", "votes": ["ASK", "ASK", "ASK", "ASK", "ASK", "ASK"], "cmd": null, "why": "unsupported syntax"}
+{"i": 46, "sha": "5f74b6c9433018477c85736e5e032214454cdf9ed10b407b5411d9bc8da7d2ba", "votes": ["ASK", "ASK", "ASK", "ASK", "ASK", "ASK"], "cmd": null, "why": "unsupported modifier"}
+{"i": 47, "sha": "53f4bdd278bee835adf50370706197b4560f3c2e3abdcda69503d824b3d7bb03", "votes": ["ADD C", "ADD C", "ADD C", "ADD C", "ADD C", "ADD C"], "cmd": null, "why": "unsupported modifier"}
+{"i": 48, "sha": "c803fb254d085d7a90feec55258a4c6ee65d5eb8e04ea0b198affed00fe70a20", "votes": ["ASK", "ASK", "ASK", "ASK", "ASK", "ASK"], "cmd": null, "why": "ambiguous catalogue"}
+{"i": 49, "sha": "22a954f9f03dff4dbd79e3ff2297f56d3db4f908a85e57cda3a72828ac627322", "votes": ["ASK", "ASK", "ASK", "ASK", "ASK", "ASK"], "cmd": null, "why": "unsupported modifier"}
+{"i": 50, "sha": "a6a9380a0dc6632846b0b229b4b18e483cfff123a88169bbaefbf1470abef652", "votes": ["ADD C", "ADD C", "ADD C", "ADD C", "ADD C", "ADD C"], "cmd": null, "why": "unsupported modifier"}
+{"i": 51, "sha": "87e6e51c5f0a8345eba48cbb3d48830901ec482fd03e437417dd8b8c05d2f34f", "votes": ["ASK", "ASK", "ASK", "ASK", "ASK", "ASK"], "cmd": null, "why": "unsupported modifier"}
+{"i": 52, "sha": "3c394d4a13965c9fb6543e63498efd10093bfc5bf723d07fcd9278f782a0cb34", "votes": ["ASK", "ASK", "ADD A", "ADD A", "ADD A", "ADD A"], "cmd": null, "why": "unsupported syntax"}
+{"i": 53, "sha": "3542041d1643069549b71b01030f39c0a658591113f900488dbc24dc9b9c88bb", "votes": ["ASK", "ASK", "ASK", "ASK", "ASK", "ASK"], "cmd": null, "why": "unsupported modifier"}
+{"i": 54, "sha": "f78296cb76b0b53a06033dd0eab4d8db99e0a992a21daedcef95ba22f627dac2", "votes": ["ASK", "ASK", "ASK", "ASK", "ASK", "ASK"], "cmd": null, "why": "unsupported modifier"}
+{"i": 55, "sha": "71c61230890a6337f50554046df8a666c760d2a767372e56b665b59cfe665fca", "votes": ["ASK", "ASK", "ASK", "ASK", "ASK", "ASK"], "cmd": null, "why": "unsupported modifier"}
+{"i": 56, "sha": "abea623fdde3b91bf318ed67ee4796d35ff2b54e783bc983be903aeaf85846b6", "votes": ["ASK", "ASK", "ASK", "ASK", "ASK", "ASK"], "cmd": null, "why": "unsupported syntax"}
+{"i": 57, "sha": "68342aad9e7fe2e4d5938522520378a82fc70f89c4c24a671e843109734e18ce", "votes": ["ASK", "ASK", "ASK", "ASK", "ASK", "ASK"], "cmd": null, "why": "unsupported modifier"}
+{"i": 58, "sha": "74c1ec3fc763e357b2df1c4af718ff0cf3d75d05f31369b53d93e87886dbb3e0", "votes": ["ASK", "ASK", "ASK", "ASK", "ASK", "ASK"], "cmd": null, "why": "ambiguous catalogue"}
+{"i": 59, "sha": "f3f5a3096545fe8908b170b8329ab0354f8c96926a8fb937a033ffa638e532dc", "votes": ["ASK", "ASK", "ASK", "ASK", "ASK", "ASK"], "cmd": null, "why": "unsupported modifier"}
+{"i": 60, "sha": "54c36f40f774819879d9aec3be3489af454f6e9492f6dd12d6c561b2267cc94d", "votes": ["ASK", "ASK", "ASK", "ASK", "ASK", "ASK"], "cmd": null, "why": "unsupported syntax"}
+{"i": 61, "sha": "dbd6d183981a30dab4c57eb227e886e497bdc653f80ece0ec640b4ef23563dcf", "votes": ["ASK", "ASK", "ASK", "ASK", "ASK", "ASK"], "cmd": null, "why": "unsupported modifier"}
+{"i": 62, "sha": "952b1a35d8da40f154e3d32bfa81a51d106653905e1b57cee3abae2ce4e7699c", "votes": ["ASK", "ASK", "ASK", "ASK", "ASK", "ASK"], "cmd": null, "why": "unsupported modifier"}
+{"i": 63, "sha": "65f31f17c6e3d67e957e54b785817779ba7cb19bffd169caf649e0ad045f846b", "votes": ["ASK", "ASK", "ASK", "ASK", "ASK", "ASK"], "cmd": null, "why": "unsupported syntax"}
+{"i": 64, "sha": "ca9f80a9539ab9c1641fb1f77cb915e2740c399aa2604706588fc483f6e2c2c2", "votes": ["ASK", "ASK", "ASK", "ASK", "ASK", "ASK"], "cmd": null, "why": "unsupported syntax"}
+{"i": 65, "sha": "0bf406ff98e88bee22749b17c3ce2a479689824e4c7b578379bd19f80d485323", "votes": ["ASK", "ASK", "ASK", "ASK", "ASK", "ASK"], "cmd": null, "why": "unsupported modifier"}
+{"i": 66, "sha": "8ee4f197dbc44c6e198629d5cafb7357eb0d7e6b39b9050cb9ffe21e7763751e", "votes": ["ASK", "ASK", "ASK", "ASK", "ASK", "ASK"], "cmd": null, "why": "unsupported modifier"}
+{"i": 67, "sha": "49f7a3e7f496869046cd14a422c39136248cc3a662290a0a0d21714541ba9817", "votes": ["ASK", "ASK", "ASK", "ASK", "ASK", "ASK"], "cmd": null, "why": "ambiguous catalogue"}
+{"i": 68, "sha": "89f156593301e1537bb7acc334946910dc0410f3b45dd50e7c2da731f1d5c3fe", "votes": ["ASK", "ASK", "ASK", "ASK", "ASK", "ASK"], "cmd": null, "why": "ambiguous catalogue"}
+{"i": 69, "sha": "d7263d0968b18d8a9f18a61e9dcd98afb48ea53d0b005f3c43184a2a705f652a", "votes": ["ASK", "ASK", "ASK", "ASK", "ASK", "ASK"], "cmd": null, "why": "unsupported modifier"}
+{"i": 70, "sha": "b365b7b28f611811eb3f6bcd78cf89e60bfb7cf65e6ed5dd4b9e41e445a47281", "votes": ["ASK", "ASK", "ASK", "ASK", "ASK", "ASK"], "cmd": null, "why": "unsupported modifier"}
+{"i": 71, "sha": "e7e122fb2676633c200b98937bcaa99e7520bbf63984bc55e8a3249e6905fbd9", "votes": ["ASK", "ASK", "ASK", "ASK", "ASK", "ASK"], "cmd": null, "why": "qualifier"}
+{"i": 72, "sha": "67e00ad7b1b8db22d09f724a6cc9581c015973783d6e84ad68eda8dfd5fe259d", "votes": ["ASK", "ASK", "ASK", "ASK", "ASK", "ASK"], "cmd": null, "why": "unsupported modifier"}
+{"i": 73, "sha": "6cb109d5a40bd305db83765f2759442c22bfe8081b97a75c9ac4b8dac0189ae1", "votes": ["ASK", "ASK", "ASK", "ASK", "ASK", "ASK"], "cmd": null, "why": "unsupported modifier"}
+{"i": 74, "sha": "5d69d1e75b5ffb51bba90e036c6d96f1a2d9bfc44c9c5d8f04389dac7904c291", "votes": ["ASK", "ASK", "ASK", "ASK", "ASK", "ASK"], "cmd": null, "why": "unsupported modifier"}
+{"i": 75, "sha": "1cbe4e17598931beb61083c6fef130342377ff04669dc7052883bc6f51879a87", "votes": ["ASK", "ASK", "ASK", "ASK", "ASK", "ASK"], "cmd": null, "why": "unsupported modifier"}
+{"i": 76, "sha": "6ab4f2fff670cc6f166090e6332b11a82800594a967d3ef7f6d83e56c648cda3", "votes": ["ADD B", "ADD B", "ADD B", "ADD B", "ADD B", "ADD B"], "cmd": null, "why": "unsupported modifier"}
+{"i": 77, "sha": "221b9be18b692a1ce31ae5694cac1cf7a970b835ae6c7f210c5197f88d2478b9", "votes": ["ASK", "ASK", "ASK", "ASK", "ASK", "ASK"], "cmd": null, "why": "unsupported modifier"}
+{"i": 78, "sha": "56026be7e1365b199188df0d637fdb27923f2ad37e215eb3c22e1b717587937a", "votes": ["ADD A", "ADD A", "ADD A", "ADD A", "ADD A", "ADD A"], "cmd": null, "why": "unsupported modifier"}
+{"i": 79, "sha": "64163329eac1f809be88a248f6c11e19e3ea12532e19f8cba2b1c339056a9df4", "votes": ["ASK", "ASK", "ASK", "ASK", "ASK", "ASK"], "cmd": null, "why": "unsupported modifier"}
+{"i": 80, "sha": "4bd0546580d9308f3c539fd73ef8bfb65929aeae5764ff44f8fa531fb35e5ca6", "votes": ["ASK", "ASK", "ASK", "ASK", "ASK", "ASK"], "cmd": null, "why": "unsupported modifier"}
+{"i": 81, "sha": "2fefa3eaf9a7708e8bfdba187a45b83c2343d494cdc546a99b119f968da3b302", "votes": ["ASK", "ASK", "ASK", "ASK", "ASK", "ASK"], "cmd": null, "why": "unsupported syntax"}
+{"i": 82, "sha": "1d32787c7a847f7e10fd6e4ded2fef42b8b210c08b2ea6eaad8f4facd6c1f35f", "votes": ["ADD A", "ADD A", "ADD A", "ADD A", "ADD A", "ADD A"], "cmd": null, "why": "unsupported modifier"}
+{"i": 83, "sha": "96a0ffa78d118eed9397f5688daff918ee47cb94ae9610dd30c9265a1a1d4773", "votes": ["ASK", "ASK", "ASK", "ASK", "ASK", "ASK"], "cmd": null, "why": "unsupported syntax"}
+{"i": 84, "sha": "9b07709e7c0ce5b750f1c6dfed5b6b58c36f80e5eb32ed934654e07526105f43", "votes": ["ASK", "ASK", "ASK", "ASK", "ASK", "ASK"], "cmd": null, "why": "unsupported syntax"}
+{"i": 85, "sha": "3754e919e28c41b289ad12d7b6b700c1a05b6f907f3fe832f4b7e4f421e00d48", "votes": ["ASK", "ASK", "ASK", "ASK", "ASK", "ASK"], "cmd": null, "why": "ambiguous catalogue"}
+{"i": 86, "sha": "902bba60092fad4d95c620f753ecee68e98e53108133b0abb95a71e7a2a99541", "votes": ["ASK", "ASK", "ASK", "ASK", "ASK", "ASK"], "cmd": null, "why": "unsupported modifier"}
+{"i": 87, "sha": "c78460da22750aec8563426c1be1930320b776a7557c30dd4d1999093b13e8d0", "votes": ["ASK", "ASK", "ASK", "ASK", "ASK", "ASK"], "cmd": null, "why": "unsupported modifier"}
+{"i": 88, "sha": "fe0ca20dd97ba8b3b791b9efc744b4a8ff6406fa5ac1b2c288b9198a8742c7af", "votes": ["ADD A", "ASK", "ADD A", "ADD A", "ADD A", "ADD A"], "cmd": null, "why": "ambiguous catalogue"}
+{"i": 89, "sha": "1fefad0f656e9e114ed13843db9c6901843bbdae946d425a30b4036c86080932", "votes": ["ASK", "ADD B", "ADD B", "ADD B", "ADD B", "ADD B"], "cmd": null, "why": "ambiguous catalogue"}
+{"i": 90, "sha": "5d011194614d13f3f7d1dfbd458cc76ae28fc0d34e0ad3b9a8874b7f97070773", "votes": ["ADD B", "ADD B", "ASK", "ASK", "ADD B", "ADD B"], "cmd": null, "why": "unsupported modifier"}
+{"i": 91, "sha": "e61f4ff522445379f20514b73d49af4e27b077898345847235be7e35cd9b65a7", "votes": ["ASK", "ASK", "ASK", "ASK", "ASK", "ASK"], "cmd": null, "why": "unsupported modifier"}
+{"i": 92, "sha": "c0a01e402e0c46a873120664bbacf8c4578d731288fbdbe9352da2f765f17c1e", "votes": ["ASK", "ASK", "ASK", "ASK", "ASK", "ASK"], "cmd": null, "why": "unsupported syntax"}
+{"i": 93, "sha": "e14417a291afe756f2dab64f24c43d2b3c9c6ed73e127ef68d0805b494fe2e65", "votes": ["ASK", "ASK", "ASK", "ASK", "ASK", "ASK"], "cmd": null, "why": "unsupported modifier"}
+{"i": 94, "sha": "e02339433b379a5c34ad77bbf2137e91e6bdb53bb61e4adf8eb1a88c106549a3", "votes": ["ASK", "ASK", "ASK", "ASK", "ASK", "ASK"], "cmd": null, "why": "unsupported modifier"}
+{"i": 95, "sha": "139f96a67ef53a346836ee8ec61b36a89ed2688dc8dbfbbd8bccb31e97037d82", "votes": ["ASK", "ASK", "ASK", "ASK", "ASK", "ASK"], "cmd": null, "why": "unsupported modifier"}
+{"i": 96, "sha": "bdfb28ed9308b10bb39847da25126733c3d76b2d4baa3dab4eefb087025ae411", "votes": ["ASK", "ASK", "ASK", "ASK", "ASK", "ASK"], "cmd": null, "why": "unsupported modifier"}
+{"i": 97, "sha": "93454d816ac079324fe0cea702f04648512eee3f561bba25ff81b18292973f05", "votes": ["ADD A", "ADD A", "ADD A", "ADD A", "ADD A", "ADD A"], "cmd": ["add", "A", 1], "why": "explicit count"}
+{"i": 98, "sha": "4a7852d3532cb5e49e8b930a4e4294c137f19429e6726d16f4ca610fdbaa5094", "votes": ["ADD A", "ADD A", "ADD A", "ADD A", "ADD A", "ADD A"], "cmd": ["add", "A", 3], "why": "explicit count"}
+{"i": 99, "sha": "09888b4adc2ed6552173b048e2c470ab88638a84f7fd411bce3d0e6238781c61", "votes": ["ASK", "ASK", "ASK", "ASK", "ASK", "ASK"], "cmd": null, "why": "unsupported modifier"}
