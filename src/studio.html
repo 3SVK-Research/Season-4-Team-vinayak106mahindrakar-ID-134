@@ -30,6 +30,13 @@ footer{margin-top:22px;color:#526663;font-size:13px}
 <h1>What would change the order?</h1>
 <p>Compare possible readings and pack sizes. Ask only when the answer changes the edit.</p>
 <nav id="examples" aria-label="Examples"></nav>
+<details id="bridgePanel"><summary>New · Bridge 4B verification</summary>
+<p class="hint">Try the two recovered basket corrections below. The basket starts with eight bottles each of water, lime water and cola. For a new sentence, the server needs a merged local checkpoint if the interpreter requests neural verification.</p>
+<div class="buttons"><button id="addCase">Add another two</button><button id="setCase">Leave just three</button></div>
+<label for="bridgeInput">Single correction</label>
+<input id="bridgeInput" value="Leave just 3 bottles of lime water">
+<button class="primary" id="bridgeRun">Check the edit with Bridge 4B</button>
+<div id="bridgeResult" role="status"></div><p id="bridgeEvidence" class="hint"></p></details>
 <main><section>
 <label for="requests">Customer request · one possible reading per line</label>
 <textarea id="requests" rows="3" maxlength="1200"></textarea>
@@ -126,6 +133,23 @@ async function refresh(){
 }
 el('requests').oninput=reset
 el('run').onclick=()=>{answers={};return refresh()}
+let bridgeVersion=0
+async function verifyCount(){
+ const id=++bridgeVersion
+ const text=el('bridgeInput').value
+ el('bridgeResult').textContent='Checking the proposed edit…'
+ el('bridgeEvidence').textContent=''
+ try{
+  const result=await post({bridge:true,text,labels:{A:'water',B:'lime water',C:'cola'},packs:map(()=> '250ml'),cart:map(()=>8)})
+  if(id!==bridgeVersion)return
+  el('bridgeResult').textContent=result.command?('Preview only · '+({A:'water',B:'lime water',C:'cola'})[result.command[1]]+' · 8 → '+result.after[result.command[1]]):'Hold · no edit'
+  el('bridgeEvidence').textContent=[result.source,result.route,...result.votes].join('  /  ')
+ }catch(e){if(id===bridgeVersion)el('bridgeResult').textContent=e.message}
+}
+el('bridgeRun').onclick=verifyCount
+el('bridgeInput').oninput=()=>{bridgeVersion++;el('bridgeResult').textContent='';el('bridgeEvidence').textContent=''}
+el('addCase').onclick=()=>{el('bridgeInput').value='I need another 2 bottles of water';return verifyCount()}
+el('setCase').onclick=()=>{el('bridgeInput').value='Leave just 3 bottles of lime water';return verifyCount()}
 load(0)
 </script>
 <p class="hint">¹ Worst case among the choices supplied. If all paths hold, no listed answer can rescue the edit.</p>

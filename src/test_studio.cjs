@@ -24,6 +24,13 @@ async function main(){
  el('requests').value='do not add 2 L of ताक';el('requests').oninput()
  assert.equal(el('options').children.length,0)
  await ctx.refresh();assert(el('mode').textContent.includes('Hold'))
+ await el('addCase').onclick()
+ assert(el('bridgeResult').textContent.includes('8 → 10'))
+ assert(el('bridgeEvidence').textContent.includes('archived 4B'))
+ await el('setCase').onclick()
+ assert(el('bridgeResult').textContent.includes('8 → 3'))
+ assert(el('bridgeEvidence').textContent.includes('SET B'))
+ console.log('Verified Bridge 4B panel')
  console.log('Passed live API, seven presets, branch selections, preview, apply, undo, negative and invalidation checks')
 }
 main().catch(e=>{console.error(e);process.exitCode=1})

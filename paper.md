@@ -173,6 +173,10 @@ In a later [60-request exercise](assets/freeform.csv), the interpreter served 18
 
 For each supplied reading and catalogue combination, the interpreter returns a command or a hold. We stop when all outcomes agree. Otherwise a depth-limited dynamic program searches for a minimum worst-case question tree, breaking ties by total path length. Across [828 simulations](assets/planner.csv), fixed order with early stopping took 30,888 questions, greedy entropy selection took 23,708, and our planner took 23,628. Most gains over a fixed order were also achieved by the greedy baseline. The result depends on explicit, finite alternatives and does not establish any benefit on live customer traffic.
 
+## Can a larger model safely reduce holds?
+
+We trained a joint 4B adapter on 10,000 synthetic pairs. A deterministic count parser proposes the quantity and a model checks operation and item across six permutations. All six development misses were recovered, also achievable with the count parser alone. On new English ordering benchmarks, raw operation and item or ASK accuracy rose from 267/321 to 304/321. Both guarded systems served only 4/13 eligible requests and held all 308 controls. The principal remaining bottleneck is translating natural requests into a fully grounded quantity and item without dropping qualifiers. A separate replay of real transactions with templated text produced 997 correct previews in 1,000 valid cases. [Protocol, source attribution, ablation and detailed results](assets/bridge-results.md).
+
 ## Reproduction and references
 
 From src, run the commands in the [review guide](README.md). [Row-level decisions](assets/decisions.csv) map by one-based line to the [benchmark](src/data/pack.jsonl). [Detailed report](assets/report.json) includes language and scenario-type slices.

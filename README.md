@@ -4,6 +4,12 @@
 
 [Research paper](paper.md) · [Adaption evidence](assets/models.md) · [Results](assets/report.json) · [Decisions](assets/decisions.csv)
 
+## Bridge 4B · latest experiment
+
+Try “Leave just 3 bottles of lime water” in the Bridge panel. It shows the six catalogue permutations behind a preview. Run `python studio.py` from src for saved examples or `python studio.py --bridge checkpoints/bridge-merged` for live local inference with the [merged adapter](assets/models.md).
+
+Adaption training improved operation and item recognition from **1,019 to 1,148 of 1,159** actionable development cases. The new count rules and 4B check recovered all six known misses, reaching **260/260** on the earlier dialogue set. On new English benchmarks, the system previewed **4 of 13** eligible orders, missed nine and held all 308 unsupported requests. No wrong previews were observed. [See the comparison, limitations and transaction replay](assets/bridge-results.md).
+
 ## Decision Lab
 
 “Add a litre” can mean two bottles or eight. “Add two bottles” can be clear even if the bottle size is missing. CartEdit compares the possible edits, shows a pair that disagree and finds the shortest worst-case path to a decision. Every preview requires confirmation. Undo checks that the basket still matches.

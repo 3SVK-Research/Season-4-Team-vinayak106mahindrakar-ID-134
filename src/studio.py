@@ -11,8 +11,12 @@ def lookup(text,labels):
     try:return audit(text,labels,archived())
     except KeyError:return None
 
+BRIDGE=None
 def run(d):
     if not isinstance(d,dict):raise ValueError('Expected an object')
+    if d.get('bridge'):
+        from bridge_ui import request
+        return request(d,BRIDGE)
     if d.get('undo'):return {'restored':rollback(d['cart'],d['undo'])}
     args={k:d[k] for k in ['readings','labels','sizes','cart','answers']}
     result=plan(**args,model=lookup)
@@ -51,6 +55,9 @@ class Handler(BaseHTTPRequestHandler):
 if __name__=='__main__':
     p=argparse.ArgumentParser()
     p.add_argument('--port',type=int,default=8134)
-    server=HTTPServer(('127.0.0.1',p.parse_args().port),Handler)
+    p.add_argument('--bridge',help='Optional merged local 4B model for new single-count examples')
+    options=p.parse_args()
+    BRIDGE=options.bridge
+    server=HTTPServer(('127.0.0.1',options.port),Handler)
     print('http://127.0.0.1:'+str(server.server_port),flush=True)
     server.serve_forever()

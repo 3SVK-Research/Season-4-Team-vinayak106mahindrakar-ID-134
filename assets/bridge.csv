@@ -7,7 +7,7 @@ freeform,4,intent2,d1067d9df6a81713752f89ca5483ab282c58f46da33b20ad38405994cbe9a
 freeform,5,intent2,2b138e40e41b114c1b50deb8782f294542b8ca3c9b14ea037c226d4133b577d4,SET A,SET A,"['SET A', 'SET A', 'SET A', 'SET A', 'SET A', 'SET A']","['set', 'A', 12]","['set', 'A', 12]","['set', 'A', 12]","['set', 'A', 12]",directional target
 freeform,6,intent2,afacf0c00fbf1ab8ec5b55db990a5b2bdd251a47855c6d02170f5246023ce5c6,SUB B,SUB B,"['SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B']","['add', 'B', -2]","['add', 'B', -2]","['add', 'B', -2]","['add', 'B', -2]",composition SUB
 freeform,7,intent2,a9bb4de8584147af8b78d2eac25a8672f49270239aea35bb6b32cdc07bd1f80f,ADD A,ADD A,"['ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A']","['add', 'A', 2]","['add', 'A', 2]","['add', 'A', 2]","['add', 'A', 2]",grammar
-freeform,8,intent2,92f956693d7e6c4f206fc1265abb1463cb13ed9cd6cd40eacd83c8697be4ee8a,ADD A,ADD A,"['ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A']",,"['add', 'A', 2]","['add', 'A', 2]","['add', 'A', 2]",4B verified count
+freeform,8,intent2,92f956693d7e6c4f206fc1265abb1463cb13ed9cd6cd40eacd83c8697be4ee8a,ADD A,ADD A,"['ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A']",,"['add', 'A', 2]","['add', 'A', 2]","['add', 'A', 2]",model verified count
 freeform,9,intent2,262643d20f74da9aef91ffd6071c7db777f8f4325add646c42361189e3bf6636,SET B,SUB B,"['SUB B', 'SET B', 'SUB B', 'SUB B', 'SET B', 'SUB B']",,"['set', 'B', 3]","['set', 'B', 3]",,insufficient model support
 freeform,10,intent2,0f0eae790e7a5977d967630a6dd390d3c354977ad1142c9ee227094a0129e32f,ADD A,ADD A,"['ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A']","['add', 'A', 2]","['add', 'A', 2]","['add', 'A', 2]","['add', 'A', 2]",grammar
 freeform,11,intent2,6d6bbefdd42856991cf3195744af69f393e894a24df7d0b13dc8af9259fdc784,SET A,ASK,"['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']","['set', 'A', 5]","['set', 'A', 5]","['set', 'A', 5]","['set', 'A', 5]",composition SET
@@ -2347,8 +2347,8 @@ freeform,4,bridge4,d1067d9df6a81713752f89ca5483ab282c58f46da33b20ad38405994cbe9a
 freeform,5,bridge4,2b138e40e41b114c1b50deb8782f294542b8ca3c9b14ea037c226d4133b577d4,SET A,SET A,"['SET A', 'SET A', 'SET A', 'SET A', 'SET A', 'SET A']","['set', 'A', 12]","['set', 'A', 12]","['set', 'A', 12]","['set', 'A', 12]",directional target
 freeform,6,bridge4,afacf0c00fbf1ab8ec5b55db990a5b2bdd251a47855c6d02170f5246023ce5c6,SUB B,SUB B,"['SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B', 'SUB B']","['add', 'B', -2]","['add', 'B', -2]","['add', 'B', -2]","['add', 'B', -2]",composition SUB
 freeform,7,bridge4,a9bb4de8584147af8b78d2eac25a8672f49270239aea35bb6b32cdc07bd1f80f,ADD A,ADD A,"['ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A']","['add', 'A', 2]","['add', 'A', 2]","['add', 'A', 2]","['add', 'A', 2]",grammar
-freeform,8,bridge4,92f956693d7e6c4f206fc1265abb1463cb13ed9cd6cd40eacd83c8697be4ee8a,ADD A,ADD A,"['ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A']",,"['add', 'A', 2]","['add', 'A', 2]","['add', 'A', 2]",4B verified count
-freeform,9,bridge4,262643d20f74da9aef91ffd6071c7db777f8f4325add646c42361189e3bf6636,SET B,SET B,"['SET B', 'SET B', 'SET B', 'SET B', 'SET B', 'SET B']",,"['set', 'B', 3]","['set', 'B', 3]","['set', 'B', 3]",4B verified count
+freeform,8,bridge4,92f956693d7e6c4f206fc1265abb1463cb13ed9cd6cd40eacd83c8697be4ee8a,ADD A,ADD A,"['ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A']",,"['add', 'A', 2]","['add', 'A', 2]","['add', 'A', 2]",model verified count
+freeform,9,bridge4,262643d20f74da9aef91ffd6071c7db777f8f4325add646c42361189e3bf6636,SET B,SET B,"['SET B', 'SET B', 'SET B', 'SET B', 'SET B', 'SET B']",,"['set', 'B', 3]","['set', 'B', 3]","['set', 'B', 3]",model verified count
 freeform,10,bridge4,0f0eae790e7a5977d967630a6dd390d3c354977ad1142c9ee227094a0129e32f,ADD A,ADD A,"['ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A']","['add', 'A', 2]","['add', 'A', 2]","['add', 'A', 2]","['add', 'A', 2]",grammar
 freeform,11,bridge4,6d6bbefdd42856991cf3195744af69f393e894a24df7d0b13dc8af9259fdc784,SET A,SET A,"['SET A', 'SET A', 'SET A', 'SET A', 'SET A', 'SET A']","['set', 'A', 5]","['set', 'A', 5]","['set', 'A', 5]","['set', 'A', 5]",composition SET
 freeform,12,bridge4,468e83809d6801b3a60b77ba3787ba3fb84408b990361346ae57fda1393f439a,SUB A,SUB A,"['SUB A', 'SUB A', 'SUB A', 'SUB A', 'SUB A', 'SUB A']","['add', 'A', -2]","['add', 'A', -2]","['add', 'A', -2]","['add', 'A', -2]",composition SUB
@@ -2498,8 +2498,8 @@ woz,155,bridge4,8b4ad5ad6b7c9129276c82eeecfef05e3e1cb2849228b71685fdd108ccd3be34
 woz,156,bridge4,8bc46f393c41c8e30a83daf8425ba3f3ceafcde2def32418aa3e4dc8d598e329,,ASK,"['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,,,,unsupported modifier
 woz,157,bridge4,c0d01383a52e465b9bf8d3c32a0e0a9075eaf4dce8728a52e40cd48c98e9223a,,ASK,"['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,,,,unsupported modifier
 woz,158,bridge4,004b69a4eaf32ce36951dd8a132635f3b4213aa106114156fe41a429b888ad5b,,ASK,"['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,,,,unsupported modifier
-woz,159,bridge4,bea9c64c43ae81f299080acfb7d375837aeef029dc66e2b4b334499d51b6624e,ADD C,ADD C,"['ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C']",,"['add', 'C', 1]","['add', 'C', 1]","['add', 'C', 1]",4B verified count
-self,160,bridge4,52ea36d74e4f554698adf1249f363af8356b15f24aa3c8d5028cd151c835f159,ADD A,ADD A,"['ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A']",,"['add', 'A', 1]","['add', 'A', 1]","['add', 'A', 1]",4B verified count
+woz,159,bridge4,bea9c64c43ae81f299080acfb7d375837aeef029dc66e2b4b334499d51b6624e,ADD C,ADD C,"['ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C', 'ADD C']",,"['add', 'C', 1]","['add', 'C', 1]","['add', 'C', 1]",model verified count
+self,160,bridge4,52ea36d74e4f554698adf1249f363af8356b15f24aa3c8d5028cd151c835f159,ADD A,ADD A,"['ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A']",,"['add', 'A', 1]","['add', 'A', 1]","['add', 'A', 1]",model verified count
 self,161,bridge4,f109e530f9121a054d2223ed2c77d5bebdb4c865968468b14ab527f331e4e0bd,,ASK,"['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,,,,unsupported modifier
 self,162,bridge4,2f766c58501758e1ef0ddd0734247826f8f2bdc28245afb29a4c9c81a0a6120f,,ASK,"['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,,,,unsupported modifier
 self,163,bridge4,c71e9d26546ca5cfe005becb80b2183c1d1643b08725d2a5cbb1baeef219ee21,,ASK,"['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,,,,unsupported modifier
@@ -2546,7 +2546,7 @@ self,203,bridge4,fa7c1d322f094e80a708967464179698e64919876e1c8c94f020af584015037
 self,204,bridge4,591eb92687b134783fed5af9fdd78c9ae7aef987f63a0fbaefec08b4a102e084,,ASK,"['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,,,,unsupported modifier
 self,205,bridge4,37d96692187fbe8e3c2a2c92189c921232a36a04e812d57dc718409936976fee,,ASK,"['ASK', 'ASK', 'ADD A', 'ADD A', 'ADD A', 'ADD A']",,,,,unsupported syntax
 self,206,bridge4,4196130e111fc7ec324480f8deaf43098d164723a0c4982ca41e448fc45ba4d3,,ASK,"['ASK', 'ASK', 'ADD A', 'ADD A', 'ASK', 'ASK']",,,,,unsupported modifier
-self,207,bridge4,4277a2c2b0e08c4a67499cb31e2279d3b500a760211d71c25c99a4d741defba6,ADD A,ADD A,"['ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A']",,"['add', 'A', 1]","['add', 'A', 1]","['add', 'A', 1]",4B verified count
+self,207,bridge4,4277a2c2b0e08c4a67499cb31e2279d3b500a760211d71c25c99a4d741defba6,ADD A,ADD A,"['ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A']",,"['add', 'A', 1]","['add', 'A', 1]","['add', 'A', 1]",model verified count
 self,208,bridge4,74cc4103271cb0c06ab926fd66aeff440aa17b9f4efeef6a90d6169106d45d18,,ASK,"['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,,,,unsupported modifier
 self,209,bridge4,3f022523dc4df0cccf7645ca8a4f3360af33cd1dcf8a1efdefdc478484492432,,ASK,"['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,,,,unsupported modifier
 self,210,bridge4,0917a8598a6cd17b91150b27b1b294ea14e284045239bc101d4082fc32cd9083,,ASK,"['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,,,,unsupported syntax
@@ -2559,7 +2559,7 @@ self,216,bridge4,040dd5b18421f21e55e87322939d1ab86227e11bb7343ac144b612e283abc47
 self,217,bridge4,c9495e5a023c4def858a0f3bcfa5a3b9f7dac33ce2c90a6ff07ca0d3e78f4741,,ASK,"['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,,,,unsupported modifier
 self,218,bridge4,6e4ae31e0732646adacbc0fa392e3919f76c6d1e2fbb9ef1059953692b2197f4,,ASK,"['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,,,,unsupported modifier
 self,219,bridge4,9b2d59e485c4914b0349145cde45cfeed95139c7f9db710260b32011613fb237,,ASK,"['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,,,,unsupported modifier
-self,220,bridge4,e05db5eb4b2630aa49a8ee8beaebd6897c57117aa4df40d18521a6a22c8df1f5,ADD A,ADD A,"['ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A']",,"['add', 'A', 1]","['add', 'A', 1]","['add', 'A', 1]",4B verified count
+self,220,bridge4,e05db5eb4b2630aa49a8ee8beaebd6897c57117aa4df40d18521a6a22c8df1f5,ADD A,ADD A,"['ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A', 'ADD A']",,"['add', 'A', 1]","['add', 'A', 1]","['add', 'A', 1]",model verified count
 self,221,bridge4,9cfa4d4125304ccbe67ccba04e34f5a5a038ae54146fe90d6cd9d97611db513a,,ASK,"['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,,,,unsupported modifier
 self,222,bridge4,de401eeab2e26208f3d0137923fad276200b9ff30b59f0f5f70e289cda7a792a,,ASK,"['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,,,,unsupported modifier
 self,223,bridge4,664ce8c35d2f4120a95291c3bf953b96e32bafcf99a5f09f87b8e350f1f03e54,,ASK,"['ASK', 'ASK', 'ASK', 'ASK', 'ASK', 'ASK']",,,,,unsupported modifier

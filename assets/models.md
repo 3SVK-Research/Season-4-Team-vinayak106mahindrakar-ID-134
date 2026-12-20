@@ -33,3 +33,21 @@ Both independent Qwen3.5-2B instruction LoRAs used Adaption AutoScientist with t
 * [Arithmetic 2B](arithmetic/) uses [9,600 direct JSON targets](../src/data/arithmetic.csv). [Run and hash](autoscientist-arithmetic.json).
 
 Each adapter contains the exported safetensors and a configuration targeting the same public Qwen revision as Pack 2B. All 192 adapter tensors in each run matched before merging. No base weights, user credentials or private customer orders are included. These research adapters can return incorrect actions and miss ambiguities. Use only for reversible previews. See [training and inference instructions](intent-method.md), [scored decisions](routes.csv) and [aggregate evidence](intent.json).
+
+## Bridge 4B
+
+[Training pairs](../src/data/bridge.csv) · [Adaption run record](autoscientist-bridge.json) · [Weights and license](bridge/) · [Evaluation plan](bridge-plan.md)
+
+Bridge is a text-only Qwen3.5-4B LoRA trained with Adaption AutoScientist on 10,000 synthetic rows. We requested two instruction-tuning iterations, a 0.90 target, rank 16, alpha 32, two epochs, peak rate 0.00005, cosine schedule, warmup ratio 0.03, gradient clipping at 1 and no input loss. The second iteration selected rank 64, alpha 128, four epochs, rate 0.0002 and dropout 0.05. The service comparison moved from 0.7116 to 0.7209, short of target. See the record for the complete returned settings. This run used no voucher. No external dialogue or customer data was uploaded.
+
+The public base is [Qwen3.5-4B](https://huggingface.co/Qwen/Qwen3.5-4B/tree/851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a). As in the earlier 4B experiment, the adapter configuration substitutes the pinned public base for the exporter’s togethercomputer reference. The provider's internal base has not been directly compared. Both public base shards were checked by SHA-256. All 256 LoRA tensors matched before merging. To stay below Git file limits the original 339,776,632 adapter bytes are stored as eight sequential segments. Reassembly has been verified byte for byte. The restored model can run locally on Apple Silicon with the earlier MLX and merge dependencies.
+
+From src, choose empty output directories and run
+
+```sh
+python unpack_bridge.py checkpoints/bridge-adapter
+python merge_hosted.py checkpoints/base4 checkpoints/bridge-adapter checkpoints/bridge-merged
+python run_bridge.py checkpoints/bridge-merged "Leave just 3 bottles of lime water" --labels '{"A":"water","B":"lime water","C":"cola"}' --cart '{"A":8,"B":8,"C":8}'
+```
+
+For optional paid replication, use adaption==0.21.0 with credentials outside the checkout. Run `python replicate.py bridge verify --state ~/cartedit-replica` then use upload, train after ingestion, status, download. Leave ADAPTION_VOUCHER unset for the same request. No SDK is required for scoring. The interpreter only previews. Unknown inputs, ASR errors, complex products and unmodeled context can cause mistakes. Decision Lab retains the 2B demonstration and adds a separate Bridge panel.

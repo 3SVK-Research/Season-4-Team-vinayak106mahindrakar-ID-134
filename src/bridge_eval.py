@@ -67,7 +67,7 @@ def score(rows,model):
         got,why=decision(*args,order_mode=intake,model=lambda t,l:votes)
         if got:assert replay(c,[[got]])[0]=='ok'
         results.append(dict(split=name,index=i,model=model,text_sha256=h(t),expected=expect,semantic=y,
-            votes=votes,prior=base,plain=plain,reference=ref,command=got,why=why))
+            votes=votes,prior=base,plain=plain,reference=ref,command=got,why=why.replace('4B verified count','model verified count')))
     return results
 
 def summarize(rows):

@@ -29,6 +29,15 @@
     "raw_correct": 112,
     "raw_action": 0
   },
+  "bridge4-menu": {
+    "n": 100,
+    "eligible": 10,
+    "served": 4,
+    "correct": 94,
+    "wrong": 0,
+    "raw_correct": 91,
+    "raw_action": 7
+  },
   "intent2-cafe": {
     "n": 101,
     "eligible": 0,
@@ -46,5 +55,14 @@
     "wrong": 0,
     "raw_correct": 102,
     "raw_action": 0
+  },
+  "intent2-menu": {
+    "n": 100,
+    "eligible": 10,
+    "served": 4,
+    "correct": 94,
+    "wrong": 0,
+    "raw_correct": 72,
+    "raw_action": 2
   }
 }
