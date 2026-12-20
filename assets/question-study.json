@@ -1,0 +1,20 @@
+{
+  "development": {
+    "fusion_top1": 55,
+    "fusion_top3": 70,
+    "held": 77,
+    "lexical_top1": 56,
+    "lexical_top3": 69,
+    "semantic_top1": 54,
+    "semantic_top3": 68
+  },
+  "restatements": {
+    "fusion_top1": 45,
+    "fusion_top3": 53,
+    "held": 56,
+    "lexical_top1": 47,
+    "lexical_top3": 52,
+    "semantic_top1": 46,
+    "semantic_top3": 50
+  }
+}

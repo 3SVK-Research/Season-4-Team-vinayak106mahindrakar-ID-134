@@ -19,6 +19,7 @@ for name in ['benchmark','sample','transfer','field','programs','extension']:
 checks(src,assets/'bridge-evidence.sha256')
 checks(src,assets/'order-evidence.sha256')
 checks(src,assets/'roles-evidence.sha256')
+checks(src,assets/'turn-evidence.sha256')
 for name in ['portions','portions2']:
     checks(assets/name,assets/name/'SHA256SUMS')
 checks(assets/'bridge',assets/'bridge/SHA256SUMS')
@@ -32,7 +33,7 @@ for model in ['intent','arithmetic']:
     assert run['status']=='succeeded'
     assert run['adapter_sha256']==digest(assets/model/'adapter_model.safetensors')
     assert run['training_csv_sha256']==digest(src/'data'/(model+'.csv'))
-for p in [root/'README.md',root/'paper.md',assets/'models.md',assets/'intent-method.md',assets/'decision-lab.md',assets/'bridge-results.md',assets/'order-study.md',assets/'count-roles.md']:
+for p in [root/'README.md',root/'paper.md',assets/'models.md',assets/'intent-method.md',assets/'decision-lab.md',assets/'bridge-results.md',assets/'order-study.md',assets/'count-roles.md',assets/'turns.md']:
     for href in re.findall(r'\]\(([^)]+)\)',p.read_text()):
         if not href.startswith('https://'):assert (p.parent/href.split('#')[0]).exists(),href
 ElementTree.parse(assets/'actionable.svg')
@@ -50,7 +51,7 @@ with tempfile.TemporaryDirectory() as folder:
                   'planner_study.py','unseen.py','verify_extension.py',
                   'train_bridge.py','unpack_bridge.py','test_bridge.py','verify_bridge.py','bridge_external.py',
                   'train_portions.py','test_service.py','portions_score.py','alignment_score.py','service_score.py',
-                  'unpack_portions.py','portion_models.py','final_models.py','compare_portions.py','train_roles.py','role_retail.py','test_roles.py']:
+                  'unpack_portions.py','portion_models.py','final_models.py','compare_portions.py','train_roles.py','role_retail.py','test_roles.py','test_turn_guard.py']:
         r=subprocess.run([sys.executable,'-B',*entry.split()],cwd=dest/'src',capture_output=True,text=True)
         if r.returncode:raise RuntimeError(entry+'\n'+r.stdout[-500:]+'\n'+r.stderr[-900:])
         print('OK',entry, len(r.stdout.splitlines()) if entry=='verify.py' else '')

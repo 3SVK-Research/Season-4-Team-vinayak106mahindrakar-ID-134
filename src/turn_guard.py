@@ -1,9 +1,10 @@
 """Read-only segmented order trials. Entire menu in, a single base/count or question out."""
 import re
 from collections import defaultdict
+from functools import lru_cache
 from menu_lattice import plain,canonical,match,LEAD,ASK,BLOCK,separate,index
 from ask_menu import rank
-from portions import COUNT,number
+from portions import COUNT
 
 AXES=(('small','medium','large'),('hot','iced'),('mild','spicy'))
 UNCERTAIN=re.compile(r"\b(?:actually|unsure|either|but|might|can’t|isn't|can't|think|should|only|possibly|additionally|versus|vs|rather|allergy|allergic)\b")
@@ -20,6 +21,10 @@ def receipt(text,menu):
     ids=[k for k,v in menu.items() if v==m[2]]
     if len(ids)==1:return ids[0],int(m[1])
 
+@lru_cache(maxsize=48)
+def catalogue_tokens(entries):
+    return [(k,canonical(plain(v))) for k,v in entries]
+
 def variants(text,menu):
     """Only group products with the same complete stem, never a fuzzy match."""
     s=ASK.sub('',LEAD.sub('',plain(text))).removesuffix(' please')
@@ -29,8 +34,7 @@ def variants(text,menu):
     stems=[canonical(s)]
     if s.endswith('s'):stems.append(canonical(s[:-1]))
     buckets=defaultdict(list)
-    for k,name in menu.items():
-        w=canonical(plain(name))
+    for k,w in catalogue_tokens(tuple(menu.items())):
         if len(w)<2:continue
         for axis in AXES:
             if w[-1] in axis and w[:-1] in stems:buckets[axis].append(k)
@@ -54,13 +58,22 @@ def resolve(text,menu):
         if re.search(r'\b(?:two|three|four|five|six|seven|eight|nine|ten|\d+)\b',before):return
     if variants(text,menu):return
     # A standalone product and two different constituents are incompatible readings.
-    labels={canonical(plain(x)) for x in menu.values()}
+    labels={w for _,w in catalogue_tokens(tuple(menu.items()))}
     parts=re.split(' (?:and|with) ',s)
     if len(parts)>1 and all(canonical(COUNT_WORD.sub('',x,count=1).strip()) in labels for x in parts):return
     found=match(text,menu)
     if found:return found
     simple=repair(s)
     if simple!=s and not variants(simple,menu):return match(simple,menu)
+    # Allow plural inflection on the noun after a preposed category value.
+    m=re.fullmatch('(?:('+COUNT+') )?([a-z]+) (.+)s',s)
+    if m and any(m[2] in axis for axis in AXES):
+        return match(s[:-1],menu)
+
+def route(text,menu,source=None):
+    if source!='single_order':
+        return dict(base=None,question='Choose a single order turn first. Search and unknown inputs are held.')
+    return inspect(text,menu)
 
 def inspect(text,menu):
     if not isinstance(text,str) or not 0<len(text)<=300:raise ValueError('invalid length')

@@ -193,6 +193,12 @@ Separating polite openings, request verbs and serving articles from party size r
 
 A separate test on five previously unused DoorDash shards found 93 correct base-item and quantity matches, 193 holds and zero wrong matches among 286 distinct single-item lines. All counts were one. Only four of 14 lines requiring no options were fully matched. This limits the evidence for full orders and multi-unit speech. All 57 SLURP takeaway controls were held. On a second block of 500 UCI products with constructed language, literal catalogue matching yielded 1,996 correct previews, four holds and no errors among previews. All 2,000 matched controls were held. [Protocol, sources, limitations and adapter comparison](assets/count-roles.md).
 
+## Can a menu resolve the remaining uncertainty?
+
+After the first test, we treated the 286 DoorDash lines as development data. A menu-wide candidate index with bounded lexical aliases and a single-reading rule recovered 113 of 193 holds. A later revision recovered three more. Across 209 matches we observed no wrong base identifiers or counts. Seventy-seven cases remained unresolved. Fifteen were routed to a specific variant question. We minimize the size of the largest remaining candidate group, without assuming an answer. Suggestions are excluded from the match count.
+
+Before scoring new utterances we froze the matcher and exclusions. On 83 previously unused DoorDash restatements from overlapping tasks, correct base matches rose from 12 to 27 with zero wrong matches. The 56 holds show that substantial uncertainty remains. On 2,336 independent Chipotle transaction lines, the frozen matcher resolved 2,253. A separate literal lookup after error analysis resolved 2,335. When forced into ordering mode, three of 1,521 MIT restaurant searches were incorrectly matched. This motivates an explicit input context. [Evidence, references, risk calculation and model comparison](assets/turns.md).
+
 ## Reproduction and references
 
 From src, run the commands in the [review guide](README.md). [Row-level decisions](assets/decisions.csv) map by one-based line to the [benchmark](src/data/pack.jsonl). [Detailed report](assets/report.json) includes language and scenario-type slices.

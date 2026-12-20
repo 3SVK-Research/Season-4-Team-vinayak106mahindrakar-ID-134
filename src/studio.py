@@ -15,6 +15,13 @@ BRIDGE=None
 PORTIONS=None
 def run(d):
     if not isinstance(d,dict):raise ValueError('Expected an object')
+    if d.get('segmented') is True:
+        from turn_guard import route
+        labels=d.get('menu')
+        if not isinstance(labels,list) or not 1<=len(labels)<=80 or any(
+                not isinstance(v,str) or not 1<=len(v.strip())<=80 for v in labels):
+            raise ValueError('Expected one to eighty menu labels')
+        return route(d['text'],{str(i):v.strip() for i,v in enumerate(labels)},d.get('source'))
     if d.get('portions') is True:
         from service_ui import request
         return request(d,PORTIONS)

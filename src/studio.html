@@ -34,6 +34,26 @@ footer{margin-top:22px;color:#526663;font-size:13px}
 <h1>What would change the order?</h1>
 <p>Compare possible readings and pack sizes. Ask only when the answer changes the edit.</p>
 <nav id="examples" aria-label="Examples"></nav>
+<section class="portion" aria-label="Menu experiment">
+<div class="rail"><small>Spoken order · single item</small><small>Read only</small></div>
+<h2>Which latte did they mean?</h2>
+<p>A single order turn can name a product and still leave a choice open. Try the examples or paste your own menu. A missing count means one portion here.</p>
+<div class="buttons"><button id="variantCase">Missing temperature</button><button id="accentCase">Accent difference</button><button id="duplicateCase">Two matching products</button><button id="spiceCase">Missing spice level</button></div>
+<label for="segMenu">Menu · one product per line</label>
+<textarea id="segMenu" rows="5" maxlength="6000">Latte (Hot)
+Latte (Iced)
+Jalapeño Burger
+Curry (Mild)
+Curry (Spicy)</textarea>
+<label for="segSource">Input context</label>
+<select id="segSource"><option value="unknown">Unknown or search · hold</option><option value="single_order">Single order turn</option></select>
+<label for="segInput">One spoken order line</label>
+<input id="segInput" maxlength="300" value="Can I get two lattes?">
+<div class="buttons"><button class="primary" id="segRun">Check against full menu</button></div>
+<h3 id="segResult" role="status"></h3>
+<div id="segOptions" class="buttons"></div>
+<p id="segHint">Base product and count only. No cart changes.</p>
+</section>
 <section class="portion" aria-label="Empty order preview">
 <div class="rail"><small>New order · empty cart</small><small>Preview only</small></div>
 <h2>How many pizzas for three people?</h2>
@@ -169,6 +189,50 @@ el('bridgeInput').oninput=()=>{bridgeVersion++;el('bridgeResult').textContent=''
 el('addCase').onclick=()=>{el('bridgeInput').value='I need another 2 bottles of water';return verifyCount()}
 el('setCase').onclick=()=>{el('bridgeInput').value='Leave just 3 bottles of lime water';return verifyCount()}
 let portionVersion=0
+let segmentVersion=0, chosenName=null
+const defaultMenu=el('segMenu').value || 'Latte (Hot)\nLatte (Iced)\nJalapeño Burger\nCurry (Mild)\nCurry (Spicy)'
+function clearSegment(){
+ segmentVersion++
+ chosenName=null
+ el('segOptions').replaceChildren()
+ el('segResult').textContent=''
+ el('segHint').textContent='Base product and count only. No cart changes.'
+}
+async function checkSegment(){
+ const selected=chosenName
+ clearSegment()
+ const id=segmentVersion
+ const menu=el('segMenu').value.split(/\r?\n/).map(x=>x.trim()).filter(Boolean)
+ const text=el('segInput').value.trim()
+ if(selected && text===selected){chosenName=selected;el('segResult').textContent='Restate the total count before checking.';return}
+ el('segResult').textContent='Checking menu…'
+ try{
+  const response=await fetch('/preview',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({segmented:true,text,menu,source:el('segSource').value})})
+  const r=await response.json()
+  if(id!==segmentVersion)return
+  if(!response.ok)throw Error('Enter one order and 1–80 menu labels of up to 80 characters each.')
+  el('segResult').textContent=r.base?'Base match · '+r.count+' × '+r.base:'Hold · '+r.question
+  if(r.choices?.length){
+   el('segHint').textContent='Select a suggestion to draft a new request. Restate the quantity and check again. No changes made.'
+   for(const name of r.choices){
+    const btn=document.createElement('button')
+    btn.textContent=name
+    btn.onclick=()=>{clearSegment();chosenName=name;el('segInput').value=name;el('segHint').textContent='Enter the intended total count before checking again. No changes made.'}
+    el('segOptions').append(btn)
+   }
+  }
+ }catch(e){if(id===segmentVersion)el('segResult').textContent=e.message}
+}
+el('segSource').onchange=el('segInput').oninput=el('segMenu').oninput=clearSegment
+el('segRun').onclick=checkSegment
+for(const [id,text] of Object.entries({variantCase:'Can I get two lattes?',accentCase:'Can I get two jalapeno burgers?',duplicateCase:'Jalapeno burger',spiceCase:'A curry please'})){
+ el(id).onclick=()=>{
+  el('segSource').value='single_order'
+  el('segMenu').value=defaultMenu+(id==='duplicateCase'?'\nJalapeno Burger':'')
+  el('segInput').value=text
+  return checkSegment()
+ }
+}
 async function showPortion(diagnose=false){
  const id=++portionVersion, text=el('portionInput').value
  el('portionVote').textContent=diagnose?'Checking all six item assignments locally…':''

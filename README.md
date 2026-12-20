@@ -4,11 +4,19 @@
 
 [Research paper](paper.md) · [Adaption evidence](assets/models.md) · [Results](assets/report.json) · [Decisions](assets/decisions.csv)
 
-## Which count should change the cart?
+## Which latte did they mean?
+
+**93 → 209 correct base matches on 286 DoorDash development lines.** CartEdit recovered 116 holds, left 77 unresolved and made zero wrong base matches in that replay. The frozen test on 83 new restatements improved from 12 to 27 correct, with 56 holds and zero wrong matches. These are base products and quantities from transcripts. Full order options remain unresolved.
+
+Try **Missing temperature** in Decision Lab. Choose a latte, supply the total count, then try two products with the same normalized name. The panel asks for a distinguishing detail and cannot edit the cart. In a separate stress test, forcing 1,521 restaurant searches into ordering mode produced three unintended matches. The input defaults to unknown.
+
+[See the blinded test, real receipts, ranking comparison and failure analysis](assets/turns.md) · [Run locally](#decision-lab)
+
+## Earlier release · Which count should change the cart?
 
 The 2B model found eight valid orders but also proposed four incorrect additions. The updated New order panel recognizes explicit requests while keeping party size and tentative wording separate. **8/8 valid orders recovered, all 100 controls held** on the development replay. The model cannot override a hold.
 
-On five fresh DoorDash shards, a separate transcript test matched **93/286 base products and counts**, held 193 and made zero wrong base matches. Only 4 of 14 option-free lines were fully matched. For uncertain requests, the demo now asks a question with ranked choices. [Review what was measured, including the local training experiment](assets/count-roles.md).
+In the initial test on five DoorDash shards, a separate transcript test matched **93/286 base products and counts**, held 193 and made zero wrong base matches. Only 4 of 14 option-free lines were fully matched. For uncertain requests, the demo now asks a question with ranked choices. [Review what was measured, including the local training experiment](assets/count-roles.md).
 
 ## Earlier release · How many pizzas for three people?
 
