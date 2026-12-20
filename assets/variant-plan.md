@@ -1,0 +1,5 @@
+# AutoScientist comparison plan
+
+Use the same 286 development turns and 83 known restatements with the same frozen resolver. Feed the menu model an ordered shortlist of three products, taking exact variant groups first, then lexical results and finally stable key order for padding. Count missing references as misses. Cycle each menu three ways and map answers back to physical products. Compare the first output to strict unanimity over the three rotations. Keep malformed output separate from ASK. Use all rows, including out-of-shortlist products and customer-text overlap with training, and report those counts.
+
+Also test 72 groups of five authored interventions on six products absent from the training templates. A unique menu entry and an explicit choice between variants should be actionable. A missing variant, an unspecified choice or a tentative request should yield ASK. These test controlled generalization only. Both earlier Portions models and both new adapters see the same prompts. Model scores do not change the resolver. Even unanimous predictions can be wrong.
