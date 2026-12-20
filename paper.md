@@ -199,6 +199,12 @@ After the first test, we treated the 286 DoorDash lines as development data. A m
 
 Before scoring new utterances we froze the matcher and exclusions. On 83 previously unused DoorDash restatements from overlapping tasks, correct base matches rose from 12 to 27 with zero wrong matches. The 56 holds show that substantial uncertainty remains. On 2,336 independent Chipotle transaction lines, the frozen matcher resolved 2,253. A separate literal lookup after error analysis resolved 2,335. When forced into ordering mode, three of 1,521 MIT restaurant searches were incorrectly matched. This motivates an explicit input context. [Evidence, references, risk calculation and model comparison](assets/turns.md).
 
+## Intervening on the menu while holding the request fixed
+
+Two further Adaption instruction-tuning runs used 10,000 synthetic examples each. Roles 2B varied quantities, recipients and tentative wording. Variants 4B varied catalogue alternatives, including pairs in which the same wording changed from resolvable to ambiguous. The platform preference win rates were 94.84% and 65.89% respectively. The models differ in size and training distribution.
+
+With three cyclic rotations of a three-item shortlist, Variants 4B solved all 144 actionable and 216 abstention probes on synthetic menu interventions. Across 369 known transcript lines it returned 225 correct and three wrong base/count proposals on the first ordering. Requiring unanimity reduced correct proposals to 196 and retained all three errors. Of 133 lines previously held by the resolver, 19 received correct unanimous proposals and three received wrong ones. Two errors confused product-internal numbers with order quantities and one inferred a product from partial wording. A subsequent full-label check rejected all three but kept just three of the 19 correct proposals. On 30 newly evaluated corrections the combined rule abstained throughout. [Experimental design, limitations and counts](assets/variant-plan.md).
+
 ## Reproduction and references
 
 From src, run the commands in the [review guide](README.md). [Row-level decisions](assets/decisions.csv) map by one-based line to the [benchmark](src/data/pack.jsonl). [Detailed report](assets/report.json) includes language and scenario-type slices.

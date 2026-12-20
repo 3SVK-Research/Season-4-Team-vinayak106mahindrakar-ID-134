@@ -4,12 +4,13 @@ from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 
 def restore(name,dest=None):
-    base={'portions':'4B','portions2':'2B'}[name]
+    base={'portions':'4B','portions2':'2B','roles':'2B','variants':'4B'}[name]
     src=ROOT/'assets'/name
     meta=json.loads((src.parent/('autoscientist-'+name+'.json')).read_text())
     assert meta['status']=='succeeded' and meta['model']=='Qwen/Qwen3.5-'+base
-    assert meta['training_csv_sha256']==hashlib.sha256((ROOT/'src/data/portions.csv').read_bytes()).hexdigest()
-    assert meta['training_rows']==8000
+    dataset='portions' if name.startswith('portions') else name
+    assert meta['training_csv_sha256']==hashlib.sha256((ROOT/'src/data'/(dataset+'.csv')).read_bytes()).hexdigest()
+    assert meta['training_rows']==(8000 if dataset=='portions' else 10000)
     parts=sorted(src.glob('weights.part??'))
     checksum=hashlib.sha256()
     for p in parts:checksum.update(p.read_bytes())
@@ -24,5 +25,5 @@ def restore(name,dest=None):
 
 if __name__=='__main__':
     if len(sys.argv)==1:
-        for name in ('portions','portions2'):restore(name)
-    else:restore(sys.argv[1],Path(sys.argv[2]))
+        for name in ('portions','portions2','roles','variants'):restore(name)
+    else:restore(sys.argv[1],Path(sys.argv[2]) if len(sys.argv)>2 else None)

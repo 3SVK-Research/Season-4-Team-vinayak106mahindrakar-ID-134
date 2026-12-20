@@ -82,3 +82,28 @@ python final_models.py
 ```
 
 To repeat training, use the optional charged workflow in replicate.py with task portions or portions2 and an external state directory. Leave ADAPTION_VOUCHER unset. To reuse the identical service dataset, upload once and copy the resulting dataset ID into the same file under the second task's state directory. Do not launch both jobs concurrently on one dataset. No key or hosted training is needed for archived evaluation.
+
+## Two new AutoScientist runs on order wording and menu variants
+
+Both runs used a raw synthetic upload of 10,000 rows, instruction tuning and one iteration with a target win rate of 0.90. Requested LoRA rank 16, alpha 32, two epochs, learning rate 0.00005 and cosine decay. Roles 2B scored 94.84% on the platform preference comparison. Variants 4B scored 65.89%, below target. The inputs differ, so the win rates cannot determine which system is better at restaurant ordering. No customer recordings or benchmark transcripts went to Adaption. These runs are separate from the Adaptive Data processing job.
+
+* [Roles 2B run](autoscientist-roles.json) · [weights](roles/) · [synthetic examples](../src/data/roles.csv)
+* [Variants 4B run](autoscientist-variants.json) · [weights](variants/) · [synthetic examples](../src/data/variants.csv)
+* [Evaluation plan](variant-plan.md) · [Detailed counts](variant-results.csv)
+
+Use the same pinned 2B and 4B bases and dependencies as the earlier Portions comparison. From src, with the external directory described in [the transcript study](count-roles.md), run the following in a scratch checkout.
+
+```sh
+python unpack_portions.py roles checkpoints/roles
+python unpack_portions.py variants checkpoints/variants
+python merge_hosted.py checkpoints/base2 checkpoints/roles checkpoints/roles-merged
+python merge_hosted.py checkpoints/base4 checkpoints/variants checkpoints/variants-merged
+python variant_eval.py "$folder" checkpoints/p2-merged portions2
+python variant_eval.py "$folder" checkpoints/p4-merged portions
+python variant_eval.py "$folder" checkpoints/roles-merged roles
+python variant_eval.py "$folder" checkpoints/variants-merged variants
+python variant_report.py
+python studio.py --variants checkpoints/variants-merged
+```
+
+The model audit is optional and never grants permission to edit. The unmodified adapter tensors are split for repository storage. Check each NOTICE for configuration changes. Only the local evaluation requires the base downloads. Optional retraining via replicate.py supports roles and variants and may consume credits. The offline verify action does not upload data.

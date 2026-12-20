@@ -1,0 +1,2 @@
+CartEdit 2B is a text LoRA adapter trained through Adaption AutoScientist. The adapter weights are unchanged from the export. The configuration originally referenced togethercomputer/Qwen3.5-2B. It now points to Qwen/Qwen3.5-2B revision 15852e8c16360a2fea060d615a32b45270f8a8fc. Base model by the Qwen team.
+This Season 4 roles 2B adapter was trained on 10000 roles examples. No Qwen base model weights are distributed here. Use for research and preview evaluation. Inspect the model card in ../models.md before inference.

@@ -1,0 +1,29 @@
+{
+  "corrections": {
+    "both_held": 30,
+    "full_name_held": 30,
+    "rows": 30,
+    "unanimous_correct": 4,
+    "unanimous_held": 26
+  },
+  "main": {
+    "both_correct": 1,
+    "both_held": 76,
+    "full_name_correct": 1,
+    "full_name_held": 76,
+    "rows": 77,
+    "unanimous_correct": 11,
+    "unanimous_held": 64,
+    "unanimous_wrong": 2
+  },
+  "restated": {
+    "both_correct": 2,
+    "both_held": 54,
+    "full_name_correct": 3,
+    "full_name_held": 53,
+    "rows": 56,
+    "unanimous_correct": 8,
+    "unanimous_held": 47,
+    "unanimous_wrong": 1
+  }
+}

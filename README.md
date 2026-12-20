@@ -4,6 +4,12 @@
 
 [Research paper](paper.md) · [Adaption evidence](assets/models.md) · [Results](assets/report.json) · [Decisions](assets/decisions.csv)
 
+## Can a model tell when the menu changed?
+
+Choose **Missing temperature** and then **Rotate menu for model** in Decision Lab with the optional [Variants 4B checkpoint](assets/models.md). The model sees three orders of the same shortlist. Its answers are mapped back to products. The full menu controls the match, and unsupported model guesses stay hidden.
+
+We trained two more Adaption AutoScientist adapters on 10,000 synthetic examples each. Variants 4B solved **360/360 controlled menu tests**, yet all three of its wrong DoorDash proposals survived menu rotation. This is why the demo keeps model advice separate. [Read the failure analysis](assets/variant-plan.md) · [Compare four models](assets/variant-results.csv)
+
 ## Which latte did they mean?
 
 **93 → 209 correct base matches on 286 DoorDash development lines.** CartEdit recovered 116 holds, left 77 unresolved and made zero wrong base matches in that replay. The frozen test on 83 new restatements improved from 12 to 27 correct, with 56 holds and zero wrong matches. These are base products and quantities from transcripts. Full order options remain unresolved.

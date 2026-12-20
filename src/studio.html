@@ -49,7 +49,8 @@ Curry (Spicy)</textarea>
 <select id="segSource"><option value="unknown">Unknown or search · hold</option><option value="single_order">Single order turn</option></select>
 <label for="segInput">One spoken order line</label>
 <input id="segInput" maxlength="300" value="Can I get two lattes?">
-<div class="buttons"><button class="primary" id="segRun">Check against full menu</button></div>
+<div class="buttons"><button class="primary" id="segRun">Check against full menu</button><button id="segAudit">Rotate menu for model</button></div>
+<p id="segVote"></p>
 <h3 id="segResult" role="status"></h3>
 <div id="segOptions" class="buttons"></div>
 <p id="segHint">Base product and count only. No cart changes.</p>
@@ -193,12 +194,13 @@ let segmentVersion=0, chosenName=null
 const defaultMenu=el('segMenu').value || 'Latte (Hot)\nLatte (Iced)\nJalapeño Burger\nCurry (Mild)\nCurry (Spicy)'
 function clearSegment(){
  segmentVersion++
+ el('segVote').textContent=''
  chosenName=null
  el('segOptions').replaceChildren()
  el('segResult').textContent=''
  el('segHint').textContent='Base product and count only. No cart changes.'
 }
-async function checkSegment(){
+async function checkSegment(rotate=false){
  const selected=chosenName
  clearSegment()
  const id=segmentVersion
@@ -207,10 +209,11 @@ async function checkSegment(){
  if(selected && text===selected){chosenName=selected;el('segResult').textContent='Restate the total count before checking.';return}
  el('segResult').textContent='Checking menu…'
  try{
-  const response=await fetch('/preview',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({segmented:true,text,menu,source:el('segSource').value})})
+  const response=await fetch('/preview',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({segmented:true,text,menu,rotate,source:el('segSource').value})})
   const r=await response.json()
   if(id!==segmentVersion)return
   if(!response.ok)throw Error('Enter one order and 1–80 menu labels of up to 80 characters each.')
+  el('segVote').textContent=r.diagnostic?'Model audit only · '+r.diagnostic:''
   el('segResult').textContent=r.base?'Base match · '+r.count+' × '+r.base:'Hold · '+r.question
   if(r.choices?.length){
    el('segHint').textContent='Select a suggestion to draft a new request. Restate the quantity and check again. No changes made.'
@@ -224,7 +227,8 @@ async function checkSegment(){
  }catch(e){if(id===segmentVersion)el('segResult').textContent=e.message}
 }
 el('segSource').onchange=el('segInput').oninput=el('segMenu').oninput=clearSegment
-el('segRun').onclick=checkSegment
+el('segRun').onclick=()=>checkSegment()
+el('segAudit').onclick=()=>checkSegment(true)
 for(const [id,text] of Object.entries({variantCase:'Can I get two lattes?',accentCase:'Can I get two jalapeno burgers?',duplicateCase:'Jalapeno burger',spiceCase:'A curry please'})){
  el(id).onclick=()=>{
   el('segSource').value='single_order'

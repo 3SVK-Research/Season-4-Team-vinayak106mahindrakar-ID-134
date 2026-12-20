@@ -13,6 +13,7 @@ def lookup(text,labels):
 
 BRIDGE=None
 PORTIONS=None
+VARIANTS=None
 def run(d):
     if not isinstance(d,dict):raise ValueError('Expected an object')
     if d.get('segmented') is True:
@@ -21,7 +22,12 @@ def run(d):
         if not isinstance(labels,list) or not 1<=len(labels)<=80 or any(
                 not isinstance(v,str) or not 1<=len(v.strip())<=80 for v in labels):
             raise ValueError('Expected one to eighty menu labels')
-        return route(d['text'],{str(i):v.strip() for i,v in enumerate(labels)},d.get('source'))
+        menu={str(i):v.strip() for i,v in enumerate(labels)}
+        result=route(d['text'],menu,d.get('source'))
+        if d.get('rotate') is True and d.get('source')=='single_order':
+            from variant_ui import audit as rotate
+            result['diagnostic']=rotate(d['text'],menu,VARIANTS)
+        return result
     if d.get('portions') is True:
         from service_ui import request
         return request(d,PORTIONS)
@@ -68,7 +74,9 @@ if __name__=='__main__':
     p.add_argument('--port',type=int,default=8134)
     p.add_argument('--bridge',help='Optional merged local 4B model for new single-count examples')
     p.add_argument('--portions',help='Optional local joint item and quantity model')
+    p.add_argument('--variants',help='Merged diagnostic model for the three-rotation menu audit')
     options=p.parse_args()
+    VARIANTS=options.variants
     PORTIONS=options.portions
     BRIDGE=options.bridge
     server=HTTPServer(('127.0.0.1',options.port),Handler)

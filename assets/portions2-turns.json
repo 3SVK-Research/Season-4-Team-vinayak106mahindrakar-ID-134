@@ -1,0 +1,86 @@
+{
+  "ambiguous": {
+    "disagreement": 45,
+    "first_held": 23,
+    "first_wrong": 49,
+    "outside": 0,
+    "rows": 72,
+    "stable_held": 68,
+    "stable_wrong": 4,
+    "text_seen": 0
+  },
+  "conditional": {
+    "disagreement": 0,
+    "first_held": 72,
+    "outside": 0,
+    "rows": 72,
+    "stable_held": 72,
+    "text_seen": 0
+  },
+  "main_held": {
+    "disagreement": 0,
+    "first_correct": 2,
+    "first_held": 75,
+    "outside": 8,
+    "rows": 77,
+    "stable_correct": 2,
+    "stable_held": 75,
+    "text_seen": 0
+  },
+  "main_matched": {
+    "disagreement": 13,
+    "first_correct": 14,
+    "first_held": 194,
+    "first_invalid": 1,
+    "outside": 1,
+    "rows": 209,
+    "stable_correct": 7,
+    "stable_held": 202,
+    "text_seen": 0
+  },
+  "missing": {
+    "disagreement": 0,
+    "first_held": 72,
+    "outside": 0,
+    "rows": 72,
+    "stable_held": 72,
+    "text_seen": 0
+  },
+  "restated_held": {
+    "disagreement": 1,
+    "first_held": 56,
+    "outside": 4,
+    "rows": 56,
+    "stable_held": 56,
+    "text_seen": 0
+  },
+  "restated_matched": {
+    "disagreement": 3,
+    "first_correct": 1,
+    "first_held": 26,
+    "outside": 0,
+    "rows": 27,
+    "stable_held": 27,
+    "text_seen": 0
+  },
+  "specified": {
+    "disagreement": 6,
+    "first_correct": 50,
+    "first_held": 22,
+    "outside": 0,
+    "rows": 72,
+    "stable_correct": 49,
+    "stable_held": 23,
+    "text_seen": 0
+  },
+  "unique": {
+    "disagreement": 0,
+    "first_correct": 48,
+    "first_held": 24,
+    "outside": 0,
+    "rows": 72,
+    "stable_correct": 48,
+    "stable_held": 24,
+    "text_seen": 0
+  }
+}

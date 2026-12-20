@@ -1,0 +1,21 @@
+model,subset,rows,first_correct,first_wrong,first_held,first_invalid,stable_correct,stable_wrong,stable_held,stable_invalid
+portions2,main holds,77,2,0,75,0,2,0,75,0
+portions2,restatement holds,56,0,0,56,0,0,0,56,0
+portions2,all DoorDash,369,17,0,351,1,9,0,360,0
+portions2,explicit or unique,144,98,0,46,0,97,0,47,0
+portions2,must ask,216,0,49,167,0,0,4,212,0
+portions,main holds,77,2,0,75,0,0,0,77,0
+portions,restatement holds,56,0,1,55,0,0,0,56,0
+portions,all DoorDash,369,8,1,360,0,3,0,366,0
+portions,explicit or unique,144,140,0,4,0,140,0,4,0
+portions,must ask,216,0,29,187,0,0,4,212,0
+roles,main holds,77,1,0,76,0,0,0,77,0
+roles,restatement holds,56,0,1,55,0,0,0,56,0
+roles,all DoorDash,369,23,1,345,0,4,0,365,0
+roles,explicit or unique,144,93,0,51,0,90,0,54,0
+roles,must ask,216,0,27,189,0,0,0,216,0
+variants,main holds,77,13,2,62,0,11,2,64,0
+variants,restatement holds,56,14,1,41,0,8,1,47,0
+variants,all DoorDash,369,225,3,141,0,196,3,170,0
+variants,explicit or unique,144,144,0,0,0,144,0,0,0
+variants,must ask,216,0,0,216,0,0,0,216,0
