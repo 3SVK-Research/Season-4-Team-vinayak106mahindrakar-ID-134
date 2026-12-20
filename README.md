@@ -42,3 +42,4 @@ node test_explorer.cjs
 All participant-created examples in this study are synthetic. Development used AI assistance for implementation, test generation and writing. Claims in the paper are tied to executable checks and archived predictions.
 
 Run `python3 sensitivity.py` from src for the paired-world diagnostics and ten-type cluster sensitivity analysis.
+\n## Follow-up protocol\n\nBefore checkpoint evaluation we selected one random order per scenario with seed 134 (160 rows, all 80 scenarios). This low-compute comparison preserves both worlds per pair. All controls will be rescored on exactly those prompts. If resources permit, run all six orders as a separate analysis. The primary outcome is strict execution against the previous 2B V3 model. For the new run the only training input is data/packtrain.csv. Run \`python3 followup.py prepare\` to reconstruct the matched subset.\n
