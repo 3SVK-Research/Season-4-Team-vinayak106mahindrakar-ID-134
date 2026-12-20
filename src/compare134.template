@@ -1,0 +1,67 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CartEdit · Pack-size study</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f6f1;color:#162d2b;font:16px/1.55 system-ui,sans-serif}
+main,header div{width:min(1100px,94%);margin:auto}header{background:#102e2e;color:#f8f7ed;padding:20px 0}
+header div,.row{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center}
+header b{font-size:21px}header span,small,label{font:600 12px/1.5 system-ui;letter-spacing:.08em;text-transform:uppercase}
+header span{color:#bbebca}h1{font:500 clamp(32px,5vw,56px)/1.1 Georgia,serif;letter-spacing:-.032em;margin:32px 0 8px}
+h2{font-size:21px;margin:0 0 8px}p{margin:8px 0 18px}button,select,input{font:inherit;border:1px solid #a1ada4;border-radius:7px;padding:8px 11px;color:inherit;background:white;max-width:100%}button{cursor:pointer}button:hover,button.active{background:#17564c;color:white}
+label{display:grid;gap:4px}label select,label input{text-transform:none;letter-spacing:normal;font-size:14px;font-weight:500}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:16px 0}
+article,section{background:white;border:1px solid #d6dbd2;padding:20px;border-radius:14px;min-width:0}
+section{margin:20px 0}.wrap{overflow:auto}table{width:100%;border-collapse:collapse;text-align:right;font-variant-numeric:tabular-nums}
+td,th{padding:8px;border-bottom:1px solid #e5e8e2;white-space:nowrap}td:first-child,th:first-child{text-align:left}th{font-size:13px;color:#49635d}
+code{white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px}.bad,.ok{display:inline-block;padding:2px 8px;border-radius:5px;font-weight:600}.bad{color:#972f19;background:#ffebe4}.ok{background:#ddf4e3;color:#18503e}
+#question{font-size:clamp(20px,3vw,28px);margin:18px 0 6px}#lab{font-size:19px;font-weight:600;margin-top:14px}summary{cursor:pointer;color:#246155}
+meter{width:96px;accent-color:#17564c}footer{padding:18px 0 38px;color:#49635d}
+@media(max-width:780px){.grid{grid-template-columns:1fr}article,section{padding:12px}td,th{padding:6px 4px;font-size:13px}}
+</style>
+<header><div><b>CartEdit / 134</b><span>3SVK · Season 4 &nbsp; / &nbsp; Offline research demo</span></div></header>
+<main><h1>One request, two pack sizes</h1><p>Change the catalogue while keeping the customer’s words fixed. Inspect recorded model outputs, then try an exact conversion below.</p>
+<div class="row"><button id="example">Both models wrong</button><button id="valid">Two valid answers</button><button id="unknown">Missing size</button><button id="mismatch">Conflicting label</button></div>
+<section><div class="row"><label>Language<select id="lang"></select></label><label>Scenario<select id="case"></select></label><label>Item order<select id="order"></select></label><button id="next">Next pair →</button></div>
+<h2 id="question"></h2><span id="status"></span></section>
+<div class="grid" id="worlds"></div>
+<section><h2>Try a different pack size</h2><p>This independent calculator works in millilitres or grams. It checks exact division and never places an order.</p>
+<div class="row"><label>Amount<input id="qty" type="number" min="1" step="1" value="900"></label>
+<label>Unit<select id="dim"><option>ml</option><option>g</option></select></label>
+<label>Pack size<input id="size" type="number" min="1" step="1" value="300"></label>
+<label>Pack unit<select id="pdim"><option>ml</option><option>g</option><option>unknown</option></select></label>
+<button id="fraction">Try 400 mL</button></div><div id="lab" aria-live="polite"></div></section>
+<section><h2>All 960 synthetic requests</h2><div class="wrap"><table><thead><tr><th>Policy</th><th>Correct routes</th><th>Wrong / shown</th><th>Both sides / 480</th><th>All orders / 80</th></tr></thead><tbody id="results"></tbody></table></div>
+<p>A hold is correct when the reference requires clarification. Invalid outputs are held. Open the raw model outputs above to distinguish invalid programs from explicit questions.</p></section>
+<footer>Recorded evaluations · 80 scenarios × 2 catalogues × 6 item orders. No live inference or network requests. See paper.md for methods, prior work and limits.</footer></main>
+<script>
+const [report,cases]=/*DATA*/;
+const $=id=>document.getElementById(id);
+function fill(id,labels){$(id).replaceChildren(...labels.map((v,i)=>new Option(v,i)))}
+fill('lang',['English','Hindi','Marathi','Code-mixed']);
+fill('case',cases.filter((r,i)=>i<240&&i%12===0).map((r,i)=>(i<10?'Volume':'Mass')+' · '+r.kind.replaceAll('_',' ')));
+fill('order',['ABC','ACB','BAC','BCA','CAB','CBA']);
+function node(t,s,cl=''){let e=document.createElement(t);e.textContent=s;e.className=cl;return e}
+function label(cmd,r){if(!cmd||cmd[0]==='ask')return 'Hold';let [op,k,n]=cmd;return r.items[k]+' '+r.cart[k]+' → '+(op==='set'?n:r.cart[k]+n)}
+function draw(){
+let i=240*+$('lang').value+12*+$('case').value+2*+$('order').value;
+$('question').textContent='“'+cases[i].q+'”';$('status').textContent='Benchmark lines '+(i+1)+' and '+(i+2)+' · '+cases[i].kind.replaceAll('_',' ');
+$('worlds').replaceChildren();
+for(let j=0;j<2;j++){
+let r=cases[i+j],box=node('article',''),other=cases[i+1-j];
+box.append(node('small','Catalogue '+(j+1)+' / line '+(i+j+1)));
+for(let k of Object.keys(r.items)){let diff=other.sizes[k]!==r.sizes[k];box.append(node(diff?'strong':'div',k+' · '+r.items[k]+' × '+r.cart[k]+' · '+(r.sizes[k]==='?'?'unknown size':r.sizes[k]),diff?'ok':''))}
+box.append(node('p','Expected · '+label(JSON.parse(r.answer)[0][0],r)));
+for(let [k,[cmd,ok]] of Object.entries(r.policies)){
+let line=node('div','','row');line.style.marginBottom='6px';line.append(node('span',k),node('span',(ok?'✓ ':'× ')+label(cmd,r),ok?'ok':'bad'));box.append(line)}
+box.append(node('p','Catalogue check · '+r.reason));let det=node('details','');det.append(node('summary','Raw model outputs'));
+for(let [k,v] of Object.entries(r.raw))det.append(node('div',k),node('code',v));box.append(det);$('worlds').append(box)}}
+function select(i){$('lang').value=Math.floor(i/240);$('case').value=Math.floor(i%240/12);$('order').value=Math.floor(i%12/2);draw()}
+for(let id of ['lang','case','order'])$(id).onchange=draw;
+for(let [id,n] of Object.entries({example:26,valid:0,unknown:12,mismatch:60}))$(id).onclick=()=>select(n);
+$('next').onclick=()=>select((+$('lang').value*240+12*+$('case').value+12+2*+$('order').value)%960);
+function calc(){let a=+$('qty').value,b=+$('size').value;
+$('lab').textContent=![a,b].every(v=>Number.isSafeInteger(v)&&v>0)?'Enter positive whole numbers.':$('pdim').value==='unknown'?'Ask for the pack size.':$('dim').value!==$('pdim').value?'Ask for compatible units.':a%b?'Ask for another pack size. '+a%b+' '+$('dim').value+' would be left over.':a/b>999?'Outside the supported count range.':a+' ÷ '+b+' = '+a/b+' whole packs.'}
+for(let id of ['qty','size','dim','pdim'])$(id).oninput=calc;
+$('fraction').onclick=()=>{$('qty').value=900;$('size').value=400;$('dim').value=$('pdim').value='ml';calc()};
+for(let [k,v] of Object.entries(report)){let r=v.overall,t=node('tr','');for(let s of [k,r.correct+' / 960',r.wrong+' / '+r.shown,r.pairs,r.robust])t.append(node('td',s));$('results').append(t)}
+select(26);calc()
+</script></html>

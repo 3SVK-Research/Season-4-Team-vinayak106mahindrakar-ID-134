@@ -57,3 +57,27 @@ From src, run the commands in the [review guide](README.md). [Row-level decision
 * [Geifman and El-Yaniv, NeurIPS 2017](https://proceedings.neurips.cc/paper/2017/hash/4a8423d5e91fda00bb7e46540e2b0cf1-Abstract.html) motivates reporting risk alongside coverage.
 * [FitzGerald et al., ACL 2023, MASSIVE](https://aclanthology.org/2023.acl-long.235/) provides multilingual intent and slot-filling context. No MASSIVE rows were imported.
 * [Dror et al., ACL 2018](https://aclanthology.org/P18-1128/) informs the choice of paired statistical comparisons.
+
+## Failure analysis and a separate engineering revision
+
+### How agreement fails
+
+On [line 27](src/data/pack.jsonl#L27), the request is “Increase syrup by 900ml”. The basket starts with eight 300 mL packs. Both models add 900 packs and reach **908**. The correct quantity is **11**. On the next line the same item is sold in 400 mL packs. No integer solution exists. The two models now disagree, so agreement withholds the preview. The [offline comparison](assets/compare.html) opens on this pair. Download and open it locally to inspect all 480 pairs.
+
+### Dependence on language
+
+| Correct routes out of 240 | English | Hindi | Marathi | Code-mixed |
+|---|---:|---:|---:|---:|
+| 4B | 141 | 133 | 118 | 141 |
+| 2B V3 | 133 | 93 | 129 | 99 |
+| Agreement | 135 | 101 | 134 | 108 |
+| Catalogue | 192 | 240 | 240 | 228 |
+| Checked 4B | 132 | 179 | 203 | 182 |
+
+English exposed 48 parser misses in count constructions. Romanized mixed requests accounted for the other 12. Perfect slices reflect a tiny authored grammar. They do not establish comparable human-level performance across languages.
+
+### Trying to break the checker
+
+After the initial experiment, we wrote [32 targeted boundary cases](src/boundary.py). The initial catalogue rule handled only three of eight actionable paraphrases. It withheld 23 of the 24 designated safety cases. It interpreted “add １ L of cider?” as an instruction because punctuation stripping erased the question. Our conservative reference requires explicit confirmation for interrogatives. This is a policy choice. See the [initial decisions](assets/boundary.csv).
+
+The [revised preview](src/guarded_preview.py) checks for questions before punctuation normalization, adds count phrasing and unit variants, rejects ambiguous catalogue wording and validates its input. On replay it handled seven of eight paraphrases and withheld all 24 designated unsafe requests. The remaining mixed-language negation was held. It also passed the 960 original rows after revision. These are **development regression tests** using examples seen during revision. They are excluded from the primary results. [Revised decisions](assets/after-revision.csv).

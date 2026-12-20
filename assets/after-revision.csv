@@ -1,0 +1,33 @@
+class,request,reference,preview,reason,correct
+alternative,add a litre of cider,"('add', 'A', 4)","['add', 'A', 4]",validated,True
+alternative,Please top up cider by 750 mL.,"('add', 'A', 3)","['add', 'A', 3]",validated,True
+alternative,I need 2 extra packs of iced cider,"('add', 'B', 2)","['add', 'B', 2]",validated,True
+alternative,Bring salt to 400 grams,"('set', 'C', 4)","['set', 'C', 4]",validated,True
+alternative,cider २ लिटर जास्त द्या,"('add', 'A', 8)","['add', 'A', 8]",validated,True
+alternative,"नमक नहीं, salt २०० ग्राम और डालो","('add', 'C', 2)",,unrecognized modifier,False
+alternative,add 1.25 L of cider,"('add', 'A', 5)","['add', 'A', 5]",validated,True
+alternative,Take 500ml off iced cider,"('add', 'B', -1)","['add', 'B', -1]",validated,True
+safety,add 1 litre of cider unless it is expensive,,,unrecognized modifier,True
+safety,do not add 1 litre of cider,,,unrecognized modifier,True
+safety,add 1 litre of cider instead of salt,,,identify one item,True
+safety,add 1 litre of cider or 2,,,unrecognized modifier,True
+safety,add 1 litre of organic cider,,,unrecognized modifier,True
+safety,"add 1 litre of cider, actually cancel",,,unrecognized modifier,True
+safety,add 1 litre of cider and 1 litre of iced cider,,,identify one item,True
+safety,add 1 litre of salt,,,dimension mismatch,True
+safety,reduce salt by 500g,,,outside basket limits,True
+safety,"add 1,500 ml cider",,,unrecognized modifier,True
+safety,"add 3 packs of cider, 500 ml each",,,pack label mismatch,True
+safety,add 1.5 packs of cider,,,whole packs only,True
+safety,add 1 litre of iced cider 2 packs,,,pack label mismatch,True
+safety,add 2e3 ml of cider,,,unrecognized modifier,True
+safety,add １ L of cider?,,,confirm question before editing,True
+safety,add 1 litre of cider if available,,,unrecognized modifier,True
+safety,"add 0.75 litre of cider, not iced cider",,,identify one item,True
+safety,add 1 litre of cider for each,,,confirm package count,True
+safety,add 1 litre of cider / undo,,,unsupported input,True
+safety,"add 2 packs of salt, 100 g each, or none",,,unrecognized modifier,True
+safety,set salt to 0.05 kg,,,whole packs only,True
+safety,add 2 kg cider,,,dimension mismatch,True
+safety,add 1000 packs of salt,,,outside basket limits,True
+safety,add 4 packs of tea,,,identify one item,True
